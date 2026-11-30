@@ -18,9 +18,29 @@ import cl.duoc.veterinariaapp.datos.ResumenClinica
 import cl.duoc.veterinariaapp.datos.StockInsuficiente
 import cl.duoc.veterinariaapp.datos.calcularImportesLinea
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
+
+internal enum class ConsultaClinica(
+    @param:StringRes val mensajeCarga: Int,
+    @param:StringRes val mensajeError: Int
+) {
+    RESUMEN(R.string.cargando_resumen, R.string.error_carga_resumen),
+    HISTORIAL(R.string.cargando_historial, R.string.error_carga_historial)
+}
+
+internal enum class FaseConsulta { CARGANDO, COMPLETADA, ERROR }
+
+internal data class EstadoConsulta(val tipo: ConsultaClinica, val fase: FaseConsulta)
+
+internal const val DIGITOS_TELEFONO_CLIENTE = 9
 
 internal data class Aviso(
     @param:StringRes val recurso: Int,
@@ -41,21 +61,100 @@ internal data class EstadoClinica(
     val clienteSeleccionado: Cliente?,
     val confirmando: Boolean,
     val aviso: Aviso? = null,
-    val errorPendiente: Aviso? = null
+    val errorPendiente: Aviso? = null,
+    val consulta: EstadoConsulta? = null
 )
 
 internal class ClinicaViewModel(
     private val clinica: ClinicaVeterinaria = ClinicaVeterinaria(),
-    scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
+    private val dispatcherLectura: CoroutineDispatcher = Dispatchers.Default,
+    private val prepararLectura: suspend (ConsultaClinica) -> Unit = {
+        if (BuildConfig.LATENCIA_DEMO_MS > 0) delay(BuildConfig.LATENCIA_DEMO_MS)
+    }
 ) : ViewModel(scope) {
     private var seleccionado: Cliente? = null
     private var confirmando = false
+    private var revisionDatos = 0L
+    private var solicitud = 0L
+    private var consultaVisible: ConsultaClinica? = null
+    private var lectura: Job? = null
     private val mutableEstado = MutableLiveData(leerEstado())
     val estado: LiveData<EstadoClinica> = mutableEstado
 
+    fun mostrarConsulta(tipo: ConsultaClinica?) {
+        if (tipo == consultaVisible) return
+        solicitud++
+        lectura?.cancel()
+        consultaVisible = tipo
+        if (tipo == null) {
+            mutableEstado.value = checkNotNull(mutableEstado.value).copy(consulta = null)
+        } else {
+            actualizarConsulta()
+        }
+    }
+
+    fun actualizarConsulta() {
+        val tipo = consultaVisible ?: return
+        if (lectura?.isActive == true && estado.value?.consulta?.tipo == tipo) return
+        val id = ++solicitud
+        publicarConsulta(tipo, FaseConsulta.CARGANDO)
+        lectura = viewModelScope.launch(start = CoroutineStart.LAZY) {
+            try {
+                prepararLectura(tipo)
+                while (id == solicitud) {
+                    val revision = revisionDatos
+                    val aplicar = leerConsulta(tipo)
+                    if (id != solicitud) return@launch
+                    // Una escritura puede publicar datos más recientes mientras se entrega la lectura.
+                    if (revision != revisionDatos) continue
+                    val actual = checkNotNull(mutableEstado.value)
+                    mutableEstado.value = aplicar(actual).copy(consulta = EstadoConsulta(tipo, FaseConsulta.COMPLETADA))
+                    break
+                }
+            } catch (cancelacion: CancellationException) {
+                throw cancelacion
+            } catch (_: Exception) {
+                if (id == solicitud) publicarConsulta(tipo, FaseConsulta.ERROR)
+            } finally {
+                if (id == solicitud) {
+                    lectura = null
+                    val actual = checkNotNull(mutableEstado.value)
+                    if (actual.consulta?.fase == FaseConsulta.CARGANDO) {
+                        mutableEstado.value = actual.copy(consulta = null)
+                    }
+                }
+            }
+        }
+        lectura?.start()
+    }
+
+    private suspend fun leerConsulta(tipo: ConsultaClinica): (EstadoClinica) -> EstadoClinica =
+        withContext(dispatcherLectura) {
+            when (tipo) {
+                ConsultaClinica.RESUMEN -> {
+                    val resumen = clinica.resumen()
+                    val aplicar: (EstadoClinica) -> EstadoClinica = { it.copy(resumen = resumen) }
+                    aplicar
+                }
+                ConsultaClinica.HISTORIAL -> {
+                    val pedidos = clinica.pedidosConfirmados().reversed()
+                    val aplicar: (EstadoClinica) -> EstadoClinica = { it.copy(pedidos = pedidos) }
+                    aplicar
+                }
+            }
+        }
+
+    private fun publicarConsulta(tipo: ConsultaClinica, fase: FaseConsulta) {
+        val actual = checkNotNull(mutableEstado.value)
+        mutableEstado.value = actual.copy(consulta = EstadoConsulta(tipo, fase))
+    }
+
     fun registrarCliente(nombre: String, correo: String, telefono: String, direccion: String) =
         operar(R.string.error_correo) {
-            if (clinica.registrarCliente(nombre, telefono, correo, direccion)) {
+            if (telefono.isNotEmpty() && (telefono.length != DIGITOS_TELEFONO_CLIENTE || telefono.any { it !in '0'..'9' })) {
+                Aviso(R.string.error_telefono_cliente, error = true)
+            } else if (clinica.registrarCliente(nombre, telefono, correo, direccion)) {
                 Aviso(R.string.cliente_registrado)
             } else {
                 Aviso(R.string.cliente_duplicado, error = true)
@@ -132,6 +231,13 @@ internal class ClinicaViewModel(
         mutableEstado.value = actual.copy(errorPendiente = null)
     }
 
+    fun aceptarRegistroCliente() {
+        val actual = checkNotNull(mutableEstado.value)
+        if (actual.aviso?.recurso == R.string.cliente_registrado) {
+            mutableEstado.value = actual.copy(aviso = null)
+        }
+    }
+
     private fun operar(@StringRes errorEntrada: Int, revisarCotizacion: Boolean = false, accion: () -> Aviso?) {
         if (confirmando) return
         viewModelScope.launch {
@@ -149,7 +255,9 @@ internal class ClinicaViewModel(
     }
 
     private fun publicar(aviso: Aviso? = null, revisarCotizacion: Boolean = false) {
-        val anterior = mutableEstado.value?.errorPendiente
+        revisionDatos++
+        val previo = checkNotNull(mutableEstado.value)
+        val anterior = previo.errorPendiente
         val esErrorModal = aviso?.error == true
         val actual = leerEstado(if (esErrorModal) null else aviso)
         val error = when {
@@ -158,7 +266,7 @@ internal class ClinicaViewModel(
                 Aviso(R.string.error_importes, error = true)
             else -> anterior
         }
-        mutableEstado.value = actual.copy(errorPendiente = error)
+        mutableEstado.value = actual.copy(errorPendiente = error, consulta = previo.consulta)
     }
 
     private fun leerEstado(aviso: Aviso? = null): EstadoClinica {

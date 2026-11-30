@@ -6,14 +6,17 @@ import androidx.compose.ui.test.SemanticsMatcher
 import androidx.compose.ui.test.assertCountEquals
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsNotEnabled
+import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.hasScrollAction
 import androidx.compose.ui.test.hasSetTextAction
 import androidx.compose.ui.test.hasText
 import androidx.compose.ui.test.isDialog
+import androidx.compose.ui.test.isDisplayed
 import androidx.compose.ui.test.hasAnyAncestor
 import androidx.compose.ui.test.junit4.createAndroidComposeRule
 import androidx.compose.ui.test.onAllNodesWithContentDescription
 import androidx.compose.ui.test.onNodeWithContentDescription
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -50,10 +53,11 @@ class ClinicaComposeTest {
         compose.onNodeWithText("Pedido PED-001 confirmado.").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("El carrito está vacío. Agrega artículos desde Productos.").assertIsDisplayed()
 
-        // Desplazar la fila como un usuario evita el bucle semántico de performScrollTo.
         val filaPestanas = hasScrollAction() and SemanticsMatcher.keyIsDefined(SemanticsProperties.HorizontalScrollAxisRange)
-        compose.onNode(filaPestanas).performTouchInput {
-            swipeLeft(startX = right * 0.85f, endX = right * 0.15f)
+        if (compose.onAllNodes(filaPestanas).fetchSemanticsNodes().isNotEmpty()) {
+            compose.onNode(filaPestanas).performTouchInput {
+                swipeLeft(startX = right * 0.85f, endX = right * 0.15f)
+            }
         }
         compose.onNodeWithText("Agenda").assertIsDisplayed().performClick()
         compose.onNodeWithText("En desarrollo").assertIsDisplayed()
@@ -67,6 +71,21 @@ class ClinicaComposeTest {
         compose.onNodeWithText("Clientes registrados: 1").performScrollTo().assertIsDisplayed()
         compose.onNode(hasSetTextAction() and hasText("912345678"))
             .performScrollTo().assertIsDisplayed()
+    }
+
+    @Test fun recrearDesdePedidosRestauraLaSeccionYConservaElBorradorDeClientes() {
+        editar("Teléfono (opcional)", "912345678")
+        closeSoftKeyboard()
+        compose.onNodeWithContentDescription("Abrir menú de navegación").performClick()
+        compose.onNodeWithTag("menu_PEDIDOS").performClick()
+        compose.onNodeWithTag("seccion_PEDIDOS").assertIsDisplayed()
+
+        compose.activityRule.scenario.recreate()
+        compose.onNodeWithTag("pestana_PEDIDOS").assertIsSelected()
+        compose.onNodeWithTag("seccion_PEDIDOS").assertIsDisplayed()
+        compose.onNodeWithContentDescription("Abrir menú de navegación").performClick()
+        compose.onNodeWithTag("menu_CLIENTES").performClick()
+        compose.onNode(hasSetTextAction() and hasText("912345678")).performScrollTo().assertIsDisplayed()
     }
 
     @Test fun carritoRespetaExistenciasEnCatalogoYControlesDeCantidad() {
@@ -155,7 +174,9 @@ class ClinicaComposeTest {
     @Test fun errorDeClienteConservaElFormularioYNoIncrementaElResumen() {
         editar("Nombre", "María de prueba")
         editar("Correo electrónico", "sin-arroba")
-        editar("Teléfono (opcional)", "912345678")
+        compose.onNodeWithText("(+56)").performScrollTo().assertIsDisplayed()
+        editar("Teléfono (opcional)", "(+56) 9 1234 5678abc")
+        editar("Teléfono (opcional)", "0")
         editar("Dirección (opcional)", "Calle Ficticia 5")
         closeSoftKeyboard()
         val guardar = compose.onNodeWithText("Guardar cliente")
@@ -175,8 +196,8 @@ class ClinicaComposeTest {
             .performScrollTo().performTextReplacement("maria@example.cl")
         closeSoftKeyboard()
         guardar.performScrollTo().performClick()
-        compose.onNode(isDialog()).assertDoesNotExist()
-        compose.onNodeWithText("Cliente registrado.").performScrollTo().assertIsDisplayed()
+        compose.activityRule.scenario.recreate()
+        aceptarRegistroCliente()
         guardar.performScrollTo().performClick()
         verificarError("Ya hay un cliente con ese nombre y correo")
         reconocerError()
@@ -225,29 +246,28 @@ class ClinicaComposeTest {
     }
 
     @Test fun historialMuestraElPedidoYConservaElDetalleSinAfectarLaCompra() {
-        val pedidos = compose.onNodeWithText("Pedidos")
-        pedidos.performScrollTo().performClick()
+        abrirPestana("PEDIDOS")
         compose.onNodeWithText("Los pedidos se guardan en memoria durante esta sesión.").assertIsDisplayed()
         compose.onNodeWithText("Todavía no hay pedidos confirmados.").assertIsDisplayed()
 
-        compose.onNodeWithText("Clientes").performScrollTo().performClick()
+        abrirPestana("CLIENTES")
         registrarCliente()
         val filaCliente = SemanticsMatcher.expectValue(SemanticsProperties.Role, Role.RadioButton) and
             hasText("Ana de prueba") and hasText("ana@example.cl")
         compose.onNode(filaCliente).performScrollTo().performClick()
-        compose.onNodeWithText("Productos").performScrollTo().performClick()
+        abrirPestana("PRODUCTOS")
         val agregar = compose.onNodeWithContentDescription("Agregar $antiparasitario al carrito")
         agregar.performScrollTo().performClick()
-        compose.onNodeWithText("Carrito").performScrollTo().performClick()
+        abrirPestana("CARRITO")
         compose.onNode(hasSetTextAction() and hasText("Cantidad")).performScrollTo().performTextReplacement("4")
         closeSoftKeyboard()
         compose.onNodeWithText("Aplicar cantidad").performScrollTo().performClick()
         compose.onNodeWithText("Confirmar pedido").performScrollTo().performClick()
 
         // Dejar una nueva línea sin confirmar para detectar cambios al consultar el historial.
-        compose.onNodeWithText("Productos").performScrollTo().performClick()
+        abrirPestana("PRODUCTOS")
         agregar.performScrollTo().performClick()
-        pedidos.performScrollTo().performClick()
+        abrirPestana("PEDIDOS")
         compose.onNodeWithText("PED-001").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Fecha:", substring = true).performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Cliente: Ana de prueba").performScrollTo().assertIsDisplayed()
@@ -268,17 +288,23 @@ class ClinicaComposeTest {
 
         compose.activityRule.scenario.recreate()
         correo.performScrollTo().assertIsDisplayed()
-        compose.onNodeWithText("Carrito").performScrollTo().performClick()
+        abrirPestana("CARRITO")
         compose.onNodeWithText("Seleccionado: Ana de prueba (ana@example.cl)").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Unidades en el carrito: 1").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Existencias disponibles: 6").performScrollTo().assertIsDisplayed()
         compose.onNodeWithText("Pedidos confirmados: 1").performScrollTo().assertIsDisplayed()
 
-        pedidos.performScrollTo().performClick()
+        abrirPestana("PEDIDOS")
         correo.performScrollTo().assertIsDisplayed()
         contraer.performScrollTo().performClick()
         correo.assertDoesNotExist()
         expandir.performScrollTo().assertIsDisplayed()
+    }
+
+    private fun abrirPestana(destino: String) {
+        val pestana = compose.onNodeWithTag("pestana_$destino")
+        if (!pestana.isDisplayed()) pestana.performScrollTo()
+        pestana.assertIsDisplayed().performClick().assertIsSelected()
     }
 
     private fun verificarError(mensaje: String) {
@@ -299,6 +325,14 @@ class ClinicaComposeTest {
         editar("Correo electrónico", "ana@example.cl")
         closeSoftKeyboard()
         compose.onNodeWithText("Guardar cliente").performScrollTo().performClick()
+        aceptarRegistroCliente()
+    }
+
+    private fun aceptarRegistroCliente() {
+        compose.onNode(hasText("Cliente registrado.") and hasAnyAncestor(isDialog())).assertIsDisplayed()
+        compose.onNode(hasText("Aceptar") and hasAnyAncestor(isDialog())).performClick()
+        compose.onNode(isDialog()).assertDoesNotExist()
+        compose.onNodeWithText("Cliente registrado.").assertDoesNotExist()
     }
 
     private fun editar(etiqueta: String, texto: String) {

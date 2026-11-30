@@ -1,25 +1,43 @@
 package cl.duoc.veterinariaapp
 
 import androidx.annotation.StringRes
+import androidx.annotation.DrawableRes
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.MutableTransitionState
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.imePadding
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.only
+import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.statusBarsPadding
-import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
+import androidx.compose.material3.Icon
+import androidx.compose.material3.IconButton
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.PrimaryScrollableTabRow
+import androidx.compose.material3.PrimaryTabRow
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Tab
@@ -29,31 +47,48 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.layout.Layout
+import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.hideFromAccessibility
 import androidx.compose.ui.semantics.liveRegion
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.AnnotatedString
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.LifecycleOwner
 import androidx.lifecycle.Observer
 import cl.duoc.veterinariaapp.datos.ResumenClinica
 
-private enum class Seccion(@param:StringRes val titulo: Int) {
-    CLIENTES(R.string.clientes),
-    PRODUCTOS(R.string.productos),
-    CARRITO(R.string.carrito),
-    PEDIDOS(R.string.pedidos),
-    AGENDA(R.string.agenda_titulo)
+private enum class Seccion(
+    @param:StringRes val titulo: Int,
+    @param:DrawableRes val icono: Int,
+    val consulta: ConsultaClinica? = null
+) {
+    CLIENTES(R.string.clientes, R.drawable.ic_clientes, ConsultaClinica.RESUMEN),
+    PRODUCTOS(R.string.productos, R.drawable.ic_productos),
+    CARRITO(R.string.carrito, R.drawable.ic_carrito),
+    PEDIDOS(R.string.pedidos, R.drawable.ic_pedidos, ConsultaClinica.HISTORIAL),
+    AGENDA(R.string.agenda_titulo, R.drawable.ic_agenda)
 }
 
 private val coloresClaros = lightColorScheme(
@@ -78,57 +113,253 @@ internal fun PantallaClinica(modelo: ClinicaViewModel, duenio: LifecycleOwner) {
         onDispose { modelo.estado.removeObserver(observador) }
     }
 
-    var seccion by rememberSaveable { mutableStateOf(Seccion.CLIENTES) }
+    var destino by rememberSaveable { mutableStateOf(Seccion.CLIENTES) }
+    var seccion by remember { mutableStateOf(destino) }
+    val visibilidad = remember { MutableTransitionState(false).apply { targetState = true } }
     val formularios = rememberSaveableStateHolder()
+    val foco = LocalFocusManager.current
+    val navegar: (Seccion) -> Unit = { siguiente ->
+        if (siguiente != destino) {
+            foco.clearFocus(force = true)
+            destino = siguiente
+            if (siguiente != seccion) visibilidad.targetState = false
+        }
+    }
+    LaunchedEffect(visibilidad) {
+        snapshotFlow { visibilidad.isIdle && !visibilidad.currentState && !visibilidad.targetState }
+            .collect { oculta ->
+                if (oculta) {
+                    seccion = destino
+                    visibilidad.targetState = true
+                }
+            }
+    }
+    LaunchedEffect(modelo, seccion) { modelo.mostrarConsulta(seccion.consulta) }
     MaterialTheme(colorScheme = if (isSystemInDarkTheme()) coloresOscuros else coloresClaros) {
-        estado.errorPendiente?.let { DialogoError(it, modelo::reconocerError) }
+        val error = estado.errorPendiente
+        if (error != null) {
+            DialogoError(error, modelo::reconocerError)
+        } else if (estado.aviso?.recurso == R.string.cliente_registrado) {
+            AlertDialog(
+                onDismissRequest = modelo::aceptarRegistroCliente,
+                title = { Titulo(R.string.cliente_registrado) },
+                confirmButton = {
+                    TextButton(onClick = modelo::aceptarRegistroCliente) {
+                        Text(stringResource(R.string.aceptar_registro_cliente))
+                    }
+                }
+            )
+        }
         Scaffold(
-            modifier = Modifier.fillMaxSize().imePadding(),
+            modifier = Modifier.fillMaxSize()
+                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+                .imePadding(),
             topBar = {
                 Surface(tonalElevation = 2.dp) {
                     Column(Modifier.statusBarsPadding()) {
-                        Text(
-                            stringResource(R.string.app_name),
-                            modifier = Modifier.padding(horizontal = 20.dp, vertical = 12.dp).semantics { heading() },
-                            style = MaterialTheme.typography.titleLarge
-                        )
-                        PrimaryScrollableTabRow(selectedTabIndex = seccion.ordinal, edgePadding = 0.dp) {
-                            Seccion.entries.forEach { opcion ->
-                                Tab(
-                                    selected = seccion == opcion,
-                                    onClick = { seccion = opcion },
-                                    text = { Text(stringResource(opcion.titulo), maxLines = 1) }
-                                )
-                            }
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(
+                                stringResource(R.string.app_name),
+                                modifier = Modifier.weight(1f).padding(start = 20.dp).semantics { heading() },
+                                style = MaterialTheme.typography.titleLarge
+                            )
+                            MenuSecciones(seccion, navegar)
                         }
+                        PestanasClinica(seccion, navegar)
                     }
                 }
             }
         ) { espacio ->
             Box(
-                modifier = Modifier.fillMaxSize().padding(espacio),
+                modifier = Modifier.fillMaxSize().padding(espacio).testTag("contenido_clinica"),
                 contentAlignment = Alignment.TopCenter
             ) {
-                formularios.SaveableStateProvider(seccion.name) {
-                    Column(
-                        Modifier.widthIn(max = 640.dp).fillMaxWidth().verticalScroll(rememberScrollState())
-                            .padding(horizontal = 16.dp, vertical = 16.dp),
-                        verticalArrangement = Arrangement.spacedBy(14.dp)
-                    ) {
-                        Resumen(estado.resumen)
-                        when (seccion) {
-                            Seccion.CLIENTES -> SeccionClientes(estado, modelo)
-                            Seccion.PRODUCTOS -> SeccionProductos(estado, modelo)
-                            Seccion.CARRITO -> SeccionCarrito(estado, modelo)
-                            Seccion.PEDIDOS -> SeccionPedidos(estado.pedidos)
-                            Seccion.AGENDA -> {
-                                Titulo(R.string.agenda_titulo)
-                                Text(stringResource(R.string.agenda_estado))
-                                Text(stringResource(R.string.agenda_futura))
+                AnimatedVisibility(
+                    visibleState = visibilidad,
+                    enter = fadeIn(tween(250)),
+                    exit = fadeOut(tween(220))
+                ) {
+                    formularios.SaveableStateProvider(seccion.name) {
+                        val interaccion = if (visibilidad.targetState) Modifier else Modifier
+                            .semantics { hideFromAccessibility() }
+                            .pointerInput(Unit) {
+                                awaitPointerEventScope {
+                                    while (true) {
+                                        awaitPointerEvent(PointerEventPass.Initial).changes.forEach { it.consume() }
+                                    }
+                                }
+                            }
+                        DistribucionClinica(
+                            modifier = interaccion.verticalScroll(rememberScrollState())
+                                .testTag("seccion_${seccion.name}").padding(16.dp),
+                            progreso = {
+                                seccion.consulta?.let { tipo ->
+                                    ProgresoConsulta(tipo, estado.consulta?.takeIf { it.tipo == tipo }?.fase) {
+                                        modelo.actualizarConsulta()
+                                    }
+                                }
+                            },
+                            resumen = { Resumen(estado.resumen) }
+                        ) {
+                            when (seccion) {
+                                Seccion.CLIENTES -> SeccionClientes(estado, modelo)
+                                Seccion.PRODUCTOS -> SeccionProductos(estado, modelo)
+                                Seccion.CARRITO -> SeccionCarrito(estado, modelo)
+                                Seccion.PEDIDOS -> SeccionPedidos(estado.pedidos)
+                                Seccion.AGENDA -> {
+                                    Titulo(R.string.agenda_titulo)
+                                    Text(stringResource(R.string.agenda_estado))
+                                    Text(stringResource(R.string.agenda_futura))
+                                }
                             }
                         }
                     }
                 }
+            }
+        }
+    }
+}
+
+@Composable
+private fun DistribucionClinica(
+    modifier: Modifier,
+    progreso: @Composable () -> Unit,
+    resumen: @Composable () -> Unit,
+    contenido: @Composable () -> Unit
+) {
+    // Se miden y colocan los mismos nodos al redimensionar, incluidos los campos enfocados.
+    Layout(
+        modifier = modifier,
+        content = {
+            Box(Modifier.testTag("panel_progreso"), content = { progreso() })
+            Box(Modifier.testTag("panel_resumen"), content = { resumen() })
+            Column(Modifier.testTag("panel_principal"), verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                contenido()
+            }
+        }
+    ) { elementos, restricciones ->
+        val separacion = 14.dp.roundToPx()
+        val separacionPaneles = 24.dp.roundToPx()
+        val anchoResumen = 240.dp.roundToPx()
+        val dosPaneles = restricciones.maxWidth >= anchoResumen + separacionPaneles + 520.dp.roundToPx()
+        val ancho = minOf(
+            restricciones.maxWidth,
+            if (dosPaneles) anchoResumen + separacionPaneles + 640.dp.roundToPx() else 608.dp.roundToPx()
+        )
+        val anchoPrincipal = if (dosPaneles) ancho - anchoResumen - separacionPaneles else ancho
+        val restriccionesPrincipal = restricciones.copy(minWidth = anchoPrincipal, maxWidth = anchoPrincipal)
+        val barra = elementos[0].measure(restriccionesPrincipal)
+        val lateral = elementos[1].measure(
+            if (dosPaneles) restricciones.copy(minWidth = anchoResumen, maxWidth = anchoResumen)
+            else restriccionesPrincipal
+        )
+        val principal = elementos[2].measure(restriccionesPrincipal)
+        val debajoDelProgreso = if (barra.height > 0) barra.height + separacion else 0
+        val arribaPrincipal = if (dosPaneles) debajoDelProgreso else debajoDelProgreso + lateral.height + separacion
+        val alto = maxOf(arribaPrincipal + principal.height, lateral.height)
+        layout(ancho, alto) {
+            val inicioPrincipal = if (dosPaneles) anchoResumen + separacionPaneles else 0
+            barra.placeRelative(inicioPrincipal, 0)
+            lateral.placeRelative(0, if (dosPaneles) 0 else debajoDelProgreso)
+            principal.placeRelative(inicioPrincipal, arribaPrincipal)
+        }
+    }
+}
+
+@Composable
+private fun PestanasClinica(seccion: Seccion, navegar: (Seccion) -> Unit) {
+    val etiquetas = Seccion.entries.map { AnnotatedString(stringResource(it.titulo)) }
+    val estilo = MaterialTheme.typography.labelLarge
+    val medidor = rememberTextMeasurer()
+    val relleno = 8.dp
+    val densidad = LocalDensity.current
+    val anchoMinimo = with(densidad) {
+        val anchoTexto = etiquetas.maxOf { medidor.measure(it, style = estilo, softWrap = false, maxLines = 1).size.width }
+        maxOf(48.dp.roundToPx(), anchoTexto + relleno.roundToPx() * 2)
+    }
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val pestanas: @Composable () -> Unit = {
+            Seccion.entries.forEach { opcion ->
+                Tab(
+                    selected = seccion == opcion,
+                    onClick = { navegar(opcion) },
+                    modifier = Modifier.heightIn(min = 48.dp).testTag("pestana_${opcion.name}")
+                ) {
+                    Text(
+                        etiquetas[opcion.ordinal],
+                        modifier = Modifier.padding(horizontal = relleno, vertical = 4.dp),
+                        style = estilo,
+                        softWrap = false,
+                        maxLines = 1
+                    )
+                }
+            }
+        }
+        if (constraints.maxWidth / Seccion.entries.size >= anchoMinimo) {
+            PrimaryTabRow(selectedTabIndex = seccion.ordinal, modifier = Modifier.testTag("pestanas_fijas"), tabs = pestanas)
+        } else {
+            PrimaryScrollableTabRow(
+                selectedTabIndex = seccion.ordinal,
+                modifier = Modifier.testTag("pestanas_desplazables"),
+                edgePadding = 0.dp,
+                tabs = pestanas
+            )
+        }
+    }
+}
+
+@Composable
+private fun ProgresoConsulta(tipo: ConsultaClinica, fase: FaseConsulta?, actualizar: () -> Unit) {
+    Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        when (fase) {
+            FaseConsulta.CARGANDO -> {
+                Text(
+                    stringResource(tipo.mensajeCarga),
+                    Modifier.semantics { liveRegion = LiveRegionMode.Polite }
+                )
+                LinearProgressIndicator(Modifier.fillMaxWidth().testTag("progreso_${tipo.name}"))
+            }
+            FaseConsulta.ERROR -> {
+                Text(
+                    stringResource(tipo.mensajeError),
+                    Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                    color = MaterialTheme.colorScheme.error
+                )
+                TextButton(onClick = actualizar) { Text(stringResource(R.string.reintentar_consulta)) }
+            }
+            else -> TextButton(onClick = actualizar) {
+                Text(stringResource(R.string.actualizar_consulta))
+            }
+        }
+    }
+}
+
+@Composable
+private fun MenuSecciones(seccion: Seccion, navegar: (Seccion) -> Unit) {
+    var abierto by remember { mutableStateOf(false) }
+    Box {
+        IconButton(onClick = { abierto = true }) {
+            Icon(painterResource(R.drawable.ic_menu), stringResource(R.string.abrir_menu))
+        }
+        DropdownMenu(
+            expanded = abierto,
+            onDismissRequest = { abierto = false },
+            modifier = Modifier.heightIn(max = 280.dp)
+        ) {
+            for (opcion in Seccion.entries) {
+                val activa = opcion == seccion
+                DropdownMenuItem(
+                    text = { Text(stringResource(opcion.titulo)) },
+                    leadingIcon = { Icon(painterResource(opcion.icono), contentDescription = null) },
+                    trailingIcon = if (activa) {
+                        { Icon(painterResource(R.drawable.ic_seleccion), contentDescription = null) }
+                    } else null,
+                    onClick = {
+                        abierto = false
+                        navegar(opcion)
+                    },
+                    modifier = Modifier.testTag("menu_${opcion.name}").semantics { selected = activa }
+                )
             }
         }
     }

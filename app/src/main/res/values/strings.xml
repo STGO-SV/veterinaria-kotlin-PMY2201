@@ -29,6 +29,7 @@
     <string name="nombre_cliente">Nombre</string>
     <string name="correo_cliente">Correo electrónico</string>
     <string name="telefono_cliente">Teléfono (opcional)</string>
+    <string name="prefijo_telefono_cliente" translatable="false">(+56)</string>
     <string name="direccion_cliente">Dirección (opcional)</string>
     <string name="guardar_cliente">Guardar cliente</string>
     <string name="elegir_cliente">Cliente para el pedido</string>
@@ -36,6 +37,8 @@
     <string name="sin_clientes">Registra un cliente para poder seleccionarlo.</string>
     <string name="sin_seleccion">Selecciona un cliente de la lista.</string>
     <string name="cliente_registrado">Cliente registrado.</string>
+    <string name="aceptar_registro_cliente">Aceptar</string>
+    <string name="error_telefono_cliente">Ingresa los 9 dígitos después de (+56) o deja el campo vacío.</string>
     <string name="cliente_duplicado">Ya hay un cliente con ese nombre y correo. Selecciona su ficha en la lista o revisa el nombre y correo si corresponde a otro cliente.</string>
     <string name="error_correo">El correo electrónico no es válido. Corrígelo siguiendo el formato nombre@ejemplo.cl.</string>
     <string name="error_cliente">Selecciona un cliente registrado.</string>
@@ -92,4 +95,11 @@
     <string name="corregir_stock">Reduce la cantidad a las unidades disponibles o quita el artículo del carrito.</string>
     <string name="detalle_faltante">%1$s — disponibles: %2$d, solicitadas: %3$d.</string>
     <string name="error_importes">El importe supera el máximo admitido. Reduce la cantidad o quita algún artículo.</string>
+    <string name="abrir_menu">Abrir menú de navegación</string>
+    <string name="cargando_resumen">Cargando resumen de clientes…</string>
+    <string name="cargando_historial">Cargando historial de pedidos…</string>
+    <string name="error_carga_resumen">No se pudo actualizar el resumen de clientes.</string>
+    <string name="error_carga_historial">No se pudo actualizar el historial de pedidos.</string>
+    <string name="actualizar_consulta">Actualizar</string>
+    <string name="reintentar_consulta">Reintentar</string>
 </resources>

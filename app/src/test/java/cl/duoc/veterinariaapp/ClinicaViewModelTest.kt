@@ -9,6 +9,7 @@ import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.LineaPedido
 import cl.duoc.veterinariaapp.datos.ResumenClinica
 import kotlinx.coroutines.CoroutineDispatcher
+import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
@@ -73,6 +74,24 @@ class ClinicaViewModelTest {
         assertEquals(R.string.cliente_duplicado, estado.errorPendiente?.recurso)
         assertEquals(2, estado.resumen.totalClientes)
         assertSame(ultimo, estado.resumen.ultimoCliente)
+    }
+
+    @Test fun rechazaTelefonosInvalidosYPermiteAceptarElRegistroValido() {
+        for (telefono in listOf("inválido", "12345678", "9123456780", "91234567a")) {
+            modelo.registrarCliente("Ana", "ana@example.cl", telefono, "")
+            cola.ejecutar()
+            assertEquals(R.string.error_telefono_cliente, estado.errorPendiente?.recurso)
+            assertTrue(estado.clientes.isEmpty())
+            modelo.reconocerError()
+        }
+
+        modelo.registrarCliente("Ana", "ana@example.cl", "912345678", "")
+        cola.ejecutar()
+        assertEquals("(+56) 9 1234 5678", estado.clientes.single().telefono)
+        assertEquals(R.string.cliente_registrado, estado.aviso?.recurso)
+        modelo.aceptarRegistroCliente()
+        assertNull(estado.aviso)
+        assertEquals(1, estado.resumen.totalClientes)
     }
 
     @Test fun catalogoEInventarioProcedenDelDominio() {
@@ -247,8 +266,97 @@ class ClinicaViewModelTest {
         assertEquals(2, estado.resumen.totalPedidos)
     }
 
+    @Test fun publicaMensajesContextualesYConservaLosDatosDuranteLaCarga() {
+        val continuar = CompletableDeferred<Unit>()
+        val consultas = mutableListOf<ConsultaClinica>()
+        modelo = ClinicaViewModel(clinica, scope, cola) { tipo ->
+            consultas += tipo
+            continuar.await()
+        }
+        registrarAna()
+        assertNull(estado.consulta)
+        val resumen = estado.resumen
+        modelo.mostrarConsulta(ConsultaClinica.RESUMEN)
+        modelo.mostrarConsulta(ConsultaClinica.RESUMEN)
+        modelo.actualizarConsulta()
+        cola.ejecutar()
+        assertEquals(listOf(ConsultaClinica.RESUMEN), consultas)
+        assertEquals(FaseConsulta.CARGANDO, estado.consulta?.fase)
+        assertEquals(R.string.cargando_resumen, estado.consulta?.tipo?.mensajeCarga)
+        assertEquals(resumen, estado.resumen)
+
+        modelo.mostrarConsulta(ConsultaClinica.HISTORIAL)
+        cola.ejecutar()
+        assertEquals(listOf(ConsultaClinica.RESUMEN, ConsultaClinica.HISTORIAL), consultas)
+        assertEquals(FaseConsulta.CARGANDO, estado.consulta?.fase)
+        assertEquals(R.string.cargando_historial, estado.consulta?.tipo?.mensajeCarga)
+        assertTrue(estado.pedidos.isEmpty())
+        continuar.complete(Unit)
+        cola.ejecutar()
+        assertEquals(EstadoConsulta(ConsultaClinica.HISTORIAL, FaseConsulta.COMPLETADA), estado.consulta)
+        assertTrue(estado.pedidos.isEmpty())
+    }
+
+    @Test fun informaUnErrorDeLecturaYRecuperaElResumenMedianteReintento() {
+        var intentos = 0
+        modelo = ClinicaViewModel(clinica, scope, cola) {
+            if (++intentos == 1) error("Lectura interrumpida")
+        }
+        registrarAna()
+        modelo.mostrarConsulta(ConsultaClinica.RESUMEN)
+        cola.ejecutar()
+        assertEquals(FaseConsulta.ERROR, estado.consulta?.fase)
+        assertEquals(R.string.error_carga_resumen, estado.consulta?.tipo?.mensajeError)
+        assertEquals("Ana", estado.resumen.ultimoCliente?.nombre)
+
+        modelo.actualizarConsulta()
+        assertEquals(FaseConsulta.CARGANDO, estado.consulta?.fase)
+        cola.ejecutar()
+        assertEquals(FaseConsulta.COMPLETADA, estado.consulta?.fase)
+        assertEquals(2, intentos)
+        assertEquals("Ana", estado.resumen.ultimoCliente?.nombre)
+    }
+
+    @Test fun salirDeUnaSeccionCancelaLaLecturaYRetiraElIndicador() {
+        val continuar = CompletableDeferred<Unit>()
+        modelo = ClinicaViewModel(clinica, scope, cola) { continuar.await() }
+        modelo.mostrarConsulta(ConsultaClinica.RESUMEN)
+        cola.ejecutar()
+        assertEquals(FaseConsulta.CARGANDO, estado.consulta?.fase)
+        modelo.mostrarConsulta(null)
+        continuar.complete(Unit)
+        cola.ejecutar()
+        assertNull(estado.consulta)
+        assertEquals(0, estado.resumen.totalClientes)
+    }
+
+    @Test fun descartaHistorialAnteriorALaConfirmacionYRepiteLaLectura() {
+        val colaLectura = ColaPrincipal()
+        modelo = ClinicaViewModel(clinica, scope, colaLectura) {}
+        prepararCompra()
+        val producto = estado.carrito.single().producto
+        val stock = checkNotNull(estado.existencias[producto])
+        modelo.mostrarConsulta(ConsultaClinica.HISTORIAL)
+        cola.ejecutar()
+        modelo.confirmarPedido()
+        modelo.confirmarPedido()
+        colaLectura.ejecutar()
+        cola.ejecutar()
+        assertEquals(FaseConsulta.CARGANDO, estado.consulta?.fase)
+        assertEquals(1, estado.resumen.totalPedidos)
+        assertEquals("PED-001", estado.pedidos.single().idPedido)
+        assertEquals(stock - 1, estado.existencias[producto])
+        assertTrue(estado.carrito.isEmpty())
+
+        colaLectura.ejecutar()
+        cola.ejecutar()
+        assertEquals(FaseConsulta.COMPLETADA, estado.consulta?.fase)
+        assertEquals("PED-001", estado.pedidos.single().idPedido)
+        assertEquals(stock - 1, estado.existencias[producto])
+    }
+
     private fun registrarAna() {
-        modelo.registrarCliente("Ana", "ana@example.cl", "inválido", "")
+        modelo.registrarCliente("Ana", "ana@example.cl", "", "")
         cola.ejecutar()
     }
 

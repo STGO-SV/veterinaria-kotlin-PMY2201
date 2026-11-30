@@ -17,9 +17,14 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField("long", "LATENCIA_DEMO_MS", "0L")
     }
 
     buildTypes {
+        debug {
+            val demo = providers.gradleProperty("demostrarProgreso").orNull == "true"
+            buildConfigField("long", "LATENCIA_DEMO_MS", if (demo) "1800L" else "0L")
+        }
         release {
             optimization {
                 enable = true
@@ -34,6 +39,7 @@ android {
     }
     buildFeatures {
         compose = true
+        buildConfig = true
     }
 }
 
@@ -42,6 +48,7 @@ dependencies {
     implementation(project(":utilidades"))
     coreLibraryDesugaring(libs.desugar.jdk.libs)
     implementation(platform(libs.androidx.compose.bom))
+    implementation(libs.androidx.compose.animation)
     implementation(libs.androidx.activity.compose)
     implementation(libs.androidx.compose.material3)
     implementation(libs.androidx.compose.ui)

@@ -50,8 +50,20 @@ internal fun SeccionClientes(estado: EstadoClinica, modelo: ClinicaViewModel) {
     var telefono by rememberSaveable { mutableStateOf("") }
     var direccion by rememberSaveable { mutableStateOf("") }
     Campo(R.string.nombre_cliente, nombre, { nombre = it })
-    Campo(R.string.correo_cliente, correo, { correo = it }, KeyboardType.Email)
-    Campo(R.string.telefono_cliente, telefono, { telefono = it }, KeyboardType.Phone)
+    Campo(R.string.correo_cliente, correo, { correo = it }, teclado = KeyboardType.Email)
+    OutlinedTextField(
+        value = telefono,
+        onValueChange = { entrada ->
+            val nacional = entrada.trimStart().removePrefix("(+56)").removePrefix("+56")
+            val digitos = nacional.filter { it in '0'..'9' }
+            if (digitos.length <= DIGITOS_TELEFONO_CLIENTE) telefono = digitos
+        },
+        modifier = Modifier.fillMaxWidth(),
+        singleLine = true,
+        label = { Text(stringResource(R.string.telefono_cliente)) },
+        leadingIcon = { Text(stringResource(R.string.prefijo_telefono_cliente)) },
+        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
+    )
     Campo(R.string.direccion_cliente, direccion, { direccion = it })
     val foco = LocalFocusManager.current
     Button(onClick = {
@@ -60,7 +72,7 @@ internal fun SeccionClientes(estado: EstadoClinica, modelo: ClinicaViewModel) {
     }) {
         Text(stringResource(R.string.guardar_cliente))
     }
-    estado.aviso?.let { Mensaje(it) }
+    estado.aviso?.takeUnless { it.recurso == R.string.cliente_registrado }?.let { Mensaje(it) }
 
     Titulo(R.string.elegir_cliente)
     val seleccionado = estado.clienteSeleccionado
@@ -143,8 +155,8 @@ private fun FormularioProducto(modelo: ClinicaViewModel) {
             }
         }
     }
-    Campo(R.string.precio_producto, precio, { precio = it }, KeyboardType.Number)
-    Campo(R.string.stock_producto, stock, { stock = it }, KeyboardType.Number)
+    Campo(R.string.precio_producto, precio, { precio = it }, teclado = KeyboardType.Number)
+    Campo(R.string.stock_producto, stock, { stock = it }, teclado = KeyboardType.Number)
     val foco = LocalFocusManager.current
     Button(onClick = {
         foco.clearFocus()
@@ -227,8 +239,8 @@ private fun LineaCarrito(
                     modifier = Modifier.semantics { contentDescription = disminuir }
                 ) { Text(stringResource(R.string.menos)) }
                 Campo(
-                    R.string.cantidad, cantidad, { cantidad = it }, KeyboardType.Number,
-                    Modifier.weight(1f), enabled = !confirmando
+                    R.string.cantidad, cantidad, { cantidad = it },
+                    modifier = Modifier.weight(1f), teclado = KeyboardType.Number, enabled = !confirmando
                 )
                 val aumentar = stringResource(R.string.aumentar, producto.nombre)
                 OutlinedButton(
@@ -271,12 +283,12 @@ private fun Campo(
     @StringRes etiqueta: Int,
     valor: String,
     editar: (String) -> Unit,
+    modifier: Modifier = Modifier,
     teclado: KeyboardType = KeyboardType.Text,
-    modifier: Modifier = Modifier.fillMaxWidth(),
     enabled: Boolean = true
 ) {
     OutlinedTextField(
-        value = valor, onValueChange = editar, modifier = modifier, enabled = enabled, singleLine = true,
+        value = valor, onValueChange = editar, modifier = modifier.fillMaxWidth(), enabled = enabled, singleLine = true,
         label = { Text(stringResource(etiqueta)) },
         keyboardOptions = KeyboardOptions(keyboardType = teclado)
     )
