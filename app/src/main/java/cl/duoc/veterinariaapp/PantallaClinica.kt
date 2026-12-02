@@ -46,11 +46,11 @@ import androidx.compose.material3.TextButton
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
-import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import androidx.compose.runtime.setValue
@@ -75,20 +75,27 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.LifecycleOwner
-import androidx.lifecycle.Observer
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import cl.duoc.veterinariaapp.datos.ResumenClinica
 
 private enum class Seccion(
     @param:StringRes val titulo: Int,
-    @param:DrawableRes val icono: Int,
-    val consulta: ConsultaClinica? = null
+    @param:DrawableRes val icono: Int
 ) {
-    CLIENTES(R.string.clientes, R.drawable.ic_clientes, ConsultaClinica.RESUMEN),
+    CLIENTES(R.string.clientes, R.drawable.ic_clientes),
     PRODUCTOS(R.string.productos, R.drawable.ic_productos),
     CARRITO(R.string.carrito, R.drawable.ic_carrito),
-    PEDIDOS(R.string.pedidos, R.drawable.ic_pedidos, ConsultaClinica.HISTORIAL),
+    PEDIDOS(R.string.pedidos, R.drawable.ic_pedidos),
     AGENDA(R.string.agenda_titulo, R.drawable.ic_agenda)
+}
+
+private enum class ConsultaSeccion(
+    @param:StringRes val carga: Int,
+    @param:StringRes val error: Int
+) {
+    RESUMEN(R.string.cargando_resumen, R.string.error_carga_resumen),
+    HISTORIAL(R.string.cargando_historial, R.string.error_carga_historial),
+    CATALOGO(R.string.cargando_catalogo, R.string.error_carga_catalogo)
 }
 
 private val coloresClaros = lightColorScheme(
@@ -103,16 +110,102 @@ private val coloresOscuros = darkColorScheme(
     background = Color(0xFF101C17), surface = Color(0xFF101C17), onSurface = Color(0xFFE4EFE9)
 )
 
+@Composable
+internal fun RutaClinica(inicio: MainViewModel, registro: RegistroViewModel, consulta: ConsultaViewModel) {
+    val estadoInicio by inicio.estado.collectAsStateWithLifecycle()
+    val estadoRegistro by registro.estado.collectAsStateWithLifecycle()
+    val estadoConsulta by consulta.estado.collectAsStateWithLifecycle()
+    val aviso = estadoConsulta.aviso ?: estadoRegistro.aviso
+    PantallaClinica(
+        resumen = estadoInicio.resumen,
+        error = estadoRegistro.errorPendiente ?: estadoConsulta.errorPendiente,
+        reconocerError = {
+            if (estadoRegistro.errorPendiente != null) registro.reconocerError() else consulta.reconocerError()
+        },
+        mostrarRegistroExitoso = aviso?.recurso == R.string.cliente_registrado,
+        aceptarRegistro = registro::aceptarRegistroCliente,
+        activarConsultas = { seccion ->
+            inicio.mostrarResumen(seccion == Seccion.CLIENTES)
+            registro.mostrarHistorial(seccion == Seccion.PEDIDOS)
+            consulta.mostrarCatalogo(seccion == Seccion.PRODUCTOS)
+        },
+        progreso = { seccion ->
+            when (seccion) {
+                Seccion.CLIENTES -> ProgresoConsulta(ConsultaSeccion.RESUMEN, estadoInicio.fase, inicio::actualizarResumen)
+                Seccion.PEDIDOS -> ProgresoConsulta(ConsultaSeccion.HISTORIAL, estadoRegistro.faseHistorial, registro::actualizarHistorial)
+                Seccion.PRODUCTOS -> if (estadoConsulta.fase == FaseConsulta.CARGANDO || estadoConsulta.fase == FaseConsulta.ERROR) {
+                    ProgresoConsulta(ConsultaSeccion.CATALOGO, estadoConsulta.fase, consulta::actualizarCatalogo)
+                }
+                else -> Unit
+            }
+        }
+    ) { seccion ->
+        when (seccion) {
+            Seccion.CLIENTES -> SeccionClientes(
+                estadoRegistro, aviso, registro::editarCliente, registro::editarTelefono,
+                guardar = {
+                    consulta.limpiarAviso()
+                    registro.registrarCliente()
+                },
+                seleccionar = { cliente ->
+                    consulta.limpiarAviso()
+                    registro.seleccionarCliente(cliente)
+                }
+            )
+            Seccion.PRODUCTOS -> SeccionProductos(
+                estadoConsulta.catalogo, aviso, estadoRegistro.confirmando,
+                agregar = { producto ->
+                    consulta.limpiarAviso()
+                    registro.agregarProducto(producto)
+                },
+                guardar = { nombre, categoria, precio, stock ->
+                    if (!estadoRegistro.confirmando) {
+                        registro.limpiarAviso()
+                        consulta.registrarProducto(nombre, categoria, precio, stock)
+                    }
+                }
+            )
+            Seccion.CARRITO -> SeccionCarrito(
+                estadoRegistro, estadoConsulta.catalogo.existencias, aviso,
+                modificar = { producto, cantidad ->
+                    consulta.limpiarAviso()
+                    registro.modificarCantidad(producto, cantidad)
+                },
+                quitar = { producto ->
+                    consulta.limpiarAviso()
+                    registro.quitarProducto(producto)
+                },
+                vaciar = {
+                    consulta.limpiarAviso()
+                    registro.vaciarCarrito()
+                },
+                confirmar = {
+                    consulta.limpiarAviso()
+                    registro.confirmarPedido()
+                }
+            )
+            Seccion.PEDIDOS -> SeccionPedidos(estadoRegistro.datos.pedidos)
+            Seccion.AGENDA -> {
+                Titulo(R.string.agenda_titulo)
+                Text(stringResource(R.string.agenda_estado))
+                Text(stringResource(R.string.agenda_futura))
+            }
+        }
+    }
+}
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-internal fun PantallaClinica(modelo: ClinicaViewModel, duenio: LifecycleOwner) {
-    var estado by remember(modelo) { mutableStateOf(checkNotNull(modelo.estado.value)) }
-    DisposableEffect(modelo, duenio) {
-        val observador = Observer<EstadoClinica> { estado = it }
-        modelo.estado.observe(duenio, observador)
-        onDispose { modelo.estado.removeObserver(observador) }
-    }
-
+private fun PantallaClinica(
+    resumen: ResumenClinica,
+    error: Aviso?,
+    reconocerError: () -> Unit,
+    mostrarRegistroExitoso: Boolean,
+    aceptarRegistro: () -> Unit,
+    activarConsultas: (Seccion) -> Unit,
+    progreso: @Composable (Seccion) -> Unit,
+    contenido: @Composable (Seccion) -> Unit
+) {
     var destino by rememberSaveable { mutableStateOf(Seccion.CLIENTES) }
     var seccion by remember { mutableStateOf(destino) }
     val visibilidad = remember { MutableTransitionState(false).apply { targetState = true } }
@@ -134,17 +227,17 @@ internal fun PantallaClinica(modelo: ClinicaViewModel, duenio: LifecycleOwner) {
                 }
             }
     }
-    LaunchedEffect(modelo, seccion) { modelo.mostrarConsulta(seccion.consulta) }
+    val activarConsultasActual by rememberUpdatedState(activarConsultas)
+    LaunchedEffect(seccion) { activarConsultasActual(seccion) }
     MaterialTheme(colorScheme = if (isSystemInDarkTheme()) coloresOscuros else coloresClaros) {
-        val error = estado.errorPendiente
         if (error != null) {
-            DialogoError(error, modelo::reconocerError)
-        } else if (estado.aviso?.recurso == R.string.cliente_registrado) {
+            DialogoError(error, reconocerError)
+        } else if (mostrarRegistroExitoso) {
             AlertDialog(
-                onDismissRequest = modelo::aceptarRegistroCliente,
+                onDismissRequest = aceptarRegistro,
                 title = { Titulo(R.string.cliente_registrado) },
                 confirmButton = {
-                    TextButton(onClick = modelo::aceptarRegistroCliente) {
+                    TextButton(onClick = aceptarRegistro) {
                         Text(stringResource(R.string.aceptar_registro_cliente))
                     }
                 }
@@ -192,27 +285,9 @@ internal fun PantallaClinica(modelo: ClinicaViewModel, duenio: LifecycleOwner) {
                         DistribucionClinica(
                             modifier = interaccion.verticalScroll(rememberScrollState())
                                 .testTag("seccion_${seccion.name}").padding(16.dp),
-                            progreso = {
-                                seccion.consulta?.let { tipo ->
-                                    ProgresoConsulta(tipo, estado.consulta?.takeIf { it.tipo == tipo }?.fase) {
-                                        modelo.actualizarConsulta()
-                                    }
-                                }
-                            },
-                            resumen = { Resumen(estado.resumen) }
-                        ) {
-                            when (seccion) {
-                                Seccion.CLIENTES -> SeccionClientes(estado, modelo)
-                                Seccion.PRODUCTOS -> SeccionProductos(estado, modelo)
-                                Seccion.CARRITO -> SeccionCarrito(estado, modelo)
-                                Seccion.PEDIDOS -> SeccionPedidos(estado.pedidos)
-                                Seccion.AGENDA -> {
-                                    Titulo(R.string.agenda_titulo)
-                                    Text(stringResource(R.string.agenda_estado))
-                                    Text(stringResource(R.string.agenda_futura))
-                                }
-                            }
-                        }
+                            progreso = { progreso(seccion) },
+                            resumen = { Resumen(resumen) }
+                        ) { contenido(seccion) }
                     }
                 }
             }
@@ -309,19 +384,19 @@ private fun PestanasClinica(seccion: Seccion, navegar: (Seccion) -> Unit) {
 }
 
 @Composable
-private fun ProgresoConsulta(tipo: ConsultaClinica, fase: FaseConsulta?, actualizar: () -> Unit) {
+private fun ProgresoConsulta(tipo: ConsultaSeccion, fase: FaseConsulta?, actualizar: () -> Unit) {
     Column(Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
         when (fase) {
             FaseConsulta.CARGANDO -> {
                 Text(
-                    stringResource(tipo.mensajeCarga),
+                    stringResource(tipo.carga),
                     Modifier.semantics { liveRegion = LiveRegionMode.Polite }
                 )
                 LinearProgressIndicator(Modifier.fillMaxWidth().testTag("progreso_${tipo.name}"))
             }
             FaseConsulta.ERROR -> {
                 Text(
-                    stringResource(tipo.mensajeError),
+                    stringResource(tipo.error),
                     Modifier.semantics { liveRegion = LiveRegionMode.Polite },
                     color = MaterialTheme.colorScheme.error
                 )

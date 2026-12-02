@@ -31,7 +31,11 @@ data class EstadoCarrito(
     val importesPorProducto: Map<Producto, ImportesLinea?>
 )
 
+data class DatosRegistro(val clientes: List<Cliente>, val carrito: EstadoCarrito, val pedidos: List<Pedido>)
+
 interface RepositorioRegistro : RepositorioSesion {
+    /** Consulta conjunta de clientes, carrito, cotización e historial en una revisión coherente. */
+    fun registro(): DatosRegistro
     fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean
     fun clientesRegistrados(): List<Cliente>
     fun buscarCliente(cliente: Cliente): Cliente?
@@ -45,15 +49,10 @@ interface RepositorioRegistro : RepositorioSesion {
     fun pedidosConfirmados(): List<Pedido>
 }
 
-data class InstantaneaClinica(
+internal data class InstantaneaClinica(
     val resumen: ResumenClinica,
     val clientes: List<Cliente>,
     val catalogo: CatalogoClinica,
     val carrito: EstadoCarrito,
     val pedidos: List<Pedido>
 )
-
-/** Contrato de transición para la pantalla que todavía presenta toda la clínica. */
-interface RepositorioClinica : RepositorioResumen, RepositorioCatalogo, RepositorioRegistro {
-    fun instantanea(): InstantaneaClinica
-}

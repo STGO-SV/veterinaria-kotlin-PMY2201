@@ -37,55 +37,58 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
+import cl.duoc.veterinariaapp.datos.Cliente
+import cl.duoc.veterinariaapp.datos.Producto
+import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
 import cl.duoc.veterinariaapp.datos.ImportesLinea
 import cl.duoc.veterinariaapp.datos.LineaPedido
 import cl.duoc.veterinariaapp.utilidades.pesos
 import cl.duoc.veterinariaapp.utilidades.rangoCantidadArticulos
 
 @Composable
-internal fun SeccionClientes(estado: EstadoClinica, modelo: ClinicaViewModel) {
+internal fun SeccionClientes(
+    estado: EstadoRegistro,
+    aviso: Aviso?,
+    editar: ((FormularioCliente) -> FormularioCliente) -> Unit,
+    editarTelefono: (String) -> Unit,
+    guardar: () -> Unit,
+    seleccionar: (Cliente) -> Unit
+) {
     Titulo(R.string.registrar_cliente)
-    var nombre by rememberSaveable { mutableStateOf("") }
-    var correo by rememberSaveable { mutableStateOf("") }
-    var telefono by rememberSaveable { mutableStateOf("") }
-    var direccion by rememberSaveable { mutableStateOf("") }
-    Campo(R.string.nombre_cliente, nombre, { nombre = it })
-    Campo(R.string.correo_cliente, correo, { correo = it }, teclado = KeyboardType.Email)
+    val formulario = estado.formulario
+    Campo(R.string.nombre_cliente, formulario.nombre, { nombre -> editar { it.copy(nombre = nombre) } })
+    Campo(R.string.correo_cliente, formulario.correo, { correo -> editar { it.copy(correo = correo) } }, teclado = KeyboardType.Email)
     OutlinedTextField(
-        value = telefono,
-        onValueChange = { entrada ->
-            val nacional = entrada.trimStart().removePrefix("(+56)").removePrefix("+56")
-            val digitos = nacional.filter { it in '0'..'9' }
-            if (digitos.length <= DIGITOS_TELEFONO_CLIENTE) telefono = digitos
-        },
+        value = formulario.telefono,
+        onValueChange = editarTelefono,
         modifier = Modifier.fillMaxWidth(),
         singleLine = true,
         label = { Text(stringResource(R.string.telefono_cliente)) },
         leadingIcon = { Text(stringResource(R.string.prefijo_telefono_cliente)) },
         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number)
     )
-    Campo(R.string.direccion_cliente, direccion, { direccion = it })
+    Campo(R.string.direccion_cliente, formulario.direccion, { direccion -> editar { it.copy(direccion = direccion) } })
     val foco = LocalFocusManager.current
     Button(onClick = {
         foco.clearFocus()
-        modelo.registrarCliente(nombre, correo, telefono, direccion)
+        guardar()
     }) {
         Text(stringResource(R.string.guardar_cliente))
     }
-    estado.aviso?.takeUnless { it.recurso == R.string.cliente_registrado }?.let { Mensaje(it) }
+    aviso?.takeUnless { it.recurso == R.string.cliente_registrado }?.let { Mensaje(it) }
 
     Titulo(R.string.elegir_cliente)
     val seleccionado = estado.clienteSeleccionado
     if (seleccionado != null) {
         Text(stringResource(R.string.cliente_seleccionado, seleccionado.nombre, seleccionado.correo))
     } else {
-        Text(stringResource(if (estado.clientes.isEmpty()) R.string.sin_clientes else R.string.sin_seleccion))
+        Text(stringResource(if (estado.datos.clientes.isEmpty()) R.string.sin_clientes else R.string.sin_seleccion))
     }
     Column(Modifier.selectableGroup()) {
-        for (cliente in estado.clientes) {
+        for (cliente in estado.datos.clientes) {
             val activo = cliente == seleccionado
             Row(
-                Modifier.fillMaxWidth().selectable(activo, role = Role.RadioButton) { modelo.seleccionarCliente(cliente) }
+                Modifier.fillMaxWidth().selectable(activo, role = Role.RadioButton) { seleccionar(cliente) }
                     .padding(vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
@@ -101,19 +104,25 @@ internal fun SeccionClientes(estado: EstadoClinica, modelo: ClinicaViewModel) {
 }
 
 @Composable
-internal fun SeccionProductos(estado: EstadoClinica, modelo: ClinicaViewModel) {
+internal fun SeccionProductos(
+    catalogo: CatalogoClinica,
+    aviso: Aviso?,
+    confirmando: Boolean,
+    agregar: (Producto) -> Unit,
+    guardar: (String, CategoriaProducto, String, String) -> Unit
+) {
     var mostrarFormulario by rememberSaveable { mutableStateOf(false) }
     OutlinedButton(onClick = { mostrarFormulario = !mostrarFormulario }) {
         Text(stringResource(if (mostrarFormulario) R.string.ocultar_formulario else R.string.registrar_producto))
     }
     val formulario = rememberSaveableStateHolder()
     if (mostrarFormulario) {
-        formulario.SaveableStateProvider("producto") { FormularioProducto(modelo) }
+        formulario.SaveableStateProvider("producto") { FormularioProducto(guardar) }
     }
-    estado.aviso?.let { Mensaje(it) }
+    aviso?.let { Mensaje(it) }
     Titulo(R.string.catalogo)
-    for (producto in estado.productos) {
-        val disponibles = estado.existencias[producto] ?: 0L
+    for (producto in catalogo.productos) {
+        val disponibles = catalogo.existencias[producto] ?: 0L
         Card(Modifier.fillMaxWidth()) {
             Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(producto.nombre, style = MaterialTheme.typography.titleMedium)
@@ -122,8 +131,8 @@ internal fun SeccionProductos(estado: EstadoClinica, modelo: ClinicaViewModel) {
                 Text(stringResource(R.string.existencias, disponibles))
                 val etiqueta = stringResource(R.string.agregar_articulo, producto.nombre)
                 TextButton(
-                    onClick = { modelo.agregarProducto(producto) },
-                    enabled = !estado.confirmando && disponibles > 0L,
+                    onClick = { agregar(producto) },
+                    enabled = !confirmando && disponibles > 0L,
                     modifier = Modifier.semantics { contentDescription = etiqueta }
                 ) {
                     Text(stringResource(R.string.agregar))
@@ -135,7 +144,7 @@ internal fun SeccionProductos(estado: EstadoClinica, modelo: ClinicaViewModel) {
 }
 
 @Composable
-private fun FormularioProducto(modelo: ClinicaViewModel) {
+private fun FormularioProducto(guardar: (String, CategoriaProducto, String, String) -> Unit) {
     var nombre by rememberSaveable { mutableStateOf("") }
     var categoria by rememberSaveable { mutableStateOf(CategoriaProducto.entries.first()) }
     var precio by rememberSaveable { mutableStateOf("") }
@@ -160,14 +169,22 @@ private fun FormularioProducto(modelo: ClinicaViewModel) {
     val foco = LocalFocusManager.current
     Button(onClick = {
         foco.clearFocus()
-        modelo.registrarProducto(nombre, categoria, precio, stock)
+        guardar(nombre, categoria, precio, stock)
     }) {
         Text(stringResource(R.string.guardar_producto))
     }
 }
 
 @Composable
-internal fun SeccionCarrito(estado: EstadoClinica, modelo: ClinicaViewModel) {
+internal fun SeccionCarrito(
+    estado: EstadoRegistro,
+    existencias: Map<Producto, Long>,
+    aviso: Aviso?,
+    modificar: (Producto, String) -> Unit,
+    quitar: (Producto) -> Unit,
+    vaciar: () -> Unit,
+    confirmar: () -> Unit
+) {
     Titulo(R.string.revisar_pedido)
     Text(stringResource(R.string.compra_simulada))
     val cliente = estado.clienteSeleccionado
@@ -175,19 +192,23 @@ internal fun SeccionCarrito(estado: EstadoClinica, modelo: ClinicaViewModel) {
         if (cliente == null) stringResource(R.string.elegir_cliente_en_clientes)
         else stringResource(R.string.cliente_seleccionado, cliente.nombre, cliente.correo)
     )
-    if (estado.carrito.isEmpty()) {
+    val carrito = estado.datos.carrito
+    if (carrito.lineas.isEmpty()) {
         Text(stringResource(R.string.carrito_vacio))
-        estado.aviso?.let { Mensaje(it) }
+        aviso?.let { Mensaje(it) }
         return
     }
 
-    for (linea in estado.carrito) {
+    for (linea in carrito.lineas) {
         key(linea.producto.nombre, linea.producto.categoria) {
-            val disponibles = estado.existencias[linea.producto] ?: 0L
-            LineaCarrito(linea, disponibles, estado.importesPorProducto[linea.producto], estado.confirmando, modelo)
+            val disponibles = existencias[linea.producto] ?: 0L
+            LineaCarrito(
+                linea, disponibles, carrito.importesPorProducto[linea.producto], estado.confirmando,
+                modificar = { modificar(linea.producto, it) }, quitar = { quitar(linea.producto) }
+            )
         }
     }
-    val importes = estado.importes
+    val importes = carrito.importes
     if (importes != null) {
         Card(Modifier.fillMaxWidth()) {
             Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -198,11 +219,11 @@ internal fun SeccionCarrito(estado: EstadoClinica, modelo: ClinicaViewModel) {
             }
         }
     }
-    estado.aviso?.let { Mensaje(it) }
-    Button(onClick = modelo::confirmarPedido, enabled = !estado.confirmando && cliente != null && importes != null) {
+    aviso?.let { Mensaje(it) }
+    Button(onClick = confirmar, enabled = !estado.confirmando && cliente != null && importes != null) {
         Text(stringResource(if (estado.confirmando) R.string.confirmando else R.string.confirmar))
     }
-    OutlinedButton(onClick = modelo::vaciarCarrito, enabled = !estado.confirmando) {
+    OutlinedButton(onClick = vaciar, enabled = !estado.confirmando) {
         Text(stringResource(R.string.vaciar_carrito))
     }
 }
@@ -213,7 +234,8 @@ private fun LineaCarrito(
     disponibles: Long,
     importes: ImportesLinea?,
     confirmando: Boolean,
-    modelo: ClinicaViewModel
+    modificar: (String) -> Unit,
+    quitar: () -> Unit
 ) {
     val producto = linea.producto
     val cantidadAplicada = linea.cantidad.toString()
@@ -222,7 +244,7 @@ private fun LineaCarrito(
     fun aplicarCantidad(solicitada: String) {
         cantidad = cantidadAplicada
         foco.clearFocus()
-        modelo.modificarCantidad(producto, solicitada)
+        modificar(solicitada)
     }
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -255,10 +277,10 @@ private fun LineaCarrito(
                     onClick = { aplicarCantidad(cantidad) },
                     enabled = !confirmando && cantidad != cantidadAplicada
                 ) { Text(stringResource(R.string.aplicar_cantidad)) }
-                val quitar = stringResource(R.string.quitar_articulo, producto.nombre)
+                val etiquetaQuitar = stringResource(R.string.quitar_articulo, producto.nombre)
                 TextButton(
-                    onClick = { modelo.quitarProducto(producto) }, enabled = !confirmando,
-                    modifier = Modifier.semantics { contentDescription = quitar }
+                    onClick = quitar, enabled = !confirmando,
+                    modifier = Modifier.semantics { contentDescription = etiquetaQuitar }
                 ) { Text(stringResource(R.string.quitar)) }
             }
         }

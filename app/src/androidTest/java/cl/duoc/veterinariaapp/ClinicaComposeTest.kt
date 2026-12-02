@@ -1,5 +1,7 @@
 package cl.duoc.veterinariaapp
 
+import android.app.UiAutomation
+import android.content.res.Configuration
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.test.SemanticsMatcher
@@ -26,13 +28,36 @@ import androidx.compose.ui.test.performTouchInput
 import androidx.compose.ui.test.swipeLeft
 import androidx.test.espresso.Espresso.closeSoftKeyboard
 import androidx.test.ext.junit.runners.AndroidJUnit4
+import androidx.test.platform.app.InstrumentationRegistry
+import org.junit.Assert.assertSame
+import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
+import org.junit.rules.ExternalResource
+import org.junit.rules.RuleChain
 import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ClinicaComposeTest {
-    @get:Rule val compose = createAndroidComposeRule<MainActivity>()
+    private val compose = createAndroidComposeRule<MainActivity>()
+    private val sesionPorPrueba = object : ExternalResource() {
+        private lateinit var aplicacion: VeterinariaApplication
+        private lateinit var anteriores: DependenciasClinica
+
+        override fun before() {
+            val instrumentacion = InstrumentationRegistry.getInstrumentation()
+            aplicacion = instrumentacion.targetContext.applicationContext as VeterinariaApplication
+            instrumentacion.runOnMainSync {
+                anteriores = aplicacion.dependencias
+                aplicacion.dependencias = DependenciasClinica()
+            }
+        }
+
+        override fun after() {
+            InstrumentationRegistry.getInstrumentation().runOnMainSync { aplicacion.dependencias = anteriores }
+        }
+    }
+    @get:Rule val reglas: RuleChain = RuleChain.outerRule(sesionPorPrueba).around(compose)
     private val antiparasitario = "Antiparasitario (gatos y perros)"
 
     @Test fun registraSeleccionaYConfirmaLaCompraDesdeElCatalogo() {
@@ -71,6 +96,33 @@ class ClinicaComposeTest {
         compose.onNodeWithText("Clientes registrados: 1").performScrollTo().assertIsDisplayed()
         compose.onNode(hasSetTextAction() and hasText("912345678"))
             .performScrollTo().assertIsDisplayed()
+    }
+
+    @Test fun rotarConservaLaSesionDeAplicacionYElRegistro() {
+        registrarCliente()
+        editar("Teléfono (opcional)", "912345678")
+        closeSoftKeyboard()
+        val actividadInicial = compose.activity
+        val dependencias = (actividadInicial.application as VeterinariaApplication).dependencias
+        val orientacion = actividadInicial.resources.configuration.orientation
+        val rotacion = if (orientacion == Configuration.ORIENTATION_LANDSCAPE) {
+            UiAutomation.ROTATION_FREEZE_0
+        } else {
+            UiAutomation.ROTATION_FREEZE_90
+        }
+        val automatizacion = InstrumentationRegistry.getInstrumentation().uiAutomation
+        try {
+            assertTrue(automatizacion.setRotation(rotacion))
+            compose.waitUntil(timeoutMillis = 10_000) {
+                val actividad = compose.activity
+                actividad !== actividadInicial && actividad.resources.configuration.orientation != orientacion
+            }
+            assertSame(dependencias, (compose.activity.application as VeterinariaApplication).dependencias)
+            compose.onNodeWithText("Clientes registrados: 1").performScrollTo().assertIsDisplayed()
+            compose.onNode(hasSetTextAction() and hasText("912345678")).performScrollTo().assertIsDisplayed()
+        } finally {
+            automatizacion.setRotation(UiAutomation.ROTATION_UNFREEZE)
+        }
     }
 
     @Test fun recrearDesdePedidosRestauraLaSeccionYConservaElBorradorDeClientes() {

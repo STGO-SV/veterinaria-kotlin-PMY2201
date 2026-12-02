@@ -1,9 +1,12 @@
 package cl.duoc.veterinariaapp.datos
 
 import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
+import cl.duoc.veterinariaapp.datos.repositorio.DatosRegistro
 import cl.duoc.veterinariaapp.datos.repositorio.EstadoCarrito
 import cl.duoc.veterinariaapp.datos.repositorio.InstantaneaClinica
-import cl.duoc.veterinariaapp.datos.repositorio.RepositorioClinica
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioCatalogo
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioRegistro
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioResumen
 import cl.duoc.veterinariaapp.utilidades.correoValido
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -19,7 +22,7 @@ class ClinicaVeterinaria(
     productosIniciales: Map<Producto, Long> = catalogoInicial(),
     private val promocion: Promocion? = null,
     private val reloj: Clock = Clock.system(ZoneId.of("America/Santiago"))
-) : RepositorioClinica {
+) : RepositorioResumen, RepositorioRegistro, RepositorioCatalogo {
     private val clientes = Registro<Cliente>()
     private val catalogo = Registro<Producto>().apply { productosIniciales.keys.forEach(::registrar) }
     private val inventario = Inventario(productosIniciales)
@@ -76,7 +79,10 @@ class ClinicaVeterinaria(
     override fun resumen(): ResumenClinica = ResumenClinica(clientes.total(), pedidos.size, clientes.ultimo())
 
     @Synchronized
-    override fun instantanea(): InstantaneaClinica =
+    override fun registro(): DatosRegistro = DatosRegistro(clientesRegistrados(), carritoActual(), pedidosConfirmados())
+
+    @Synchronized
+    internal fun instantanea(): InstantaneaClinica =
         InstantaneaClinica(resumen(), clientesRegistrados(), catalogo(), carritoActual(), pedidosConfirmados())
 
     @Synchronized

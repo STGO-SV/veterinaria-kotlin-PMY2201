@@ -49,6 +49,8 @@ import kotlin.math.abs
 @RunWith(AndroidJUnit4::class)
 class NavegacionSemana6Test {
     @get:Rule val compose = createAndroidComposeRule<ComponentActivity>()
+    private enum class SeccionLeida { RESUMEN, HISTORIAL }
+
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
 
     @After fun cerrar() { scope.cancel() }
@@ -204,35 +206,35 @@ class NavegacionSemana6Test {
         val resumen = CompletableDeferred<Unit>()
         val historial = CompletableDeferred<Unit>()
         val ventanaAmplia = mutableStateOf(false)
-        val consultas = mutableListOf<ConsultaClinica>()
+        val consultas = mutableListOf<SeccionLeida>()
         try {
             val modelo = mostrar(ventanaAmplia = ventanaAmplia) { tipo ->
                 consultas += tipo
                 when (tipo) {
-                    ConsultaClinica.RESUMEN -> resumen.await()
-                    ConsultaClinica.HISTORIAL -> historial.await()
+                    SeccionLeida.RESUMEN -> resumen.await()
+                    SeccionLeida.HISTORIAL -> historial.await()
                 }
             }
             compose.onNodeWithTag("progreso_RESUMEN").assertIsDisplayed()
-            compose.onNodeWithText("Cargando resumen de clientes…").assertIsDisplayed()
+            compose.onNodeWithText(compose.activity.getString(R.string.cargando_resumen)).assertIsDisplayed()
             compose.runOnIdle { ventanaAmplia.value = true }
             compose.onNodeWithTag("progreso_RESUMEN").assertIsDisplayed()
             comprobarPanelesLaterales()
-            compose.runOnIdle { assertTrue(consultas == listOf(ConsultaClinica.RESUMEN)) }
+            compose.runOnIdle { assertTrue(consultas == listOf(SeccionLeida.RESUMEN)) }
             resumen.complete(Unit)
-            esperarFin(modelo)
+            esperarFin { modelo.inicio.estado.value.fase }
             compose.onNodeWithTag("progreso_RESUMEN").assertDoesNotExist()
             compose.onNodeWithText("Clientes registrados: 0").assertIsDisplayed()
 
             abrirMenu()
             opcion("PEDIDOS").performClick()
             compose.onNodeWithTag("progreso_HISTORIAL").assertIsDisplayed()
-            compose.onNodeWithText("Cargando historial de pedidos…").assertIsDisplayed()
+            compose.onNodeWithText(compose.activity.getString(R.string.cargando_historial)).assertIsDisplayed()
             historial.complete(Unit)
-            esperarFin(modelo)
+            esperarFin { modelo.registro.estado.value.faseHistorial }
             compose.onNodeWithTag("progreso_HISTORIAL").assertDoesNotExist()
             compose.onNodeWithText("Todavía no hay pedidos confirmados.").performScrollTo().assertIsDisplayed()
-            compose.runOnIdle { assertTrue(consultas == listOf(ConsultaClinica.RESUMEN, ConsultaClinica.HISTORIAL)) }
+            compose.runOnIdle { assertTrue(consultas == listOf(SeccionLeida.RESUMEN, SeccionLeida.HISTORIAL)) }
         } finally {
             resumen.complete(Unit)
             historial.complete(Unit)
@@ -267,12 +269,13 @@ class NavegacionSemana6Test {
         val ventanaAmplia = mutableStateOf(false)
         val modelo = mostrar(ventanaAmplia = ventanaAmplia)
         compose.runOnIdle {
-            modelo.registrarCliente("Ana de prueba", "ana@example.cl", "", "")
-            modelo.aceptarRegistroCliente()
-            val estado = checkNotNull(modelo.estado.value)
-            modelo.seleccionarCliente(estado.clientes.single())
-            modelo.agregarProducto(estado.productos.first())
-            modelo.confirmarPedido()
+            val registro = modelo.registro
+            registro.editarCliente { FormularioCliente("Ana de prueba", "ana@example.cl") }
+            registro.registrarCliente()
+            registro.aceptarRegistroCliente()
+            registro.seleccionarCliente(registro.estado.value.datos.clientes.single())
+            registro.agregarProducto(modelo.consulta.estado.value.catalogo.productos.first())
+            registro.confirmarPedido()
         }
         abrirMenu()
         opcion("PEDIDOS").performClick()
@@ -290,10 +293,16 @@ class NavegacionSemana6Test {
         ancho: Dp? = null,
         escala: Float? = null,
         ventanaAmplia: State<Boolean>? = null,
-        preparar: suspend (ConsultaClinica) -> Unit = {}
-    ): ClinicaViewModel {
-        val actividad = compose.activity
-        val modelo = ClinicaViewModel(ClinicaVeterinaria(), scope = scope, prepararLectura = preparar)
+        preparar: suspend (SeccionLeida) -> Unit = {}
+    ): ModelosPrueba {
+        val modelo = compose.runOnUiThread {
+            val sesion = ClinicaVeterinaria()
+            ModelosPrueba(
+                MainViewModel(sesion, scope, preparar = { preparar(SeccionLeida.RESUMEN) }),
+                RegistroViewModel(sesion, scope, preparar = { preparar(SeccionLeida.HISTORIAL) }),
+                ConsultaViewModel(sesion, scope)
+            )
+        }
         compose.setContent {
             val densidad = LocalDensity.current
             // Amplía los dp disponibles sin recrear la actividad ni cambiar el ViewModel.
@@ -302,7 +311,7 @@ class NavegacionSemana6Test {
                 LocalDensity provides Density(densidad.density * escalaDensidad, escala ?: densidad.fontScale)
             ) {
                 Box(if (ancho == null) Modifier else Modifier.widthIn(max = ancho)) {
-                    PantallaClinica(modelo, actividad)
+                    RutaClinica(modelo.inicio, modelo.registro, modelo.consulta)
                 }
             }
         }
@@ -315,9 +324,11 @@ class NavegacionSemana6Test {
         assertTrue("El resumen queda al lado de la sección activa", resumen.right < principal.left)
     }
 
-    private fun esperarFin(modelo: ClinicaViewModel) {
+    private data class ModelosPrueba(val inicio: MainViewModel, val registro: RegistroViewModel, val consulta: ConsultaViewModel)
+
+    private fun esperarFin(fase: () -> FaseConsulta?) {
         compose.waitUntil(timeoutMillis = 5_000) {
-            compose.runOnUiThread { modelo.estado.value?.consulta?.fase == FaseConsulta.COMPLETADA }
+            compose.runOnUiThread { fase() == FaseConsulta.COMPLETADA }
         }
     }
 
