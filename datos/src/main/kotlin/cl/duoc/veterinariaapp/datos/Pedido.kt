@@ -2,16 +2,19 @@ package cl.duoc.veterinariaapp.datos
 
 import java.time.LocalDate
 
+data class DetalleLineaPedido(val linea: LineaPedido, val importes: ImportesLinea)
+
 class Pedido internal constructor(
     val idPedido: String,
     val cliente: Cliente,
-    productos: List<LineaPedido>,
+    detalle: List<DetalleLineaPedido>,
     val fecha: LocalDate,
     val importes: Importes
 ) {
-    private val lineas = productos.toList()
-    val productos: List<LineaPedido> get() = lineas.toList()
-    val cantidadArticulos: Int get() = sumarCantidades(lineas)
+    private val detalleConfirmado = detalle.toList()
+    val detalle: List<DetalleLineaPedido> get() = detalleConfirmado.toList()
+    val productos: List<LineaPedido> get() = detalleConfirmado.map { it.linea }
+    val cantidadArticulos: Int get() = sumarCantidades(productos)
 
     fun calcularImportes(): Importes = importes
 

@@ -3,11 +3,16 @@ package cl.duoc.veterinariaapp
 import androidx.arch.core.executor.ArchTaskExecutor
 import androidx.arch.core.executor.TaskExecutor
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
+import cl.duoc.veterinariaapp.datos.Cliente
 import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
 import cl.duoc.veterinariaapp.datos.Faltante
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.LineaPedido
 import cl.duoc.veterinariaapp.datos.ResumenClinica
+import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
+import cl.duoc.veterinariaapp.datos.repositorio.EstadoCarrito
+import cl.duoc.veterinariaapp.datos.repositorio.InstantaneaClinica
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioClinica
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
@@ -50,6 +55,28 @@ class ClinicaViewModelTest {
         assertTrue(estado.pedidos.isEmpty())
         assertTrue(estado.carrito.isEmpty())
         assertNull(estado.importes)
+    }
+
+    @Test fun usaElContratoInyectadoParaLeerYRegistrarClientes() {
+        val prueba = object : RepositorioClinica by ClinicaVeterinaria() {
+            private var cliente: Cliente? = null
+
+            override fun instantanea(): InstantaneaClinica = InstantaneaClinica(
+                ResumenClinica(listOfNotNull(cliente).size, 0, cliente), listOfNotNull(cliente),
+                CatalogoClinica(emptyList(), emptyMap()), EstadoCarrito(emptyList(), null, emptyMap()), emptyList()
+            )
+
+            override fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean {
+                cliente = Cliente("Ficha del doble", telefono, correo, direccion)
+                return true
+            }
+        }
+        modelo = ClinicaViewModel(prueba, scope)
+        assertTrue(estado.productos.isEmpty())
+        registrarAna()
+        assertEquals("Ficha del doble", estado.clientes.single().nombre)
+        assertSame(estado.clientes.single(), estado.resumen.ultimoCliente)
+        assertEquals(R.string.cliente_registrado, estado.aviso?.recurso)
     }
 
     @Test fun registraYSeleccionaLaFichaDelDominio() {

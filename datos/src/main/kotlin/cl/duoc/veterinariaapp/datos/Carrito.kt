@@ -12,9 +12,10 @@ internal class Carrito(private val inventario: Inventario) {
         guardar(LineaPedido(producto, Math.addExact(anterior, cantidad)))
     }
 
-    fun modificarCantidad(producto: Producto, cantidad: Int) {
+    fun modificarCantidad(producto: Producto, cantidad: Int): Boolean {
         val anterior = requireNotNull(lineas[producto]) { "El producto no está en el carrito." }
         guardar(LineaPedido(anterior.producto, cantidad))
+        return anterior.cantidad != cantidad
     }
 
     private fun guardar(linea: LineaPedido) {
@@ -24,7 +25,11 @@ internal class Carrito(private val inventario: Inventario) {
 
     fun quitar(producto: Producto): Boolean = lineas.remove(producto) != null
 
-    fun vaciar() = lineas.clear()
+    fun vaciar(): Boolean {
+        if (lineas.isEmpty()) return false
+        lineas.clear()
+        return true
+    }
 
     fun listar(): List<LineaPedido> = lineas.values.toList()
 }

@@ -1,4 +1,5 @@
 plugins {
+    `java-library`
     id("org.jetbrains.kotlin.jvm")
 }
 
@@ -15,5 +16,6 @@ java {
 
 dependencies {
     implementation(project(":utilidades"))
+    api(libs.kotlinx.coroutines.core)
     testImplementation(libs.junit)
 }

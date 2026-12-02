@@ -33,6 +33,7 @@ import androidx.test.espresso.Espresso.closeSoftKeyboard
 import androidx.test.espresso.Espresso.pressBack
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.filters.SdkSuppress
+import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -292,7 +293,7 @@ class NavegacionSemana6Test {
         preparar: suspend (ConsultaClinica) -> Unit = {}
     ): ClinicaViewModel {
         val actividad = compose.activity
-        val modelo = ClinicaViewModel(scope = scope, prepararLectura = preparar)
+        val modelo = ClinicaViewModel(ClinicaVeterinaria(), scope = scope, prepararLectura = preparar)
         compose.setContent {
             val densidad = LocalDensity.current
             // Amplía los dp disponibles sin recrear la actividad ni cambiar el ViewModel.

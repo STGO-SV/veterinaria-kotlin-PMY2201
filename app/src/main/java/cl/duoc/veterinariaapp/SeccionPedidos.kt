@@ -21,7 +21,6 @@ import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import cl.duoc.veterinariaapp.datos.Pedido
-import cl.duoc.veterinariaapp.datos.calcularImportesLinea
 import cl.duoc.veterinariaapp.utilidades.pesos
 import java.time.format.DateTimeFormatter
 
@@ -68,8 +67,7 @@ private fun TarjetaPedido(pedido: Pedido) {
 @Composable
 private fun DetallePedido(pedido: Pedido) {
     Text(stringResource(R.string.correo_pedido, pedido.cliente.correo))
-    for (linea in pedido.productos) {
-        val importesLinea = calcularImportesLinea(linea)
+    for ((linea, importesLinea) in pedido.detalle) {
         HorizontalDivider()
         Text(linea.producto.nombre, style = MaterialTheme.typography.titleSmall)
         Text(stringResource(R.string.unidades_pedido, linea.cantidad))

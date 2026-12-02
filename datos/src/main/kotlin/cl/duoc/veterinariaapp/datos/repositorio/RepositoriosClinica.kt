@@ -1,0 +1,59 @@
+package cl.duoc.veterinariaapp.datos.repositorio
+
+import cl.duoc.veterinariaapp.datos.Cliente
+import cl.duoc.veterinariaapp.datos.Importes
+import cl.duoc.veterinariaapp.datos.ImportesLinea
+import cl.duoc.veterinariaapp.datos.LineaPedido
+import cl.duoc.veterinariaapp.datos.Pedido
+import cl.duoc.veterinariaapp.datos.Producto
+import cl.duoc.veterinariaapp.datos.ResumenClinica
+import kotlinx.coroutines.flow.StateFlow
+
+interface RepositorioSesion {
+    /** Revisión compartida de la sesión. Cambia después de cada mutación efectiva. */
+    val revision: StateFlow<Long>
+}
+
+interface RepositorioResumen : RepositorioSesion {
+    fun resumen(): ResumenClinica
+}
+
+data class CatalogoClinica(val productos: List<Producto>, val existencias: Map<Producto, Long>)
+
+interface RepositorioCatalogo : RepositorioSesion {
+    fun catalogo(): CatalogoClinica
+    fun registrarProducto(producto: Producto, existencias: Long = 0): Boolean
+}
+
+data class EstadoCarrito(
+    val lineas: List<LineaPedido>,
+    val importes: Importes?,
+    val importesPorProducto: Map<Producto, ImportesLinea?>
+)
+
+interface RepositorioRegistro : RepositorioSesion {
+    fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean
+    fun clientesRegistrados(): List<Cliente>
+    fun buscarCliente(cliente: Cliente): Cliente?
+    fun carritoActual(): EstadoCarrito
+    fun agregarAlCarrito(producto: Producto, cantidad: Int)
+    fun modificarCantidad(producto: Producto, cantidad: Int)
+    fun quitarDelCarrito(producto: Producto): Boolean
+    fun vaciarCarrito()
+    fun cotizar(): Importes
+    fun confirmarPedido(cliente: Cliente): Pedido
+    fun pedidosConfirmados(): List<Pedido>
+}
+
+data class InstantaneaClinica(
+    val resumen: ResumenClinica,
+    val clientes: List<Cliente>,
+    val catalogo: CatalogoClinica,
+    val carrito: EstadoCarrito,
+    val pedidos: List<Pedido>
+)
+
+/** Contrato de transición para la pantalla que todavía presenta toda la clínica. */
+interface RepositorioClinica : RepositorioResumen, RepositorioCatalogo, RepositorioRegistro {
+    fun instantanea(): InstantaneaClinica
+}

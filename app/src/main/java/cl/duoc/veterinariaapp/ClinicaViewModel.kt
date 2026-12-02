@@ -7,7 +7,6 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
 import cl.duoc.veterinariaapp.datos.Cliente
-import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
 import cl.duoc.veterinariaapp.datos.Faltante
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.ImportesLinea
@@ -16,7 +15,7 @@ import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.datos.Producto
 import cl.duoc.veterinariaapp.datos.ResumenClinica
 import cl.duoc.veterinariaapp.datos.StockInsuficiente
-import cl.duoc.veterinariaapp.datos.calcularImportesLinea
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioClinica
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
@@ -66,7 +65,7 @@ internal data class EstadoClinica(
 )
 
 internal class ClinicaViewModel(
-    private val clinica: ClinicaVeterinaria = ClinicaVeterinaria(),
+    private val clinica: RepositorioClinica,
     scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
     private val dispatcherLectura: CoroutineDispatcher = Dispatchers.Default,
     private val prepararLectura: suspend (ConsultaClinica) -> Unit = {
@@ -75,7 +74,6 @@ internal class ClinicaViewModel(
 ) : ViewModel(scope) {
     private var seleccionado: Cliente? = null
     private var confirmando = false
-    private var revisionDatos = 0L
     private var solicitud = 0L
     private var consultaVisible: ConsultaClinica? = null
     private var lectura: Job? = null
@@ -103,11 +101,11 @@ internal class ClinicaViewModel(
             try {
                 prepararLectura(tipo)
                 while (id == solicitud) {
-                    val revision = revisionDatos
+                    val revision = clinica.revision.value
                     val aplicar = leerConsulta(tipo)
                     if (id != solicitud) return@launch
                     // Una escritura puede publicar datos más recientes mientras se entrega la lectura.
-                    if (revision != revisionDatos) continue
+                    if (revision != clinica.revision.value) continue
                     val actual = checkNotNull(mutableEstado.value)
                     mutableEstado.value = aplicar(actual).copy(consulta = EstadoConsulta(tipo, FaseConsulta.COMPLETADA))
                     break
@@ -162,7 +160,7 @@ internal class ClinicaViewModel(
         }
 
     fun seleccionarCliente(cliente: Cliente) = operar(R.string.error_cliente) {
-        seleccionado = requireNotNull(clinica.clientesRegistrados().firstOrNull { it == cliente })
+        seleccionado = requireNotNull(clinica.buscarCliente(cliente))
         null
     }
 
@@ -255,7 +253,6 @@ internal class ClinicaViewModel(
     }
 
     private fun publicar(aviso: Aviso? = null, revisarCotizacion: Boolean = false) {
-        revisionDatos++
         val previo = checkNotNull(mutableEstado.value)
         val anterior = previo.errorPendiente
         val esErrorModal = aviso?.error == true
@@ -270,23 +267,11 @@ internal class ClinicaViewModel(
     }
 
     private fun leerEstado(aviso: Aviso? = null): EstadoClinica {
-        val carrito = clinica.lineasCarrito()
-        val importes = if (carrito.isEmpty()) null else try {
-            clinica.cotizar()
-        } catch (_: ArithmeticException) {
-            null
-        }
-        val importesPorProducto = carrito.associate { linea ->
-            linea.producto to try {
-                calcularImportesLinea(linea)
-            } catch (_: ArithmeticException) {
-                null
-            }
-        }
+        val datos = clinica.instantanea()
         return EstadoClinica(
-            clinica.resumen(), clinica.clientesRegistrados(), clinica.productosRegistrados(),
-            clinica.existencias(), carrito, clinica.pedidosConfirmados().reversed(), importes,
-            importesPorProducto, seleccionado, confirmando, aviso
+            datos.resumen, datos.clientes, datos.catalogo.productos,
+            datos.catalogo.existencias, datos.carrito.lineas, datos.pedidos.reversed(), datos.carrito.importes,
+            datos.carrito.importesPorProducto, seleccionado, confirmando, aviso
         )
     }
 }

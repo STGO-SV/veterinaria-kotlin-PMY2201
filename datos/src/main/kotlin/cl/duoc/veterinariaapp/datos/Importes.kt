@@ -47,16 +47,25 @@ fun calcularTotal(
     tasa: BigDecimal = tasaIva,
     fecha: LocalDate = LocalDate.now(),
     promocion: Promocion? = null
+): Importes = calcularTotalDetallado(productos.map(::detallarLinea), tasa, fecha, promocion)
+
+internal fun detallarLinea(linea: LineaPedido): DetalleLineaPedido =
+    DetalleLineaPedido(linea, calcularImportesLinea(linea))
+
+internal fun calcularTotalDetallado(
+    detalle: List<DetalleLineaPedido>,
+    tasa: BigDecimal = tasaIva,
+    fecha: LocalDate,
+    promocion: Promocion?
 ): Importes {
-    require(productos.isNotEmpty())
+    require(detalle.isNotEmpty())
     var subtotal = 0L
     var porCantidad = 0L
-    for (linea in productos) {
-        val importes = calcularImportesLinea(linea)
+    for ((_, importes) in detalle) {
         subtotal = Math.addExact(subtotal, importes.subtotal)
         porCantidad = Math.addExact(porCantidad, importes.descuento)
     }
-    val porFecha = promocion?.descuento(productos, fecha) ?: 0L
+    val porFecha = promocion?.descuento(detalle.map { it.linea }, fecha) ?: 0L
     val descuento = maxOf(porCantidad, porFecha)
     val base = subtotal - descuento
     val impuesto = calcularImpuesto(base, tasa)
