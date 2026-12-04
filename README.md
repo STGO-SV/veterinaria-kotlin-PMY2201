@@ -1,79 +1,62 @@
 # VeterinariaApp
 
-Duoc UC · Desarrollo de Apps Móviles (PMY2201) · Experiencia 2 · Semana 6 · Forma B
-Actividad sumativa individual «Avanzando hacia Android Studio»
+Duoc UC · Desarrollo de Apps Móviles I (PMY2201) · Experiencia 3 · Semana 7 · Forma B
 
-Aplicación Android de demostración para registrar clientes y productos, preparar pedidos y consultar las compras simuladas de la sesión. El identificador de aplicación y el espacio de nombres son `cl.duoc.veterinariaapp`.
+Aplicación Android de demostración para registrar clientes y productos, cotizar pedidos y consultar el historial de compras simuladas. El identificador de aplicación es `cl.duoc.veterinariaapp`.
 
-## Estructura
+## Funcionalidades
+
+- **Clientes y Productos.** Alta de clientes, selección explícita de la ficha para el pedido, alta de productos y consulta del stock. El teléfono del cliente es opcional. El formulario acepta nueve dígitos nacionales después del prefijo fijo `(+56)`. El modelo rechaza fichas duplicadas.
+- **Carrito y pedidos.** Edición de cantidades hasta 100 unidades por línea, validación de existencias, cotización y confirmación. Se consume stock al completar la confirmación. Un rechazo conserva las cantidades aplicadas. El historial presenta el desglose y los totales guardados desde el pedido más reciente.
+- **Importes.** Desde cuatro unidades del mismo producto se aplica el 10 % al subtotal de esa línea y se trunca al peso. El modelo elige el mayor descuento entre cantidades y promoción activa, con prioridad para cantidades en empate. El IVA de 19 % se redondea al peso con `HALF_UP`. El catálogo inicial se carga sin promoción activa.
+- **Navegación y consultas.** Las cinco secciones usan pestañas y menú, fundidos y una distribución responsiva que ubica el resumen junto a la sección activa cuando hay espacio. El resumen y el historial se pueden actualizar. El indicador muestra la lectura en curso y **Reintentar** permite recuperar una consulta fallida. **Agenda** informa «En desarrollo».
+
+Los datos se conservan en memoria durante el proceso. La compra es simulada y afecta el inventario local de esa sesión.
+
+## Arquitectura MVVM
 
 | Módulo | Responsabilidad | Dependencias internas |
-| --- | --- | --- |
-| `app` | Actividad Android, interfaz Jetpack Compose y Material 3, `ClinicaViewModel`, LiveData y pruebas Compose. | `datos`, `utilidades` |
-| `datos` | Clientes, catálogo, inventario, carrito, pedidos, descuentos e importes. | `utilidades` |
-| `utilidades` | Validación y normalización de entradas, identidad y formato CLP. | Ninguna |
+|---|---|---|
+| `:app` | Actividad Android, Jetpack Compose, composición de dependencias, ViewModels y pruebas de interfaz. | `:datos`, `:utilidades` |
+| `:datos` | Repositorios, entidades, inventario, carrito, pedidos y cálculo de importes. | `:utilidades` |
+| `:utilidades` | Validación, normalización, identidad y formato CLP. | — |
 
-`MainActivity` obtiene el ViewModel y presenta la interfaz Compose. El ViewModel expone el estado mediante LiveData y coordina las operaciones con corrutinas. [Configuración de módulos](settings.gradle.kts) · [Dependencias de la aplicación](app/build.gradle.kts).
+`MainViewModel` publica el resumen. `RegistroViewModel` administra el formulario de clientes, la selección, el carrito, la confirmación y el historial. `ConsultaViewModel` publica el catálogo y sus existencias y recibe el alta de productos. Los tres usan contratos específicos sobre una misma sesión en memoria. Compose recoge sus `StateFlow` de solo lectura con el ciclo de vida de la actividad. [Arquitectura MVVM y diagramas](docs/arquitectura-mvvm.md)
 
 ## Entorno
 
 | Componente | Versión o configuración |
-| --- | --- |
-| Windows y Android Studio | Windows 11 x64, Android Studio compilación `262.10968.63.2622.16840690` |
-| Compilación | Gradle Wrapper 9.6.0, Android Gradle Plugin 9.5.3, complemento Kotlin para Compose 2.2.10, JDK 25 para el daemon, destino JVM 11 |
-| SDK | Compilación y destino Android API 37, mínimo declarado API 23. Build-Tools 36.0.0 disponible en el entorno local |
-| Interfaz | Compose BOM 2026.09.00, UI y pruebas Compose 1.12.1, Material 3 1.4.0, Activity Compose 1.13.0 |
-| Estado y corrutinas | Lifecycle Runtime KTX, ViewModel y LiveData 2.10.0, Coroutines Android 1.10.2 |
-| Pruebas | JUnit 4.13.2, Kotlin Test 2.2.10, AndroidX Test JUnit 1.3.0 y Espresso 3.7.0 |
-| Perfiles de validación | Pixel 6 virtual (API 35) y Medium Phone virtual (API 37.0) |
+|---|---|
+| Compilación | Gradle Wrapper 9.6.0, Android Gradle Plugin 9.5.3, JDK 25 para Gradle y bytecode JVM 11. |
+| Android | `compileSdk` y `targetSdk` 37. `minSdk` 23. |
+| Kotlin y Compose | Kotlin y compilador Compose 2.2.10. Compose BOM 2026.09.00, Compose UI 1.12.1, Material 3 1.4.0 y Activity Compose 1.13.0. |
+| Estado | Lifecycle Runtime Compose, Runtime KTX y ViewModel 2.10.0. Coroutines Android y Core 1.10.2. |
+| Pruebas | JUnit 4.13.2, Kotlin Test 2.2.10, AndroidX Test JUnit 1.3.0, Espresso 3.7.0. |
 
-El catálogo de versiones contiene las declaraciones del proyecto. [Catálogo de Gradle](gradle/libs.versions.toml).
+[Catálogo de versiones](gradle/libs.versions.toml) · [Configuración de la aplicación](app/build.gradle.kts)
 
-## Apertura y ejecución
+## Compilación y ejecución
 
-1. Abrir la carpeta que contiene `settings.gradle.kts` como proyecto en Android Studio. Configurar el SDK local en **SDK Manager** con la plataforma API 37 y confirmar que Gradle usa JDK 25. Permitir que Android Studio genere `local.properties` en el equipo.
-2. Sincronizar Gradle. Iniciar el AVD `Pixel_6_API_35` o seleccionar un dispositivo disponible. Elegir la configuración `app` y pulsar **Run**.
-3. Ejecutar las comprobaciones desde la raíz en Windows. La prueba conectada requiere un dispositivo en estado `device`.
+1. Abrir la carpeta raíz en Android Studio como proyecto Gradle. Instalar la plataforma API 37 desde **SDK Manager**, configurar JDK 25 para Gradle y sincronizar. Android Studio genera `local.properties` para el SDK local.
+2. Iniciar un AVD o conectar un dispositivo Android. Seleccionar `app` y ejecutar con **Run**. En PowerShell, `adb devices -l` muestra los dispositivos disponibles si `platform-tools` está en `PATH`.
+3. Para compilar, comprobar o instalar desde la raíz en PowerShell, ejecutar los comandos que correspondan.
 
 ```powershell
-.\gradlew.bat :utilidades:test :datos:test :app:testDebugUnitTest --no-daemon
-.\gradlew.bat :app:assembleDebug --no-daemon
-.\gradlew.bat :app:lintDebug --no-daemon
-.\gradlew.bat :app:connectedDebugAndroidTest --no-daemon
-```
-
-Los informes de pruebas unitarias se generan bajo `build/test-results` de cada módulo. Los XML de instrumentación se generan bajo `app/build/outputs/androidTest-results`.
-
-## Flujo y reglas
-
-- **Navegación.** Las cinco secciones se pueden abrir desde el menú o las pestañas. La fila muestra las cinco pestañas juntas si sus etiquetas completas caben con el ancho y la escala de fuente disponibles. En espacios más estrechos se puede desplazar la fila. Clientes aparece con Fade In al iniciar. Entre secciones, el contenido saliente ejecuta Fade Out antes del Fade In del destino.
-- **Distribución.** En ventanas anchas, el resumen aparece junto a la sección activa. En ventanas estrechas, el progreso, el resumen y la sección se ordenan verticalmente. El contenido conserva el desplazamiento con el teclado abierto.
-- **Consultas.** Clientes y Pedidos consultan en segundo plano el resumen y el historial, respectivamente. **Actualizar** vuelve a consultar los datos en memoria. Durante la lectura aparece un indicador con un mensaje contextual. Si se produce un error, **Reintentar** mantiene disponible el último resultado válido.
-
-- **Clientes y Productos.** Se registran clientes, se selecciona el cliente del pedido y se administran altas de productos con precio neto y stock inicial. Para informar un teléfono, se introducen nueve dígitos después del prefijo fijo `(+56)`. Se rechazan las identidades duplicadas de acuerdo con las reglas del dominio.
-- **Carrito.** Se comprueban las existencias al agregar y al cambiar cantidades, con un máximo de 100 unidades por línea. Cotizar no reserva ni consume stock. Al confirmar se valida el pedido completo y se consumen existencias de forma atómica solo si la confirmación se realiza. En caso de rechazo se conserva el carrito con sus cantidades aplicadas.
-- **Importes.** Desde cuatro unidades del mismo producto se aplica un descuento del 10 % al subtotal neto de esa línea. Cada descuento por cantidad se trunca al peso antes de sumar. Se usa el mayor entre el descuento total por cantidad y la promoción general por fecha, con prioridad para cantidad en caso de empate. El catálogo inicial carece de promoción activa. El IVA del 19 % se calcula sobre la base descontada con redondeo `HALF_UP` al peso. La interfaz muestra el desglose por artículo y los totales.
-- **Validación.** Las operaciones rechazadas en Clientes, Productos y Carrito muestran un diálogo con indicaciones y el botón **Entendido**. El aviso conserva su estado al recrear la actividad. El alta de un cliente se confirma en un diálogo con **Aceptar**.
-- **Pedidos.** El historial de solo lectura muestra las compras simuladas de la más reciente a la más antigua. Cada ficha expandible consulta los datos y totales registrados al confirmar. El resumen muestra clientes, pedidos y último cliente. **Agenda** muestra «En desarrollo».
-
-Clientes, catálogo agregado, carrito y pedidos se mantienen en memoria durante la sesión. El ViewModel conserva el estado durante una recreación de la actividad. Al finalizar el proceso se inicia una sesión nueva. La confirmación representa una compra académica simulada y se limita al inventario local.
-
-## Demostración del progreso
-
-Para observar el indicador durante una lectura en memoria, se puede instalar una variante debug con una pausa de demostración de 1,8 s antes de la lectura. La pausa se activa con la propiedad `demostrarProgreso` y está desactivada por defecto.
-
-```powershell
-.\gradlew.bat :app:installDebug -PdemostrarProgreso=true
-```
-
-Para volver al comportamiento habitual, volver a instalar debug con la propiedad desactivada. La variante release siempre usa una pausa de cero.
-
-```powershell
+.\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest
+.\gradlew.bat :utilidades:test :datos:test :app:testDebugUnitTest
+.\gradlew.bat :app:lintDebug
+.\gradlew.bat :app:connectedDebugAndroidTest -PdemostrarProgreso=false
 .\gradlew.bat :app:installDebug -PdemostrarProgreso=false
 ```
 
-## Validación
+## Validación y evidencias
 
-La validación definitiva del 29 de noviembre de 2026 registra **62/62 unitarias y 18/18 instrumentadas por AVD** (Pixel 6 API 35 y Medium Phone API 37). Son **98 ejecuciones aprobadas**, sin sumar la repetición de las unitarias con Gradle. El ensamblado debug fue exitoso y lint registró **0 errores y 7 advertencias por disponibilidad de versiones**.
+| Recurso | Contenido |
+|---|---|
+| [Arquitectura MVVM](docs/arquitectura-mvvm.md) | Módulos, ViewModels, contratos y flujos. |
+| [Informe de validación](docs/validacion-semana-7.md) | Matriz de Forma B, pruebas y comprobaciones manuales. |
+| [Índice visual](docs/evidencias/semana-7/README.md) | Flujo funcional, carga en modo demostración, orientación, tipografía y navegación con escalas de animación en cero. |
+| [Índice de informes XML](docs/evidencias/semana-7/pruebas/README.md) | 69 pruebas unitarias, 19 instrumentadas en cada AVD y Android Lint. |
+| [Pixel 6 API 35](docs/evidencias/semana-7/pruebas/instrumentadas/pixel-6-api-35/TEST-Pixel_6_API_35%28AVD%29%20-%2015.xml) · [Medium Phone API 37](docs/evidencias/semana-7/pruebas/instrumentadas/medium-phone-api-37/TEST-Medium_Phone_API_37.0%28AVD%29%20-%2017.xml) | Informes XML de las dos corridas de instrumentación. |
 
-[Validación de la semana 6](docs/validacion-semana-6.md) · [Contraste con la pauta](docs/contraste-pauta-semana-6.md) · [Índice de evidencias de la semana 6](docs/evidencias/semana-6/README.md) · [Validación de la semana 5](docs/validacion-semana-5.md)
+Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuciones aprobadas**. [Validación de Semana 6](docs/validacion-semana-6.md) · [Validación de Semana 5](docs/validacion-semana-5.md)

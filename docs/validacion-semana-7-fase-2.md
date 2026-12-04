@@ -1,10 +1,10 @@
 # PMY2201 — Experiencia 3, Semana 7, Forma B
 
-## Fase 2 · Modelo y contratos de repositorio
+## Fase 2 · Modelo y contratos de repositorio (registro histórico)
 
 **VeterinariaApp · 2 de diciembre de 2026**
 
-La implementación partió del árbol limpio de `semana-7` en `3cc3e76`. La auditoría de Fase 1 registró 62 unitarias aprobadas, 18 casos instrumentados pendientes y Lint CLI con 0 errores y 1 advertencia. Las referencias locales históricas se verificaron contra la auditoría. Las ramas `main` y `semana-6` apuntaban a `3cc3e76`. La rama `semana-5` apuntaba a `1c28b1f`. El remoto configurado es el autorizado. [Repositorio VeterinariaApp](https://github.com/STGO-SV/veterinaria-kotlin-PMY2201.git)
+La implementación partió del árbol limpio de `semana-7` en `3cc3e76`. La auditoría de Fase 1 registró 62 unitarias aprobadas, 18 casos instrumentados pendientes y Lint CLI con 0 errores y 1 advertencia. Las referencias locales históricas se verificaron contra la auditoría. Las ramas `main` y `semana-6` apuntaban a `3cc3e76`. La rama `semana-5` apuntaba a `1c28b1f`.
 
 ## Contratos y estructura del Model
 
@@ -76,10 +76,9 @@ Los cinco casos nuevos cubren la sustitución del repositorio en el ViewModel, l
 | KISS | Se reutilizan los tres módulos, una sesión y el cálculo monetario existente. La propagación usa una revisión compartida. |
 | MVVM | Model desacoplado de Android y Compose. El historial renderiza los datos calculados. La división de ViewModels pertenece a Fase 3. |
 
-## Riesgos y decisiones para Fase 3
+## Aspectos remitidos a Fase 3
 
-- Al extraer `MainViewModel`, `RegistroViewModel` y `ConsultaViewModel`, retener el mismo objeto de sesión en la raíz de composición y usar los contratos estrechos. Resolver el acoplamiento temporal a `RepositorioClinica` al migrar la última lectura agregada.
-- Probar que el registro y la confirmación refresquen las demás pantallas mediante la revisión y que los resultados de lecturas antiguas se descarten durante la navegación. Mantener los avisos, cancelaciones y reintentos durante la transición.
-- El flujo de carrito, cotización y confirmación se acepta provisionalmente como registro de pedidos para Forma B. El registro de clientes se analizará por separado en Fase 3.
-- Repetir el ensamblado, Android Lint y la instrumentación con Gradle y ADB operativos para confirmar la ejecución real en los AVD. La compilación directa y JUnit no verifican la instalación, el ciclo de vida Android ni la UI en dispositivo.
-- La Fase 3 queda sujeta a revisión de este informe.
+- La separación de `MainViewModel`, `RegistroViewModel` y `ConsultaViewModel` quedó fuera del alcance de esta fase. Se identificó la necesidad de conservar la sesión compartida y de sustituir el contrato agregado por contratos específicos.
+- La migración de presentación requería verificar la actualización mediante la revisión, el descarte de lecturas obsoletas, los avisos, las cancelaciones y los reintentos.
+- El flujo de carrito, cotización y confirmación se evaluó como registro de pedidos. El registro de clientes perteneció a la fase de presentación.
+- La compilación directa y JUnit no verificaron la instalación, el ciclo de vida Android ni la interfaz en dispositivo. El cierre integra los resultados convencionales de Gradle. [Validación definitiva de Semana 7](validacion-semana-7.md).

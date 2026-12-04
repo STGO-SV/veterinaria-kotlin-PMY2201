@@ -1,6 +1,6 @@
 # PMY2201 — Experiencia 3, Semana 7, Forma B
 
-## Fase 3 · Arquitectura MVVM y presentación
+## Fase 3 · Arquitectura MVVM y presentación (registro histórico)
 
 **VeterinariaApp · 2 de diciembre de 2026**
 
@@ -67,13 +67,11 @@ Se adaptaron los 17 casos de presentación para observar sus respectivos estados
 | Instrumentación | ADB no pudo iniciar el servidor ni comprobar su versión. **19 casos compilaron y quedaron sin ejecutar**. |
 | Git | `git diff --check` y `git diff --cached --check` pasaron. |
 
-Comprobaciones locales desde PowerShell, con el SDK y el AVD iniciados:
+Comandos de referencia desde la raíz del proyecto, con el SDK configurado, platform-tools en PATH y el AVD iniciado.
 
 ```powershell
-Set-Location 'C:\Dev\Duoc\DAMI\veterinaria-kotlin'
 .\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest :app:testDebugUnitTest :datos:test :utilidades:test :app:lintDebug
-$sdkAndroid = 'C:\Users\santi\AppData\Local\Android\Sdk'
-& "$sdkAndroid\platform-tools\adb.exe" devices -l
+adb devices -l
 .\gradlew.bat :app:connectedDebugAndroidTest -PdemostrarProgreso=false
 git diff --check
 ```
@@ -90,4 +88,4 @@ git diff --check
 | Integración y funcionamiento | 69 unitarias directas e instrumentación compilada. Ejecución Android pendiente. |
 | Documentación y entrega | Informes de las fases e inventario técnico disponibles. Evidencias de dispositivo y empaquetado corresponden a Fase 4. |
 
-En Fase 4 quedan por comprobar el ensamblado convencional, la instalación y los 19 casos en un AVD, especialmente la rotación real, la recreación, los fundidos y el progreso con el reloj de Compose. También queda pendiente documentar la evidencia visual y preparar la entrega tras autorización.
+El ensamblado convencional, la instalación, la instrumentación en AVD y las evidencias visuales corresponden a la validación posterior. [Validación definitiva de Semana 7](validacion-semana-7.md).

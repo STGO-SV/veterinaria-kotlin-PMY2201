@@ -1,6 +1,6 @@
 # Validación final de Semana 5 — Forma B
 
-PMY2201 · Experiencia 2 · VeterinariaApp · rama `semana-5` · 23 de noviembre de 2026
+PMY2201 · Experiencia 2 · VeterinariaApp · rama `semana-5` · 23 de noviembre de 2026 · Registro histórico
 
 ## Resultados ejecutados
 
@@ -38,7 +38,7 @@ La adaptación del dominio de `pizzeria-kotlin`, rama `semana-4`, conserva la se
 
 ## Pauta y evidencias
 
-El paso 7 de las instrucciones Forma B y el criterio «Entrega» de la pauta requieren capturas de la estructura modular, la pantalla inicial funcionando con el resumen y los datos actualizados dinámicamente. El paso 7 menciona mascotas, dueños y consultas al describir la evidencia dinámica. Según la aclaración docente utilizada durante la implementación, la demostración se centra en clientes, productos y pedidos de VeterinariaApp. Agenda permanece «En desarrollo». El formato admitido es RAR o ZIP. Las instrucciones no indican un nombre obligatorio. [Instrucciones específicas](https://chatgpt.com/library?file_id=libfile_eb45980842cc81918d2545e2a7a0dfa3&account_id=personal) · [Pauta formativa](https://chatgpt.com/library?file_id=libfile_8c03a412acd48191882d423676102bc3&account_id=personal).
+El paso 7 de las instrucciones Forma B y el criterio «Entrega» de la pauta requieren capturas de la estructura modular, la pantalla inicial funcionando con el resumen y los datos actualizados dinámicamente. El paso 7 menciona mascotas, dueños y consultas al describir la evidencia dinámica. Según la aclaración docente utilizada durante la implementación, la demostración se centra en clientes, productos y pedidos de VeterinariaApp. Agenda permanece «En desarrollo». El formato admitido es RAR o ZIP. Las instrucciones no indican un nombre obligatorio. Las fuentes de Duoc UC (s. f., PMY2201, Semana 5) son *Instrucciones específicas, Forma B* y *Pauta de evaluación formativa*.
 
 | Criterio | Evidencia disponible |
 | --- | --- |

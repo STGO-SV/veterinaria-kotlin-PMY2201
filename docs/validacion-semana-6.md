@@ -1,6 +1,6 @@
 # Validación de la semana 6
 
-PMY2201 · Experiencia 2 · Forma B · VeterinariaApp
+PMY2201 · Experiencia 2 · Forma B · VeterinariaApp · Registro histórico
 
 ## Resultados técnicos definitivos
 
@@ -10,7 +10,7 @@ La validación del **29 de noviembre de 2026** registra **98 ejecuciones aprobad
 |---|---|
 | JUnit directo | **62/62**. 16 de `app`, 39 de `datos` y 7 de `utilidades`. |
 | Unitarias de Gradle | **62/62**, con cero fallos, errores u omisiones, según los ocho XML de los tres módulos generados entre las 20:28:08 y las 20:28:26. [Informes incluidos](evidencias/semana-6/informes/unit/). |
-| Instrumentación | **18/18 en cada AVD**, con cero fallos, errores u omisiones. [XML de Pixel 6 API 35 incluido](evidencias/semana-6/informes/api-35/) · [XML definitivo de Medium Phone API 37 consultable en línea](https://chatgpt.com/library?file_id=libfile_3c80a33e534c819180fd9590a59eb96c&account_id=personal). |
+| Instrumentación | **18/18 en cada AVD**, con cero fallos, errores u omisiones. [XML de Pixel 6 API 35 incluido](evidencias/semana-6/informes/api-35/) · el XML definitivo de Medium Phone API 37 del 29 de noviembre de 2026 se consultó para el cierre histórico y se conserva fuera de este proyecto. El [XML incluido de la primera corrida](evidencias/semana-6/informes/primera-corrida-api-37/) registra 16/18. |
 | Ensamblado | Se verificaron `app-debug.apk` y `app-debug-androidTest.apk`. El registro local muestra compilaciones exitosas y la instalación del APK debug en Medium Phone API 37 a las 20:42. |
 | Lint | **0 errores, 7 advertencias de versión, 66 comprobaciones adicionales y 47 deshabilitadas**. El informe definitivo se generó a las **20:36:29**, hora de Chile continental. Se mantienen los dos detectores de Lifecycle. [Informes XML, HTML y SARIF](evidencias/semana-6/informes/lint/) · [Justificación de las siete advertencias](#advertencias-de-versión-restantes). |
 | Integridad | `git diff --check` exitoso, con avisos habituales de LF/CRLF. El catálogo congelado conserva el SHA-256 `C13B543B32DAFF1F7F6310FF10581D46911528A4520225549427E9A3A23806EF`. |
@@ -166,9 +166,9 @@ La validación local del **26 de noviembre de 2026** confirmó la resolución de
 | Comprobación | Resultado | Evidencia |
 |---|---|---|
 | Unitarias | **61/61**, con cero fallos, errores y omisiones | XML de Gradle. 7 de `utilidades`, 39 de `datos` y 15 de `app` |
-| Pixel 6 API 35 | **13/13**, con cero fallos, errores y omisiones | XML de Gradle, preservado en `build/validation/semana-6/grupo-2/` |
+| Pixel 6 API 35 | **13/13**, con cero fallos, errores y omisiones | XML de Gradle del registro histórico, fuera de la colección distribuida. |
 | Medium Phone API 37 | Ejecución exitosa confirmada en PowerShell | El directorio de resultados conserva únicamente el XML de Pixel 6. El recuento exacto de esta corrida no se pudo corroborar |
-| APK debug | Generado | `app/build/outputs/apk/debug/app-debug.apk` |
+| APK debug | Generado | APK debug del registro histórico, fuera de la colección distribuida. |
 | Lint | **0 errores, 8 advertencias** | 6 `GradleDependency` (Core KTX, Activity Compose, BOM y tres de Lifecycle) y 2 `NewerVersionAvailable` (corrutinas y complemento Compose). El HTML conserva 63 comprobaciones adicionales y ambos detectores de Lifecycle. El aviso de JUnit Ext desapareció |
 | Git | `git diff --check` exitoso | Avisos de conversión LF/CRLF en la comprobación local |
 
@@ -194,7 +194,7 @@ El **26 de noviembre de 2026**, el modelo de lint de `app` confirmó Core KTX **
 | Lint | **0 errores y 7 advertencias** en el XML y HTML. Cinco `GradleDependency` (Activity Compose, Compose BOM y tres de Lifecycle) y dos `NewerVersionAvailable` (corrutinas y complemento de Compose). Se conservan las 63 comprobaciones adicionales y ambos detectores de Lifecycle |
 | Git | `git diff --check` exitoso |
 
-Se preservaron los informes XML y HTML de lint en `build/validation/semana-6/grupo-3-core-ktx-1.19.1/`. El XML instrumental del grupo 2 se mantiene con su identificación original.
+Se preservaron los informes XML y HTML de lint en el registro histórico de la etapa, fuera de la colección distribuida. El XML instrumental del grupo 2 se mantiene con su identificación original.
 
 ### Grupo 3 — Segundo paso de Activity Compose
 
@@ -216,7 +216,7 @@ El **27 de noviembre de 2026**, los modelos Gradle de compilación y ejecución 
 | Lint | **0 errores y 6 advertencias**. Cuatro `GradleDependency` (tres de Lifecycle y el BOM) y dos `NewerVersionAvailable` (corrutinas y complemento de Compose). El aviso de Activity Compose desapareció. El HTML registra **65 comprobaciones adicionales**, con ambos detectores de Lifecycle |
 | Git | `git diff --check` exitoso |
 
-Los informes de lint XML y HTML se preservaron en `build/validation/semana-6/grupo-3-activity-compose-1.13.0/`.
+Los informes de lint XML y HTML se preservaron en el registro histórico de la etapa, fuera de la colección distribuida.
 
 ### Grupo 4 — Paso 4A de Kotlin y Kotlin Test
 
@@ -250,7 +250,7 @@ La ejecución auxiliar inicial quedó bloqueada por una posible conexión extern
 | `debugUnitTestRuntimeClasspath` | 2.2.10 | 2.2.10 |
 | `debugAndroidTestRuntimeClasspath` | Ausente | 2.2.10 |
 
-La resolución se corroboró en los segmentos `compile` y `package` de los modelos de dependencias generados por Gradle. En `build/validation/semana-6/grupo-4a-kotlin-2.2.10/` se preservaron los modelos, lint XML y HTML y los XML instrumentados en `api-35/` y `api-37/`. El XML de API 37 bajo `app/build` coincide en SHA-256 con la copia preservada.
+La resolución se corroboró en los segmentos `compile` y `package` de los modelos de dependencias generados por Gradle. En el registro histórico de la etapa se preservaron los modelos, lint XML y HTML y los XML instrumentados de ambos AVD. El XML de API 37 de la salida original de Gradle coincide en SHA-256 con la copia preservada. Los respaldos distribuidos se identifican en los resultados definitivos.
 
 [Kotlin integrado en AGP](https://developer.android.com/build/migrate-to-built-in-kotlin) · [Matriz KGP](https://kotlinlang.org/docs/gradle-configure-project.html) · [POM de Kotlin Test 2.2.10](https://mvnrepository.com/artifact/org.jetbrains.kotlin/kotlin-test/2.2.10/dependencies) · [Corrutinas 1.11.0](https://github.com/Kotlin/kotlinx.coroutines/releases/tag/1.11.0) · [Requisitos de Compose](https://developer.android.com/develop/ui/compose/setup-compose-dependencies-and-compiler#compilesdk_and_android_gradle_plugin_compatibility) · [BOM estable publicado](https://mvnrepository.com/artifact/androidx.compose/compose-bom/versions)
 
@@ -278,7 +278,7 @@ La ejecución local del 27 de noviembre de 2026 validó Coroutines **1.10.2**.
 | `debugUnitTestRuntimeClasspath` | 1.10.2 | Ausente | 2.2.10 |
 | `debugAndroidTestRuntimeClasspath` | 1.10.2 | 1.10.2 | 2.2.10 |
 
-La resolución se comprobó en los modelos Gradle de lint. Kotlin Test permaneció en 2.2.10 en las unitarias. En `build/validation/semana-6/grupo-4b-coroutines-1.10.2/` se conservaron ambos XML instrumentados en carpetas independientes, los XML de unitarias por módulo, lint en XML y HTML, los modelos de dependencias, el inventario AAR y la evidencia de ensamblado.
+La resolución se comprobó en los modelos Gradle de lint. Kotlin Test permaneció en 2.2.10 en las unitarias. En el registro histórico de la etapa se conservaron ambos XML instrumentados en carpetas independientes, los XML de unitarias por módulo, lint en XML y HTML, los modelos de dependencias, el inventario AAR y la evidencia de ensamblado.
 
 [Cambios de Coroutines](https://github.com/Kotlin/kotlinx.coroutines/blob/master/CHANGES.md) · [Dependencias de Android 1.10.2](https://mvnrepository.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-android/1.10.2/dependencies) · [POM de Core JVM 1.11.0](https://central.sonatype.com/artifact/org.jetbrains.kotlinx/kotlinx-coroutines-core-jvm/1.11.0)
 
@@ -342,41 +342,9 @@ En Medium Phone API 37 en vertical, la fila desplazable exigía al menos 450 dp 
 | Instrumentación API 35 y 37 durante la implementación | El Wrapper se detuvo antes de ejecutar la tarea y ADB no pudo iniciar su servidor en esa sesión. Las corridas locales posteriores figuran en la corrección de regresiones y en los resultados definitivos. |
 | Git | `git diff --check` pasó con los avisos de conversión LF/CRLF. Se verificó que el catálogo congelado conserva el mismo SHA-256. |
 
-### Ejecución local y preservación por AVD
+### Protocolo histórico de validación local
 
-Desde la raíz del proyecto, en PowerShell local, ejecutar con JDK 25 y el SDK ya configurados.
-
-```powershell
-.\gradlew.bat test assembleDebug lintDebug
-git diff --check
-```
-
-Abrir solamente **Pixel 6 API 35** en vertical y con escala de fuente normal. Ejecutar el bloque con `$api = '35'`. Después, cerrar ese AVD, iniciar **Medium Phone API 37** también en vertical y repetir con `$api = '37'`. El directorio de resultados conectados se reutiliza entre ejecuciones.
-
-```powershell
-$api = '35'
-$adb = if ($env:ANDROID_HOME) {
-    Join-Path $env:ANDROID_HOME 'platform-tools/adb.exe'
-} else {
-    (Get-Command adb.exe -ErrorAction Stop).Source
-}
-& $adb devices -l
-$apiActiva = & $adb shell getprop ro.build.version.sdk
-if ($LASTEXITCODE -or "$apiActiva".Trim() -ne $api) { throw "Se esperaba un solo AVD con API $api" }
-$inicio = Get-Date
-.\gradlew.bat :app:connectedDebugAndroidTest -PdemostrarProgreso=false
-$codigo = $LASTEXITCODE
-$informes = @(Get-ChildItem app/build/outputs/androidTest-results/connected/debug -Recurse -File -Filter 'TEST*.xml' |
-    Where-Object LastWriteTime -ge $inicio)
-if ($informes.Count) {
-    $destino = New-Item -ItemType Directory -Force "build/validation/semana-6/adaptacion-responsiva/api-$api"
-    $informes | Copy-Item -Destination $destino.FullName
-}
-if ($codigo) { throw "La instrumentación de API $api terminó con código $codigo" }
-if (!$informes.Count) { throw "No se generaron XML nuevos para API $api" }
-```
-
-En ambos AVD, verificar las cinco pestañas y la ausencia de recortes con escala normal. En API 37, probar horizontal con un borrador y el teclado visible, volver a vertical y verificar el borrador, la sección, el cliente, el carrito y el historial. Repetir Agenda con fuente ampliada y verificar que se pueda alcanzar por desplazamiento y por menú.
+El protocolo contemplaba JDK 25, el SDK configurado y un AVD activo por corrida para preservar los resultados instrumentados de cada dispositivo. La revisión manual contemplaba las cinco pestañas, el acceso a Agenda con fuente ampliada y el giro con un borrador y el teclado visible. Los resultados de ejecución y el alcance de las observaciones efectivas constan en las secciones de resultados definitivos y comprobaciones manuales.
 
 ## Corrección de regresiones de la adaptación responsiva
 
