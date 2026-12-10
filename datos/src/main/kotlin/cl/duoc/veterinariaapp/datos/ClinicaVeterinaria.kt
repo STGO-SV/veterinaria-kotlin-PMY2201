@@ -83,6 +83,9 @@ class ClinicaVeterinaria(
     override fun pedidosConfirmados(): List<Pedido> = pedidos.toList()
 
     @Synchronized
+    override fun pedido(idPedido: String): Pedido? = pedidos.firstOrNull { it.idPedido == idPedido }
+
+    @Synchronized
     override fun resumen(): ResumenClinica = ResumenClinica(clientes.total(), pedidos.size, clientes.ultimo())
 
     @Synchronized
@@ -129,7 +132,7 @@ class ClinicaVeterinaria(
         val lineas = carritoValido()
         val fecha = LocalDate.now(reloj)
         val (detalle, importes) = prepararPedido(lineas, fecha, promocion)
-        val pedido = Pedido(identificadorPedido(numeroSiguientePedido(pedidos.size)), registrado, detalle, fecha, importes)
+        val pedido = Pedido(identificadorPedido(numeroSiguientePedido(pedidos.size)), registrado, detalle, fecha, importes, tasaIva)
         inventario.consumir(lineas)
         pedidos.add(pedido)
         carrito.vaciar()

@@ -11,6 +11,7 @@ import cl.duoc.veterinariaapp.datos.cantidadAgregada
 import cl.duoc.veterinariaapp.datos.cotizarCarrito
 import cl.duoc.veterinariaapp.datos.exigirExistencias
 import cl.duoc.veterinariaapp.datos.identificadorPedido
+import cl.duoc.veterinariaapp.datos.numeroDePedido
 import cl.duoc.veterinariaapp.datos.numeroSiguientePedido
 import cl.duoc.veterinariaapp.datos.prepararPedido
 import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
@@ -160,11 +161,28 @@ internal class RepositorioClinicaPersistente(
             }
         }
         dao.vaciarCarrito()
-        Escritura(Pedido.restaurar(identificadorPedido(numero), filaCliente.aDominio(), detalle, fecha, importes), cambio = true)
+        Escritura(
+            Pedido.restaurar(identificadorPedido(numero), filaCliente.aDominio(), detalle, fecha, importes, tasaIva),
+            cambio = true
+        )
     }
 
     override fun pedidosConfirmados(): List<Pedido> = leer {
         leerPedidos(dao.clientes().associate { it.id to it.aDominio() })
+    }
+
+    /**
+     * Lectura de un único pedido. Un identificador sin la forma canónica `PED-NNN` no se consulta y
+     * se trata como pedido inexistente; los importes se leen tal como se registraron.
+     */
+    override fun pedido(idPedido: String): Pedido? {
+        val numero = numeroDePedido(idPedido) ?: return null
+        return leer {
+            dao.pedidoPorNumero(numero)?.let { fila ->
+                val cliente = checkNotNull(dao.clientePorId(fila.clienteId)) { "El pedido no tiene cliente." }
+                fila.aDominio(cliente.aDominio(), dao.lineasDePedido(fila.id))
+            }
+        }
     }
 
     override fun seleccionarCliente(cliente: Cliente): Cliente = escribir {

@@ -10,7 +10,7 @@ enum class CategoriaProducto(val etiqueta: String) {
     OTROS("Otros")
 }
 
-/** El precio unitario se expresa en pesos chilenos netos de IVA. */
+/** El precio unitario se expresa en pesos chilenos (CLP) enteros, netos de IVA, sin subdivisiones. */
 open class Producto(val nombre: String, val precio: Long, val categoria: CategoriaProducto) {
     init {
         require(nombre.isNotBlank() && precio > 0) { "El producto requiere un nombre y un precio positivo." }

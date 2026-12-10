@@ -4,8 +4,16 @@ import java.math.BigDecimal
 import java.math.RoundingMode
 import java.time.LocalDate
 
+/** Tasa de IVA vigente para los pedidos nuevos, como fracción decimal exacta. */
 val tasaIva = BigDecimal("0.19")
 
+/**
+ * Importes de un pedido o de una cotización.
+ *
+ * Unidad monetaria: todos los campos se expresan en pesos chilenos (CLP) enteros. El peso chileno
+ * no utiliza subdivisiones en la práctica comercial, por lo que el valor `5900` representa
+ * `$5.900 CLP` y no céntimos. Los importes se almacenan con la misma unidad en columnas `INTEGER`.
+ */
 data class Importes(
     val subtotal: Long,
     val descuento: Long,
@@ -14,6 +22,7 @@ data class Importes(
     val descuentoPromocional: Long = 0
 )
 
+/** Importes de una línea de pedido, en pesos chilenos (CLP) enteros, con la misma unidad que [Importes]. */
 data class ImportesLinea(
     val subtotal: Long,
     val aplicaDescuento: Boolean,

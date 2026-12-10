@@ -73,6 +73,14 @@ internal interface ClinicaDao {
     @Query("SELECT * FROM lineas_pedido ORDER BY pedido_id, posicion")
     fun lineasPedidos(): List<LineaPedidoEntidad>
 
+    /** Consulta por la columna `numero`, cubierta por su índice único. */
+    @Query("SELECT * FROM pedidos WHERE numero = :numero")
+    fun pedidoPorNumero(numero: Int): PedidoEntidad?
+
+    /** Consulta por el prefijo `pedido_id` de la clave primaria de `lineas_pedido`. */
+    @Query("SELECT * FROM lineas_pedido WHERE pedido_id = :pedidoId ORDER BY posicion")
+    fun lineasDePedido(pedidoId: Long): List<LineaPedidoEntidad>
+
     @Insert(onConflict = OnConflictStrategy.ABORT)
     fun insertarPedido(pedido: PedidoEntidad): Long
 

@@ -1,5 +1,6 @@
 package cl.duoc.veterinariaapp.datos
 
+import java.math.BigDecimal
 import java.time.LocalDate
 
 data class DetalleLineaPedido(val linea: LineaPedido, val importes: ImportesLinea)
@@ -9,7 +10,9 @@ class Pedido internal constructor(
     val cliente: Cliente,
     detalle: List<DetalleLineaPedido>,
     val fecha: LocalDate,
-    val importes: Importes
+    val importes: Importes,
+    /** Tasa de IVA aplicada al confirmar el pedido; se conserva aunque la tasa vigente cambie. */
+    val tasaImpuesto: BigDecimal = tasaIva
 ) {
     private val detalleConfirmado = detalle.toList()
     val detalle: List<DetalleLineaPedido> get() = detalleConfirmado.toList()
@@ -26,14 +29,15 @@ class Pedido internal constructor(
         /**
          * Reconstruye un pedido ya confirmado a partir de su registro histórico.
          *
-         * No recalcula importes: conserva el detalle y los totales almacenados al confirmar.
+         * No recalcula importes: conserva el detalle, los totales y la tasa almacenados al confirmar.
          */
         fun restaurar(
             idPedido: String,
             cliente: Cliente,
             detalle: List<DetalleLineaPedido>,
             fecha: LocalDate,
-            importes: Importes
-        ): Pedido = Pedido(idPedido, cliente, detalle, fecha, importes)
+            importes: Importes,
+            tasaImpuesto: BigDecimal = tasaIva
+        ): Pedido = Pedido(idPedido, cliente, detalle, fecha, importes, tasaImpuesto)
     }
 }

@@ -47,7 +47,19 @@ data class DatosRegistro(
     val clienteSeleccionado: Cliente? = null
 )
 
-interface RepositorioRegistro : RepositorioSesion {
+/**
+ * Consulta de pedidos confirmados. Es el contrato mínimo que necesita un componente que solo
+ * muestra pedidos: no ofrece operaciones de escritura.
+ */
+interface RepositorioPedidos : RepositorioSesion {
+    /**
+     * Pedido confirmado cuyo identificador visible es [idPedido] (por ejemplo, `PED-001`), con el
+     * detalle, los importes y la tasa registrados al confirmarlo, o `null` si no existe.
+     */
+    fun pedido(idPedido: String): Pedido?
+}
+
+interface RepositorioRegistro : RepositorioPedidos {
     /** Consulta conjunta de clientes, carrito, cotización, historial y selección en una revisión coherente. */
     fun registro(): DatosRegistro
     fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean

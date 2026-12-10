@@ -52,3 +52,17 @@ fun numeroSiguientePedido(confirmados: Int): Int = Math.incrementExact(confirmad
 
 /** Identificador visible de un pedido: `PED-` seguido del número con al menos tres dígitos. */
 fun identificadorPedido(numero: Int): String = "PED-${numero.toString().padStart(3, '0')}"
+
+private val formatoIdentificadorPedido = Regex("PED-([0-9]{3,10})")
+
+/**
+ * Operación inversa de [identificadorPedido]. Devuelve el número de pedido solo si [identificador]
+ * tiene exactamente la forma canónica que produce [identificadorPedido] para un número positivo;
+ * en cualquier otro caso (espacios, minúsculas, ceros adicionales, número nulo o fuera del rango de
+ * `Int`) devuelve `null`. Se usa para validar identificadores recibidos desde fuera del componente.
+ */
+fun numeroDePedido(identificador: String): Int? {
+    val digitos = formatoIdentificadorPedido.matchEntire(identificador)?.groupValues?.get(1) ?: return null
+    val numero = digitos.toIntOrNull()?.takeIf { it > 0 } ?: return null
+    return numero.takeIf { identificadorPedido(it) == identificador }
+}
