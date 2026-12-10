@@ -418,7 +418,6 @@ private fun FormularioAgenda(estado: EstadoAgenda, formulario: FormularioCita, a
             .padding(16.dp).navigationBarsPadding().testTag("agenda_formulario"),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        estado.aviso?.takeIf { it.error }?.let { MensajeAgenda(it, acciones.limpiarAviso) }
         if (nueva) {
             SelectorCliente(estado.clientes, estado.clienteFormulario, errores[CampoCita.CLIENTE], acciones.elegirCliente)
             Campo(formulario.mascota, acciones.editarMascota, R.string.agenda_campo_mascota, errores[CampoCita.MASCOTA], "campo_mascota")
@@ -474,6 +473,9 @@ private fun FormularioAgenda(estado: EstadoAgenda, formulario: FormularioCita, a
                 color = if (disponibilidad == Disponibilidad.OCUPADO) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
             )
         }
+        // El rechazo de una operación se muestra junto a los botones que la originaron, para que sea
+        // visible sin desplazarse al comienzo del formulario.
+        estado.aviso?.takeIf { it.error }?.let { MensajeAgenda(it, acciones.limpiarAviso) }
         FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Button(
                 onClick = acciones.guardar,
