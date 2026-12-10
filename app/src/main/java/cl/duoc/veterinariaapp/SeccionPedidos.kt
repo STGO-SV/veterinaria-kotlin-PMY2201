@@ -3,8 +3,10 @@ package cl.duoc.veterinariaapp
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Card
+import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -16,6 +18,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
@@ -26,8 +29,12 @@ import java.time.format.DateTimeFormatter
 
 private val formatoFechaPedido = DateTimeFormatter.ofPattern("dd/MM/uuuu")
 
+/**
+ * Historial de pedidos. Cada tarjeta conserva la consulta resumida desplegable y ofrece, además,
+ * abrir el detalle completo en [DetallePedidoActivity] mediante [abrirDetalle].
+ */
 @Composable
-internal fun SeccionPedidos(pedidos: List<Pedido>) {
+internal fun SeccionPedidos(pedidos: List<Pedido>, abrirDetalle: (String) -> Unit) {
     Titulo(R.string.historial_pedidos)
     Text(stringResource(R.string.historial_en_memoria))
     if (pedidos.isEmpty()) {
@@ -35,13 +42,13 @@ internal fun SeccionPedidos(pedidos: List<Pedido>) {
     }
     for (pedido in pedidos) {
         key(pedido.idPedido) {
-            TarjetaPedido(pedido)
+            TarjetaPedido(pedido, abrirDetalle)
         }
     }
 }
 
 @Composable
-private fun TarjetaPedido(pedido: Pedido) {
+private fun TarjetaPedido(pedido: Pedido, abrirDetalle: (String) -> Unit) {
     var expandido by rememberSaveable { mutableStateOf(false) }
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
@@ -59,6 +66,12 @@ private fun TarjetaPedido(pedido: Pedido) {
             }
             if (expandido) {
                 DetallePedido(pedido)
+            }
+            FilledTonalButton(
+                onClick = { abrirDetalle(pedido.idPedido) },
+                modifier = Modifier.heightIn(min = 48.dp).testTag("abrir_pedido_${pedido.idPedido}")
+            ) {
+                Text(stringResource(R.string.abrir_pedido, pedido.idPedido))
             }
         }
     }

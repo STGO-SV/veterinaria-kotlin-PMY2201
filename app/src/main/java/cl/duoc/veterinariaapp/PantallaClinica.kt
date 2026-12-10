@@ -110,13 +110,33 @@ private val coloresOscuros = darkColorScheme(
     background = Color(0xFF101C17), surface = Color(0xFF101C17), onSurface = Color(0xFFE4EFE9)
 )
 
+/** Tema compartido por las Activities de la aplicación: esquema claro u oscuro según el sistema. */
 @Composable
-internal fun RutaClinica(inicio: MainViewModel, registro: RegistroViewModel, consulta: ConsultaViewModel) {
+internal fun TemaClinica(contenido: @Composable () -> Unit) {
+    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) coloresOscuros else coloresClaros, content = contenido)
+}
+
+/**
+ * Pantalla principal. [solicitudExterna] es la solicitud recibida por [MainActivity] que todavía no
+ * se ha aplicado; se aplica una sola vez y se notifica con [solicitudAtendida]. Una solicitud solo
+ * cambia la sección visible: no invoca operaciones de los ViewModels.
+ */
+@Composable
+internal fun RutaClinica(
+    inicio: MainViewModel,
+    registro: RegistroViewModel,
+    consulta: ConsultaViewModel,
+    solicitudExterna: SolicitudExterna = SolicitudExterna.Ninguna,
+    solicitudAtendida: () -> Unit = {},
+    abrirDetalle: (String) -> Unit = {}
+) {
     val estadoInicio by inicio.estado.collectAsStateWithLifecycle()
     val estadoRegistro by registro.estado.collectAsStateWithLifecycle()
     val estadoConsulta by consulta.estado.collectAsStateWithLifecycle()
     val aviso = estadoConsulta.aviso ?: estadoRegistro.aviso
     PantallaClinica(
+        solicitudExterna = solicitudExterna,
+        solicitudAtendida = solicitudAtendida,
         resumen = estadoInicio.resumen,
         error = estadoRegistro.errorPendiente ?: estadoConsulta.errorPendiente,
         reconocerError = {
@@ -184,7 +204,7 @@ internal fun RutaClinica(inicio: MainViewModel, registro: RegistroViewModel, con
                     registro.confirmarPedido()
                 }
             )
-            Seccion.PEDIDOS -> SeccionPedidos(estadoRegistro.datos.pedidos)
+            Seccion.PEDIDOS -> SeccionPedidos(estadoRegistro.datos.pedidos, abrirDetalle)
             Seccion.AGENDA -> {
                 Titulo(R.string.agenda_titulo)
                 Text(stringResource(R.string.agenda_estado))
@@ -197,6 +217,8 @@ internal fun RutaClinica(inicio: MainViewModel, registro: RegistroViewModel, con
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun PantallaClinica(
+    solicitudExterna: SolicitudExterna,
+    solicitudAtendida: () -> Unit,
     resumen: ResumenClinica,
     error: Aviso?,
     reconocerError: () -> Unit,
@@ -229,7 +251,30 @@ private fun PantallaClinica(
     }
     val activarConsultasActual by rememberUpdatedState(activarConsultas)
     LaunchedEffect(seccion) { activarConsultasActual(seccion) }
-    MaterialTheme(colorScheme = if (isSystemInDarkTheme()) coloresOscuros else coloresClaros) {
+    // El aviso de enlace rechazado se conserva ante recreaciones; la solicitud ya atendida no se repite.
+    var enlaceRechazado by rememberSaveable { mutableStateOf(false) }
+    LaunchedEffect(solicitudExterna) {
+        when (solicitudExterna) {
+            SolicitudExterna.Ninguna -> return@LaunchedEffect
+            is SolicitudExterna.Aceptada -> when (solicitudExterna.destino) {
+                DestinoExterno.HISTORIAL_PEDIDOS -> navegar(Seccion.PEDIDOS)
+            }
+            SolicitudExterna.Rechazada -> enlaceRechazado = true
+        }
+        solicitudAtendida()
+    }
+    TemaClinica {
+        if (enlaceRechazado) {
+            AlertDialog(
+                onDismissRequest = { enlaceRechazado = false },
+                title = { Titulo(R.string.enlace_rechazado_titulo) },
+                text = { Text(stringResource(R.string.enlace_rechazado)) },
+                confirmButton = {
+                    TextButton(onClick = { enlaceRechazado = false }) { Text(stringResource(R.string.entendido)) }
+                },
+                modifier = Modifier.testTag("dialogo_enlace_rechazado")
+            )
+        }
         if (error != null) {
             DialogoError(error, reconocerError)
         } else if (mostrarRegistroExitoso) {

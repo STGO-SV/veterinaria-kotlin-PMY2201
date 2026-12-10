@@ -3,6 +3,7 @@ package cl.duoc.veterinariaapp
 import android.app.Application
 import android.content.Context
 import androidx.annotation.VisibleForTesting
+import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
@@ -38,6 +39,10 @@ class VeterinariaApplication : Application() {
  * Inyección manual de dependencias. Las tres interfaces suelen estar implementadas por el mismo
  * repositorio, de modo que todos los ViewModels comparten una única fuente de verdad y una única
  * revisión. [almacenamiento] ejecuta las operaciones bloqueantes de los repositorios.
+ *
+ * La misma fábrica sirve a [MainActivity] y a [DetallePedidoActivity]: ambas obtienen sus ViewModels
+ * del grafo de [VeterinariaApplication]. El ViewModel del detalle recibe [registro] restringido a su
+ * contrato de solo consulta ([cl.duoc.veterinariaapp.datos.repositorio.RepositorioPedidos]).
  */
 internal class DependenciasClinica(
     resumen: RepositorioResumen,
@@ -56,6 +61,7 @@ internal class DependenciasClinica(
         initializer { MainViewModel(resumen, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { RegistroViewModel(registro, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { ConsultaViewModel(catalogo, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
+        initializer { DetallePedidoViewModel(registro, createSavedStateHandle(), almacenamiento = almacenamiento) }
     }
 
     /** Cierra la base de datos del grafo, si la tiene. Solo lo usan las pruebas que crean grafos aislados. */
