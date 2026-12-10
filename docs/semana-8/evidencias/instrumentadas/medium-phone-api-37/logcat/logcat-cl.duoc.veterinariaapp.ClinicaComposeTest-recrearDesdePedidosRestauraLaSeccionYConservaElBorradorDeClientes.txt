@@ -1,0 +1,1062 @@
+12-10 13:02:01.305  2949  3220 I TestRunner: started: recrearDesdePedidosRestauraLaSeccionYConservaElBorradorDeClientes(cl.duoc.veterinariaapp.ClinicaComposeTest)
+12-10 13:02:01.337  2949  3220 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@48fd33b]
+12-10 13:02:01.339  1380  3525 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:01.349  1380  3525 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:01.364  2949  3220 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 13:02:01.379   712  1872 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@44caf123 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 13:02:01.390   560   571 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x7396fbc30040) with descriptor: '(not cached)'
+12-10 13:02:01.396  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-10 13:02:01.400  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-10 13:02:01.401  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-10 13:02:01.401  1127  1127 W SplitSelectStateCtor: Missing session instanceIds
+12-10 13:02:01.401  1127  1127 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 13:02:01.403  1003  1110 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 13:02:01.413  1127  1127 D RecentsView: onTaskDisplayChanged: 206, new displayId = 0
+12-10 13:02:01.422   712  1931 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:01.432  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: PRE_ON_CREATE
+12-10 13:02:01.433  2949  2949 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 13:02:01.433  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:01.434  1003  1206 I Surface : Creating surface for consumer unnamed-1003-7 with slotExpansion=1 for 64 slots
+12-10 13:02:01.436  1003  1206 I Surface : Creating surface for consumer VRI[veterinariaapp]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-10 13:02:01.443  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:01.444  1127  1127 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-10 13:02:01.448  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: CREATED
+12-10 13:02:01.448  2949  2949 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@d55c988
+12-10 13:02:01.459  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: STARTED
+12-10 13:02:01.459  2949  2949 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@d55c988
+12-10 13:02:01.461  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: RESUMED
+12-10 13:02:01.461  2949  2949 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@d55c988
+12-10 13:02:01.505   712  1872 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:01.539  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@1695464
+12-10 13:02:01.559  1127  1185 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=38903] null, [id=205 windowingMode=1 user=0 lastActiveTime=87124] null, [id=206 windowingMode=1 user=0 lastActiveTime=88397] null]
+12-10 13:02:01.563  1380  3525 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:01.579  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:01.580  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:01.580  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.management.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 13:02:01.589   712  1917 W ApplicationInfo: Large ApplicationInfo parcel: size=17564 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-10 13:02:01.593  2949  2949 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 13:02:01.601   712   742 W ApplicationInfo: Large ApplicationInfo parcel: size=17564 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-10 13:02:01.612   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.612   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.629   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:01.632   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:01.632   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10153} in 3ms
+12-10 13:02:01.647   712   893 D NetworkStatsObservers: Registering observer for RequestInfo from pid/uid:712/1000(android) for DataUsageRequest [ requestId=11, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=7659778 ] accessLevel:3
+12-10 13:02:01.648   712  1002 D NetworkStatsObservers: Unregistering RequestInfo from pid/uid:712/1000(android) for DataUsageRequest [ requestId=10, networkTemplate=NetworkTemplate: matchRule=MOBILE, matchSubscriberIds=[310260...], matchWifiNetworkKeys=[], metered=YES, defaultNetwork=NO, thresholdInBytes=7660322 ] accessLevel:3
+12-10 13:02:01.713   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.713   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.808   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:01.811   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:01.811   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10224} in 7ms
+12-10 13:02:01.814   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.815   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.815   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:01.866  1003  1312 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@75af5b1
+12-10 13:02:01.877  1127  1127 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 13:02:01.879   712   977 I Surface : Creating surface for consumer unnamed-712-1 with slotExpansion=1 for 64 slots
+12-10 13:02:01.879   712   977 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-712-1 with slotExpansion=1 for 64 slots
+12-10 13:02:01.885  1127  1127 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 13:02:01.905   712   977 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-10 13:02:01.925   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.029   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.032   712   977 E ConsumerBase: [ImageReader-864x1920f1m1-712-1] abandonLocked: ConsumerBase is abandoned!
+12-10 13:02:02.131   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.154  2949  2949 I Surface : Creating surface for consumer unnamed-2949-3 with slotExpansion=1 for 64 slots
+12-10 13:02:02.156  2949  2949 I Surface : Creating surface for consumer VRI[MainActivity]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+12-10 13:02:02.251   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.291  2949  2949 I Choreographer: Skipped 43 frames!  The application may be doing too much work on its main thread.
+12-10 13:02:02.312  2949  2980 I HWUI    : Davey! duration=833ms; Flags=1, FrameTimelineVsyncId=20432, IntendedVsync=88440440096, Vsync=88523773426, InputEventId=0, HandleInputStart=88529575300, AnimationStart=88529609500, PerformTraversalsStart=88529661600, DrawStart=89206709700, FrameDeadline=88457106762, FrameStartTime=88529545400, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=88523773426, SyncQueued=89250109800, SyncStart=89253587200, IssueDrawCommandsStart=89254704200, SwapBuffers=89262114700, FrameCompleted=89277479300, DequeueBufferDuration=49500, QueueBufferDuration=530100, GpuCompleted=89272802500, SwapBuffersCompleted=89277479300, DisplayPresentTime=-1, CommandSubmissionCompleted=89262114700, 
+12-10 13:02:02.337  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps }
+12-10 13:02:02.347   712   748 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.MainActivity for user 0: +965ms
+12-10 13:02:02.356   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.442  1127  1127 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-10 13:02:02.446  1127  1127 D BaseDepthController: setSurface:
+12-10 13:02:02.446  1127  1127 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 13:02:02.446  1127  1127 D BaseDepthController: 	mBaseSurface: null
+12-10 13:02:02.447  1127  1127 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 13:02:02.448  1127  1127 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-10 13:02:02.448  1127  1127 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-10 13:02:02.448  1127  1127 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-10 13:02:02.448  1127  1127 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-10 13:02:02.456  1127  1127 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-10 13:02:02.456  1127  1127 D KeyboardStateManager: hideKeyboard
+12-10 13:02:02.456  1127  1127 D KeyboardStateManager: isImeShown: false
+12-10 13:02:02.456  1127  1127 D StatsLog: LAUNCHER_ONSTOP
+12-10 13:02:02.460   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.460   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.480  1127  1127 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 13:02:02.511  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:02.513   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:02.526  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:02.537  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 13:02:02.538  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:02.542  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:02.580   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.580   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.672   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:02.673   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:02.673   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10151} in 4ms
+12-10 13:02:02.796   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.797   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.891   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:02.892   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:02.892   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10176} in 4ms
+12-10 13:02:02.899   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:02.920   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:02.923   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:02.923   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20176} in 4ms
+12-10 13:02:02.929   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:02.932   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:02.932   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10164} in 6ms
+12-10 13:02:02.936   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:02.937   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:02.939   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20164} in 3ms
+12-10 13:02:03.000   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.165  1607  2100 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=62 ]
+12-10 13:02:03.167   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.176  1607  2210 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[d54a1e7f-047d]>Handler" thread_id=68 ]
+12-10 13:02:03.186  1885  1885 W JobService: onNetworkChanged() not implemented in com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain. Must override in a subclass.
+12-10 13:02:03.195  2290  2917 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 13:02:03.221  3478  3539 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 13:02:03.227  2341  3333 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 13:02:03.236   712   905 D ConnectivityService: NetReassign [no changes] [c 2] [a 4] [i 6]
+12-10 13:02:03.239  1380  1826 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-10 13:02:03.239  1380  1826 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-10 13:02:03.242   712   897 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-10 13:02:03.244  1607  2210 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=68 ]
+12-10 13:02:03.268  1380  1388 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-10 13:02:03.268  1380  1388 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-10 13:02:03.325  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:03.327  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:03.336   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:03.337  2949  2949 I AssistStructure: Flattened final assist data: 1032 bytes, containing 1 windows, 6 views
+12-10 13:02:03.337  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-10 13:02:03.339  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:03.343  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:03.343  1486  1486 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=0, callback=cub@c528a5a, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 13:02:03.343  1486  1486 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=0, callback=cub@e8848b, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 13:02:03.365  1486  1486 I StylusModule: StylusModule.onUpdateToolType():774 Update tool type = 2
+12-10 13:02:03.371  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-10 13:02:03.373  1486  1486 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-10 13:02:03.373  1486  1486 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=false
+12-10 13:02:03.373  1486  1486 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 13:02:03.373  1486  1486 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-10 13:02:03.373  1486  1486 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-10 13:02:03.374  1486  1486 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019288, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@67b7828, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@c186ee6, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}
+12-10 13:02:03.374  1486  1486 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=number, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-10 13:02:03.374  1486  1486 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-10 13:02:03.374  1486  1486 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-10 13:02:03.377  1486  1486 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-10 13:02:03.377  1486  1486 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@d339c5c
+12-10 13:02:03.378  1486  1486 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-10 13:02:03.379   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:03.387  1486  1670 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 13:02:03.387  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.388  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-10 13:02:03.389  1486  1486 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={layout_9key_split=false, free_cursor=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, device=phone, expressions=normal, android_software_xr_api_spatial=false}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f17086f], initialStates=0, keyboardViewDefs=[ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0579, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated={HEADER=nnb@b5364b5, BODY=nnb@42f374a}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+12-10 13:02:03.389  1486  1486 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={layout_9key_split=false, free_cursor=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, device=phone, expressions=normal, android_software_xr_api_spatial=false}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f17086f], initialStates=0, keyboardViewDefs=[ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0579, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated={HEADER=nnb@b5364b5, BODY=nnb@42f374a}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+12-10 13:02:03.392  1486  1486 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-10 13:02:03.393  1486  1486 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-10 13:02:03.393  1486  1486 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-10 13:02:03.393  1486  1486 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-10 13:02:03.397  1486  1486 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 13:02:03.399  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-10 13:02:03.400  1486  1486 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 13:02:03.404  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.405  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.405  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.406  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.406  1486  1486 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-10 13:02:03.406  1486  1486 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():189 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-10 13:02:03.407  1486  1486 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-10 13:02:03.407  1486  1486 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-10 13:02:03.408  1486  1486 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-10 13:02:03.408  1486  1486 I UniversalDictationUiProvider: UniversalDictationUiProvider.onActivate():63 onActivate() [UD]
+12-10 13:02:03.408  1486  4160 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-10 13:02:03.416  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:03.420  1486  1486 D ImeBackCallbackSender: Register OnBackInvokedCallback with priority=-1 at app window (packageName=cl.duoc.veterinariaapp)
+12-10 13:02:03.427  1486  1486 I Surface : Creating surface for consumer unnamed-1486-2 with slotExpansion=1 for 64 slots
+12-10 13:02:03.428  1486  1486 I Surface : Creating surface for consumer VRI[InputMethod]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-10 13:02:03.431  1486  1578 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-10 13:02:03.477  1486  4160 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-10 13:02:03.492   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.526  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 13:02:03.527  1486  1486 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 13:02:03.528  1486  1486 W SessionManager: SessionManager.endSession():119 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1796918523373, INPUT_SESSION=1796918523337, INPUT_VIEW_SESSION=1796918523372}], ending it now.
+12-10 13:02:03.528  1486  1486 W SessionManager: SessionManager.endSession():119 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1796918523373, INPUT_SESSION=1796918523337, INPUT_VIEW_SESSION=1796918523372}], ending it now.
+12-10 13:02:03.529  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:03.538  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:03.546  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, true)
+12-10 13:02:03.547  1486  1486 W SessionManager: SessionManager.endSession():111 Try to end a not begun session [IME_SESSION].
+12-10 13:02:03.550  1486  1486 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-10 13:02:03.561  1486  1670 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 13:02:03.594   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.672  1141  1141 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:774155217
+12-10 13:02:03.689  2949  2949 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-10 13:02:03.696  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.findmydevice.spot.service.locationreport.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-10 13:02:03.697  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@4c46720
+12-10 13:02:03.711   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.716  2949  2949 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-10 13:02:03.731  1486  1486 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1689 IPC IC_GET_SURROUNDING_TEXT took 180 ms
+12-10 13:02:03.733  2341  2889 I Bugle   : BroadcastReceiverAsyncWorkTracker: Acknowledging broadcast of com.google.android.apps.messaging.shared.experiments.receiver.BuglePhenotypeBroadcastReceiver@fb8e6ea
+12-10 13:02:03.733  1486  1486 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=true
+12-10 13:02:03.733  1486  1486 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 13:02:03.733  1486  1486 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-10 13:02:03.734  1486  1486 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-10 13:02:03.734  1486  1486 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019288, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@67b7828, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@c186ee6, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}
+12-10 13:02:03.735  1486  1486 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=number, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-10 13:02:03.736  1486  1486 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-10 13:02:03.738  1486  1486 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-10 13:02:03.738  1486  1486 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-10 13:02:03.738  1486  1486 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@d339c5c
+12-10 13:02:03.739  1486  1486 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-10 13:02:03.740  1486  1486 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{7a9460e V.E...... ........ 0,0-1080,116}
+12-10 13:02:03.740  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.742  2341  2341 I PhenotypeBackgroundRecv: Skipping com.google.lighter.android#com.google.android.apps.messaging which doesn't use ProcessStable flags.
+12-10 13:02:03.750  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.750  1486  1486 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{28b7bea V.E...... ........ 0,0-1080,641}
+12-10 13:02:03.750  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.752  1486  1486 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-10 13:02:03.752  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-10 13:02:03.752  1486  1486 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():88 Not show new language banner: not prime keyboard, or the extension not activated.
+12-10 13:02:03.759  1486  1486 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 13:02:03.759  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-10 13:02:03.760  1486  1486 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={layout_9key_split=false, free_cursor=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, device=phone, expressions=normal, android_software_xr_api_spatial=false}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f17086f], initialStates=0, keyboardViewDefs=[ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0579, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated={HEADER=nnb@b5364b5, BODY=nnb@42f374a}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+12-10 13:02:03.760  1486  1486 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={layout_9key_split=false, free_cursor=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, device=phone, expressions=normal, android_software_xr_api_spatial=false}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f17086f], initialStates=0, keyboardViewDefs=[ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0579, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated={HEADER=nnb@b5364b5, BODY=nnb@42f374a}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.12 fontWeightAdjustment=0}
+12-10 13:02:03.761  1486  1486 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-10 13:02:03.763  1486  1486 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 13:02:03.764  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-10 13:02:03.766  1486  1486 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-10 13:02:03.768  1486  1486 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-10 13:02:03.768  1486  1486 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-10 13:02:03.768  1486  1486 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-10 13:02:03.769  1486  1486 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 13:02:03.770  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-10 13:02:03.772  1486  1486 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 13:02:03.773  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.773  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.773  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.774  1274  1291 I PermissionControllerServiceImpl: Updating user sensitive for user 0
+12-10 13:02:03.777  1380  1458 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-10 13:02:03.777  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.777  1486  1486 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-10 13:02:03.778  1486  1486 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():189 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-10 13:02:03.780  1486  1486 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-10 13:02:03.780  1486  1486 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-10 13:02:03.780  1486  1486 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-10 13:02:03.789  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:03.793  1486  1612 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-10 13:02:03.794  1486  1486 I StylusModule: StylusModule.onUpdateToolType():774 Update tool type = 2
+12-10 13:02:03.797  1486  1486 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 13:02:03.797  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.797  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.798  1380  1384 W gle.android.gms: Suspending all threads took: 13.208ms
+12-10 13:02:03.813   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.814   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.815  1486  1486 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{7a9460e V.E...... ........ 0,0-1080,116}
+12-10 13:02:03.816  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.816  1486  1486 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{28b7bea V.E...... ........ 0,0-1080,641}
+12-10 13:02:03.816  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.817  1486  1486 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-10 13:02:03.817  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-10 13:02:03.817  1486  1486 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():88 Not show new language banner: not prime keyboard, or the extension not activated.
+12-10 13:02:03.824  1486  1486 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 13:02:03.824  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.824  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:03.846  1486  4160 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-10 13:02:03.846  1486  4160 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-10 13:02:03.859  1885  2179 I Finsky  : [46] [PLUS] Successfully updated PayloadValueStore
+12-10 13:02:03.887   712   988 W PackageInfo: Large parcel: size=17488 pkg=com.google.android.googlequicksearchbox uid=10163 perm=2976(13) reqPerm=5468(149) attr=7144(120) prevAllowSquashing=false
+12-10 13:02:03.902   712  1931 W PackageInfo: Large parcel: size=162456 pkg=android uid=1000 perm=160896(1104) reqPerm=156(38) attr=520(9) prevAllowSquashing=false
+12-10 13:02:03.902   712  1931 W ParceledListSlice: Element #71 is 162456 bytes.
+12-10 13:02:03.903   712  1931 W ParceledListSlice: Overly large reply size: 220324
+12-10 13:02:03.915   712   988 W PackageInfo: Large parcel: size=54400 pkg=com.google.android.gms uid=10220 perm=15192(95) reqPerm=4464(390) attr=29200(334) prevAllowSquashing=false
+12-10 13:02:03.915   712   988 W ParceledListSlice: Element #151 is 54400 bytes.
+12-10 13:02:03.915   712   988 W ParceledListSlice: Overly large reply size: 92036
+12-10 13:02:03.919   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.920   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:03.934   712  1917 W PackageInfo: Large parcel: size=49940 pkg=com.google.android.healthconnect.controller uid=10205 perm=48352(344) reqPerm=68(16) prevAllowSquashing=false
+12-10 13:02:03.934   712  1917 W ParceledListSlice: Element #203 is 49940 bytes.
+12-10 13:02:03.951   712  1092 W ApplicationInfo: Large ApplicationInfo parcel: size=17564 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-10 13:02:03.957   712   742 W ApplicationInfo: Large ApplicationInfo parcel: size=17564 package=com.google.android.googlequicksearchbox sharedLibs=3 resDirs=1 overlayPaths=1
+12-10 13:02:03.968  1486  1486 I UndoStack: UndoStack.offer$mayClearStack():165 InputContext OTHER_TEXT_CHANGE with content updates to clear undo
+12-10 13:02:04.021   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.021   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.098  1115  1241 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-10 13:02:04.098  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-10 13:02:04.098  1115  1241 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 13:02:04.111  1115  1241 V SatelliteController: satelliteConfigParser is not ready
+12-10 13:02:04.112  1115  1241 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 13:02:04.123   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.123   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.160  2109  2109 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.pixelmigrate which doesn't use ProcessStable flags.
+12-10 13:02:04.166  1115  1241 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-10 13:02:04.171  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-10 13:02:04.171  1115  1241 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 13:02:04.171  1115  1241 V SatelliteController: satelliteConfigParser is not ready
+12-10 13:02:04.171  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-10 13:02:04.195  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-10 13:02:04.195  1115  1241 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 13:02:04.195  1115  1241 V SatelliteController: satelliteConfigParser is not ready
+12-10 13:02:04.196  1115  1241 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 13:02:04.197  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-10 13:02:04.197  1115  1241 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 13:02:04.197  1115  1241 V SatelliteController: satelliteConfigParser is not ready
+12-10 13:02:04.197  1115  1241 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 13:02:04.204  1115  1241 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-10 13:02:04.209  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-10 13:02:04.209  1115  1241 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 13:02:04.209  1115  1241 V SatelliteController: satelliteConfigParser is not ready
+12-10 13:02:04.209  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-10 13:02:04.213  2949  2949 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-10 13:02:04.217  2949  2949 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@3429a26]
+12-10 13:02:04.219  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@1695464
+12-10 13:02:04.223  1115  1241 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-10 13:02:04.223  1115  1241 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 13:02:04.223  1115  1241 V SatelliteController: satelliteConfigParser is not ready
+12-10 13:02:04.223  1115  1241 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 13:02:04.229   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.229   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.236  2949  2949 D VRI[MainActivity]: WindowInsets changed: ime:null 
+12-10 13:02:04.266  1486  1486 I StylusModule: StylusModule.onUpdateToolType():774 Update tool type = 2
+12-10 13:02:04.296  2993  2993 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.providerinstaller#com.google.android.tts which doesn't use ProcessStable flags.
+12-10 13:02:04.328   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.328   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.336  1380  1384 W gle.android.gms: Suspending all threads took: 7.839ms
+12-10 13:02:04.383  2109  2109 I PhenotypeBackgroundRecv: Skipping com.google.android.euicc#com.google.android.apps.restore which doesn't use ProcessStable flags.
+12-10 13:02:04.393   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:04.394   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:04.394   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10168} in 1ms
+12-10 13:02:04.413   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:04.421   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:04.422   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20168} in 15ms
+12-10 13:02:04.429   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.429   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.532  1885  1885 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.measurement#com.android.vending which doesn't use ProcessStable flags.
+12-10 13:02:04.537   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.538   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.554   568   568 I adbd    : adbd service requested 'shell,v2,TERM=xterm-256color,raw:dumpsys package com.google.android.gms'
+12-10 13:02:04.575  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1661 onFinishInputView(false)
+12-10 13:02:04.585  1486  1486 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 13:02:04.592  1486  1486 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-10 13:02:04.594  1486  1486 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 13:02:04.601  1486  1486 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-10 13:02:04.601  1486  1486 I UniversalDictationUiProvider: UniversalDictationUiProvider.onDeactivate():69 onDeactivate() [UD]
+12-10 13:02:04.621  1486  1486 I PrimesLoggerHolder: FrameMetricServiceImpl.stopAsFuture():213 Measurement not found: OnConfigurationChanged
+12-10 13:02:04.621  1486  1486 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 13:02:04.630  1486  1486 D ImeBackCallbackSender: Unregister OnBackInvokedCallback at app window (packageName=cl.duoc.veterinariaapp)
+12-10 13:02:04.654   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.663  2949  2949 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@3429a26]
+12-10 13:02:04.665   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:04.674  1486  1486 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 13:02:04.674  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:04.675  1486  1486 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 13:02:04.690   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:04.691   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10202} in 42ms
+12-10 13:02:04.748   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.773   712  2470 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:04.784   712  1872 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:04.802   556   613 D AF::Track: interceptBuffer: took 996us to intercept 0 tracks
+12-10 13:02:04.851  1380  1380 I NearbyUWB: (REDACTED) Initiating shutdown of ServiceControllerRouter %s.
+12-10 13:02:04.861  1380  1811 I NearbyUWB: (REDACTED) Completed shutdown of ServiceControllerRouter %s.
+12-10 13:02:04.901  1380  1380 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-10 13:02:04.903  1380  1380 I Nearby  : (REDACTED) Successfully shutdown executor %s.
+12-10 13:02:04.903  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.time.trustedtime.service.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.SingletonDirectBootAwareApiService }
+12-10 13:02:04.913   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:04.938   712   988 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:04.948   556   599 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 13:02:04.957  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.modulemetadata
+12-10 13:02:05.014   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.050  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.compose.ui.window.Api33Impl$$ExternalSyntheticLambda0@264f212
+12-10 13:02:05.059  2611  2626 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/oat/x86_64/base.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+12-10 13:02:05.065  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_AdsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.069  2611  2626 I artd    : GetBestInfo: odex next to the dex file (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/oat/x86_64/split_CronetDynamite_installtime.odex) is kOatUpToDate with filter 'speed-profile' executable 'false'
+12-10 13:02:05.072  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_DynamiteLoader_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.079  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_DynamiteModulesA_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.080   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:05.085   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:05.086   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10209} in 15ms
+12-10 13:02:05.086  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_DynamiteModulesC_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.091   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:05.092  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_GoogleCertificates_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.095  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_MapsDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.098   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:05.098   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20209} in 12ms
+12-10 13:02:05.104  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_MeasurementDynamite_installtime.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.106  2611  2626 I artd    : GetBestInfo: dm (/data/app/~~sC-H7-MW37AUwUDq4IUFrg==/com.google.android.gms-KgeAO1hGTrbz1QsY0I2koQ==/split_all_locale_splits.dm) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.111  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000a/dl-MlkitBarcodeUi.optional_261136100800.apk has no usable artifacts
+12-10 13:02:05.113  2611  2625 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.apk has no usable artifacts
+12-10 13:02:05.114   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.115  2611  2625 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000002/DynamiteLoader.apk has no usable artifacts
+12-10 13:02:05.120   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:05.120  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000005/GoogleCertificates.apk has no usable artifacts
+12-10 13:02:05.123  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000009/dl-TfliteDynamiteDynamite.integ_252130102100800.apk has no usable artifacts
+12-10 13:02:05.129   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:05.130   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10144} in 12ms
+12-10 13:02:05.135  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000010/dl-Appsearch.optional_261136100800.apk has no usable artifacts
+12-10 13:02:05.136   712  1917 W JobInfo : Job 'com.google.android.apps.photos/com.google.android.libraries.social.async.BackgroundTaskJobService#1043' has a deadline with no functional constraints. The deadline won't improve job execution latency. Consider removing the deadline.
+12-10 13:02:05.137  1486  1486 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 13:02:05.140  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000016/dl-MlkitBarcodeUi.optional_264531100800.apk has no usable artifacts
+12-10 13:02:05.146  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000c/dl-MlkitOcrCommon.optional_261136100800.apk has no usable artifacts
+12-10 13:02:05.152  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000012/dl-VisionOcr.optional_264531100000.apk has no usable artifacts
+12-10 13:02:05.155  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000014/dl-IdentityCredentialsPlatform.optional_264531100800.apk has no usable artifacts
+12-10 13:02:05.160  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000b/dl-VisionOcr.optional_261136100000.apk has no usable artifacts
+12-10 13:02:05.163  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000013/dl-Appsearch.optional_264531100800.apk has no usable artifacts
+12-10 13:02:05.169  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000f/dl-PlayCloudSearch.optional_261136100000.apk has no usable artifacts
+12-10 13:02:05.176  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000011/dl-IdentityCredentialsPlatform.optional_261136100800.apk has no usable artifacts
+12-10 13:02:05.180  2611  2626 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/7D265222389F40542CEBB97FCBF4DF9F52A2F8C3/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.186  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000017/dl-PlayCloudSearch.optional_264531100000.apk has no usable artifacts
+12-10 13:02:05.191  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/0000000e/dl-TfliteDynamiteDynamite.integ_264010405100800.apk has no usable artifacts
+12-10 13:02:05.199  2611  2626 I artd    : GetBestInfo: vdex next to the dex file (/data/user/0/com.google.android.gms/app_dg_cache/BCD37DA6707F74E3F78AB9C0F65BC34E65B1F2E1/oat/x86_64/the.vdex) is kOatUpToDate with filter 'verify' executable 'false'
+12-10 13:02:05.203  2611  2626 I artd    : GetBestInfo: /data/user_de/0/com.google.android.gms/app_chimera/m/00000007/MeasurementDynamite.apk has no usable artifacts
+12-10 13:02:05.224   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.229  1380  2172 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:05.248  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.gsf
+12-10 13:02:05.259   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:05.273   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:05.279   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10147} in 21ms
+12-10 13:02:05.288   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:05.289   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:05.289   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20147} in 7ms
+12-10 13:02:05.302  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.tag
+12-10 13:02:05.312  2949  2949 I Surface : Creating surface for consumer unnamed-2949-4 with slotExpansion=1 for 64 slots
+12-10 13:02:05.313  2949  2949 I Surface : Creating surface for consumer VRI[Pop-Up Window]#4(BLAST Consumer)4 with slotExpansion=1 for 64 slots
+12-10 13:02:05.330   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.336   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:05.337   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:05.337   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10167} in 1ms
+12-10 13:02:05.380  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.safetynet.service.START xflg=0x4 pkg=com.google.android.gms }
+12-10 13:02:05.425   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.473  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.nexuslauncher
+12-10 13:02:05.518   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:05.520  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:05.524  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:05.527   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.529  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 13:02:05.530  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:05.532  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:05.533  1486  1486 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=0, callback=cub@b4fa741, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 13:02:05.533  1486  1486 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=0, callback=cub@32634e6, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 13:02:05.545  2949  2949 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-10 13:02:05.597  1380  2770 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:05.633   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.678  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.feedback
+12-10 13:02:05.699  1380  1380 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.scheduler.standalone.housekeeping.HousekeepingTrainTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:05.709  1380  1881 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:05.742   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.743   712  1931 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:05.745   712  2305 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:05.762   556   613 D AudioFlinger: mixer(0x79dc663ec790) throttle end: throttle time(21)
+12-10 13:02:05.783  1380  1380 D BoundBrokerSvc: onBind: Intent { act=.people.service.wipeout.PeopleAndroidUriWipeoutTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:05.783  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=.people.service.wipeout.PeopleAndroidUriWipeoutTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:05.789  1380  1453 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:05.796  1380  1453 I AndroidUriWipeoutSvc: Running AndroidUriWipeout [CONTEXT service_id=5 ]
+12-10 13:02:05.814  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=.people.service.wipeout.PeopleAndroidUriWipeoutTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:05.823  1380  3525 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:05.849   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.899  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.mdm.services.QrlLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:05.900  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.mdm.services.QrlLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:05.903  1380  1453 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:05.935  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.mdm.services.QrlLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:05.940  1380  1453 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:05.946   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:05.958  4293  4298 I rinariaapp.test: Compiler allocated 5231KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-10 13:02:05.968  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 13:02:05.971   556   599 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 13:02:05.980  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.stats.FeatureLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:05.980  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.stats.FeatureLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:05.981  2949  3530 D HWUI    : endAllActiveAnimators on 0x78e910c37df0 (UnprojectedRipple) with handle 0x78e9e0c55e70
+12-10 13:02:05.996  1380  2172 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:06.010  1380  1453 I MetricIdProvider: Unable to log feature status gaia snapshot: no accounts found [CONTEXT service_id=231 ]
+12-10 13:02:06.010  1380  1453 I MetricIdProvider: Unable to log feature status zwieback snapshot: Facet Usage cannot log or override not set [CONTEXT service_id=231 ]
+12-10 13:02:06.010  1380  1453 I GmsCoreDailyFeatureLogg: Unable to log feature status snapshot: Cannot log gaia or zwieback [CONTEXT service_id=231 ]
+12-10 13:02:06.057   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.062   712   736 W system_server: Suspending all threads took: 10.557ms
+12-10 13:02:06.092  1380  2172 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:06.096  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.stats.FeatureLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:06.145   712  2474 I system_server: IncrementDisableThreadFlip blocked for 11.994ms
+12-10 13:02:06.148   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.178  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.settings
+12-10 13:02:06.260   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.279  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.common.stats.NotificationLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:06.279  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.common.stats.NotificationLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:06.322  1380  2172 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:06.326  1380  2172 W ChimeraUtils: Module com.google.android.gms.core missing resource null(0)
+12-10 13:02:06.335   712   897 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-10 13:02:06.364   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.397   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:06.398   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:06.398   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10112} in 1ms
+12-10 13:02:06.401  2949  2949 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-10 13:02:06.417  1380  2172 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:06.432   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:06.435  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:06.436  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:06.449  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 13:02:06.450  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:06.450  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.stats.NotificationLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:06.452  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:06.461   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.473   712   736 I system_server: Background young concurrent mark compact GC freed 20MB AllocSpace bytes, 19(368KB) LOS objects, 33% free, 39MB/59MB, paused 13.922ms,3.181ms total 659.215ms
+12-10 13:02:06.480  1380  1384 W gle.android.gms: Suspending all threads took: 8.076ms
+12-10 13:02:06.500  2949  2949 I ActivityThread: Schedule relaunch activity: cl.duoc.veterinariaapp.MainActivity
+12-10 13:02:06.502  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: PAUSED
+12-10 13:02:06.502  2949  2949 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@d55c988
+12-10 13:02:06.505  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: STOPPED
+12-10 13:02:06.506  2949  2949 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@d55c988
+12-10 13:02:06.543  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 13:02:06.544  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@d55c988 in: DESTROYED
+12-10 13:02:06.544  2949  2949 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 13:02:06.552  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.google.android.apps.wallpaper
+12-10 13:02:06.555  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: PRE_ON_CREATE
+12-10 13:02:06.555  2949  2949 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-10 13:02:06.557  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@4b5685a
+12-10 13:02:06.560  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.adsidentity.service.AdservicesStatusService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:06.560  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.adsidentity.service.AdservicesStatusService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:06.575   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.588  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: CREATED
+12-10 13:02:06.589  2949  2949 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3de7005
+12-10 13:02:06.591  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: STARTED
+12-10 13:02:06.592  2949  2949 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3de7005
+12-10 13:02:06.596  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: RESUMED
+12-10 13:02:06.597  2949  2949 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3de7005
+12-10 13:02:06.624  1380  1454 I PhenotypeResourceReader: unable to find any Phenotype resource metadata for com.android.systemui
+12-10 13:02:06.650  1885  2199 I Finsky  : [54] [PLUS] Sync complete, number synced: 1, number failed: 0
+12-10 13:02:06.654  1885  2199 E Finsky  : [54] [Counters] attempted to use a non-positive increment for: 3703
+12-10 13:02:06.666  1885  2199 I Finsky  : [54] SCH: jobFinished: 10-118. TimeElapsed: 8902ms.
+12-10 13:02:06.668  1885  2199 I Finsky  : [54] WM::SCH: Logging work end for 10-118
+12-10 13:02:06.670  1885  2185 I Finsky  : [50] AU2: Successfully cleaned-up UpdateFailureHistory
+12-10 13:02:06.679  1885  1885 I Finsky  : [2] AU2: Performing Standard Run (All apps)
+12-10 13:02:06.680  1380  3525 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:06.681  1885  2199 I Finsky  : [54] [PLUS] Hygiene sync job success.
+12-10 13:02:06.685  1885  2199 I Finsky  : [54] SCH: jobFinished: 10-87. TimeElapsed: 10926ms.
+12-10 13:02:06.693  1885  2199 I Finsky  : [54] WM::SCH: Logging work end for 10-87
+12-10 13:02:06.719  1885  1885 I Finsky  : [2] SCH: Job 10-122 starting
+12-10 13:02:06.720  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-122
+12-10 13:02:06.726  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.apperrors.service.START_APP_ERROR dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-10 13:02:06.726  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.apperrors.service.START_APP_ERROR dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-10 13:02:06.729  1885  2202 I Finsky  : [56] VerifyApps: Device wide non work profile PHA info updated
+12-10 13:02:06.735  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.adsidentity.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 13:02:06.739  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.adsidentity.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 13:02:06.747  1885  2337 I Finsky  : [70] Cleaning the verify apps datastore
+12-10 13:02:06.752   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:06.761  1885  2170 I Finsky  : [44] SCH: jobFinished: 10-122. TimeElapsed: 41ms.
+12-10 13:02:06.761  1885  2170 I Finsky  : [44] WM::SCH: Logging work end for 10-122
+12-10 13:02:06.766   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:06.767   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10208} in 15ms
+12-10 13:02:06.768   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:06.794   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:06.794   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20208} in 28ms
+12-10 13:02:06.797  1885  1885 I Finsky  : [2] SCH: Job 10-127 starting
+12-10 13:02:06.803  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-127
+12-10 13:02:06.803  1885  1885 I Finsky  : [2] Start swapping the Market Deeplink handling activity.
+12-10 13:02:06.812  1885  2202 I Finsky  : [56] Set component com.android.vending/com.google.android.finsky.activities.MarketDeepLinkHandlerActivity enabled state to 0
+12-10 13:02:06.821  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.securitystate.provider.api.SecurityStateUpdateInfoRegistrationApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 13:02:06.821  1885  2202 I Finsky  : [56] Set component com.android.vending/com.google.android.finsky.transparentmainactivity.TransparentMainActivity enabled state to 0
+12-10 13:02:06.822  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.securitystate.provider.api.SecurityStateUpdateInfoRegistrationApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 13:02:06.829  1885  1885 I Finsky  : [2] SCH: Job 10-130 starting
+12-10 13:02:06.830  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-130
+12-10 13:02:06.836  1885  2194 I Finsky  : [53] Gservices Disk: calling write to disk
+12-10 13:02:06.839  1885  2202 I Finsky  : [56] SCH: jobFinished: 10-127. TimeElapsed: 41ms.
+12-10 13:02:06.840  1885  2202 I Finsky  : [56] WM::SCH: Logging work end for 10-127
+12-10 13:02:06.844   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.890  1380  3525 I AdservicesStatusTask: Ad ID Response time: 183 milliseconds
+12-10 13:02:06.892  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.tapandpay.service.BIND dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-10 13:02:06.896  1885  1885 I Finsky  : [2] SCH: Job 10-131 starting
+12-10 13:02:06.897  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-131
+12-10 13:02:06.906  1885  2202 I Finsky  : [56] Running play integrity cleaner.
+12-10 13:02:06.913  1885  2184 I Finsky  : [49] Old intermediate tokens deleted successfully.
+12-10 13:02:06.915  1885  2181 I Finsky  : [48] Old developer configs deleted successfully.
+12-10 13:02:06.917  1885  2202 I Finsky  : [56] SCH: jobFinished: 10-131. TimeElapsed: 20ms.
+12-10 13:02:06.919  1885  2202 I Finsky  : [56] WM::SCH: Logging work end for 10-131
+12-10 13:02:06.931  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-130. TimeElapsed: 102ms.
+12-10 13:02:06.932  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-130
+12-10 13:02:06.944   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:06.965  1885  1885 I Finsky  : [2] SCH: Job 10-135 starting
+12-10 13:02:06.965  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-135
+12-10 13:02:06.965  1885  1885 I Finsky  : [2] SUHJ: self-update hygiene task started
+12-10 13:02:06.982  1885  1885 I Finsky  : [2] SCH: Job 10-137 starting
+12-10 13:02:06.983  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-137
+12-10 13:02:06.984  1885  1885 I Finsky  : [2] Running mru apps database app engagement stats refresh job
+12-10 13:02:06.990  1885  2202 I Finsky  : [56] Device not eligible for Cubes or not an active user. Skipping mru apps database app engagement stats refresh job.
+12-10 13:02:06.990  1885  2202 I Finsky  : [56] Finished mru apps database app engagement stats refresh job
+12-10 13:02:06.990  1885  2202 I Finsky  : [56] SCH: jobFinished: 10-137. TimeElapsed: 9ms.
+12-10 13:02:06.991  1885  2202 I Finsky  : [56] WM::SCH: Logging work end for 10-137
+12-10 13:02:07.004   712   742 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:07.004   712  1742 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:07.028  1885  1885 I Finsky  : [2] SCH: Job 10-139 starting
+12-10 13:02:07.031  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-139
+12-10 13:02:07.032  1885  1885 I Finsky  : [2] [WM] Starting Hygiene job.
+12-10 13:02:07.045   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.046   712  1742 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:07.048  1885  4339 I Finsky  : [155] [WM] Flush complete with 1 successes and 0 failures.
+12-10 13:02:07.049  1885  4339 I Finsky  : [155] SCH: jobFinished: 10-139. TimeElapsed: 18ms.
+12-10 13:02:07.049  1885  4339 I Finsky  : [155] WM::SCH: Logging work end for 10-139
+12-10 13:02:07.061  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.onboardingconsent.api.ConsentManagerApiService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsApiService }
+12-10 13:02:07.066  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.compose.ui.window.Api33Impl$$ExternalSyntheticLambda0@306228f
+12-10 13:02:07.085  1885  1885 I Finsky  : [2] SCH: Job 10-142 starting
+12-10 13:02:07.085  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-142
+12-10 13:02:07.085  1885  1885 I Finsky  : [2] [SD] Pruning expired sku details cache entries.
+12-10 13:02:07.086  2251  2251 I adservices: Setting AdServicesManager static context as android.app.Application@9529e64
+12-10 13:02:07.094  2251  2251 D CompatChangeReporter: Compat change id reported: 418924588; UID 10225; state: ENABLED
+12-10 13:02:07.147   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.163   712   742 I adservices-system: Creating datastore for user 0 on dir /data/system/adservices/0/consent
+12-10 13:02:07.175  1885  2194 I Finsky  : [53] [SD] Finished pruning expired sku details cache entries.
+12-10 13:02:07.182  2949  2949 I Surface : Creating surface for consumer unnamed-2949-5 with slotExpansion=1 for 64 slots
+12-10 13:02:07.183  2949  2949 I Surface : Creating surface for consumer VRI[Pop-Up Window]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-10 13:02:07.194  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-142. TimeElapsed: 109ms.
+12-10 13:02:07.194  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-142
+12-10 13:02:07.238   556   599 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 13:02:07.246   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.247  1885  1885 I Finsky  : [2] SCH: Job 10-146 starting
+12-10 13:02:07.248  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-146
+12-10 13:02:07.250  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-146. TimeElapsed: 3ms.
+12-10 13:02:07.250  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-146
+12-10 13:02:07.277  1885  1885 I Finsky  : [2] SCH: Job 10-152 starting
+12-10 13:02:07.278  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-152
+12-10 13:02:07.280  1885  1885 I Finsky  : [2] Running cubes cleanup hygeine job.
+12-10 13:02:07.283  1380  2172 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:07.291  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.adsidentity.service.AdservicesStatusService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.292  1885  1893 W android.vending: Suspending all threads took: 5.992ms
+12-10 13:02:07.304  1885  2200 I Finsky  : [55] Device not eligible for Cubes or not an active user. Skipping cubes cleanup hygiene job.
+12-10 13:02:07.304  1885  2200 I Finsky  : [55] Finished cubes cleanup hygeine job.
+12-10 13:02:07.328  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.advancedprotection.service.LoggingBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.328  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.advancedprotection.service.LoggingBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.330  1885  2200 I Finsky  : [55] SCH: jobFinished: 10-152. TimeElapsed: 51ms.
+12-10 13:02:07.330  1885  2200 I Finsky  : [55] WM::SCH: Logging work end for 10-152
+12-10 13:02:07.340  1380  2172 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:07.360   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.368  1885  1885 I Finsky  : [2] SCH: Job 10-162 starting
+12-10 13:02:07.369  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-162
+12-10 13:02:07.369  1885  1885 I Finsky  : [2] IQ::HLD: Check if we have an active install holdoff we should resolve.
+12-10 13:02:07.369  1885  1885 I Finsky  : [2] IQ::HLD: Get the following profiles from PauseUpdatesProfilesValueStore [].
+12-10 13:02:07.369  1885  1885 I Finsky  : [2] IQ::HLD: No holdoff check needed - no pausing profiles on device.
+12-10 13:02:07.373  1885  1885 I Finsky  : [2] setup::RES: SetupAcquisition ValueStore cleanup skipped.
+12-10 13:02:07.376  1885  2185 I Finsky  : [50] setup::RES: Restore dumpsys cleanup skipped.
+12-10 13:02:07.377  1885  2199 I Finsky  : [54] App not installed com.android.hardware.threadnetwork
+12-10 13:02:07.377  1885  2199 W Finsky  : [54] Frosting: Failed to get Frosting Creation Time for com.android.hardware.threadnetwork. Error: com.android.hardware.threadnetwork
+12-10 13:02:07.378  1885  2184 I Finsky  : [49] setup::P2P: P2P cache cleanup skipped: no finish timestamp or delta not elapsed.
+12-10 13:02:07.379  1885  2200 I Finsky  : [55] setup::RES: Skipping retry of failed pre-archived packages: restore did not start within last day.
+12-10 13:02:07.385  1885  2200 I Finsky  : [55] SCH: jobFinished: 10-162. TimeElapsed: 17ms.
+12-10 13:02:07.386  1885  2200 I Finsky  : [55] WM::SCH: Logging work end for 10-162
+12-10 13:02:07.386  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-10 13:02:07.386  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-10 13:02:07.411  1885  1885 I Finsky  : [2] SCH: Job 10-166 starting
+12-10 13:02:07.412  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-166
+12-10 13:02:07.413  1885  1885 I Finsky  : [2] Running cubes enablement hygiene job.
+12-10 13:02:07.422  1885  2194 I Finsky  : [53] Finished cubes enablement hygiene job.
+12-10 13:02:07.425  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-166. TimeElapsed: 14ms.
+12-10 13:02:07.427  1885  2168 I Finsky  : [42] cubesStatesValueStore = [0, 1, 1, 1, 1, 1, 1]
+12-10 13:02:07.429  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-166
+12-10 13:02:07.440   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:07.447   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:07.447   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10120} in 8ms
+12-10 13:02:07.448   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:07.451  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:07.453  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:07.457  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 13:02:07.457  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:07.458  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:07.463  1885  1885 I Finsky  : [2] SCH: Job 10-170 starting
+12-10 13:02:07.463  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-170
+12-10 13:02:07.463  1885  1885 I Finsky  : [2] [SDP] Running game usage data processing hygiene job
+12-10 13:02:07.464   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.494  1885  4107 I Finsky  : [139] [SDP] Processing cached entries for 0 game packages
+12-10 13:02:07.500  1380  2228 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:07.509  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.advancedprotection.service.LoggingBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.512  1885  4107 I Finsky  : [139] [SDP] Game usage data processing hygiene job completed.
+12-10 13:02:07.513  1885  4107 I Finsky  : [139] SCH: jobFinished: 10-170. TimeElapsed: 49ms.
+12-10 13:02:07.514  1885  4107 I Finsky  : [139] WM::SCH: Logging work end for 10-170
+12-10 13:02:07.536  1885  1885 I Finsky  : [2] SCH: Job 10-171 starting
+12-10 13:02:07.536  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-171
+12-10 13:02:07.536  1885  1885 I Finsky  : [2] [SDP] Starting game usage data cleanup hygiene job
+12-10 13:02:07.537  1885  2194 I Finsky  : [53] [SDP] Game usage data cleanup hygiene job completed
+12-10 13:02:07.537  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-171. TimeElapsed: 1ms.
+12-10 13:02:07.537  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-171
+12-10 13:02:07.553  1885  1885 I Finsky  : [2] SCH: Job 10-175 starting
+12-10 13:02:07.554  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-175
+12-10 13:02:07.554  1885  1885 I Finsky  : [2] Started clearing Cubes image cache.
+12-10 13:02:07.559  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.people.service.cpg.ActionPreferenceCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.559  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.people.service.cpg.ActionPreferenceCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.563   712  2305 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:07.564   712   741 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 13:02:07.566   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.575  1380  1453 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:07.579  1885  2194 I Finsky  : [53] [ContentForwardStreamSnapshotManagerImpl] ContentForwardStreamValueStore timestamp is not populated for widgetRenderId=0, aborting...
+12-10 13:02:07.580  1885  2194 I Finsky  : [53] No files to delete in Cubes image cache directory.
+12-10 13:02:07.580  1885  2194 I Finsky  : [53] Finished clearing Cubes image cache.
+12-10 13:02:07.580  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-175. TimeElapsed: 28ms.
+12-10 13:02:07.581  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-175
+12-10 13:02:07.592  1380  1453 I ActionPreferenceCleanup: onRunTask [CONTEXT service_id=5 ]
+12-10 13:02:07.594  1380  1453 I ActionPreferenceCleanup: Running ActionPreferenceCleanup [CONTEXT service_id=5 ]
+12-10 13:02:07.598  1380  1453 I VideoPreferenceCleanupW: doWork [CONTEXT service_id=5 ]
+12-10 13:02:07.611   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:07.612   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:07.612   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10146} in 1ms
+12-10 13:02:07.615  1885  1885 I Finsky  : [2] SCH: Job 10-176 starting
+12-10 13:02:07.615  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-176
+12-10 13:02:07.619  1885  2194 I Finsky  : [53] Post replies value store hygiene job started.
+12-10 13:02:07.646   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:07.646  1380  1453 I People_AppSearchUtilities: Using PlatformStorage API
+12-10 13:02:07.646  1380  1453 I People_AppSearchUtilities: Using G3PlatformStorage API
+12-10 13:02:07.647   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:07.647   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20146} in 36ms
+12-10 13:02:07.665  1885  2202 I Finsky  : [56] Post replies value store hygiene job completed successfully.
+12-10 13:02:07.665  1885  2202 I Finsky  : [56] SCH: jobFinished: 10-176. TimeElapsed: 50ms.
+12-10 13:02:07.665  1885  2202 I Finsky  : [56] WM::SCH: Logging work end for 10-176
+12-10 13:02:07.667  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 13:02:07.676   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.681  2949  3530 D HWUI    : endAllActiveAnimators on 0x78e910c729d0 (UnprojectedRipple) with handle 0x78e9e0c38980
+12-10 13:02:07.692  1885  1885 I Finsky  : [2] SCH: Job 10-178 starting
+12-10 13:02:07.692  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-178
+12-10 13:02:07.741  1885  2200 I Finsky  : [55] UCtl: autoUpdateItems with size=1 is fulfilled from responseFuture
+12-10 13:02:07.770  1885  2200 I Finsky  : [55] UCtl: Capture account null for next update of com.android.vending
+12-10 13:02:07.771  1885  1885 W Finsky  : [2] No everExternallyHosted provided for com.android.vending
+12-10 13:02:07.775  1885  2194 I Finsky  : [53] Deku::DisablementHygieneJob: Hygiene job finished uninstalling splits.
+12-10 13:02:07.776  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-178. TimeElapsed: 84ms.
+12-10 13:02:07.776  1885  1885 I Finsky  : [2] AMU: No need profile check, single profile
+12-10 13:02:07.783   556   599 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 13:02:07.784   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.792  1885  1885 I Finsky  : [2] UChk: package com.android.vending has available update because at least one of the following constraints met: isAutoDeployInstall=false, canUpdateApp=true.
+12-10 13:02:07.793  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-178
+12-10 13:02:07.798  1885  1885 I Finsky  : [2] UChk::Mainline: Evaluate if the pending 0 trains need to be canceled
+12-10 13:02:07.798  1885  2169 I Finsky  : [43] Mainline ASPL: extractSplAndRegisterUpdateFromApiDocumentsInternal
+12-10 13:02:07.799  1885  1885 I Finsky  : [2] SCH: jobFinished: 10-135. TimeElapsed: 834ms.
+12-10 13:02:07.801  1885  1885 I Finsky  : [2] WM::SCH: Logging work end for 10-135
+12-10 13:02:07.802  1115  1241 D SatelliteController: evaluateESOSProfilesPrioritization: allSubInfos.size()=1
+12-10 13:02:07.802  1115  1241 D SatelliteController: evaluateESOSProfilesPrioritization: newSubsInfoListPerPriority.size()=0
+12-10 13:02:07.802  1115  1241 D SatelliteController: evaluateESOSProfilesPrioritization: no satellite subscription available
+12-10 13:02:07.825  1885  1885 I Finsky  : [2] SCH: Job 10-182 starting
+12-10 13:02:07.829  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-182
+12-10 13:02:07.835  1885  2194 I Finsky  : [53] Gamer network value store hygiene job completed successfully.
+12-10 13:02:07.835  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-182. TimeElapsed: 10ms.
+12-10 13:02:07.836  1380  1453 I VideoPreferenceCleanupW: doWork cleanup invalid [CONTEXT service_id=5 ]
+12-10 13:02:07.836  1380  1453 I VideoPreferenceCleanupW: cleanupInvalid start [CONTEXT service_id=5 ]
+12-10 13:02:07.843  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-182
+12-10 13:02:07.857  2949  2972 W .veterinariaapp: Cleared Reference was only reachable from finalizer (only reported once)
+12-10 13:02:07.859  1885  1885 I Finsky  : [2] SCH: Job 10-195 starting
+12-10 13:02:07.860  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-195
+12-10 13:02:07.867  1885  2194 I Finsky  : [53] Games playlists value store hygiene job started.
+12-10 13:02:07.867  1885  2200 I Finsky  : [55] AU2: scheduling auto update v2 with 1 apps
+12-10 13:02:07.880  1380  1453 I VideoPreferenceCleanupW: No video call action preferences stored in CPG. [CONTEXT service_id=5 ]
+12-10 13:02:07.888  1885  2194 I Finsky  : [53] Games playlists value store hygiene job completed successfully.
+12-10 13:02:07.893  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-195. TimeElapsed: 33ms.
+12-10 13:02:07.894  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-195
+12-10 13:02:07.898  1885  2167 I Finsky  : [41] Mainline ASPL: Successfully unregistered Mainline ASPL
+12-10 13:02:07.901   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:07.902   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:07.902   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10164} in 2ms
+12-10 13:02:07.903  1885  1885 I Finsky  : [2] SCH: Job 10-196 starting
+12-10 13:02:07.908  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-196
+12-10 13:02:07.911   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:07.925  1380  1453 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:07.937  1885  2200 I Finsky  : [55] AU2: building with PhoneBasic for com.android.vending
+12-10 13:02:07.942  1885  1885 I Finsky  : [2] SCH: Job 10-198 starting
+12-10 13:02:07.943  1885  4107 I Finsky  : [139] [AchievementDigest] Refresh found nothing to arm.
+12-10 13:02:07.944  1885  4107 I Finsky  : [139] SCH: jobFinished: 10-196. TimeElapsed: 36ms.
+12-10 13:02:07.944  1885  4107 I Finsky  : [139] WM::SCH: Logging work end for 10-196
+12-10 13:02:07.945  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-198
+12-10 13:02:07.948  1885  2202 I Finsky  : [56] Gamer DNA value store hygiene job started.
+12-10 13:02:07.966  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.people.service.cpg.ActionPreferenceCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.968  1885  1885 I Finsky  : [2] SCH: Job 10-199 starting
+12-10 13:02:07.969  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 10-199
+12-10 13:02:07.974  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.semanticlocationhistory.db.CslDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.974  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.semanticlocationhistory.db.CslDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:07.980  2949  2972 I .veterinariaapp: Background young concurrent mark compact GC freed 6205KB AllocSpace bytes, 1(24KB) LOS objects, 39% free, 8676KB/13MB, paused 7.556ms,13.133ms total 250.273ms
+12-10 13:02:07.987  1885  2167 I Finsky  : [41] SCH: jobFinished: 10-199. TimeElapsed: 18ms.
+12-10 13:02:07.987  1885  2194 I Finsky  : [53] Gamer DNA value store hygiene job completed successfully.
+12-10 13:02:07.987  1885  2167 I Finsky  : [41] WM::SCH: Logging work end for 10-199
+12-10 13:02:07.989  1885  2194 I Finsky  : [53] SCH: jobFinished: 10-198. TimeElapsed: 46ms.
+12-10 13:02:07.990  1885  2194 I Finsky  : [53] WM::SCH: Logging work end for 10-198
+12-10 13:02:07.995  1380  1453 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:07.997  1885  2200 I Finsky  : [55] AU2: current managed auto update config: AUTO_UPDATE_POLICY_UNSPECIFIED
+12-10 13:02:07.997  1885  2200 I Finsky  : [55] AU2: Auto update is enabled, skipping global auto update disabled check for package com.android.vending
+12-10 13:02:07.998   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.005  1885  2200 I Finsky  : [55] AU2: No Authentication Constraint, default to ANY.
+12-10 13:02:08.006  1885  2200 E Finsky  : [55] AU2: RequireGearheadProjectionOff is missing.
+12-10 13:02:08.006  1885  2200 E Finsky  : [55] AU2: RequiredVehicleState is missing.
+12-10 13:02:08.006  1885  2200 E Finsky  : [55] AU2: RequiredInteractivityState is missing.
+12-10 13:02:08.006  1885  2200 E Finsky  : [55] AU2: RequiredBatteryLevel is missing.
+12-10 13:02:08.006  1885  2200 I Finsky  : [55] AU2: No Authentication Constraint, default to ANY.
+12-10 13:02:08.006  1885  2200 E Finsky  : [55] AU2: RequireGearheadProjectionOff is missing.
+12-10 13:02:08.007  1885  2200 E Finsky  : [55] AU2: RequiredVehicleState is missing.
+12-10 13:02:08.007  1885  2200 E Finsky  : [55] AU2: RequiredBatteryLevel is missing.
+12-10 13:02:08.025  1885  1885 I Finsky  : [2] SCH: Job 37-46 starting
+12-10 13:02:08.026  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 37-46
+12-10 13:02:08.027  1885  1885 I Finsky  : [2] Received an install/uninstall event for package cl.duoc.veterinariaapp.test
+12-10 13:02:08.031  1885  1885 I Finsky  : [2] SCH: jobFinished: 37-46. TimeElapsed: 4ms.
+12-10 13:02:08.031  1885  1885 I Finsky  : [2] WM::SCH: Logging work end for 37-46
+12-10 13:02:08.033  1885  2337 I Finsky  : [70] Finished cleaning the verify apps datastore
+12-10 13:02:08.033  1885  2200 I Finsky  : [55] Not an active Cubes user. Ignoring package install/uninstall event.
+12-10 13:02:08.039  1885  2202 E AbstractLogEventBuilder: The provided ProductIdOrigin 3 is not one of the process-level expected values: 1 or 2
+12-10 13:02:08.047  1885  1885 I Finsky  : [2] VerifyApps: Notify enable GPP task disabled by feature flag.
+12-10 13:02:08.048  1885  1885 I Finsky  : [2] VerifyApps: Done verifying installed packages (AutoScan)
+12-10 13:02:08.050  1380  2228 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:08.054  1885  1885 I Finsky  : [2] SCH: Job 37-47 starting
+12-10 13:02:08.054  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 37-47
+12-10 13:02:08.055   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:08.055   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:08.055   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10108} in 2ms
+12-10 13:02:08.056  3064  3137 I Finsky:background: [56] IQ: Preprocessor for install holdoff enabled.
+12-10 13:02:08.056  3064  3137 I Finsky:background: [56] IQ: Preprocessor for backup ready constraint enabled.
+12-10 13:02:08.056  3064  3137 I Finsky:background: [56] IQ: ASL preprocessor enabled
+12-10 13:02:08.056  3064  3137 I Finsky:background: [56] IQ: Attempting to validate incoming request. [Package:com.android.vending, isid:YOMadjelTpWEFMdsxAtx3w]
+12-10 13:02:08.056  3064  3137 I Finsky:background: [56] IQ::SLP: Process requests [Package:com.android.vending, isid:YOMadjelTpWEFMdsxAtx3w].
+12-10 13:02:08.066  3064  3138 I Finsky:background: [57] IQ-PP-SC: Could not perform AutoArchiving due to not supported install reason.
+12-10 13:02:08.072  1885  1885 I Finsky  : [2] SCH: Job 12-1 starting
+12-10 13:02:08.073  1885  1885 I Finsky  : [2] WM::SCH: Logging work start for 12-1
+12-10 13:02:08.073  1885  1885 I Finsky  : [2] [ContentSync] job started
+12-10 13:02:08.075  1885  2199 I Finsky  : [54] App not installed com.android.hardware.vibrator
+12-10 13:02:08.075  1885  2199 W Finsky  : [54] Frosting: Failed to get Frosting Creation Time for com.android.hardware.vibrator. Error: com.android.hardware.vibrator
+12-10 13:02:08.077  3064  3138 I Finsky:background: [57] IQ::IHP: [Package:com.android.vending, isid:YOMadjelTpWEFMdsxAtx3w] is not applicable for install holdoff, modifying constraint.
+12-10 13:02:08.078  3064  3138 I Finsky:background: [57] IQ: Scheduling install request package_name=com.android.vending, pm_package_name=com.android.vending, version=85481240, priority=3, reason=su_auto_update, account_name=, type=0, isid=YOMadjelTpWEFMdsxAtx3w, install_tier_type=INSTALL_TIER_TYPE_UNSPECIFIED, constraints=((REQ_CHARGING, IGNORE_HOLDOFF=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=100),(REQ_CHARGING, REQ_DEVICE_IDLE, IGNORE_HOLDOFF=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY),), install_primary_identifier=UNKNOWN_ACTION_SURFACE
+12-10 13:02:08.111   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.117  3064  4352 I Finsky:background: [104] IQ: Notifying installation update. [Package:com.android.vending, isid:YOMadjelTpWEFMdsxAtx3w] state:SCHEDULED, status=SCHEDULED, status_code=0, reason=su_auto_update, tsc=PT0.217S, attempt=0
+12-10 13:02:08.169  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.db.CslDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:08.181  1885  2202 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-10 13:02:08.184  1885  2202 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-10 13:02:08.210   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.223  1885  2202 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 13:02:08.253  3064  4352 I Finsky:background: [104] IQ: Creating job 30, for (REQ_CHARGING, IGNORE_HOLDOFF=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY, PROCESS_IMPORTANCE_THRESHOLD=100)
+12-10 13:02:08.255  3064  4352 I Finsky:background: [104] IQ: Creating job 31, for (REQ_CHARGING, REQ_DEVICE_IDLE, IGNORE_HOLDOFF=true, NETWORK=UNMETERED, PROVISIONING_STATE=PROVISIONED, BACKUP_MANAGER_STATE=BACKUP_READY)
+12-10 13:02:08.255  3064  4352 I Finsky:background: [104] IQ: Bulk scheduling created jobs
+12-10 13:02:08.255  3064  4352 I Finsky:background: [104] SCH: Received scheduling request: Id: 3-30, Constraints: [{ L: 0, D: 86400000, C: CHARGING_REQUIRED, I: IDLE_NONE, N: NET_UNMETERED, B: BATTERY_ANY }]
+12-10 13:02:08.255  3064  4352 I Finsky:background: [104] SCH: Received scheduling request: Id: 3-31, Constraints: [{ L: 0, D: 86400000, C: CHARGING_REQUIRED, I: IDLE_REQUIRED, N: NET_UNMETERED, B: BATTERY_ANY }]
+12-10 13:02:08.259  3064  3064 I Finsky:background: [2] PIM: Ignore install package event for: com.android.vending, isid: YOMadjelTpWEFMdsxAtx3w
+12-10 13:02:08.263  1885  1885 I Endpoint: Created gRPC endpoint for service class com.google.frameworks.client.data.android.server.play.MainProcessEndpointService
+12-10 13:02:08.324  2949  2949 I Choreographer: Skipped 45 frames!  The application may be doing too much work on its main thread.
+12-10 13:02:08.334   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.340  3064  3104 I Finsky:background: [45] WM::SCH: Logging work initialize for 3-30
+12-10 13:02:08.340  3064  3104 I Finsky:background: [45] WM::SCH: Logging work initialize for 3-31
+12-10 13:02:08.378  1885  2289 I Finsky  : [65] SCH: jobFinished: 10-8. TimeElapsed: 22911ms.
+12-10 13:02:08.390  1885  2289 I Finsky  : [65] WM::SCH: Logging work end for 10-8
+12-10 13:02:08.392  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:08.392  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:08.415   508  4334 W android.hardware.audio@7.1-impl.ranchu: consumeThread: timeout waiting for tinyalsa, error: ''
+12-10 13:02:08.419  1380  3525 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:08.423  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:08.426  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:08.429  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 13:02:08.429  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:08.430   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:08.431  1380  3525 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+12-10 13:02:08.433   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.445  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:08.455  1380  3525 I LocationHistory: (REDACTED) [DataProvider] SQLite db already connected %d times
+12-10 13:02:08.475  1380  3525 I hfex    : (REDACTED) SQLiteSchema conforming table %s
+12-10 13:02:08.475  1885  1885 I Finsky  : [2] DL: Data loader session turned off due to Incremental install not requested: com.android.vending
+12-10 13:02:08.493  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.threadnetwork' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:08.510  3064  3126 I Finsky:background: [49] SCH: Scheduling phonesky job Id: 3-30, CT: 1796918528255, Constraints: [{ L: 0, D: 86400000, C: CHARGING_REQUIRED, I: IDLE_NONE, N: NET_UNMETERED, B: BATTERY_ANY }]
+12-10 13:02:08.510  3064  3126 I Finsky:background: [49] SCH: Scheduling phonesky job Id: 3-31, CT: 1796918528255, Constraints: [{ L: 0, D: 86400000, C: CHARGING_REQUIRED, I: IDLE_REQUIRED, N: NET_UNMETERED, B: BATTERY_ANY }]
+12-10 13:02:08.530   712  2305 V SafetySourceDataValidat: Package: com.android.vending has expected signature
+12-10 13:02:08.530   712  2305 V SafetySourceDataValidat: Package: com.android.vending has expected signature
+12-10 13:02:08.547  3064  3128 I Finsky:background: [51] SCH: Scheduling 1 system job(s)
+12-10 13:02:08.548  3064  3128 I Finsky:background: [51] SCH: Scheduling system job Id: 10211, L: 0, D: 86399708, C: true, I: true, N: 2
+12-10 13:02:08.551   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.557  1380  3525 I hfex    : (REDACTED) SQLiteSchema conforming table %s
+12-10 13:02:08.608  1380  3525 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+12-10 13:02:08.609  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.uprobestats' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:08.612  3064  3138 I Finsky:background: [57] IQ: start evaluating install requests.
+12-10 13:02:08.612  3064  3138 I Finsky:background: [57] IQ: no jobs active. Skipping
+12-10 13:02:08.635   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.658  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.vibrator' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:08.675   712  2305 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3050c9af does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 13:02:08.687  1127  1127 D RecentsView: onTaskDisplayChanged: 207, new displayId = 0
+12-10 13:02:08.698  3064  3138 I Finsky:background: [57] IQ: 0 scheduled install statuses found to proceed. 
+12-10 13:02:08.700   560  1226 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x7396fbc310c0) with descriptor: '(not cached)'
+12-10 13:02:08.719  1003  1110 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 13:02:08.730   712  1872 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:08.731  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: PAUSED
+12-10 13:02:08.731  2949  2949 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3de7005
+12-10 13:02:08.749  4293  4307 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-10 13:02:08.750  4293  4307 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-10 13:02:08.753  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:08.759  4293  4307 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 13:02:08.769  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:08.774  4293  4307 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 13:02:08.774  4293  4307 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 13:02:08.783   618  2796 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:08.790  1003  1206 I Surface : Creating surface for consumer unnamed-1003-8 with slotExpansion=1 for 64 slots
+12-10 13:02:08.792  1003  1206 I Surface : Creating surface for consumer VRI[test]#6(BLAST Consumer)6 with slotExpansion=1 for 64 slots
+12-10 13:02:08.808  1380  2311 I libbinder.IPCThreadState: oneway function results for code 1 on binder at 0x78e9e0c58810 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-10 13:02:08.838  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=9
+12-10 13:02:08.844  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=8
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=10
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=11
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=12
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=13
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=14
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=15
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=16
+12-10 13:02:08.851  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=17
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=18
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=19
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=20
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=21
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=24
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Adding payload case=34
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Triggering sync due to NOW urgency payload
+12-10 13:02:08.852  1885  2202 I Finsky  : [56] [PLUS] Syncing for users with urgency above: NOW
+12-10 13:02:08.885  1885  2202 I Finsky  : [56] [PLUS] Syncing 0 train(s)
+12-10 13:02:08.885  1885  2202 I Finsky  : [56] [PLUS] Sync complete, number synced: 0, number failed: 0
+12-10 13:02:08.903  1885  2194 I Finsky  : [53] UCtl: For package com.android.vending, first update discovery timestamp is set to 2026-12-10T16:02:08.678468Z
+12-10 13:02:08.904  1885  2202 I Finsky  : [56] SCH: jobFinished: 37-47. TimeElapsed: 850ms.
+12-10 13:02:08.904  1885  2202 I Finsky  : [56] WM::SCH: Logging work end for 37-47
+12-10 13:02:08.904  1885  2194 I Finsky  : [53] UCtl: For package com.android.vending, latest version update discovery timestamp is set to: 2026-12-10T16:02:08.782Z, old timestamp: 1970-01-01T00:00:00Z, old discovered version: 85441140, new discovered version: 85481240
+12-10 13:02:08.906  1885  2194 I Finsky  : [53] UCtl: Package com.android.vending client staleness timestamp changed from 1970-01-01T00:00:00Z to 2026-12-10T16:02:08.782Z, available version changed from 85441140 to 85481240 or in-app update priority changed from 0 to 0, Server update discovery timestamp is changed from 1970-01-01T00:00:00Z to 2026-12-10T16:02:08.678468Z
+12-10 13:02:08.907   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:08.908   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:08.908   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={99000} in 3ms
+12-10 13:02:08.916   712  1931 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:08.943  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:08.946  1380  1384 W gle.android.gms: Suspending all threads took: 8.341ms
+12-10 13:02:08.962  4293  4293 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@329da8d
+12-10 13:02:08.963  4293  4293 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 13:02:08.973   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:08.987  1127  1185 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=38903] null, [id=206 windowingMode=1 user=0 lastActiveTime=95690] null, [id=207 windowingMode=1 user=0 lastActiveTime=95735] null]
+12-10 13:02:08.989  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.compos' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.007  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.uwb' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.020  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.bt' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.028  4293  4293 I Surface : Creating surface for consumer unnamed-4293-1 with slotExpansion=1 for 64 slots
+12-10 13:02:09.033  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:09.035  4293  4293 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-10 13:02:09.076  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.widevine.nonupdatable' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.128   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.133  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.tzdata6' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.143  1003  1110 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 13:02:09.145   712   748 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +470ms
+12-10 13:02:09.146   560   571 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x7396fbc23d00) with descriptor: '(not cached)'
+12-10 13:02:09.152  1127  1145 W System  : A resource failed to call release. 
+12-10 13:02:09.163  1127  1145 W System  : A resource failed to call release. 
+12-10 13:02:09.163  1127  1145 W System  : A resource failed to call release. 
+12-10 13:02:09.194  1127  1127 D ViewRootImpl: Skipping stats log for color mode
+12-10 13:02:09.194  1127  1127 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-10 13:02:09.195  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-10 13:02:09.198  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-10 13:02:09.198  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-10 13:02:09.199  1127  1127 D StatsLog: LAUNCHER_ONRESUME
+12-10 13:02:09.203  1127  1187 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 13:02:09.214  1127  1127 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 13:02:09.219  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.permission' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.221  1589  1984 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 13:02:09.222  1589  1984 I AiAiEcho: EchoTargets: 
+12-10 13:02:09.222  1589  1984 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 13:02:09.222  1589  1984 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 13:02:09.227  1127  1127 I Surface : Creating surface for consumer unnamed-1127-45 with slotExpansion=1 for 64 slots
+12-10 13:02:09.229  1127  1127 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-10 13:02:09.233  1127  1127 D BaseDepthController: setSurface:
+12-10 13:02:09.233  1127  1127 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 13:02:09.233  1127  1127 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#217)/@0x2925166
+12-10 13:02:09.233  1127  1127 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#217)/@0x2925166 applyImmediately: false
+12-10 13:02:09.234  1127  1127 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{7fdeca7 V.ED..... .......D 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{562d554 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 13:02:09.234  1589  1984 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 13:02:09.247  1589  1984 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 13:02:09.266  1003  1312 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@75af5b1
+12-10 13:02:09.299  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.ocr.service.internal.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalApiService }
+12-10 13:02:09.311  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:09.315  1127  1127 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 13:02:09.319  1127  1127 D SsBaseTemplateCard: Passed-in item info is null
+12-10 13:02:09.319  1127  1127 D SsBaseTemplateCard: Passed-in item info is null
+12-10 13:02:09.319  1127  1127 D SsBaseTemplateCard: Passed-in item info is null
+12-10 13:02:09.319  1127  1127 D SsBaseTemplateCard: Passed-in item info is null
+12-10 13:02:09.319  1127  1127 I SsBaseTemplateCard: Secondary card pane is null
+12-10 13:02:09.319  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.gmssystem' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.341  1885  2199 I Finsky  : [54] App not installed com.android.compos
+12-10 13:02:09.342  1885  2199 W Finsky  : [54] Frosting: Failed to get Frosting Creation Time for com.android.compos. Error: com.android.compos
+12-10 13:02:09.344   712   742 D ConnectivityService: Returning BLOCKED NetworkInfo to uid=10171
+12-10 13:02:09.345   712   905 D InetDiagMessage: Destroyed 1 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.347   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.356   712   897 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-10 13:02:09.361   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10171} in 17ms
+12-10 13:02:09.362   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.367   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.367   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.367   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.367   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20171} in 6ms
+12-10 13:02:09.378   712   905 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:09.378   712   905 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:09.380  2290  2917 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 13:02:09.384   712   905 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:09.385   712   905 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:09.385   712   905 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:09.388  3478  3539 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 13:02:09.390  2341  3333 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 13:02:09.391  1127  1185 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=38903] null, [id=206 windowingMode=1 user=0 lastActiveTime=95690] null, [id=207 windowingMode=1 user=0 lastActiveTime=96132] null]
+12-10 13:02:09.402  1380  2311 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-10 13:02:09.402  1380  2311 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-10 13:02:09.408  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.wifi' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.409  1607  2100 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=62 ]
+12-10 13:02:09.411  1607  2210 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[d54a1e7f-047d]>Handler" thread_id=68 ]
+12-10 13:02:09.417   712   905 D ConnectivityService: NetReassign [no changes] [c 1] [a 2] [i 1]
+12-10 13:02:09.423  2949  2949 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 13:02:09.428  1607  2210 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=68 ]
+12-10 13:02:09.433  1380  1826 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-10 13:02:09.433  1380  1826 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-10 13:02:09.441  1885  2199 I Finsky  : [54] App not installed com.google.android.widevine.nonupdatable
+12-10 13:02:09.441  1885  1885 W JobService: onNetworkChanged() not implemented in com.google.android.finsky.scheduler.process.mainimpl.PhoneskyJobServiceMain. Must override in a subclass.
+12-10 13:02:09.441  1885  2199 W Finsky  : [54] Frosting: Failed to get Frosting Creation Time for com.google.android.widevine.nonupdatable. Error: com.google.android.widevine.nonupdatable
+12-10 13:02:09.441  1127  1127 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-10 13:02:09.441  1127  1127 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-10 13:02:09.441  1127  1127 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-10 13:02:09.441  1127  1127 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-10 13:02:09.442  1127  1127 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-10 13:02:09.442  1127  1127 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:19)
+12-10 13:02:09.442  1127  1127 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:10)
+12-10 13:02:09.442  1127  1127 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:753)
+12-10 13:02:09.442   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.442   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.442  1127  1127 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-10 13:02:09.442  1127  1127 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-10 13:02:09.442  1127  1127 D b/311077782: LauncherAnimationRunner.setAnimation
+12-10 13:02:09.457   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.459   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.459   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10165} in 2ms
+12-10 13:02:09.460   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.461   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.461   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20165} in 2ms
+12-10 13:02:09.463  1127  1127 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-10 13:02:09.479   712   856 W InputChannel-JNI: Channel already disposed.
+12-10 13:02:09.484  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 13:02:09.487  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 13:02:09.492   618   618 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 13:02:09.494  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.contexthub' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.495  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.authsecret' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.496  1486  1486 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 13:02:09.497  1486  1486 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 13:02:09.498  1486  1486 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 13:02:09.499  1380  2781 I LocationHistory: [SqliteTransientDB] Applying TTL to transient cache. [CONTEXT service_id=314 ]
+12-10 13:02:09.503  1380  2785 I LocationHistory: (REDACTED) [SqliteTransientDB] I/O operation %s succeeded.
+12-10 13:02:09.510   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.511   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.511   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10152} in 1ms
+12-10 13:02:09.512   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.513   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.513   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={20152} in 2ms
+12-10 13:02:09.522  2949  2949 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-10 13:02:09.523  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: STOPPED
+12-10 13:02:09.523  2949  2949 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3de7005
+12-10 13:02:09.530  1380  2777 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:09.539  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-10 13:02:09.544   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.544   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.544   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.544   560   586 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 13:02:09.559  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.apex.cts.shim' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.571  1380  1380 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.personalsafety.service.PersonalSafetyLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:09.571  1380  1380 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.personalsafety.service.PersonalSafetyLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:09.578   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 13:02:09.579   712   905 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 13:02:09.579   712   905 D InetDiagMessage: Destroyed live tcp sockets for uids={10168} in 1ms
+12-10 13:02:09.579  1380  2777 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-10 13:02:09.582  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.android.hardware.thermal' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.583  1380  2777 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 13:02:09.590  1380  2777 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 13:02:09.595  1380  3525 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-10 13:02:09.596  1380  1380 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.personalsafety.service.PersonalSafetyLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-10 13:02:09.604  2949  2949 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 13:02:09.607  2949  2949 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3de7005 in: DESTROYED
+12-10 13:02:09.608  2949  2949 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 13:02:09.613  2949  3220 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@48fd33b]
+12-10 13:02:09.617  1885  1885 W Finsky  : [2] STU: Failed to get storage stats for package 'com.google.android.telephonycore' (1601: Error getting stats: android.content.pm.PackageManager.NameNotFoundException)
+12-10 13:02:09.619  2949  2949 D ViewRootImpl: Skipping stats log for color mode
+12-10 13:02:09.634  2949  3220 I TestRunner: finished: recrearDesdePedidosRestauraLaSeccionYConservaElBorradorDeClientes(cl.duoc.veterinariaapp.ClinicaComposeTest)

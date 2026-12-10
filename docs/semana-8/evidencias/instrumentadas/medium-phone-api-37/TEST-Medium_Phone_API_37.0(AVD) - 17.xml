@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="19" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-10T16:03:42" hostname="localhost">
+  <testsuite name="cl.duoc.veterinariaapp.ClinicaComposeTest" tests="9" failures="0" errors="0" skipped="0" time="89.867" timestamp="2026-12-10T16:03:42" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="errorDeProductoConservaElFormularioYNoAgregaAlCatalogo" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="26.338" />
+    <testcase name="recrearDesdePedidosRestauraLaSeccionYConservaElBorradorDeClientes" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="8.332" />
+    <testcase name="historialMuestraElPedidoYConservaElDetalleSinAfectarLaCompra" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="13.515" />
+    <testcase name="carritoRespetaExistenciasEnCatalogoYControlesDeCantidad" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="9.879" />
+    <testcase name="desgloseMuestraLaCantidadAplicadaYSeConservaTrasUnRechazo" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="8.520" />
+    <testcase name="rotarConservaLaSesionDeAplicacionYElRegistro" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="5.731" />
+    <testcase name="errorDeClienteConservaElFormularioYNoIncrementaElResumen" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="8.700" />
+    <testcase name="registraSeleccionaYConfirmaLaCompraDesdeElCatalogo" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="4.566" />
+    <testcase name="recrearLaActividadConservaRegistroYBorradorDelFormulario" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="4.286" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.NavegacionSemana6Test" tests="10" failures="0" errors="0" skipped="0" time="36.652" timestamp="2026-12-10T16:03:42" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="permiteDeslizarHastaAgendaEnVentanaEstrecha" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.499" />
+    <testcase name="conservaElClienteYElPedidoExpandidoAlRedimensionar" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="5.155" />
+    <testcase name="duranteLaSalidaPrimaElUltimoDestinoSolicitado" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="3.513" />
+    <testcase name="conservaElAccesoAAgendaConFuenteAmpliada" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.866" />
+    <testcase name="compruebaLosFundidosEnLasImagenesRenderizadas" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="3.575" />
+    <testcase name="muestraYRetiraElProgresoDeCadaConsultaAlCompletarLaLectura" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.849" />
+    <testcase name="elMenuNavegaSeCierraYReflejaLaPestanaVisible" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="4.282" />
+    <testcase name="conservaElBorradorYElCarritoAlNavegarPorMenuYPestanas" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="6.182" />
+    <testcase name="muestraCincoPestanasEnElAnchoHabitualDelAvd" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.875" />
+    <testcase name="conservaLosFundidosConDosPaneles" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.856" />
+  </testsuite>
+</testsuites>

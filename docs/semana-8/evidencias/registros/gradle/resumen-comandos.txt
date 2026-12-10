@@ -1,0 +1,9 @@
+00-version | ./gradlew --version | rc=0 | 2s
+01-tasks | ./gradlew :app:tasks --all | rc=0 | 45s
+02-assembleDebug | ./gradlew :app:assembleDebug :datos:assemble :utilidades:assemble --console=plain | rc=0 | 25s
+03-compileTests | ./gradlew :app:compileDebugUnitTestKotlin :datos:testClasses :utilidades:testClasses --console=plain | rc=0 | 3s
+04-androidTestApk | ./gradlew :app:assembleDebugAndroidTest --console=plain | rc=0 | 5s
+05-compileRelease | ./gradlew :app:compileReleaseKotlin --console=plain | rc=0 | 25s
+06-unitTests | ./gradlew :app:testDebugUnitTest --rerun :datos:test --rerun :utilidades:test --rerun --console=plain --continue | rc=0 | 7s
+07-lint | ./gradlew :app:lintDebug --rerun --console=plain --continue | rc=0 | 45s
+DONE

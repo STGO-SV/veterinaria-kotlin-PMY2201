@@ -1,2 +1,7 @@
 # Mantener el SHA-256 original de los informes y aceptar sus finales CRLF.
 docs/evidencias/semana-7/pruebas/**/*.xml -text whitespace=cr-at-eol
+
+# Conservar byte a byte las evidencias de Semana 8 para su verificación SHA-256.
+docs/semana-8/evidencias/** -text -diff
+docs/semana-8/evidencias/README.md text diff
+docs/semana-8/evidencias/manifiesto-sha256.txt -text diff

@@ -1,0 +1,143 @@
+12-10 12:49:51.916  3372  3400 I TestRunner: started: muestraYRetiraElProgresoDeCadaConsultaAlCompletarLaLectura(cl.duoc.veterinariaapp.NavegacionSemana6Test)
+12-10 12:49:51.918  1097  1097 I TopTaskTracker: onTaskRemoved: taskId=256
+12-10 12:49:51.919  1097  1097 I TopTaskTracker: onTaskRemoved: taskId=256
+12-10 12:49:51.924  3372  3400 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@3819fd6]
+12-10 12:49:51.928  3372  3400 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 12:49:51.934   615  1110 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10221, packageName = null, attributionTag = null, token = android.os.Binder@c7ce65, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 12:49:51.947   858   965 D SplashScreenView: Build android.window.SplashScreenView{51d4998 V.E...... ......ID 0,0-0,0}
+12-10 12:49:51.947   858   965 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 12:49:51.947   858   965 D SplashScreenView: Branding: view: android.view.View{d74d5f1 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 12:49:51.949  1097  1097 W SplitSelectStateCtor: Missing session instanceIds
+12-10 12:49:51.949  1097  1097 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 12:49:51.957   470   470 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 12:49:51.967  1097  1097 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=258, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=cl.duoc.veterinariaapp/androidx.activity.ComponentActivity }
+12-10 12:49:51.977  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: PRE_ON_CREATE
+12-10 12:49:51.977  3372  3372 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 12:49:51.980  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: CREATED
+12-10 12:49:51.981  3372  3372 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@b167cba
+12-10 12:49:51.982  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: STARTED
+12-10 12:49:51.984  3372  3372 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@b167cba
+12-10 12:49:51.986  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: RESUMED
+12-10 12:49:51.987  3372  3372 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@b167cba
+12-10 12:49:52.177   615   641 W ziparchive: Unable to open '/data/app/~~CifmSJSk9nnzj0avNHt00g==/cl.duoc.veterinariaapp-uTa-oBn2rIfD8XcvbRUZdg==/base.dm': No such file or directory
+12-10 12:49:52.179   615   641 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/androidx.activity.ComponentActivity for user 0: +237ms
+12-10 12:49:52.185   858  1022 D EGL_emulation: app_time_stats: avg=298.54ms min=8.22ms max=1814.65ms count=8
+12-10 12:49:52.218   858   964 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e696744
+12-10 12:49:52.222  1097  1097 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 12:49:52.224  1097  1097 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 12:49:52.230  3372  3400 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-10 12:49:52.246   615  1415 W InputManager-JNI: Input channel object '8e416ad Splash Screen cl.duoc.veterinariaapp (client)' was disposed without first being removed with the input manager!
+12-10 12:49:52.255   615   733 I ImeTracker: cl.duoc.veterinariaapp:38c7de84: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 12:49:52.255   615   733 I ImeTracker: cl.duoc.veterinariaapp:38c7de84: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 12:49:52.266  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 12:49:52.268  1097  1097 D BaseDepthController: setSurface:
+12-10 12:49:52.268  1097  1097 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 12:49:52.268  1097  1097 D BaseDepthController: 	mSurface: null
+12-10 12:49:52.269  1097  1097 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 12:49:52.269  1097  1097 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-10 12:49:52.269  1097  1097 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-10 12:49:52.269  1097  1097 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-10 12:49:52.269  1097  1097 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-10 12:49:52.270  1097  1097 D StatsLog: LAUNCHER_ONSTOP
+12-10 12:49:52.270  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 12:49:52.270  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 12:49:52.272  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 12:49:52.273  1250  1250 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 12:49:52.287  1097  1722 D OneSearchSuggestProvider: Shut down the binder channel
+12-10 12:49:52.289  1097  1097 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 12:49:52.294  1097  3854 I IPCThreadState: oneway function results for code 2 on binder at 0x7064e714e220 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-10 12:49:52.311  3372  3372 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-10 12:49:52.321   402   459 I netd    : tetherGetStats() -> {[]} <0.45ms>
+12-10 12:49:52.662   452  3193 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 12:49:52.662   615  1634 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 12:49:52.698  3372  3372 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 12:49:52.698  3372  3372 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 12:49:52.843   615   733 I ImeTracker: cl.duoc.veterinariaapp:abea9d89: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 12:49:52.844   615   733 I ImeTracker: cl.duoc.veterinariaapp:abea9d89: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 12:49:52.851  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 12:49:52.854  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 12:49:52.855  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 12:49:52.857  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 12:49:52.857  1250  1250 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 12:49:52.888   452   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 12:49:52.905   452  3193 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 12:49:52.905   615   636 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 12:49:52.924  3372  3372 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9ea1af1
+12-10 12:49:52.934   615   636 W InputManager-JNI: Input channel object '1059290 Pop-Up Window (client)' was disposed without first being removed with the input manager!
+12-10 12:49:52.995   615   733 I ImeTracker: cl.duoc.veterinariaapp:bdb85aba: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 12:49:52.995   615   733 I ImeTracker: cl.duoc.veterinariaapp:bdb85aba: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 12:49:52.999  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 12:49:53.001  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 12:49:53.001  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 12:49:53.002  1250  1250 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 12:49:53.004  1250  1250 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 12:49:53.133   452   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 12:49:53.147   615  1415 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@c7ce65, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 12:49:53.157   858   965 D SplashScreenView: Build android.window.SplashScreenView{883d736 V.E...... ......ID 0,0-0,0}
+12-10 12:49:53.157   858   965 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 12:49:53.157   858   965 D SplashScreenView: Branding: view: android.view.View{5794637 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 12:49:53.159  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: PAUSED
+12-10 12:49:53.159  3372  3372 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@b167cba
+12-10 12:49:53.164  1097  1097 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=259, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-10 12:49:53.173   470   470 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 12:49:53.205  3496  3511 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-10 12:49:53.207  3496  3511 I EGL_emulation: Opening libGLESv2_emulation.so
+12-10 12:49:53.233  3496  3511 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 12:49:53.235  3496  3511 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 12:49:53.321   426   466 I RanchuHwc: logCompositionFallbackIfChanged: layer 168 CompositionType fallback from 3 to 1
+12-10 12:49:53.370  3372  3372 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 12:49:53.393   858  1022 D EGL_emulation: app_time_stats: avg=298.16ms min=5.32ms max=1094.16ms count=4
+12-10 12:49:53.442  1097  1097 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=229, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-10 12:49:53.445   615   641 W ziparchive: Unable to open '/data/app/~~Eqzw8l4w5LO92-3Ep6J74g==/cl.duoc.veterinariaapp.test-HMocfG0j2JRlIA58UfuJYQ==/base.dm': No such file or directory
+12-10 12:49:53.452   615   641 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +299ms
+12-10 12:49:53.457   470   470 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 12:49:53.461  1097  1097 D StatsLog: LAUNCHER_ONRESUME
+12-10 12:49:53.468  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: STOPPED
+12-10 12:49:53.469   615  1381 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-10 12:49:53.470  1097  1722 D OneSearchSuggestProvider: 	... 8 more
+12-10 12:49:53.472  3372  3372 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@b167cba
+12-10 12:49:53.477  1097  1097 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 12:49:53.480  1097  1722 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=53, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@17bf8d6
+12-10 12:49:53.485   402   459 I netd    : tetherGetStats() -> {[]} <0.43ms>
+12-10 12:49:53.492  1097  1097 D BaseDepthController: setSurface:
+12-10 12:49:53.492  1097  1097 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 12:49:53.492  1097  1097 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x9e56edd
+12-10 12:49:53.503  1655  1655 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 12:49:53.518  3372  3372 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@b167cba in: DESTROYED
+12-10 12:49:53.519  3372  3372 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 12:49:53.525  3372  3372 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@723c655
+12-10 12:49:53.532  3372  3400 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@3819fd6]
+12-10 12:49:53.543  1340  1743 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 12:49:53.546  1097  1129 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 12:49:53.547  1340  1743 I AiAiEcho: EchoTargets: 
+12-10 12:49:53.547  1340  1743 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 12:49:53.547  1340  1743 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 12:49:53.548  1340  1743 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 12:49:53.549  1340  1743 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 12:49:53.553  1340  1743 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 12:49:53.557   615  1594 W InputManager-JNI: Input channel object 'f59f5cf cl.duoc.veterinariaapp/androidx.activity.ComponentActivity (client)' was disposed without first being removed with the input manager!
+12-10 12:49:53.561  1097  1097 D SsBaseTemplateCard: No text view can be set up
+12-10 12:49:53.561  1097  1097 D SsBaseTemplateCard: Passed-in item info is null
+12-10 12:49:53.563  1097  1097 D SsBaseTemplateCard: Passed-in item info is null
+12-10 12:49:53.563  1097  1097 D SsBaseTemplateCard: Passed-in item info is null
+12-10 12:49:53.563  1097  1097 I SsBaseTemplateCard: Secondary card pane is null
+12-10 12:49:53.568  3372  3400 I TestRunner: finished: muestraYRetiraElProgresoDeCadaConsultaAlCompletarLaLectura(cl.duoc.veterinariaapp.NavegacionSemana6Test)

@@ -1,0 +1,26 @@
+Calculating task graph as no cached configuration is available for tasks: :app:compileReleaseKotlin
+> Task :app:preBuild UP-TO-DATE
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :utilidades:processResources NO-SOURCE
+> Task :datos:processResources NO-SOURCE
+> Task :utilidades:compileKotlin UP-TO-DATE
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :datos:compileKotlin UP-TO-DATE
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :app:generateReleaseBuildConfig
+> Task :datos:jar UP-TO-DATE
+> Task :app:processReleaseNavigationResources
+> Task :app:packageReleaseResources
+> Task :app:parseReleaseLocalResources
+> Task :app:generateReleaseRFile
+> Task :app:compileReleaseKotlin
+
+BUILD SUCCESSFUL in 24s
+11 actionable tasks: 7 executed, 4 up-to-date
+Configuration cache entry stored.
