@@ -1,27 +1,41 @@
 package cl.duoc.veterinariaapp.persistencia
 
+import cl.duoc.veterinariaapp.datos.Cita
 import cl.duoc.veterinariaapp.datos.Cliente
+import cl.duoc.veterinariaapp.datos.DuracionCita
+import cl.duoc.veterinariaapp.datos.EstadoCita
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.LineaPedido
+import cl.duoc.veterinariaapp.datos.MotivoRechazoCita
 import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.datos.Producto
 import cl.duoc.veterinariaapp.datos.Promocion
+import cl.duoc.veterinariaapp.datos.RechazoCita
 import cl.duoc.veterinariaapp.datos.ResumenClinica
+import cl.duoc.veterinariaapp.datos.SolicitudCita
+import cl.duoc.veterinariaapp.datos.ZONA_CLINICA
 import cl.duoc.veterinariaapp.datos.cantidadAgregada
 import cl.duoc.veterinariaapp.datos.cotizarCarrito
+import cl.duoc.veterinariaapp.datos.exigirCita
+import cl.duoc.veterinariaapp.datos.exigirDisponibilidad
 import cl.duoc.veterinariaapp.datos.exigirExistencias
 import cl.duoc.veterinariaapp.datos.identificadorPedido
 import cl.duoc.veterinariaapp.datos.numeroDePedido
 import cl.duoc.veterinariaapp.datos.numeroSiguientePedido
+import cl.duoc.veterinariaapp.datos.prepararAtencion
+import cl.duoc.veterinariaapp.datos.prepararCancelacion
 import cl.duoc.veterinariaapp.datos.prepararPedido
+import cl.duoc.veterinariaapp.datos.prepararReprogramacion
 import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
 import cl.duoc.veterinariaapp.datos.repositorio.DatosRegistro
 import cl.duoc.veterinariaapp.datos.repositorio.EstadoCarrito
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioAgenda
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioCatalogo
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioRegistro
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioResumen
 import cl.duoc.veterinariaapp.datos.tasaIva
 import cl.duoc.veterinariaapp.datos.unidadesPorProducto
+import cl.duoc.veterinariaapp.datos.validarSolicitudCita
 import cl.duoc.veterinariaapp.utilidades.claveIdentidad
 import cl.duoc.veterinariaapp.utilidades.correoValido
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -29,8 +43,8 @@ import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import java.time.Clock
+import java.time.Instant
 import java.time.LocalDate
-import java.time.ZoneId
 import java.util.concurrent.Callable
 
 /**
@@ -50,12 +64,19 @@ import java.util.concurrent.Callable
  *
  * [revision] se incrementa solo después de confirmar una transacción con cambios efectivos; un
  * observador nunca recibe una revisión correspondiente a datos todavía no confirmados.
+ *
+ * Agenda (Fase 4): cada mutación lee la cita y las citas programadas que se solapan, aplica las
+ * reglas de `ReglasAgenda` y escribe dentro de la misma transacción de escritura. Como SQLite
+ * serializa esas transacciones, la comprobación de disponibilidad no puede quedar obsoleta antes de
+ * la inserción o actualización: dos solicitudes concurrentes incompatibles no pueden confirmarse
+ * ambas. El `UPDATE` exige además el estado leído, como segunda barrera ante una transición
+ * concurrente. [reloj] determina "ahora" para las reglas temporales y es sustituible en las pruebas.
  */
 internal class RepositorioClinicaPersistente(
     private val baseDatos: BaseDatosClinica,
     private val promocion: Promocion? = null,
-    private val reloj: Clock = Clock.system(ZoneId.of("America/Santiago"))
-) : RepositorioResumen, RepositorioRegistro, RepositorioCatalogo {
+    private val reloj: Clock = Clock.system(ZONA_CLINICA)
+) : RepositorioResumen, RepositorioRegistro, RepositorioCatalogo, RepositorioAgenda {
     private val dao = baseDatos.clinica()
     private val revisionMutable = MutableStateFlow(0L)
     override val revision: StateFlow<Long> = revisionMutable.asStateFlow()
@@ -196,6 +217,85 @@ internal class RepositorioClinicaPersistente(
         dao.clienteSeleccionadoId()?.let(dao::clientePorId)?.aDominio()
     }
 
+    override fun citas(): List<Cita> = leer {
+        val clientes = dao.clientes().associate { it.id to it.aDominio() }
+        dao.citas().map { it.aDominio(clientes.getValue(it.clienteId)) }
+    }
+
+    override fun cita(id: Long): Cita? = leer { leerCita(id) }
+
+    override fun programadasDesde(desde: Instant): List<Cita> = leer {
+        val clientes = dao.clientes().associate { it.id to it.aDominio() }
+        dao.citasPorEstadoDesde(EstadoCita.PROGRAMADA, desde.toEpochMilli()).map { it.aDominio(clientes.getValue(it.clienteId)) }
+    }
+
+    override fun disponible(inicio: Instant, duracion: DuracionCita, excluir: Long?): Boolean = leer {
+        val fin = inicio.plus(duracion.duracion)
+        dao.citasSolapadas(inicio.toEpochMilli(), fin.toEpochMilli(), excluir ?: SIN_EXCLUSION).isEmpty()
+    }
+
+    /**
+     * Registra una cita en una única transacción: valida los datos, resuelve el cliente registrado,
+     * comprueba que el intervalo esté libre e inserta la cita. Si algo falla no se inserta nada.
+     */
+    override fun registrarCita(solicitud: SolicitudCita): Cita = escribir {
+        val valida = validarSolicitudCita(solicitud, reloj.instant())
+        val filaCliente = filaCliente(valida.cliente) ?: throw RechazoCita(MotivoRechazoCita.CLIENTE_INEXISTENTE)
+        exigirLibre(valida.inicio, valida.duracion, excluir = null)
+        val id = dao.insertarCita(
+            CitaEntidad(
+                clienteId = filaCliente.id,
+                mascota = valida.mascota,
+                motivo = valida.motivo,
+                inicio = valida.inicio.toEpochMilli(),
+                duracionMinutos = valida.duracion.minutos,
+                estado = EstadoCita.PROGRAMADA,
+                observaciones = valida.observaciones
+            )
+        )
+        Escritura(checkNotNull(leerCita(id)), cambio = true)
+    }
+
+    override fun reprogramarCita(id: Long, inicio: Instant, duracion: DuracionCita): Cita = escribir {
+        val actual = exigirCita(leerCita(id))
+        val cita = prepararReprogramacion(actual, inicio, duracion, reloj.instant())
+        exigirLibre(cita.inicio, cita.duracion, excluir = id)
+        confirmarCambio(actual, cita)
+    }
+
+    override fun atenderCita(id: Long): Cita = escribir {
+        val actual = exigirCita(leerCita(id))
+        confirmarCambio(actual, prepararAtencion(actual, reloj.instant()))
+    }
+
+    override fun cancelarCita(id: Long): Cita = escribir {
+        val actual = exigirCita(leerCita(id))
+        confirmarCambio(actual, prepararCancelacion(actual))
+    }
+
+    private fun leerCita(id: Long): Cita? = dao.cita(id)?.let { fila ->
+        val cliente = checkNotNull(dao.clientePorId(fila.clienteId)) { "La cita no tiene cliente." }
+        fila.aDominio(cliente.aDominio())
+    }
+
+    /**
+     * La consulta SQL preselecciona, con el índice (`estado`, `inicio`), las citas programadas que se
+     * solapan; la decisión final la toma la regla de dominio [exigirDisponibilidad] sobre esas filas.
+     */
+    private fun exigirLibre(inicio: Instant, duracion: DuracionCita, excluir: Long?) {
+        val fin = inicio.plus(duracion.duracion)
+        val candidatas = dao.citasSolapadas(inicio.toEpochMilli(), fin.toEpochMilli(), excluir ?: SIN_EXCLUSION)
+        exigirDisponibilidad(inicio, duracion, candidatas.mapNotNull { it.id.let(::leerCita) }, excluir)
+    }
+
+    /** Escribe [nueva] si difiere de [actual], exigiendo que el estado no haya cambiado entretanto. */
+    private fun confirmarCambio(actual: Cita, nueva: Cita): Escritura<Cita> {
+        if (actual == nueva) return Escritura(actual, cambio = false)
+        val filas = dao.actualizarCita(nueva.id, nueva.inicio.toEpochMilli(), nueva.duracion.minutos, nueva.estado, actual.estado)
+        if (filas != 1) throw RechazoCita(MotivoRechazoCita.ESTADO_NO_PERMITIDO)
+        return Escritura(nueva, cambio = true)
+    }
+
     private fun leerCarrito(): EstadoCarrito =
         cotizarCarrito(dao.lineasCarrito().map { it.aDominio() }, LocalDate.now(reloj), promocion)
 
@@ -223,4 +323,9 @@ internal class RepositorioClinicaPersistente(
     }
 
     private class Escritura<T>(val resultado: T, val cambio: Boolean)
+
+    private companion object {
+        /** Identificador que no corresponde a ninguna cita (las claves autogeneradas empiezan en 1). */
+        const val SIN_EXCLUSION = 0L
+    }
 }

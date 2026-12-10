@@ -6,6 +6,7 @@ import androidx.room.ForeignKey
 import androidx.room.Index
 import androidx.room.PrimaryKey
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
+import cl.duoc.veterinariaapp.datos.EstadoCita
 
 /*
  * Entidades de Room. Se mantienen separadas de los modelos de dominio de `:datos`, que siguen
@@ -121,6 +122,41 @@ internal data class SesionEntidad(
 )
 
 internal const val ID_SESION = 1
+
+/**
+ * Cita veterinaria (esquema versión 2, Fase 4).
+ *
+ * - [inicio]: instante de inicio en milisegundos desde la época Unix (UTC). No depende de la zona
+ *   horaria del dispositivo; la fecha y hora locales se calculan en `America/Santiago` al presentarla.
+ * - [duracionMinutos]: 15, 30, 45 o 60. El término (`inicio + duracion`) se calcula en las consultas.
+ * - [estado]: nombre del valor de [EstadoCita] (`PROGRAMADA`, `ATENDIDA` o `CANCELADA`).
+ * - [clienteId]: clave foránea obligatoria hacia `clientes`. `RESTRICT` impide eliminar un cliente
+ *   con citas, de modo que no pueden quedar citas huérfanas. Los datos de contacto no se copian.
+ *
+ * El índice (`estado`, `inicio`) cubre las consultas de disponibilidad y de citas programadas futuras.
+ */
+@Entity(
+    tableName = "citas",
+    foreignKeys = [
+        ForeignKey(
+            entity = ClienteEntidad::class,
+            parentColumns = ["id"],
+            childColumns = ["cliente_id"],
+            onDelete = ForeignKey.RESTRICT
+        )
+    ],
+    indices = [Index(value = ["cliente_id"]), Index(value = ["estado", "inicio"])]
+)
+internal data class CitaEntidad(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    @ColumnInfo(name = "cliente_id") val clienteId: Long,
+    val mascota: String,
+    val motivo: String,
+    val inicio: Long,
+    @ColumnInfo(name = "duracion_minutos") val duracionMinutos: Int,
+    val estado: EstadoCita,
+    val observaciones: String?
+)
 
 /** Línea del carrito unida a su producto, tal como se lee para cotizar. */
 internal data class LineaCarritoConProducto(

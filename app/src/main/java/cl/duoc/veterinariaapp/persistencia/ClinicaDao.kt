@@ -5,6 +5,7 @@ import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
+import cl.duoc.veterinariaapp.datos.EstadoCita
 
 /**
  * Acceso bloqueante a la base de datos. Room rechaza estas llamadas en el hilo principal;
@@ -92,4 +93,35 @@ internal interface ClinicaDao {
 
     @Query("UPDATE sesion SET cliente_seleccionado_id = :clienteId WHERE id = $ID_SESION")
     fun seleccionarCliente(clienteId: Long?): Int
+
+    // --- Agenda (esquema versión 2) ---
+
+    @Query("SELECT * FROM citas ORDER BY inicio, id")
+    fun citas(): List<CitaEntidad>
+
+    @Query("SELECT * FROM citas WHERE id = :id")
+    fun cita(id: Long): CitaEntidad?
+
+    @Query("SELECT * FROM citas WHERE estado = :estado AND inicio > :desde ORDER BY inicio, id")
+    fun citasPorEstadoDesde(estado: EstadoCita, desde: Long): List<CitaEntidad>
+
+    /**
+     * Citas programadas que se solapan con `[inicio, fin)`, excepto [excluir]. Usa intervalos
+     * semiabiertos: una cita que termina exactamente en [inicio] no se solapa.
+     */
+    @Query(
+        "SELECT * FROM citas WHERE estado = 'PROGRAMADA' AND id != :excluir " +
+            "AND inicio < :fin AND inicio + duracion_minutos * 60000 > :inicio ORDER BY inicio, id"
+    )
+    fun citasSolapadas(inicio: Long, fin: Long, excluir: Long): List<CitaEntidad>
+
+    @Insert(onConflict = OnConflictStrategy.ABORT)
+    fun insertarCita(cita: CitaEntidad): Long
+
+    /** Actualiza la cita solo si sigue en [estadoEsperado]; devuelve las filas afectadas (0 o 1). */
+    @Query(
+        "UPDATE citas SET inicio = :inicio, duracion_minutos = :duracionMinutos, estado = :estado " +
+            "WHERE id = :id AND estado = :estadoEsperado"
+    )
+    fun actualizarCita(id: Long, inicio: Long, duracionMinutos: Int, estado: EstadoCita, estadoEsperado: EstadoCita): Int
 }

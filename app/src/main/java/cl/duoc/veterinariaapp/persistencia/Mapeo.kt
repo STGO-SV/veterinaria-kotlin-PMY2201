@@ -1,6 +1,8 @@
 package cl.duoc.veterinariaapp.persistencia
 
+import cl.duoc.veterinariaapp.datos.Cita
 import cl.duoc.veterinariaapp.datos.Cliente
+import cl.duoc.veterinariaapp.datos.DuracionCita
 import cl.duoc.veterinariaapp.datos.DetalleLineaPedido
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.ImportesLinea
@@ -10,6 +12,7 @@ import cl.duoc.veterinariaapp.datos.Producto
 import cl.duoc.veterinariaapp.datos.identificadorPedido
 import cl.duoc.veterinariaapp.utilidades.claveIdentidad
 import java.math.BigDecimal
+import java.time.Instant
 import java.time.LocalDate
 
 /*
@@ -88,3 +91,15 @@ internal fun PedidoEntidad.aDominio(cliente: Cliente, lineas: List<LineaPedidoEn
         Importes(subtotal, descuento, impuesto, total, descuentoPromocional),
         BigDecimal(tasaIva)
     )
+
+/** Cita con su cliente. Una duración almacenada fuera de las admitidas indica datos corruptos. */
+internal fun CitaEntidad.aDominio(cliente: Cliente): Cita = Cita(
+    id = id,
+    cliente = cliente,
+    mascota = mascota,
+    motivo = motivo,
+    inicio = Instant.ofEpochMilli(inicio),
+    duracion = checkNotNull(DuracionCita.desdeMinutos(duracionMinutos)) { "Duración almacenada no admitida." },
+    estado = estado,
+    observaciones = observaciones
+)
