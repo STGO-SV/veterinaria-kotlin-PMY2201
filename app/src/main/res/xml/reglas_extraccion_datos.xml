@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Política de copias de seguridad y transferencia (Android 12 o posterior).
+    La base de datos contiene datos personales de clientes: se excluyen todos los dominios de la copia
+    en la nube y de la transferencia entre dispositivos. Desde Android 12, android:allowBackup="false"
+    no impide la transferencia entre dispositivos, por lo que estas reglas son necesarias. Android 11 o
+    anterior usa reglas_copia_seguridad.xml.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="root" />
+        <exclude domain="file" />
+        <exclude domain="database" />
+        <exclude domain="sharedpref" />
+        <exclude domain="external" />
+    </device-transfer>
+</data-extraction-rules>

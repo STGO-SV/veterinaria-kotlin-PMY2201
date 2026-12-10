@@ -1,0 +1,87 @@
+package cl.duoc.veterinariaapp.persistencia
+
+import androidx.room.Dao
+import androidx.room.Insert
+import androidx.room.OnConflictStrategy
+import androidx.room.Query
+import cl.duoc.veterinariaapp.datos.CategoriaProducto
+
+/**
+ * Acceso bloqueante a la base de datos. Room rechaza estas llamadas en el hilo principal;
+ * [RepositorioClinicaPersistente] las ejecuta dentro de transacciones desde un dispatcher de E/S.
+ */
+@Dao
+internal interface ClinicaDao {
+    @Query("SELECT * FROM productos ORDER BY id")
+    fun productos(): List<ProductoEntidad>
+
+    @Query("SELECT * FROM productos WHERE clave_nombre = :claveNombre AND categoria = :categoria")
+    fun producto(claveNombre: String, categoria: CategoriaProducto): ProductoEntidad?
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    fun insertarProducto(producto: ProductoEntidad): Long
+
+    /** Descuenta existencias solo si alcanzan; devuelve las filas afectadas (0 o 1). */
+    @Query("UPDATE productos SET existencias = existencias - :cantidad WHERE id = :id AND existencias >= :cantidad")
+    fun descontarExistencias(id: Long, cantidad: Long): Int
+
+    @Query("SELECT * FROM clientes ORDER BY id")
+    fun clientes(): List<ClienteEntidad>
+
+    @Query("SELECT * FROM clientes WHERE clave_nombre = :claveNombre AND clave_correo = :claveCorreo")
+    fun cliente(claveNombre: String, claveCorreo: String): ClienteEntidad?
+
+    @Query("SELECT * FROM clientes WHERE id = :id")
+    fun clientePorId(id: Long): ClienteEntidad?
+
+    @Query("SELECT COUNT(*) FROM clientes")
+    fun totalClientes(): Int
+
+    @Query("SELECT * FROM clientes ORDER BY id DESC LIMIT 1")
+    fun ultimoCliente(): ClienteEntidad?
+
+    @Insert(onConflict = OnConflictStrategy.IGNORE)
+    fun insertarCliente(cliente: ClienteEntidad): Long
+
+    @Query(
+        "SELECT c.cantidad, c.producto_id, p.nombre, p.categoria, p.precio_neto, p.existencias " +
+            "FROM carrito c JOIN productos p ON p.id = c.producto_id ORDER BY c.orden"
+    )
+    fun lineasCarrito(): List<LineaCarritoConProducto>
+
+    @Query("SELECT * FROM carrito WHERE producto_id = :productoId")
+    fun lineaCarrito(productoId: Long): LineaCarritoEntidad?
+
+    @Query("SELECT COALESCE(MAX(orden), 0) + 1 FROM carrito")
+    fun siguienteOrdenCarrito(): Long
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    fun guardarLineaCarrito(linea: LineaCarritoEntidad)
+
+    @Query("DELETE FROM carrito WHERE producto_id = :productoId")
+    fun quitarLineaCarrito(productoId: Long): Int
+
+    @Query("DELETE FROM carrito")
+    fun vaciarCarrito(): Int
+
+    @Query("SELECT COUNT(*) FROM pedidos")
+    fun totalPedidos(): Int
+
+    @Query("SELECT * FROM pedidos ORDER BY numero")
+    fun pedidos(): List<PedidoEntidad>
+
+    @Query("SELECT * FROM lineas_pedido ORDER BY pedido_id, posicion")
+    fun lineasPedidos(): List<LineaPedidoEntidad>
+
+    @Insert(onConflict = OnConflictStrategy.ABORT)
+    fun insertarPedido(pedido: PedidoEntidad): Long
+
+    @Insert(onConflict = OnConflictStrategy.ABORT)
+    fun insertarLineasPedido(lineas: List<LineaPedidoEntidad>)
+
+    @Query("SELECT cliente_seleccionado_id FROM sesion WHERE id = $ID_SESION")
+    fun clienteSeleccionadoId(): Long?
+
+    @Query("UPDATE sesion SET cliente_seleccionado_id = :clienteId WHERE id = $ID_SESION")
+    fun seleccionarCliente(clienteId: Long?): Int
+}

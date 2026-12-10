@@ -1,6 +1,8 @@
 plugins {
     alias(libs.plugins.android.application)
     alias(libs.plugins.kotlin.compose)
+    alias(libs.plugins.ksp)
+    alias(libs.plugins.androidx.room)
 }
 
 android {
@@ -43,6 +45,11 @@ android {
     }
 }
 
+room {
+    // Esquemas exportados y versionados para verificar futuras migraciones.
+    schemaDirectory("$projectDir/schemas")
+}
+
 dependencies {
     implementation(project(":datos"))
     implementation(project(":utilidades"))
@@ -59,6 +66,8 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel)
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.kotlinx.coroutines.android)
+    implementation(libs.androidx.room.runtime)
+    ksp(libs.androidx.room.compiler)
     testImplementation(libs.junit)
     testImplementation(libs.kotlin.test)
     androidTestImplementation(platform(libs.androidx.compose.bom))

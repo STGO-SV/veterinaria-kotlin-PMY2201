@@ -2,6 +2,9 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
         android:name=".VeterinariaApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/reglas_extraccion_datos"
+        android:fullBackupContent="@xml/reglas_copia_seguridad"
         android:icon="@mipmap/ic_veterinaria"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_veterinaria_round"
