@@ -1,0 +1,64 @@
+$ python docs/semana-8/herramientas/validacion_fase3.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk app/build/outputs/apk/debug/app-debug.apk --salida <temporal>/formal3/medium-phone-api-37
+OK    Interfaz inicial visible
+OK    Cliente ficticio seleccionado
+OK    Pedido PED-001 confirmado
+OK    Carrito pendiente con un artículo
+OK    Un pedido y un carrito pendiente en la base
+OK    E01 La URI autorizada se resuelve a MainActivity
+OK    E01 Un host no autorizado no se resuelve a la aplicación
+OK    E02 Aplicación cerrada antes del enlace
+OK    E02 El enlace inicia MainActivity
+OK    E02 Se muestra el historial
+OK    E03 Aplicación abierta en Clientes
+OK    E03 El enlace con la aplicación abierta muestra el historial
+OK    E03 Mismo proceso
+OK    E03 Una sola instancia de MainActivity (singleTop)
+OK    E04 «veterinariaapp://pedidos/PED-001» se rechaza con un aviso
+OK    E04 «veterinariaapp://pedidos/PED-001» no abre el detalle
+OK    E04 «veterinariaapp://pedidos/PED-001» no duplica MainActivity
+OK    E04 «veterinariaapp://pedidos?accion=confirmar&cliente=1» se rechaza con un aviso
+OK    E04 «veterinariaapp://pedidos?accion=confirmar&cliente=1» no abre el detalle
+OK    E04 «veterinariaapp://pedidos?accion=confirmar&cliente=1» no duplica MainActivity
+OK    E04 «veterinariaapp://pedidos:8080» se rechaza con un aviso
+OK    E04 «veterinariaapp://pedidos:8080» no abre el detalle
+OK    E04 «veterinariaapp://pedidos:8080» no duplica MainActivity
+OK    E04 Un host no autorizado no llega a la aplicación
+OK    E05 DetallePedidoActivity rechaza la apertura externa
+OK    E06 Sin mutaciones tras las solicitudes externas
+OK    E07 MainActivity en primer plano
+OK    E07 Se abre DetallePedidoActivity
+OK    E07: identificación del pedido
+OK    E07: línea con descuento por cantidad
+OK    E07: total histórico
+OK    E08 Se abre el selector del sistema
+OK    E08 Al cancelar vuelve a DetallePedidoActivity
+OK    E08 Sin mutaciones tras compartir
+OK    E09 Rotación: el detalle se conserva
+OK    E09 Tema oscuro: el detalle se conserva
+OK    E09 Fuente ampliada: el detalle se conserva
+OK    E09 Recreaciones sin reiniciar el proceso
+OK    E09 Tras las recreaciones: identificación del pedido
+OK    E09 Tras las recreaciones: línea con descuento por cantidad
+OK    E09 Tras las recreaciones: total histórico
+OK    E10 El botón superior vuelve a MainActivity
+OK    E10 Se conserva la sección Pedidos
+OK    E10 Se conserva la selección
+OK    E10 Se conserva el carrito
+OK    E10 El detalle se vuelve a abrir
+OK    E10 El retroceso del sistema vuelve a MainActivity
+OK    E10 Detalle abierto antes de finalizar el proceso
+OK    E11 Proceso finalizado con am kill
+OK    E11 Ningún proceso del paquete
+OK    E11 Nueva instancia del proceso
+OK    E11 Se abre el mismo pedido tras el reinicio
+OK    E11 Tras el reinicio: identificación del pedido
+OK    E11 Tras el reinicio: línea con descuento por cantidad
+OK    E11 Tras el reinicio: total histórico
+OK    E11 Selección recuperada
+OK    E12 El enlace abre el historial tras el reinicio
+OK    E12 Base idéntica antes de finalizar y al terminar
+OK    E12 Base idéntica a la inicial (sin mutaciones comerciales)
+OK    E12 Importes históricos exactos
+OK    E12 Sin mutaciones tras la observación final
+OK    Ajustes del sistema restablecidos
+62 aprobadas, 0 fallidas

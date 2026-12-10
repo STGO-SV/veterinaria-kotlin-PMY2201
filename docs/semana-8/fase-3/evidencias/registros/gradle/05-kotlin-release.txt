@@ -1,0 +1,31 @@
+$ ./gradlew :app:compileReleaseKotlin :app:processReleaseMainManifest --console=plain
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :utilidades:processResources NO-SOURCE
+> Task :datos:processResources NO-SOURCE
+> Task :utilidades:compileKotlin UP-TO-DATE
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar UP-TO-DATE
+> Task :app:extractDeepLinksRelease
+> Task :datos:compileKotlin UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :app:generateReleaseBuildConfig
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :datos:jar UP-TO-DATE
+> Task :app:processReleaseNavigationResources
+> Task :app:processReleaseMainManifest
+> Task :app:packageReleaseResources
+> Task :app:parseReleaseLocalResources
+> Task :app:generateReleaseRFile
+> Task :app:kspReleaseKotlin
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:compileReleaseKotlin
+
+BUILD SUCCESSFUL in 9s
+14 actionable tasks: 10 executed, 4 up-to-date
+Configuration cache entry reused.

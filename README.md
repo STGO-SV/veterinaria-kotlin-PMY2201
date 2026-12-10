@@ -13,6 +13,8 @@ Aplicación Android de demostración para registrar clientes y productos, cotiza
 
 Desde la Fase 2 de Semana 8, el catálogo, las existencias, los clientes, el carrito pendiente, el cliente seleccionado y los pedidos se conservan en una base SQLite local gestionada con Room, en el almacenamiento privado de la aplicación, y se recuperan después de cerrar el proceso. La compra sigue siendo simulada y solo afecta el inventario local del dispositivo. [Persistencia local de Fase 2](docs/semana-8/fase-2/README.md)
 
+Desde la Fase 3, cada pedido del historial se puede abrir con **Abrir pedido** en una pantalla de detalle independiente, que muestra sus líneas e importes históricos y permite compartir un resumen sin datos personales mediante el selector del sistema. El enlace `veterinariaapp://pedidos` abre el historial desde otras aplicaciones; cualquier otro enlace se rechaza sin realizar cambios. [Activities e Intents de Fase 3](docs/semana-8/fase-3/README.md)
+
 ## Arquitectura MVVM
 
 | Módulo | Responsabilidad | Dependencias internas |
@@ -67,6 +69,7 @@ Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuc
 |---|---|
 | [Línea base de Semana 8](docs/semana-8/README.md) | Auditoría técnica de Fase 1, hallazgos H1 a H12 y evidencias. |
 | [Fase 2: persistencia local y estado compartido](docs/semana-8/fase-2/README.md) | Room, transacciones, estado compartido, pruebas, validación en API 35 y API 37 y evidencias. |
+| [Fase 3: Activities, Intents e integración externa](docs/semana-8/fase-3/README.md) | Detalle de pedidos en una Activity independiente, compartir el resumen de un pedido, enlace `veterinariaapp://pedidos`, pruebas, validación y evidencias. |
 | [Políticas de documentación](docs/politicas-documentacion.md) | Criterios permanentes de documentación y evidencias del proyecto. |
 
-Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo el párrafo sobre la conservación de datos, actualizado en Fase 2.
+Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo los párrafos sobre la conservación de datos y el detalle de pedidos, agregados en Fase 2 y Fase 3.

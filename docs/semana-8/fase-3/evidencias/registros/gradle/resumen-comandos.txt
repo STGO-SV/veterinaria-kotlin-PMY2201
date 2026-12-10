@@ -1,0 +1,12 @@
+00-version | ./gradlew --version | rc=0 | 1s | 2026-12-10T17:45:29-03:00
+01-limpieza | ./gradlew clean --console=plain | rc=0 | 3s | 2026-12-10T17:45:33-03:00
+02-compilacion | ./gradlew :app:assembleDebug :datos:assemble :utilidades:assemble --rerun-tasks --console=plain | rc=0 | 24s | 2026-12-10T17:45:57-03:00
+03-compilacion-pruebas-unitarias | ./gradlew :app:compileDebugUnitTestKotlin :datos:testClasses :utilidades:testClasses --console=plain | rc=0 | 5s | 2026-12-10T17:46:02-03:00
+04-apk-instrumentado | ./gradlew :app:assembleDebugAndroidTest --console=plain | rc=0 | 7s | 2026-12-10T17:46:09-03:00
+05-kotlin-release | ./gradlew :app:compileReleaseKotlin :app:processReleaseMainManifest --console=plain | rc=0 | 11s | 2026-12-10T17:46:20-03:00
+06-pruebas-unitarias | ./gradlew :datos:test :utilidades:test :app:testDebugUnitTest --rerun --continue --console=plain | rc=0 | 4s | 2026-12-10T17:46:24-03:00
+07-lint | ./gradlew :app:lintDebug --rerun --console=plain | rc=0 | 35s | 2026-12-10T17:46:59-03:00
+08-instrumentadas-api-35 | ./gradlew :app:connectedDebugAndroidTest -PdemostrarProgreso=false --console=plain | rc=0 | 226s | 2026-12-10T17:51:11-03:00
+09-procedimiento-externo-api-35 | python docs/semana-8/herramientas/validacion_fase3.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk app/build/outputs/apk/debug/app-debug.apk --salida <temporal>/formal3/pixel-6-api-35 | rc=0 | 427s | 2026-12-10T17:58:25-03:00
+10-instrumentadas-api-37 | ./gradlew :app:connectedDebugAndroidTest -PdemostrarProgreso=false --console=plain | rc=0 | 218s | 2026-12-10T18:03:22-03:00
+11-procedimiento-externo-api-37 | python docs/semana-8/herramientas/validacion_fase3.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk app/build/outputs/apk/debug/app-debug.apk --salida <temporal>/formal3/medium-phone-api-37 | rc=0 | 423s | 2026-12-10T18:10:32-03:00

@@ -1,0 +1,355 @@
+12-10 17:50:26.444 11575 11594 I TestRunner: started: elMenuNavegaSeCierraYReflejaLaPestanaVisible(cl.duoc.veterinariaapp.NavegacionSemana6Test)
+12-10 17:50:26.455 11575 11594 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@ecee8bf]
+12-10 17:50:26.460 11575 11594 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 17:50:26.471   606  1079 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10224, packageName = null, attributionTag = null, token = android.os.Binder@2828430, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 17:50:26.480   848   930 D SplashScreenView: Build android.window.SplashScreenView{e728ee0 V.E...... ......ID 0,0-0,0}
+12-10 17:50:26.480   848   930 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 17:50:26.480   848   930 D SplashScreenView: Branding: view: android.view.View{f8f4599 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 17:50:26.504   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:26.504   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:26.604  1084  1084 D StatsLog: LAUNCHER_ONRESUME
+12-10 17:50:26.607   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:26.607   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:26.611  1084  1084 I TopTaskTracker: onTaskRemoved: taskId=414
+12-10 17:50:26.612  1084  1084 I TopTaskTracker: onTaskRemoved: taskId=414
+12-10 17:50:26.616  1084  1084 W SplitSelectStateCtor: Missing session instanceIds
+12-10 17:50:26.616  1084  1084 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 17:50:26.630  1084  1084 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=416, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=cl.duoc.veterinariaapp/androidx.activity.ComponentActivity }
+12-10 17:50:26.635   606  1347 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-10 17:50:26.638  1084  1443 D OneSearchSuggestProvider: 	... 8 more
+12-10 17:50:26.640  1084  1443 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=405, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@f859d5c
+12-10 17:50:26.650 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: PRE_ON_CREATE
+12-10 17:50:26.651 11575 11575 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 17:50:26.658  1486  1486 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 17:50:26.665 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: CREATED
+12-10 17:50:26.665 11575 11575 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@f82153
+12-10 17:50:26.667 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: STARTED
+12-10 17:50:26.671 11575 11575 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@f82153
+12-10 17:50:26.674 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: RESUMED
+12-10 17:50:26.674 11575 11575 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@f82153
+12-10 17:50:26.723   401   463 I netd    : tetherGetStats() -> {[]} <3.76ms>
+12-10 17:50:26.731  1310  1709 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 17:50:26.731  1310  1709 I AiAiEcho: EchoTargets: 
+12-10 17:50:26.731  1310  1709 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 17:50:26.731  1310  1709 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 17:50:26.732  1310  1709 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 17:50:26.732  1310  1709 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 17:50:26.734  1310  1709 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 17:50:26.775   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:26.775   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:26.820  1084  1115 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 17:50:26.824  1084  1084 D SearchTargetUtil: query= size=0
+12-10 17:50:26.825  1084  1084 D SsBaseTemplateCard: No text view can be set up
+12-10 17:50:26.826  1084  1084 D SsBaseTemplateCard: Passed-in item info is null
+12-10 17:50:26.826  1084  1084 D SsBaseTemplateCard: Passed-in item info is null
+12-10 17:50:26.826  1084  1084 D SsBaseTemplateCard: Passed-in item info is null
+12-10 17:50:26.826  1084  1084 I SsBaseTemplateCard: Secondary card pane is null
+12-10 17:50:26.879   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:26.879   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:26.987   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:26.988   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.091   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.091   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.124   606  1655 W system_server: Long monitor contention with owner android.anim (630) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getRootTaskInfo(int, int) for 322ms
+12-10 17:50:27.125   606  1365 W system_server: Long monitor contention with owner android.anim (630) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=1 in void com.android.server.wm.TaskPersister$TaskWriteQueueItem.process() for 316ms
+12-10 17:50:27.125   606   961 W system_server: Long monitor contention with owner android.anim (630) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=2 in void com.android.server.wm.WindowOrganizerController.finishTransition(android.os.IBinder, android.window.WindowContainerTransaction) for 314ms
+12-10 17:50:27.128 11627 11627 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 17:50:27.143   606   626 W ziparchive: Unable to open '/data/app/~~eiZxkVE-MS9AP5Jsy1fccg==/cl.duoc.veterinariaapp-gwv55jntBn0tXfxyHoHHPA==/base.dm': No such file or directory
+12-10 17:50:27.152   606   626 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/androidx.activity.ComponentActivity for user 0: +673ms
+12-10 17:50:27.154   848   928 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@1e3f6b9
+12-10 17:50:27.175   606  1079 W InputManager-JNI: Input channel object '72d8aed Splash Screen cl.duoc.veterinariaapp.test (client)' was disposed without first being removed with the input manager!
+12-10 17:50:27.177   510   593 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 17:50:27.201 11575 11594 W SurfaceComposerClient: Sync transaction timed out waiting for commit callback.
+12-10 17:50:27.207   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.207   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.215  1084  1084 D BaseDepthController: setSurface:
+12-10 17:50:27.215  1084  1084 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 17:50:27.215  1084  1084 D BaseDepthController: 	mSurface: null
+12-10 17:50:27.215  1084  1084 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 17:50:27.216  1084  1084 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-10 17:50:27.216  1084  1084 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-10 17:50:27.216  1084  1084 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-10 17:50:27.216  1084  1084 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-10 17:50:27.216  1084  1084 D StatsLog: LAUNCHER_ONSTOP
+12-10 17:50:27.220  1084  1084 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 17:50:27.220  1084  1443 D OneSearchSuggestProvider: Shut down the binder channel
+12-10 17:50:27.223  1084  1084 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 17:50:27.223  1084 10917 I IPCThreadState: oneway function results for code 2 on binder at 0x7f20b9f7e770 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-10 17:50:27.235   848   928 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a21b90c
+12-10 17:50:27.241   606  1713 W InputManager-JNI: Input channel object 'e26b3f5 Splash Screen cl.duoc.veterinariaapp (client)' was disposed without first being removed with the input manager!
+12-10 17:50:27.253  1084  1084 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 17:50:27.271 11575 11575 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-10 17:50:27.375   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.375   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.486   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.487   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.501 11627 11627 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@2c21115
+12-10 17:50:27.505   606  1655 W InputManager-JNI: Input channel object '628d62b cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-10 17:50:27.511   606   725 I ImeTracker: cl.duoc.veterinariaapp:93c65e3: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:27.511   606   725 I ImeTracker: cl.duoc.veterinariaapp:93c65e3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:27.513   848  1009 D EGL_emulation: app_time_stats: avg=656.02ms min=76.53ms max=1235.52ms count=2
+12-10 17:50:27.514  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:27.519  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:27.519  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:27.520  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:27.521  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:27.529  1084  1084 I TopTaskTracker: onTaskRemoved: taskId=415
+12-10 17:50:27.532  1084  1084 I TopTaskTracker: onTaskRemoved: taskId=415
+12-10 17:50:27.550 11575 11581 I .veterinariaapp: Background concurrent mark compact GC freed 6165KB AllocSpace bytes, 4(16MB) LOS objects, 49% free, 8552KB/16MB, paused 2.479ms,18.921ms total 94.063ms
+12-10 17:50:27.590   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.590   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.633   467  3004 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 17:50:27.635   606  1713 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 17:50:27.694   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.694   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.720 11575 11575 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 17:50:27.720 11575 11575 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 17:50:27.799   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.799   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:27.866   467   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 17:50:27.903   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:27.906   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.025   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.025   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.128   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.128   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.135   606   725 I ImeTracker: cl.duoc.veterinariaapp:55e77e5d: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:28.135   606   725 I ImeTracker: cl.duoc.veterinariaapp:55e77e5d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:28.139  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:28.143  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:28.144  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:28.144  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:28.145  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:28.184   467  3004 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 17:50:28.185   606  1655 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 17:50:28.217 11575 11575 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@34c5c06
+12-10 17:50:28.239   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.240   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.254   606  1686 W InputManager-JNI: Input channel object 'd9e00f2 Pop-Up Window (client)' was disposed without first being removed with the input manager!
+12-10 17:50:28.343   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.343   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.361   606   725 I ImeTracker: cl.duoc.veterinariaapp:c4bd7542: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:28.362   606   725 I ImeTracker: cl.duoc.veterinariaapp:c4bd7542: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:28.366  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:28.368  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:28.369  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:28.372  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:28.372  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:28.429   606  1686 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 17:50:28.447   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.447   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.478 11575 11575 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 17:50:28.478 11575 11575 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 17:50:28.510 11575 11596 D EGL_emulation: app_time_stats: avg=99.48ms min=9.62ms max=390.55ms count=13
+12-10 17:50:28.552   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.552   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.616   467   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 17:50:28.654   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.655   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.760   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.760   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.862   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.862   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.882   606   725 I ImeTracker: cl.duoc.veterinariaapp:6fd2a15d: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:28.883   606   725 I ImeTracker: cl.duoc.veterinariaapp:6fd2a15d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:28.890  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:28.895  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:28.896  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:28.899  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:28.899  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:28.965 11575 11575 I ViewInteraction: Performing 'send keyCode: 4, metaState: 0 key event' action on view view.getRootView() to equal view
+12-10 17:50:28.967   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:28.967   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:28.983  1236  1236 I StylusModule: StylusModule.onUpdateToolType():770 Update tool type = 0
+12-10 17:50:29.071   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.071   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.162 11575 11575 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@8a3d0c1
+12-10 17:50:29.173   606  1713 W InputManager-JNI: Input channel object '1f935ab Pop-Up Window (client)' was disposed without first being removed with the input manager!
+12-10 17:50:29.179   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.179   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.254 11575 11575 I KeyEventActionBase: Back was pressed but there was no Activity stage transition in 150ms. Pressing back may trigger an activity stage transition if the activity is finished as a result. However, the activity may handle the back behavior in any number of other ways internally as well, such as popping the fragment back stack, dismissing a dialog, otherwise manually transacting fragments, etc.
+12-10 17:50:29.281   606   725 I ImeTracker: cl.duoc.veterinariaapp:ab01b25c: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:29.282   606   725 I ImeTracker: cl.duoc.veterinariaapp:ab01b25c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:29.283   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.283   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.285  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:29.290  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:29.290  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:29.291  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:29.292  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:29.318   467  3004 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 17:50:29.321   606  1713 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 17:50:29.371 11575 11575 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 17:50:29.371 11575 11575 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 17:50:29.387   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.387   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.490   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.492   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.543   467   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 17:50:29.594   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.594   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.695 11575 11596 D EGL_emulation: app_time_stats: avg=131.16ms min=33.84ms max=297.58ms count=9
+12-10 17:50:29.699   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.700   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.774   606   725 I ImeTracker: cl.duoc.veterinariaapp:8583af62: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:29.774   606   725 I ImeTracker: cl.duoc.veterinariaapp:8583af62: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:29.777  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:29.780  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:29.781  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:29.782  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:29.783  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:29.802   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.803   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.902   467  3004 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 17:50:29.903   606  1655 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 17:50:29.907   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:29.907   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:29.932 11575 11575 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@72fa16d
+12-10 17:50:29.999   606  1655 W InputManager-JNI: Input channel object 'f863c4e Pop-Up Window (client)' was disposed without first being removed with the input manager!
+12-10 17:50:30.015   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.015   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.119   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.119   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.131   606   725 I ImeTracker: cl.duoc.veterinariaapp:1d7e0c37: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:30.132   606   725 I ImeTracker: cl.duoc.veterinariaapp:1d7e0c37: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:30.134  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:30.140  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:30.140  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:30.143  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:30.144  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:30.223   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.224   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.226   467   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 17:50:30.246   467  3004 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 17:50:30.250   606  1686 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 17:50:30.281   467   563 D AudioFlinger: mixer(0x77f0b7a5a8e0) throttle end: throttle time(6)
+12-10 17:50:30.296 11575 11575 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 17:50:30.296 11575 11575 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 17:50:30.314   467   563 D AudioFlinger: mixer(0x77f0b7a5a8e0) throttle end: throttle time(1)
+12-10 17:50:30.326   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.326   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.431   467   563 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 17:50:30.432   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.432   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.535   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.535   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.647   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.647   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.747 11575 11596 D EGL_emulation: app_time_stats: avg=124.68ms min=23.44ms max=316.32ms count=8
+12-10 17:50:30.752   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.752   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.753   606   725 I ImeTracker: cl.duoc.veterinariaapp:c2f2713a: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 17:50:30.754   606   725 I ImeTracker: cl.duoc.veterinariaapp:c2f2713a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 17:50:30.797  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 17:50:30.802  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 17:50:30.803  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 17:50:30.805  1236  1236 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 17:50:30.807  1236  1236 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 17:50:30.850   606  1655 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10225, packageName = null, attributionTag = null, token = android.os.Binder@2828430, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 17:50:30.855   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.855   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.867 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: PAUSED
+12-10 17:50:30.867 11575 11575 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@f82153
+12-10 17:50:30.869  1084  1084 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=417, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-10 17:50:30.873   848   930 D SplashScreenView: Build android.window.SplashScreenView{21d7e96 V.E...... ......ID 0,0-0,0}
+12-10 17:50:30.873   848   930 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 17:50:30.873   848   930 D SplashScreenView: Branding: view: android.view.View{124ca17 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 17:50:30.873   510   592 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 17:50:30.884   401   463 I netd    : tetherGetStats() -> {[]} <0.54ms>
+12-10 17:50:30.926   473   473 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 17:50:30.934 11627 11641 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-10 17:50:30.934 11627 11641 I EGL_emulation: Opening libGLESv2_emulation.so
+12-10 17:50:30.967   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:30.967   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:30.972 11627 11641 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 17:50:30.972 11627 11641 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 17:50:31.072   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.072   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.175   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.175   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.279   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.279   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.439   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.440   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.541   606  1686 W system_server: Long monitor contention with owner android.anim (630) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 332ms
+12-10 17:50:31.543   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.543   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.549   606   626 W ziparchive: Unable to open '/data/app/~~yhgALzRqdzIOkg2hCVNmFQ==/cl.duoc.veterinariaapp.test-3_cNemE9gOJQ9BhpktvcbA==/base.dm': No such file or directory
+12-10 17:50:31.551   606  1655 W system_server: Long monitor contention with owner android.anim (630) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=1 in void com.android.server.wm.WindowOrganizerController.finishTransition(android.os.IBinder, android.window.WindowContainerTransaction) for 262ms
+12-10 17:50:31.553   606   626 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +699ms
+12-10 17:50:31.554 11575 11575 D VRI[Pop-Up Window]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 17:50:31.567  1084  1084 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=229, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-10 17:50:31.583  1084  1084 D StatsLog: LAUNCHER_ONRESUME
+12-10 17:50:31.584  1084  1115 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 17:50:31.595   606  1347 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-10 17:50:31.596  1084  1084 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-10 17:50:31.598  1084  1443 D OneSearchSuggestProvider: 	... 8 more
+12-10 17:50:31.600  1084  1443 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=409, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@d3424ea
+12-10 17:50:31.613   848  1009 D EGL_emulation: app_time_stats: avg=2027.64ms min=32.12ms max=4023.15ms count=2
+12-10 17:50:31.615   473   473 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 17:50:31.624  1310  1709 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 17:50:31.630  1084  1084 D BaseDepthController: setSurface:
+12-10 17:50:31.630  1084  1084 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 17:50:31.630  1084  1084 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x90049b4
+12-10 17:50:31.643  1310  1709 I AiAiEcho: EchoTargets: 
+12-10 17:50:31.643  1310  1709 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 17:50:31.643  1310  1709 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 17:50:31.644  1310  1709 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 17:50:31.645  1310  1709 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 17:50:31.648  1486  1486 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 17:50:31.651   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.651   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.657  1310  1709 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 17:50:31.663 11575 11575 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 17:50:31.758   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.758   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.782 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: STOPPED
+12-10 17:50:31.783 11575 11575 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@f82153
+12-10 17:50:31.795 11575 11575 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@1027427
+12-10 17:50:31.808   606   961 W InputManager-JNI: Input channel object '605e057 Pop-Up Window (client)' was disposed without first being removed with the input manager!
+12-10 17:50:31.816 11575 11575 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@f82153 in: DESTROYED
+12-10 17:50:31.817 11575 11575 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 17:50:31.819 11575 11575 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@af3b5a7
+12-10 17:50:31.821 11575 11594 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@ecee8bf]
+12-10 17:50:31.864   410 12048 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 17:50:31.864   410 12048 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 17:50:31.899   606   961 W InputManager-JNI: Input channel object '688242e cl.duoc.veterinariaapp/androidx.activity.ComponentActivity (client)' was disposed without first being removed with the input manager!
+12-10 17:50:31.933 11575 11594 I TestRunner: finished: elMenuNavegaSeCierraYReflejaLaPestanaVisible(cl.duoc.veterinariaapp.NavegacionSemana6Test)

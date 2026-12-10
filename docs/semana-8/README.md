@@ -1,6 +1,6 @@
 # Semana 8: línea base técnica
 
-Este directorio documenta la auditoría técnica de la Fase 1 de la Semana 8 y la línea base sobre la que se desarrollarán las ampliaciones posteriores. La Fase 2, que incorpora la persistencia local con Room, se documenta en [`fase-2/`](fase-2/README.md); el contenido de esta página y de los documentos de Fase 1 se conserva como registro histórico de la línea base. La fase fue exclusivamente diagnóstica: no se modificó código productivo, pruebas, dependencias, manifiestos ni configuración Gradle.
+Este directorio documenta la auditoría técnica de la Fase 1 de la Semana 8 y la línea base sobre la que se desarrollarán las ampliaciones posteriores. La Fase 2, que incorpora la persistencia local con Room, se documenta en [`fase-2/`](fase-2/README.md), y la Fase 3, que incorpora Activities e Intents, en [`fase-3/`](fase-3/README.md); el contenido de esta página y de los documentos de Fase 1 se conserva como registro histórico de la línea base. La fase fue exclusivamente diagnóstica: no se modificó código productivo, pruebas, dependencias, manifiestos ni configuración Gradle.
 
 ## Referencia
 
@@ -47,3 +47,4 @@ Los documentos de esta carpeta son vigentes para la línea base indicada. La doc
 | Fase | Documento | Contenido |
 |---|---|---|
 | Fase 2 | [Persistencia local y estado compartido](fase-2/README.md) | Diseño, esquema, pruebas, validación, trazabilidad y evidencias de la incorporación de Room. |
+| Fase 3 | [Activities, Intents e integración externa](fase-3/README.md) | Activity de detalle de pedidos, Intents explícito e implícito, enlace `veterinariaapp://pedidos`, validación de entradas externas, pruebas, validación y evidencias. |
