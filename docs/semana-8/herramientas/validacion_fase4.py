@@ -16,7 +16,8 @@ Las solicitudes externas se emiten desde el proceso ``shell`` de ADB y la interf
    con la aplicación en segundo plano, de forma consecutiva y con la aplicación cerrada; envía una
    URI no admitida con la agenda visible y comprueba el botón Atrás.
 6. Finaliza el proceso con ``am kill`` con la agenda abierta, registra los PID, lo reinicia sin borrar
-   datos y recupera las citas y sus estados.
+   datos y recupera las citas y sus estados; vuelve a finalizarlo con la agenda abierta y envía el
+   enlace, que debe mostrar el historial en un proceso nuevo.
 7. Compara la base comercial con la inicial y busca en el Logcat del UID de la aplicación los datos
    ficticios ingresados.
 
@@ -211,6 +212,38 @@ def main():
     return 1 if fallidas else 0
 
 
+def finalizar_proceso(disp, intentos=10):
+    """Pasa la aplicación a segundo plano y la finaliza con ``am kill``.
+
+    ``am kill`` solo finaliza procesos que el sistema ya considera en segundo plano; tras pulsar Inicio,
+    la transición puede tardar en completarse, sobre todo en un emulador con carga. Por eso la orden se
+    repite, con un intervalo de un segundo, hasta que no quede proceso o se agoten los intentos.
+    Devuelve el número de órdenes enviadas.
+    """
+    disp.shell("input", "keyevent", "KEYCODE_HOME")
+    time.sleep(2)
+    for intento in range(1, intentos + 1):
+        disp.shell("am", "kill", PAQUETE)
+        time.sleep(1)
+        if disp.pid() == "":
+            return intento
+    return intentos
+
+
+def pila_estable(v, condicion, segundos=10):
+    """Componentes de la pila cuando cumplen ``condicion`` o, si no ocurre en el plazo, los últimos leídos.
+
+    ``am start -W`` retorna cuando termina el receptor del enlace, antes de que el sistema complete el
+    reenvío a MainActivity y finalice las Activities que tenía encima.
+    """
+    limite = time.time() + segundos
+    componentes = [c for c, _ in v.pila()]
+    while not condicion(componentes) and time.time() < limite:
+        time.sleep(0.5)
+        componentes = [c for c, _ in v.pila()]
+    return componentes
+
+
 def ejecutar(v):
     disp = v.disp
     disp.shell("settings", "put", "system", "accelerometer_rotation", "0")
@@ -383,16 +416,16 @@ def ejecutar(v):
     # --- 13. URI con AgendaActivity visible ---
     v.ok("F13 AgendaActivity visible antes del enlace", v.superior() == AGENDA)
     salida = v.am_start("-a", "android.intent.action.VIEW", "-d", ENLACE, "--es", "cl.duoc.veterinariaapp.extra.ID_PEDIDO", "PED-001")
-    v.datos["enlace_con_agenda"] = {"salida": salida.strip(), "superior": v.superior(), "pila": v.pila()}
     v.ok("F13 El enlace muestra el historial en MainActivity",
          v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos") and disp.contiene("Abrir pedido PED-001"))
-    componentes = [c for c, _ in v.pila()]
+    componentes = pila_estable(v, lambda c: AGENDA not in c and RECEPTOR not in c)
+    v.datos["enlace_con_agenda"] = {"salida": salida.strip(), "superior": v.superior(), "pila": v.pila()}
     v.ok("F13 La agenda se cierra y queda una sola MainActivity", AGENDA not in componentes and componentes.count(PRINCIPAL) == 1)
     v.ok("F13 El receptor no queda en la pila", RECEPTOR not in componentes)
     v.ok("F13 Mismo proceso", disp.pid() == pid)
     v.captura("enlace-con-agenda-visible")
     salida = v.am_start("-a", "android.intent.action.VIEW", "-d", ENLACE)
-    componentes = [c for c, _ in v.pila()]
+    componentes = pila_estable(v, lambda c: RECEPTOR not in c and c.count(PRINCIPAL) == 1)
     v.ok("F13 Enlace consecutivo sin duplicar MainActivity",
          disp.esperar("Historial de pedidos") and componentes.count(PRINCIPAL) == 1 and RECEPTOR not in componentes)
 
@@ -405,17 +438,18 @@ def ejecutar(v):
     # Aplicación en segundo plano.
     salida = v.am_start("-a", "android.intent.action.VIEW", "-d", ENLACE)
     v.ok("F13 Enlace con la aplicación en segundo plano",
-         v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos") and [c for c, _ in v.pila()].count(PRINCIPAL) == 1)
+         v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos")
+         and pila_estable(v, lambda c: RECEPTOR not in c and c.count(PRINCIPAL) == 1).count(PRINCIPAL) == 1)
 
     # --- 14. URI con DetallePedidoActivity visible ---
     disp.tocar("Abrir pedido PED-001")
     v.ok("F14 DetallePedidoActivity visible", v.esperar_superior(DETALLE) and disp.esperar("Pedido PED-001"))
     salida = v.am_start("-a", "android.intent.action.VIEW", "-d", ENLACE)
+    historial = v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos")
+    componentes = pila_estable(v, lambda c: DETALLE not in c and RECEPTOR not in c)
     v.datos["enlace_con_detalle"] = {"salida": salida.strip(), "superior": v.superior(), "pila": v.pila()}
-    componentes = [c for c, _ in v.pila()]
     v.ok("F14 El enlace muestra el historial y cierra el detalle",
-         v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos") and DETALLE not in componentes
-         and componentes.count(PRINCIPAL) == 1)
+         historial and DETALLE not in componentes and RECEPTOR not in componentes and componentes.count(PRINCIPAL) == 1)
     v.captura("enlace-con-detalle-visible")
 
     # --- 15. URI no admitida con la agenda visible ---
@@ -446,10 +480,7 @@ def ejecutar(v):
     base_antes = leer_todo(disp)
     pid_inicial = disp.pid()
     v.datos["pid_antes_de_finalizar"] = pid_inicial
-    disp.shell("input", "keyevent", "KEYCODE_HOME")
-    time.sleep(2)
-    disp.shell("am", "kill", PAQUETE)
-    time.sleep(2)
+    v.datos["ordenes_am_kill"] = finalizar_proceso(disp)
     v.datos["pid_tras_finalizar"] = disp.pid()
     v.ok("F09 Proceso finalizado con am kill", disp.pid() == "")
     v.ok("F09 Ningún proceso del paquete", disp.shell("ps", "-A", "-o", "PID,NAME", permitir_error=True).count(PAQUETE) == 0)
@@ -482,6 +513,22 @@ def ejecutar(v):
     v.ok("F10 Reprogramación persistida (inicio, duración, observaciones)",
          reprogramada and reprogramada[0][4:8] == (v.epoch(plan["reprogramada"][0]), 45, "PROGRAMADA", OBSERVACION))
     v.ok("F15 Tres citas en total", len(citas_finales) == 3)
+
+    # --- Enlace recibido después de finalizar el proceso con la agenda abierta ---
+    v.ok("F13 AgendaActivity abierta antes de la segunda finalización", v.superior() == AGENDA)
+    pid_previo = disp.pid()
+    v.datos["ordenes_am_kill_segunda_finalizacion"] = finalizar_proceso(disp)
+    v.datos["pid_segunda_finalizacion"] = [pid_previo, disp.pid()]
+    v.ok("F13 Proceso finalizado antes del enlace", disp.pid() == "")
+    salida = v.am_start("-a", "android.intent.action.VIEW", "-d", ENLACE)
+    v.ok("F13 Tras finalizar el proceso, el enlace muestra el historial",
+         v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos") and disp.contiene("Abrir pedido PED-001"))
+    componentes = pila_estable(v, lambda c: AGENDA not in c and RECEPTOR not in c)
+    v.datos["enlace_tras_finalizar"] = {"salida": salida.strip(), "superior": v.superior(), "pila": v.pila(), "pid": disp.pid()}
+    v.ok("F13 Tras finalizar el proceso, sin agenda ni MainActivity duplicada",
+         AGENDA not in componentes and componentes.count(PRINCIPAL) == 1 and disp.pid() not in ("", pid_previo))
+    v.captura("enlace-tras-finalizar-proceso")
+    v.ok("F15 Sin mutaciones por el enlace tras finalizar", leer_todo(disp)[:2] == (comercial_final, citas_finales))
 
     # --- Logcat: los datos ficticios ingresados no se registran desde el proceso de la aplicación ---
     # La búsqueda se limita al UID del paquete: ``uiautomator dump`` (otro proceso) registra los textos

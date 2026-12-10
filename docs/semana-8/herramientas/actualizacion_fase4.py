@@ -30,7 +30,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from supervivencia_proceso import Dispositivo, PAQUETE  # noqa: E402
 from validacion_fase3 import CLIENTE, CORREO, PRINCIPAL, ajustes, preparar, restablecer  # noqa: E402
-from validacion_fase4 import AGENDA, MOTIVO, Agenda, leer_todo  # noqa: E402
+from validacion_fase4 import AGENDA, MOTIVO, Agenda, finalizar_proceso, leer_todo  # noqa: E402
 
 MASCOTA = "Nala"
 
@@ -138,10 +138,7 @@ def ejecutar(v, opciones):
     v.ok("Cita registrada tras la actualización", v.registrar(MASCOTA, inicio, 30))
     v.captura("actualizada-agenda-con-cita")
     pid = disp.pid()
-    disp.shell("input", "keyevent", "KEYCODE_HOME")
-    time.sleep(2)
-    disp.shell("am", "kill", PAQUETE)
-    time.sleep(2)
+    v.datos["ordenes_am_kill"] = finalizar_proceso(disp)
     v.datos["pid_antes_y_despues"] = [pid, disp.pid()]
     v.ok("Proceso finalizado", disp.pid() == "")
     v.am_start("-n", PRINCIPAL, "-a", "android.intent.action.MAIN", "-c", "android.intent.category.LAUNCHER")
