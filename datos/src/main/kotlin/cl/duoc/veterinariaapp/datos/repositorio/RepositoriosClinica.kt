@@ -1,13 +1,17 @@
 package cl.duoc.veterinariaapp.datos.repositorio
 
+import cl.duoc.veterinariaapp.datos.Cita
 import cl.duoc.veterinariaapp.datos.Cliente
+import cl.duoc.veterinariaapp.datos.DuracionCita
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.ImportesLinea
 import cl.duoc.veterinariaapp.datos.LineaPedido
 import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.datos.Producto
 import cl.duoc.veterinariaapp.datos.ResumenClinica
+import cl.duoc.veterinariaapp.datos.SolicitudCita
 import kotlinx.coroutines.flow.StateFlow
+import java.time.Instant
 
 /**
  * Base de los contratos de la clínica.
@@ -59,11 +63,22 @@ interface RepositorioPedidos : RepositorioSesion {
     fun pedido(idPedido: String): Pedido?
 }
 
-interface RepositorioRegistro : RepositorioPedidos {
+/**
+ * Consulta de clientes registrados y de la selección compartida, sin operaciones de escritura.
+ * La comparten el registro comercial y la agenda (Fase 4).
+ */
+interface ConsultaClientes : RepositorioSesion {
+    fun clientesRegistrados(): List<Cliente>
+
+    /** Cliente seleccionado vigente, o `null` si no hay selección o el cliente ya no existe. */
+    fun clienteSeleccionado(): Cliente?
+}
+
+interface RepositorioRegistro : RepositorioPedidos, ConsultaClientes {
     /** Consulta conjunta de clientes, carrito, cotización, historial y selección en una revisión coherente. */
     fun registro(): DatosRegistro
     fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean
-    fun clientesRegistrados(): List<Cliente>
+    override fun clientesRegistrados(): List<Cliente>
     fun buscarCliente(cliente: Cliente): Cliente?
     fun carritoActual(): EstadoCarrito
     fun agregarAlCarrito(producto: Producto, cantidad: Int)
@@ -82,7 +97,51 @@ interface RepositorioRegistro : RepositorioPedidos {
     fun seleccionarCliente(cliente: Cliente): Cliente
 
     /** Cliente seleccionado vigente, o `null` si no hay selección o el cliente ya no existe. */
-    fun clienteSeleccionado(): Cliente?
+    override fun clienteSeleccionado(): Cliente?
+}
+
+/**
+ * Consulta de la agenda veterinaria (Fase 4), sin operaciones de escritura.
+ *
+ * Los cambios se observan mediante [revision], compartida con el resto de la sesión: cambia solo
+ * después de confirmar una mutación efectiva. Las consultas son también los puntos de integración
+ * previstos para una fase posterior de recordatorios: [cita] por identificador,
+ * [programadasDesde] para las citas futuras y [citas] para detectar reprogramaciones y cancelaciones.
+ */
+interface ConsultaAgenda : ConsultaClientes {
+    /** Todas las citas, en orden cronológico de inicio y luego por identificador. */
+    fun citas(): List<Cita>
+
+    fun cita(id: Long): Cita?
+
+    /** Citas programadas cuyo inicio es posterior a [desde], en orden cronológico. */
+    fun programadasDesde(desde: Instant): List<Cita>
+
+    /**
+     * Indica si `[inicio, inicio + duracion)` está libre de citas programadas, ignorando la cita
+     * [excluir]. Es informativa: el registro y la reprogramación vuelven a comprobarlo en su transacción.
+     */
+    fun disponible(inicio: Instant, duracion: DuracionCita, excluir: Long? = null): Boolean
+}
+
+/**
+ * Mutaciones de la agenda. Cada operación valida las reglas de `ReglasAgenda` y comprueba la
+ * disponibilidad en la misma transacción (o sección crítica) en que escribe, de modo que dos
+ * solicitudes concurrentes no pueden producir citas solapadas. Ante un rechazo lanzan
+ * [cl.duoc.veterinariaapp.datos.RechazoCita] y no modifican datos.
+ */
+interface RepositorioAgenda : ConsultaAgenda {
+    /** Registra una cita [cl.duoc.veterinariaapp.datos.EstadoCita.PROGRAMADA] y la devuelve con su identificador. */
+    fun registrarCita(solicitud: SolicitudCita): Cita
+
+    /** Cambia el inicio y la duración de una cita programada; conserva su identificador y sus demás datos. */
+    fun reprogramarCita(id: Long, inicio: Instant, duracion: DuracionCita): Cita
+
+    /** Marca como atendida una cita programada cuya hora de inicio ya llegó. */
+    fun atenderCita(id: Long): Cita
+
+    /** Cancela una cita programada; la cita se conserva y libera su intervalo. */
+    fun cancelarCita(id: Long): Cita
 }
 
 internal data class InstantaneaClinica(
