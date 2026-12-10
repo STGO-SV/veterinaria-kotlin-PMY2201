@@ -4,6 +4,7 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import cl.duoc.veterinariaapp.datos.ResumenClinica
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioResumen
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -12,6 +13,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 internal data class EstadoInicio(
     val resumen: ResumenClinica = ResumenClinica(0, 0, null),
@@ -21,7 +23,8 @@ internal data class EstadoInicio(
 internal class MainViewModel(
     repositorio: RepositorioResumen,
     scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
-    dispatcher: CoroutineDispatcher = Dispatchers.Default,
+    dispatcher: CoroutineDispatcher = Dispatchers.IO,
+    almacenamiento: CoroutineDispatcher = Dispatchers.IO,
     preparar: suspend () -> Unit = ::esperarLatenciaDeDemostracion
 ) : ViewModel(scope) {
     private val mutableEstado = MutableStateFlow(EstadoInicio())
@@ -33,14 +36,18 @@ internal class MainViewModel(
 
     init {
         viewModelScope.launch {
+            // Cada revisión publicada corresponde a cambios ya confirmados; la lectura ocurre fuera del hilo principal.
             repositorio.revision.collect {
-                runCatching { repositorio.resumen() }
-                    .onSuccess { resumen -> mutableEstado.update { it.copy(resumen = resumen) } }
-                    .onFailure {
-                        mutableEstado.update { actual ->
-                            if (actual.fase == FaseConsulta.CARGANDO) actual else actual.copy(fase = FaseConsulta.ERROR)
-                        }
+                try {
+                    val resumen = withContext(almacenamiento) { repositorio.resumen() }
+                    mutableEstado.update { it.copy(resumen = resumen) }
+                } catch (cancelacion: CancellationException) {
+                    throw cancelacion
+                } catch (_: Exception) {
+                    mutableEstado.update { actual ->
+                        if (actual.fase == FaseConsulta.CARGANDO) actual else actual.copy(fase = FaseConsulta.ERROR)
                     }
+                }
             }
         }
     }

@@ -2,14 +2,23 @@ package cl.duoc.veterinariaapp.datos
 
 import cl.duoc.veterinariaapp.utilidades.rangoCantidadArticulos
 
+/**
+ * Cantidad resultante de agregar [cantidad] unidades a una línea que ya tenía [anterior].
+ *
+ * Regla compartida por todas las implementaciones del carrito: cada incorporación debe estar
+ * dentro de [rangoCantidadArticulos] y la suma no puede desbordarse.
+ */
+fun cantidadAgregada(anterior: Int, cantidad: Int): Int {
+    require(cantidad in rangoCantidadArticulos) { "La cantidad por línea debe estar entre 1 y 100." }
+    return Math.addExact(anterior, cantidad)
+}
+
 /** Opera con las fichas canónicas que entrega el catálogo de la clínica. */
 internal class Carrito(private val inventario: Inventario) {
     private val lineas = linkedMapOf<Producto, LineaPedido>()
 
     fun agregar(producto: Producto, cantidad: Int) {
-        require(cantidad in rangoCantidadArticulos) { "La cantidad por línea debe estar entre 1 y 100." }
-        val anterior = lineas[producto]?.cantidad ?: 0
-        guardar(LineaPedido(producto, Math.addExact(anterior, cantidad)))
+        guardar(LineaPedido(producto, cantidadAgregada(lineas[producto]?.cantidad ?: 0, cantidad)))
     }
 
     fun modificarCantidad(producto: Producto, cantidad: Int): Boolean {

@@ -31,34 +31,21 @@ import androidx.test.ext.junit.runners.AndroidJUnit4
 import androidx.test.platform.app.InstrumentationRegistry
 import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
+import org.junit.Before
 import org.junit.Rule
 import org.junit.Test
-import org.junit.rules.ExternalResource
 import org.junit.rules.RuleChain
 import org.junit.runner.RunWith
 
 @RunWith(AndroidJUnit4::class)
 class ClinicaComposeTest {
     private val compose = createAndroidComposeRule<MainActivity>()
-    private val sesionPorPrueba = object : ExternalResource() {
-        private lateinit var aplicacion: VeterinariaApplication
-        private lateinit var anteriores: DependenciasClinica
-
-        override fun before() {
-            val instrumentacion = InstrumentationRegistry.getInstrumentation()
-            aplicacion = instrumentacion.targetContext.applicationContext as VeterinariaApplication
-            instrumentacion.runOnMainSync {
-                anteriores = aplicacion.dependencias
-                aplicacion.dependencias = DependenciasClinica()
-            }
-        }
-
-        override fun after() {
-            InstrumentationRegistry.getInstrumentation().runOnMainSync { aplicacion.dependencias = anteriores }
-        }
-    }
+    // Fase 2: cada caso usa un grafo persistente sobre una base Room aislada (antes, una sesión en memoria).
+    private val sesionPorPrueba = GrafoPersistenteDePrueba()
     @get:Rule val reglas: RuleChain = RuleChain.outerRule(sesionPorPrueba).around(compose)
     private val antiparasitario = "Antiparasitario (gatos y perros)"
+
+    @Before fun esperarAlmacenamiento() = compose.registerIdlingResource(sesionPorPrueba.despachador)
 
     @Test fun registraSeleccionaYConfirmaLaCompraDesdeElCatalogo() {
         compose.onNodeWithText("Todavía no hay clientes registrados.").assertIsDisplayed()
@@ -299,7 +286,7 @@ class ClinicaComposeTest {
 
     @Test fun historialMuestraElPedidoYConservaElDetalleSinAfectarLaCompra() {
         abrirPestana("PEDIDOS")
-        compose.onNodeWithText("Los pedidos se guardan en memoria durante esta sesión.").assertIsDisplayed()
+        compose.onNodeWithText("Los pedidos confirmados se conservan en este dispositivo.").assertIsDisplayed()
         compose.onNodeWithText("Todavía no hay pedidos confirmados.").assertIsDisplayed()
 
         abrirPestana("CLIENTES")

@@ -6,6 +6,7 @@ import cl.duoc.veterinariaapp.datos.CategoriaProducto
 import cl.duoc.veterinariaapp.datos.Producto
 import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioCatalogo
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -14,6 +15,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 internal data class EstadoConsultaCatalogo(
     val catalogo: CatalogoClinica = CatalogoClinica(emptyList(), emptyMap()),
@@ -25,7 +27,8 @@ internal data class EstadoConsultaCatalogo(
 internal class ConsultaViewModel(
     private val repositorio: RepositorioCatalogo,
     scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
-    dispatcher: CoroutineDispatcher = Dispatchers.Default
+    dispatcher: CoroutineDispatcher = Dispatchers.IO,
+    private val almacenamiento: CoroutineDispatcher = Dispatchers.IO
 ) : ViewModel(scope) {
     private val mutableEstado = MutableStateFlow(EstadoConsultaCatalogo())
     val estado = mutableEstado.asStateFlow()
@@ -38,13 +41,16 @@ internal class ConsultaViewModel(
     init {
         viewModelScope.launch {
             repositorio.revision.collect {
-                runCatching { repositorio.catalogo() }
-                    .onSuccess { catalogo -> mutableEstado.update { it.copy(catalogo = catalogo) } }
-                    .onFailure {
-                        mutableEstado.update { actual ->
-                            if (actual.fase == FaseConsulta.CARGANDO) actual else actual.copy(fase = FaseConsulta.ERROR)
-                        }
+                try {
+                    val catalogo = withContext(almacenamiento) { repositorio.catalogo() }
+                    mutableEstado.update { it.copy(catalogo = catalogo) }
+                } catch (cancelacion: CancellationException) {
+                    throw cancelacion
+                } catch (_: Exception) {
+                    mutableEstado.update { actual ->
+                        if (actual.fase == FaseConsulta.CARGANDO) actual else actual.copy(fase = FaseConsulta.ERROR)
                     }
+                }
             }
         }
     }
@@ -59,16 +65,20 @@ internal class ConsultaViewModel(
             val aviso = if (neto == null || existencias == null) {
                 Aviso(R.string.error_numeros_producto, error = true)
             } else {
-                try {
-                    if (repositorio.registrarProducto(Producto(nombre, neto, categoria), existencias)) {
-                        Aviso(R.string.producto_registrado)
-                    } else {
-                        Aviso(R.string.producto_duplicado, error = true)
+                withContext(almacenamiento) {
+                    try {
+                        if (repositorio.registrarProducto(Producto(nombre, neto, categoria), existencias)) {
+                            Aviso(R.string.producto_registrado)
+                        } else {
+                            Aviso(R.string.producto_duplicado, error = true)
+                        }
+                    } catch (_: IllegalArgumentException) {
+                        Aviso(R.string.error_producto, error = true)
+                    } catch (_: ArithmeticException) {
+                        Aviso(R.string.error_importes, error = true)
+                    } catch (_: RuntimeException) {
+                        Aviso(R.string.error_almacenamiento, error = true)
                     }
-                } catch (_: IllegalArgumentException) {
-                    Aviso(R.string.error_producto, error = true)
-                } catch (_: ArithmeticException) {
-                    Aviso(R.string.error_importes, error = true)
                 }
             }
             mutableEstado.update {

@@ -18,6 +18,9 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
+import kotlinx.coroutines.withContext
 
 private const val DIGITOS_TELEFONO_CLIENTE = 9
 
@@ -28,24 +31,40 @@ internal data class FormularioCliente(
     val direccion: String = ""
 )
 
+/**
+ * Estado de presentación del registro. Distingue:
+ * - datos comerciales y selección compartida de cliente ([datos]), leídos del repositorio;
+ * - estado de formulario ([formulario]), propio de esta pantalla;
+ * - estado de operación, carga y errores ([confirmando], [aviso], [errorPendiente], [faseHistorial]).
+ */
 internal data class EstadoRegistro(
     val datos: DatosRegistro = DatosRegistro(emptyList(), EstadoCarrito(emptyList(), null, emptyMap()), emptyList()),
     val formulario: FormularioCliente = FormularioCliente(),
-    val clienteSeleccionado: Cliente? = null,
     val confirmando: Boolean = false,
     val aviso: Aviso? = null,
     val errorPendiente: Aviso? = null,
     val faseHistorial: FaseConsulta? = null
-)
+) {
+    /** Selección compartida vigente. Pertenece al repositorio, no a esta instancia del ViewModel. */
+    val clienteSeleccionado: Cliente? get() = datos.clienteSeleccionado
+}
 
 internal class RegistroViewModel(
     private val repositorio: RepositorioRegistro,
     scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
-    dispatcher: CoroutineDispatcher = Dispatchers.Default,
+    dispatcher: CoroutineDispatcher = Dispatchers.IO,
+    private val almacenamiento: CoroutineDispatcher = Dispatchers.IO,
     preparar: suspend () -> Unit = ::esperarLatenciaDeDemostracion
 ) : ViewModel(scope) {
     private val mutableEstado = MutableStateFlow(EstadoRegistro())
     val estado = mutableEstado.asStateFlow()
+
+    /**
+     * Serializa las operaciones y las lecturas por revisión de este ViewModel. Cada publicación
+     * se basa en una lectura posterior a la anterior, por lo que un resultado antiguo no puede
+     * reemplazar a uno más reciente.
+     */
+    private val publicacion = Mutex()
 
     private val historial = ConsultaVisible(viewModelScope, repositorio.revision, dispatcher, preparar, ::leerRegistro) {
         fase, datos -> mutableEstado.update { it.copy(faseHistorial = fase, datos = datos ?: it.datos) }
@@ -55,8 +74,10 @@ internal class RegistroViewModel(
         viewModelScope.launch {
             repositorio.revision.collect {
                 try {
-                    val datos = leerRegistro()
-                    mutableEstado.update { it.copy(datos = datos) }
+                    publicacion.withLock {
+                        val datos = withContext(almacenamiento) { leerRegistro() }
+                        mutableEstado.update { it.copy(datos = datos) }
+                    }
                 } catch (cancelacion: CancellationException) {
                     throw cancelacion
                 } catch (_: Exception) {
@@ -94,9 +115,9 @@ internal class RegistroViewModel(
         }
     }
 
+    /** Actualiza la selección compartida; los demás componentes la reciben mediante la revisión del repositorio. */
     fun seleccionarCliente(cliente: Cliente) = operar(R.string.error_cliente) {
-        val seleccionado = requireNotNull(repositorio.buscarCliente(cliente))
-        mutableEstado.update { it.copy(clienteSeleccionado = seleccionado) }
+        repositorio.seleccionarCliente(cliente)
         null
     }
 
@@ -126,17 +147,19 @@ internal class RegistroViewModel(
         if (actual.confirmando || actual.datos.carrito.lineas.isEmpty()) return
         val cliente = actual.clienteSeleccionado
         if (cliente == null) {
-            publicar(Aviso(R.string.error_cliente, error = true), revisarCotizacion = true)
+            publicar(Aviso(R.string.error_cliente, error = true), actual.datos, revisarCotizacion = true)
             return
         }
         mutableEstado.update { it.copy(confirmando = true, aviso = null) }
         viewModelScope.launch {
             try {
-                val aviso = intentar(R.string.error_confirmacion) {
-                    val pedido = repositorio.confirmarPedido(cliente)
-                    Aviso(R.string.pedido_confirmado, argumento = pedido.idPedido)
+                publicacion.withLock {
+                    val (aviso, datos) = ejecutar(R.string.error_confirmacion) {
+                        val pedido = repositorio.confirmarPedido(cliente)
+                        Aviso(R.string.pedido_confirmado, argumento = pedido.idPedido)
+                    }
+                    publicar(aviso, datos, revisarCotizacion = true, finConfirmacion = true)
                 }
-                publicar(aviso, revisarCotizacion = true, finConfirmacion = true)
             } finally {
                 mutableEstado.update { it.copy(confirmando = false) }
             }
@@ -153,8 +176,31 @@ internal class RegistroViewModel(
 
     private fun operar(@StringRes errorEntrada: Int, revisarCotizacion: Boolean = false, accion: () -> Aviso?) {
         if (estado.value.confirmando) return
-        viewModelScope.launch { publicar(intentar(errorEntrada, accion), revisarCotizacion) }
+        viewModelScope.launch {
+            publicacion.withLock {
+                val (aviso, datos) = ejecutar(errorEntrada, accion)
+                publicar(aviso, datos, revisarCotizacion)
+            }
+        }
     }
+
+    /**
+     * Ejecuta la escritura y la lectura posterior en el dispatcher de almacenamiento. La lectura
+     * ocurre después de que el repositorio confirma la escritura; si falla, se conservan los datos
+     * publicados y se informa el error.
+     */
+    private suspend fun ejecutar(@StringRes errorEntrada: Int, accion: () -> Aviso?): Pair<Aviso?, DatosRegistro?> =
+        withContext(almacenamiento) {
+            val aviso = intentar(errorEntrada, accion)
+            val datos = try {
+                leerRegistro()
+            } catch (cancelacion: CancellationException) {
+                throw cancelacion
+            } catch (_: Exception) {
+                null
+            }
+            aviso to datos
+        }
 
     private fun intentar(@StringRes errorEntrada: Int, accion: () -> Aviso?): Aviso? = try {
         accion()
@@ -164,13 +210,17 @@ internal class RegistroViewModel(
         Aviso(errorEntrada, error = true)
     } catch (_: ArithmeticException) {
         Aviso(R.string.error_importes, error = true)
+    } catch (_: RuntimeException) {
+        // Fallos del almacenamiento: la transacción se revirtió y no hubo cambios.
+        Aviso(R.string.error_almacenamiento, error = true)
     }
 
-    private fun publicar(aviso: Aviso?, revisarCotizacion: Boolean, finConfirmacion: Boolean = false) {
-        val datos = leerRegistro()
+    private fun publicar(aviso: Aviso?, leidos: DatosRegistro?, revisarCotizacion: Boolean, finConfirmacion: Boolean = false) {
         mutableEstado.update { previo ->
+            val datos = leidos ?: previo.datos
             val error = when {
                 aviso?.error == true -> aviso
+                leidos == null -> Aviso(R.string.error_almacenamiento, error = true)
                 revisarCotizacion && datos.carrito.lineas.isNotEmpty() && datos.carrito.importes == null ->
                     Aviso(R.string.error_importes, error = true)
                 else -> previo.errorPendiente

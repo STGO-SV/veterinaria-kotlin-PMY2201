@@ -37,9 +37,9 @@ class PresentacionClinicaTest {
     private val estado: EstadoRegistro get() = registro.estado.value
 
     @Before fun preparar() {
-        registro = RegistroViewModel(clinica, scope)
-        inicio = MainViewModel(clinica, scope)
-        consulta = ConsultaViewModel(clinica, scope)
+        registro = RegistroViewModel(clinica, scope, almacenamiento = cola)
+        inicio = MainViewModel(clinica, scope, almacenamiento = cola)
+        consulta = ConsultaViewModel(clinica, scope, almacenamiento = cola)
         cola.ejecutar()
     }
 
@@ -66,7 +66,7 @@ class PresentacionClinicaTest {
                 return true
             }
         }
-        registro = RegistroViewModel(prueba, scope)
+        registro = RegistroViewModel(prueba, scope, almacenamiento = cola)
         cola.ejecutar()
         assertTrue(estado.datos.clientes.isEmpty())
         registrarAna()
@@ -292,11 +292,11 @@ class PresentacionClinicaTest {
     @Test fun publicaEstadosContextualesYConservaLosDatosDuranteLaCarga() {
         val continuar = CompletableDeferred<Unit>()
         val consultas = mutableListOf<String>()
-        inicio = MainViewModel(clinica, scope, cola) {
+        inicio = MainViewModel(clinica, scope, cola, cola) {
             consultas += "resumen"
             continuar.await()
         }
-        registro = RegistroViewModel(clinica, scope, cola) {
+        registro = RegistroViewModel(clinica, scope, cola, cola) {
             consultas += "historial"
             continuar.await()
         }
@@ -326,7 +326,7 @@ class PresentacionClinicaTest {
 
     @Test fun informaUnErrorDeLecturaYRecuperaElResumenMedianteReintento() {
         var intentos = 0
-        inicio = MainViewModel(clinica, scope, cola) {
+        inicio = MainViewModel(clinica, scope, cola, cola) {
             if (++intentos == 1) error("Lectura interrumpida")
         }
         registrarAna()
@@ -346,7 +346,7 @@ class PresentacionClinicaTest {
     @Test fun salirDeUnaSeccionCancelaLaLecturaYRetiraElIndicador() {
         val continuar = CompletableDeferred<Unit>()
         var cancelada = false
-        inicio = MainViewModel(clinica, scope, cola) {
+        inicio = MainViewModel(clinica, scope, cola, cola) {
             try {
                 continuar.await()
             } finally {
@@ -366,7 +366,7 @@ class PresentacionClinicaTest {
 
     @Test fun descartaHistorialAnteriorALaConfirmacionYRepiteLaLectura() {
         val colaLectura = ColaPrincipal()
-        registro = RegistroViewModel(clinica, scope, colaLectura) {}
+        registro = RegistroViewModel(clinica, scope, colaLectura, cola) {}
         prepararCompra()
         val producto = estado.datos.carrito.lineas.single().producto
         val stock = consulta.estado.value.catalogo.existencias.getValue(producto)
@@ -400,7 +400,7 @@ class PresentacionClinicaTest {
                 return inventario.catalogo()
             }
         }
-        consulta = ConsultaViewModel(repositorio, scope, cola)
+        consulta = ConsultaViewModel(repositorio, scope, cola, cola)
         cola.ejecutar()
         val inicial = consulta.estado.value.catalogo
         assertEquals(inventario.catalogo(), inicial)

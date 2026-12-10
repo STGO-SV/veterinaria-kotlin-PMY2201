@@ -9,8 +9,17 @@ import cl.duoc.veterinariaapp.datos.Producto
 import cl.duoc.veterinariaapp.datos.ResumenClinica
 import kotlinx.coroutines.flow.StateFlow
 
+/**
+ * Base de los contratos de la clínica.
+ *
+ * Las operaciones son síncronas y una implementación persistente puede bloquear el hilo que las
+ * invoca mientras accede al almacenamiento: los llamadores deben ejecutarlas fuera del hilo principal.
+ */
 interface RepositorioSesion {
-    /** Revisión compartida de la sesión. Cambia después de cada mutación efectiva. */
+    /**
+     * Revisión compartida de la sesión. Cambia después de cada mutación efectiva y, en una
+     * implementación transaccional, solo después de confirmar la transacción correspondiente.
+     */
     val revision: StateFlow<Long>
 }
 
@@ -31,10 +40,15 @@ data class EstadoCarrito(
     val importesPorProducto: Map<Producto, ImportesLinea?>
 )
 
-data class DatosRegistro(val clientes: List<Cliente>, val carrito: EstadoCarrito, val pedidos: List<Pedido>)
+data class DatosRegistro(
+    val clientes: List<Cliente>,
+    val carrito: EstadoCarrito,
+    val pedidos: List<Pedido>,
+    val clienteSeleccionado: Cliente? = null
+)
 
 interface RepositorioRegistro : RepositorioSesion {
-    /** Consulta conjunta de clientes, carrito, cotización e historial en una revisión coherente. */
+    /** Consulta conjunta de clientes, carrito, cotización, historial y selección en una revisión coherente. */
     fun registro(): DatosRegistro
     fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean
     fun clientesRegistrados(): List<Cliente>
@@ -47,6 +61,16 @@ interface RepositorioRegistro : RepositorioSesion {
     fun cotizar(): Importes
     fun confirmarPedido(cliente: Cliente): Pedido
     fun pedidosConfirmados(): List<Pedido>
+
+    /**
+     * Establece la selección de cliente compartida por todos los componentes de la aplicación.
+     * Existe una única selección efectiva; devuelve la ficha registrada equivalente a [cliente].
+     * @throws IllegalArgumentException si el cliente no está registrado.
+     */
+    fun seleccionarCliente(cliente: Cliente): Cliente
+
+    /** Cliente seleccionado vigente, o `null` si no hay selección o el cliente ya no existe. */
+    fun clienteSeleccionado(): Cliente?
 }
 
 internal data class InstantaneaClinica(

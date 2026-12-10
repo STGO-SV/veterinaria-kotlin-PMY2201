@@ -297,10 +297,13 @@ class NavegacionSemana6Test {
     ): ModelosPrueba {
         val modelo = compose.runOnUiThread {
             val sesion = ClinicaVeterinaria()
+            // Fase 2: la sesión en memoria no realiza E/S; ejecutar sus operaciones en el hilo
+            // principal conserva la ejecución síncrona que estas pruebas de navegación suponen.
+            val almacenamiento = Dispatchers.Main.immediate
             ModelosPrueba(
-                MainViewModel(sesion, scope, preparar = { preparar(SeccionLeida.RESUMEN) }),
-                RegistroViewModel(sesion, scope, preparar = { preparar(SeccionLeida.HISTORIAL) }),
-                ConsultaViewModel(sesion, scope)
+                MainViewModel(sesion, scope, almacenamiento = almacenamiento, preparar = { preparar(SeccionLeida.RESUMEN) }),
+                RegistroViewModel(sesion, scope, almacenamiento = almacenamiento, preparar = { preparar(SeccionLeida.HISTORIAL) }),
+                ConsultaViewModel(sesion, scope, almacenamiento = almacenamiento)
             )
         }
         compose.setContent {

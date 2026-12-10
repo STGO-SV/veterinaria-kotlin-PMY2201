@@ -17,7 +17,13 @@ import java.time.ZoneId
 
 data class ResumenClinica(val totalClientes: Int, val totalPedidos: Int, val ultimoCliente: Cliente?)
 
-/** Mantiene un carrito y los registros de una sesión. Cada operación usa el mismo monitor. */
+/**
+ * Implementación en memoria de los contratos de repositorio. Mantiene un carrito, la selección
+ * de cliente y los registros de una sesión; cada operación usa el mismo monitor.
+ *
+ * Desde la Fase 2 de Semana 8 la aplicación usa el almacenamiento persistente; esta clase se
+ * conserva como implementación de referencia y doble determinista para las pruebas.
+ */
 class ClinicaVeterinaria(
     productosIniciales: Map<Producto, Long> = catalogoInicial(),
     private val promocion: Promocion? = null,
@@ -28,6 +34,7 @@ class ClinicaVeterinaria(
     private val inventario = Inventario(productosIniciales)
     private val carrito = Carrito(inventario)
     private val pedidos = mutableListOf<Pedido>()
+    private var seleccionado: Cliente? = null
     private val revisionMutable = MutableStateFlow(0L)
     override val revision: StateFlow<Long> = revisionMutable.asStateFlow()
 
@@ -79,7 +86,8 @@ class ClinicaVeterinaria(
     override fun resumen(): ResumenClinica = ResumenClinica(clientes.total(), pedidos.size, clientes.ultimo())
 
     @Synchronized
-    override fun registro(): DatosRegistro = DatosRegistro(clientesRegistrados(), carritoActual(), pedidosConfirmados())
+    override fun registro(): DatosRegistro =
+        DatosRegistro(clientesRegistrados(), carritoActual(), pedidosConfirmados(), seleccionado)
 
     @Synchronized
     internal fun instantanea(): InstantaneaClinica =
@@ -109,27 +117,7 @@ class ClinicaVeterinaria(
     }
 
     @Synchronized
-    override fun carritoActual(): EstadoCarrito {
-        val lineas = carrito.listar()
-        val detalle = lineas.associate { linea ->
-            linea.producto to try {
-                detallarLinea(linea)
-            } catch (_: ArithmeticException) {
-                null
-            }
-        }
-        val calculables = detalle.values.filterNotNull()
-        val importes = if (lineas.isNotEmpty() && calculables.size == lineas.size) {
-            try {
-                calcularTotalDetallado(calculables, fecha = LocalDate.now(reloj), promocion = promocion)
-            } catch (_: ArithmeticException) {
-                null
-            }
-        } else {
-            null
-        }
-        return EstadoCarrito(lineas, importes, detalle.mapValues { it.value?.importes })
-    }
+    override fun carritoActual(): EstadoCarrito = cotizarCarrito(carrito.listar(), LocalDate.now(reloj), promocion)
 
     @Synchronized
     override fun cotizar(): Importes =
@@ -140,16 +128,27 @@ class ClinicaVeterinaria(
         val registrado = requireNotNull(clientes.buscar(cliente)) { "El pedido requiere un cliente registrado." }
         val lineas = carritoValido()
         val fecha = LocalDate.now(reloj)
-        val detalle = lineas.map(::detallarLinea)
-        val importes = calcularTotalDetallado(detalle, fecha = fecha, promocion = promocion)
-        val numero = Math.incrementExact(pedidos.size)
-        val pedido = Pedido("PED-${numero.toString().padStart(3, '0')}", registrado, detalle, fecha, importes)
+        val (detalle, importes) = prepararPedido(lineas, fecha, promocion)
+        val pedido = Pedido(identificadorPedido(numeroSiguientePedido(pedidos.size)), registrado, detalle, fecha, importes)
         inventario.consumir(lineas)
         pedidos.add(pedido)
         carrito.vaciar()
         publicarCambio()
         return pedido
     }
+
+    @Synchronized
+    override fun seleccionarCliente(cliente: Cliente): Cliente {
+        val registrado = requireNotNull(clientes.buscar(cliente)) { "El cliente seleccionado no está registrado." }
+        if (registrado !== seleccionado) {
+            seleccionado = registrado
+            publicarCambio()
+        }
+        return registrado
+    }
+
+    @Synchronized
+    override fun clienteSeleccionado(): Cliente? = seleccionado
 
     // Todas las escrituras y la publicación de su revisión usan el monitor de esta sesión.
     private fun publicarCambio() {

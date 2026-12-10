@@ -1,0 +1,208 @@
+package cl.duoc.veterinariaapp.persistencia
+
+import cl.duoc.veterinariaapp.datos.Cliente
+import cl.duoc.veterinariaapp.datos.Importes
+import cl.duoc.veterinariaapp.datos.LineaPedido
+import cl.duoc.veterinariaapp.datos.Pedido
+import cl.duoc.veterinariaapp.datos.Producto
+import cl.duoc.veterinariaapp.datos.Promocion
+import cl.duoc.veterinariaapp.datos.ResumenClinica
+import cl.duoc.veterinariaapp.datos.cantidadAgregada
+import cl.duoc.veterinariaapp.datos.cotizarCarrito
+import cl.duoc.veterinariaapp.datos.exigirExistencias
+import cl.duoc.veterinariaapp.datos.identificadorPedido
+import cl.duoc.veterinariaapp.datos.numeroSiguientePedido
+import cl.duoc.veterinariaapp.datos.prepararPedido
+import cl.duoc.veterinariaapp.datos.repositorio.CatalogoClinica
+import cl.duoc.veterinariaapp.datos.repositorio.DatosRegistro
+import cl.duoc.veterinariaapp.datos.repositorio.EstadoCarrito
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioCatalogo
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioRegistro
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioResumen
+import cl.duoc.veterinariaapp.datos.tasaIva
+import cl.duoc.veterinariaapp.datos.unidadesPorProducto
+import cl.duoc.veterinariaapp.utilidades.claveIdentidad
+import cl.duoc.veterinariaapp.utilidades.correoValido
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.StateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
+import java.time.Clock
+import java.time.LocalDate
+import java.time.ZoneId
+import java.util.concurrent.Callable
+
+/**
+ * Implementación persistente de los contratos de repositorio sobre Room y SQLite.
+ *
+ * Room es la única fuente de verdad: esta clase no conserva copias en memoria de los datos
+ * comerciales. Las reglas de negocio proceden de `:datos` y son las mismas que usa
+ * `ClinicaVeterinaria`.
+ *
+ * Concurrencia y transacciones:
+ * - Cada operación compuesta se ejecuta en una única transacción de SQLite. Si una validación o una
+ *   escritura falla, la transacción se revierte completa y la excepción se propaga al llamador.
+ * - Las transacciones de escritura se serializan en la conexión principal de SQLite, por lo que las
+ *   lecturas que fundamentan una escritura (existencias, carrito, número de pedido) no pueden quedar
+ *   obsoletas antes de confirmarla.
+ * - Los métodos son bloqueantes y Room los rechaza en el hilo principal.
+ *
+ * [revision] se incrementa solo después de confirmar una transacción con cambios efectivos; un
+ * observador nunca recibe una revisión correspondiente a datos todavía no confirmados.
+ */
+internal class RepositorioClinicaPersistente(
+    private val baseDatos: BaseDatosClinica,
+    private val promocion: Promocion? = null,
+    private val reloj: Clock = Clock.system(ZoneId.of("America/Santiago"))
+) : RepositorioResumen, RepositorioRegistro, RepositorioCatalogo {
+    private val dao = baseDatos.clinica()
+    private val revisionMutable = MutableStateFlow(0L)
+    override val revision: StateFlow<Long> = revisionMutable.asStateFlow()
+
+    override fun resumen(): ResumenClinica = leer {
+        ResumenClinica(dao.totalClientes(), dao.totalPedidos(), dao.ultimoCliente()?.aDominio())
+    }
+
+    override fun catalogo(): CatalogoClinica = leer {
+        val filas = dao.productos()
+        val productos = filas.map { it.aDominio() }
+        CatalogoClinica(productos, productos.zip(filas) { producto, fila -> producto to fila.existencias }.toMap())
+    }
+
+    override fun registrarProducto(producto: Producto, existencias: Long): Boolean {
+        require(existencias >= 0) { "Las existencias iniciales no pueden ser negativas." }
+        return escribir {
+            val registrado = dao.insertarProducto(producto.aEntidad(existencias)) != -1L
+            Escritura(registrado, cambio = registrado)
+        }
+    }
+
+    override fun registro(): DatosRegistro = leer {
+        val clientes = dao.clientes().associate { it.id to it.aDominio() }
+        DatosRegistro(
+            clientes.values.toList(),
+            leerCarrito(),
+            leerPedidos(clientes),
+            dao.clienteSeleccionadoId()?.let(clientes::get)
+        )
+    }
+
+    override fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean {
+        val correoValidado = requireNotNull(correoValido(correo)) { "El registro requiere un correo válido." }
+        val cliente = Cliente(nombre, telefono, correoValidado, direccion)
+        return escribir {
+            val registrado = dao.insertarCliente(cliente.aEntidad()) != -1L
+            Escritura(registrado, cambio = registrado)
+        }
+    }
+
+    override fun clientesRegistrados(): List<Cliente> = leer { dao.clientes().map { it.aDominio() } }
+
+    override fun buscarCliente(cliente: Cliente): Cliente? = leer { filaCliente(cliente)?.aDominio() }
+
+    override fun carritoActual(): EstadoCarrito = leer { leerCarrito() }
+
+    override fun agregarAlCarrito(producto: Producto, cantidad: Int) = escribir {
+        val fila = requireNotNull(filaProducto(producto)) { "El producto no está registrado." }
+        val anterior = dao.lineaCarrito(fila.id)
+        val linea = LineaPedido(fila.aDominio(), cantidadAgregada(anterior?.cantidad ?: 0, cantidad))
+        exigirExistencias(mapOf(linea.producto to linea.cantidad.toLong())) { fila.existencias }
+        dao.guardarLineaCarrito(LineaCarritoEntidad(fila.id, linea.cantidad, anterior?.orden ?: dao.siguienteOrdenCarrito()))
+        Escritura(Unit, cambio = true)
+    }
+
+    override fun modificarCantidad(producto: Producto, cantidad: Int) = escribir {
+        val fila = filaProducto(producto)
+        val anterior = requireNotNull(fila?.let { dao.lineaCarrito(it.id) }) { "El producto no está en el carrito." }
+        val linea = LineaPedido(checkNotNull(fila).aDominio(), cantidad)
+        exigirExistencias(mapOf(linea.producto to linea.cantidad.toLong())) { fila.existencias }
+        val cambio = anterior.cantidad != cantidad
+        if (cambio) dao.guardarLineaCarrito(anterior.copy(cantidad = cantidad))
+        Escritura(Unit, cambio)
+    }
+
+    override fun quitarDelCarrito(producto: Producto): Boolean = escribir {
+        val quitado = filaProducto(producto)?.let { dao.quitarLineaCarrito(it.id) > 0 } ?: false
+        Escritura(quitado, cambio = quitado)
+    }
+
+    override fun vaciarCarrito() = escribir { Escritura(Unit, cambio = dao.vaciarCarrito() > 0) }
+
+    override fun cotizar(): Importes = leer {
+        prepararPedido(dao.lineasCarrito().map { it.aDominio() }, LocalDate.now(reloj), promocion).importes
+    }
+
+    /**
+     * Confirma el carrito en una única transacción: valida el cliente, el carrito y las existencias,
+     * aplica las reglas comerciales, registra el pedido con su desglose histórico, descuenta las
+     * existencias y vacía el carrito. Ante cualquier fallo no queda ninguna modificación parcial y el
+     * carrito se conserva.
+     */
+    override fun confirmarPedido(cliente: Cliente): Pedido = escribir {
+        val filaCliente = requireNotNull(filaCliente(cliente)) { "El pedido requiere un cliente registrado." }
+        val filas = dao.lineasCarrito()
+        val lineas = filas.map { it.aDominio() }
+        val fecha = LocalDate.now(reloj)
+        val (detalle, importes) = prepararPedido(lineas, fecha, promocion)
+        val porProducto = lineas.zip(filas) { linea, fila -> linea.producto to fila }.toMap()
+        val requeridos = unidadesPorProducto(lineas)
+        exigirExistencias(requeridos) { porProducto.getValue(it).existencias }
+
+        val numero = numeroSiguientePedido(dao.totalPedidos())
+        val pedidoId = dao.insertarPedido(entidadPedido(numero, filaCliente.id, fecha, tasaIva, importes))
+        dao.insertarLineasPedido(detalle.mapIndexed { posicion, linea ->
+            linea.aEntidad(pedidoId, posicion, filas[posicion].productoId)
+        })
+        for ((producto, unidades) in requeridos) {
+            // La condición del UPDATE protege el invariante aunque la validación anterior se omitiera.
+            check(dao.descontarExistencias(porProducto.getValue(producto).productoId, unidades) == 1) {
+                "Las existencias cambiaron durante la confirmación."
+            }
+        }
+        dao.vaciarCarrito()
+        Escritura(Pedido.restaurar(identificadorPedido(numero), filaCliente.aDominio(), detalle, fecha, importes), cambio = true)
+    }
+
+    override fun pedidosConfirmados(): List<Pedido> = leer {
+        leerPedidos(dao.clientes().associate { it.id to it.aDominio() })
+    }
+
+    override fun seleccionarCliente(cliente: Cliente): Cliente = escribir {
+        val fila = requireNotNull(filaCliente(cliente)) { "El cliente seleccionado no está registrado." }
+        val cambio = dao.clienteSeleccionadoId() != fila.id
+        if (cambio) check(dao.seleccionarCliente(fila.id) == 1) { "La sesión compartida no está inicializada." }
+        Escritura(fila.aDominio(), cambio)
+    }
+
+    override fun clienteSeleccionado(): Cliente? = leer {
+        dao.clienteSeleccionadoId()?.let(dao::clientePorId)?.aDominio()
+    }
+
+    private fun leerCarrito(): EstadoCarrito =
+        cotizarCarrito(dao.lineasCarrito().map { it.aDominio() }, LocalDate.now(reloj), promocion)
+
+    private fun leerPedidos(clientes: Map<Long, Cliente>): List<Pedido> {
+        val lineas = dao.lineasPedidos().groupBy { it.pedidoId }
+        return dao.pedidos().map { pedido ->
+            pedido.aDominio(clientes.getValue(pedido.clienteId), lineas[pedido.id].orEmpty())
+        }
+    }
+
+    private fun filaProducto(producto: Producto): ProductoEntidad? =
+        dao.producto(claveIdentidad(producto.nombre), producto.categoria)
+
+    private fun filaCliente(cliente: Cliente): ClienteEntidad? =
+        dao.cliente(claveIdentidad(cliente.nombre), claveIdentidad(cliente.correo))
+
+    /** Lectura coherente: todas las consultas del bloque observan el mismo estado confirmado. */
+    private fun <T> leer(bloque: () -> T): T = baseDatos.runInTransaction(Callable(bloque))
+
+    /** Ejecuta [bloque] en una transacción y publica una revisión nueva tras confirmarla, si hubo cambios. */
+    private fun <T> escribir(bloque: () -> Escritura<T>): T {
+        val escritura = baseDatos.runInTransaction(Callable(bloque))
+        if (escritura.cambio) revisionMutable.update { it + 1 }
+        return escritura.resultado
+    }
+
+    private class Escritura<T>(val resultado: T, val cambio: Boolean)
+}
