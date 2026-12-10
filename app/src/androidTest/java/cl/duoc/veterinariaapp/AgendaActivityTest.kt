@@ -287,8 +287,14 @@ class AgendaActivityTest {
 
     private fun guardar() = compose.onNodeWithTag("agenda_guardar").performScrollTo().performClick()
 
+    /**
+     * Escribe en un campo y cierra el teclado. Con `adjustResize`, el teclado aparece de forma
+     * asíncrona y reduce la ventana; cerrarlo evita que oculte un elemento después de desplazarse a él.
+     */
     private fun escribir(etiqueta: String, texto: String) {
         compose.onNodeWithTag(etiqueta).performScrollTo().performTextReplacement(texto)
+        closeSoftKeyboard()
+        compose.waitForIdle()
     }
 
     private fun elegirCliente(nombre: String, correo: String) {
