@@ -124,7 +124,7 @@ class AgendaActivityTest {
         val antes = grafo.repositorio.estadoComercial()
         val agenda = ActivityScenario.launch(AgendaActivity::class.java)
         try {
-            compose.onNodeWithTag("agenda_nueva").performClick()
+            nuevaCita()
             compose.onNode(hasText("Registrar cita") and isHeading()).assertIsDisplayed()
             // Validación reactiva: guardar sin datos muestra los errores y no registra nada.
             guardar()
@@ -153,7 +153,7 @@ class AgendaActivityTest {
             compose.onNodeWithText("Cliente: $CLIENTE_AGENDA_2").assertIsDisplayed()
 
             // Horario incompatible: 11:45 con 30 minutos se superpone con 11:30–12:00.
-            compose.onNodeWithTag("agenda_nueva").performClick()
+            nuevaCita()
             elegirCliente(CLIENTE_AGENDA, CORREO_AGENDA)
             escribir("campo_mascota", "Milo")
             escribir("campo_motivo", "Vacunación")
@@ -244,7 +244,7 @@ class AgendaActivityTest {
         val agenda = ActivityScenario.launch(AgendaActivity::class.java)
         try {
             compose.onNodeWithTag("agenda_filtro_PROGRAMADAS").performScrollTo().performClick()
-            compose.onNodeWithTag("agenda_nueva").performClick()
+            nuevaCita()
             escribir("campo_mascota", "Borrador")
             closeSoftKeyboard()
             agenda.recreate()
@@ -277,6 +277,12 @@ class AgendaActivityTest {
     private inline fun <reified T> esperar(): T {
         compose.waitUntil(timeoutMillis = 10_000) { actividadReanudada() is T }
         return actividadReanudada() as T
+    }
+
+    /** La acción «Nueva cita» está en la cabecera del listado diferido: se desplaza hasta ella antes de tocarla. */
+    private fun nuevaCita() {
+        compose.onNodeWithTag("agenda_listado").performScrollToNode(hasTestTag("agenda_nueva"))
+        compose.onNodeWithTag("agenda_nueva").performClick()
     }
 
     private fun guardar() = compose.onNodeWithTag("agenda_guardar").performScrollTo().performClick()
