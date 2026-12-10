@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -128,7 +129,10 @@ internal fun RutaClinica(
     consulta: ConsultaViewModel,
     solicitudExterna: SolicitudExterna = SolicitudExterna.Ninguna,
     solicitudAtendida: () -> Unit = {},
-    abrirDetalle: (String) -> Unit = {}
+    abrirDetalle: (String) -> Unit = {},
+    abrirAgenda: () -> Unit = {},
+    solicitudClientes: Boolean = false,
+    clientesAtendida: () -> Unit = {}
 ) {
     val estadoInicio by inicio.estado.collectAsStateWithLifecycle()
     val estadoRegistro by registro.estado.collectAsStateWithLifecycle()
@@ -137,6 +141,8 @@ internal fun RutaClinica(
     PantallaClinica(
         solicitudExterna = solicitudExterna,
         solicitudAtendida = solicitudAtendida,
+        solicitudClientes = solicitudClientes,
+        clientesAtendida = clientesAtendida,
         resumen = estadoInicio.resumen,
         error = estadoRegistro.errorPendiente ?: estadoConsulta.errorPendiente,
         reconocerError = {
@@ -207,8 +213,11 @@ internal fun RutaClinica(
             Seccion.PEDIDOS -> SeccionPedidos(estadoRegistro.datos.pedidos, abrirDetalle)
             Seccion.AGENDA -> {
                 Titulo(R.string.agenda_titulo)
-                Text(stringResource(R.string.agenda_estado))
-                Text(stringResource(R.string.agenda_futura))
+                Text(stringResource(R.string.agenda_resumen_seccion))
+                Button(
+                    onClick = abrirAgenda,
+                    modifier = Modifier.heightIn(min = 48.dp).testTag("abrir_agenda")
+                ) { Text(stringResource(R.string.agenda_abrir)) }
             }
         }
     }
@@ -219,6 +228,8 @@ internal fun RutaClinica(
 private fun PantallaClinica(
     solicitudExterna: SolicitudExterna,
     solicitudAtendida: () -> Unit,
+    solicitudClientes: Boolean,
+    clientesAtendida: () -> Unit,
     resumen: ResumenClinica,
     error: Aviso?,
     reconocerError: () -> Unit,
@@ -262,6 +273,13 @@ private fun PantallaClinica(
             SolicitudExterna.Rechazada -> enlaceRechazado = true
         }
         solicitudAtendida()
+    }
+    // Solicitud interna de la agenda (sin clientes registrados): muestra la sección Clientes una vez.
+    LaunchedEffect(solicitudClientes) {
+        if (solicitudClientes) {
+            navegar(Seccion.CLIENTES)
+            clientesAtendida()
+        }
     }
     TemaClinica {
         if (enlaceRechazado) {

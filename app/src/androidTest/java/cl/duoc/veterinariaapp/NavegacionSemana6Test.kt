@@ -89,7 +89,8 @@ class NavegacionSemana6Test {
             }
         }
         pestana("AGENDA").performClick().assertIsSelected()
-        compose.onNodeWithText("En desarrollo").assertIsDisplayed()
+        // Fase 4: el marcador «En desarrollo» se reemplazó por el acceso a AgendaActivity.
+        compose.onNodeWithText("Abrir agenda").performScrollTo().assertIsDisplayed()
         abrirMenu()
         opcion("AGENDA").assertIsSelected()
         opcion("PEDIDOS").performClick()
@@ -101,7 +102,8 @@ class NavegacionSemana6Test {
         val fila = compose.onNodeWithTag("pestanas_desplazables").assertIsDisplayed()
         fila.performTouchInput { swipeLeft(startX = right * 0.9f, endX = right * 0.1f) }
         pestana("AGENDA").assertIsDisplayed().performClick().assertIsSelected()
-        compose.onNodeWithText("En desarrollo").assertIsDisplayed()
+        // Fase 4: el marcador «En desarrollo» se reemplazó por el acceso a AgendaActivity.
+        compose.onNodeWithText("Abrir agenda").performScrollTo().assertIsDisplayed()
         abrirMenu()
         opcion("AGENDA").assertIsSelected()
     }
@@ -112,7 +114,8 @@ class NavegacionSemana6Test {
         abrirMenu()
         opcion("AGENDA").performClick()
         pestana("AGENDA").assertIsDisplayed().assertIsSelected()
-        compose.onNodeWithText("En desarrollo").performScrollTo().assertIsDisplayed()
+        // Fase 4: el marcador «En desarrollo» se reemplazó por el acceso a AgendaActivity.
+        compose.onNodeWithText("Abrir agenda").performScrollTo().assertIsDisplayed()
     }
 
     @SdkSuppress(minSdkVersion = 26)

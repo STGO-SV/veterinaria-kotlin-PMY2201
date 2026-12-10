@@ -7,6 +7,8 @@ import androidx.lifecycle.createSavedStateHandle
 import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
+import cl.duoc.veterinariaapp.datos.ZONA_CLINICA
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioAgenda
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioCatalogo
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioRegistro
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioResumen
@@ -15,6 +17,7 @@ import cl.duoc.veterinariaapp.persistencia.NOMBRE_BASE_DATOS
 import cl.duoc.veterinariaapp.persistencia.RepositorioClinicaPersistente
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.Dispatchers
+import java.time.Clock
 
 /**
  * Raíz de composición de la aplicación. Mantiene, con alcance de proceso, una única base de datos
@@ -36,32 +39,41 @@ class VeterinariaApplication : Application() {
 }
 
 /**
- * Inyección manual de dependencias. Las tres interfaces suelen estar implementadas por el mismo
+ * Inyección manual de dependencias. Las interfaces suelen estar implementadas por el mismo
  * repositorio, de modo que todos los ViewModels comparten una única fuente de verdad y una única
  * revisión. [almacenamiento] ejecuta las operaciones bloqueantes de los repositorios.
  *
- * La misma fábrica sirve a [MainActivity] y a [DetallePedidoActivity]: ambas obtienen sus ViewModels
- * del grafo de [VeterinariaApplication]. El ViewModel del detalle recibe [registro] restringido a su
- * contrato de solo consulta ([cl.duoc.veterinariaapp.datos.repositorio.RepositorioPedidos]).
+ * La misma fábrica sirve a [MainActivity], [DetallePedidoActivity] y [AgendaActivity]: todas obtienen
+ * sus ViewModels del grafo de [VeterinariaApplication]. El ViewModel del detalle recibe [registro]
+ * restringido a su contrato de solo consulta
+ * ([cl.duoc.veterinariaapp.datos.repositorio.RepositorioPedidos]); el de la agenda recibe [agenda],
+ * que solo expone operaciones de agenda y la consulta de clientes. [reloj] determina "ahora" en la
+ * agenda y es sustituible en las pruebas.
  */
 internal class DependenciasClinica(
     resumen: RepositorioResumen,
     registro: RepositorioRegistro,
     catalogo: RepositorioCatalogo,
     almacenamiento: CoroutineDispatcher = Dispatchers.IO,
-    private val liberar: () -> Unit = {}
+    private val liberar: () -> Unit = {},
+    // Si no se indica, la agenda es el mismo repositorio de registro: las dos implementaciones
+    // existentes (Room y en memoria) implementan ambos contratos sobre la misma fuente de verdad.
+    agenda: RepositorioAgenda = registro as? RepositorioAgenda
+        ?: throw IllegalArgumentException("El repositorio de registro no implementa la agenda."),
+    reloj: Clock = Clock.system(ZONA_CLINICA)
 ) : AutoCloseable {
     /** Grafo en memoria, útil para pruebas deterministas. */
     constructor(
         sesion: ClinicaVeterinaria = ClinicaVeterinaria(),
         almacenamiento: CoroutineDispatcher = Dispatchers.IO
-    ) : this(sesion, sesion, sesion, almacenamiento)
+    ) : this(sesion, sesion, sesion, almacenamiento, agenda = sesion)
 
     val fabrica = viewModelFactory {
         initializer { MainViewModel(resumen, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { RegistroViewModel(registro, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { ConsultaViewModel(catalogo, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { DetallePedidoViewModel(registro, createSavedStateHandle(), almacenamiento = almacenamiento) }
+        initializer { AgendaViewModel(agenda, createSavedStateHandle(), reloj, almacenamiento = almacenamiento) }
     }
 
     /** Cierra la base de datos del grafo, si la tiene. Solo lo usan las pruebas que crean grafos aislados. */
@@ -76,7 +88,7 @@ internal class DependenciasClinica(
         ): DependenciasClinica {
             val baseDatos = BaseDatosClinica.crear(contexto, nombre)
             val repositorio = RepositorioClinicaPersistente(baseDatos)
-            return DependenciasClinica(repositorio, repositorio, repositorio, almacenamiento, baseDatos::close)
+            return DependenciasClinica(repositorio, repositorio, repositorio, almacenamiento, baseDatos::close, agenda = repositorio)
         }
     }
 }

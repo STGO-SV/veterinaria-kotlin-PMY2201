@@ -46,12 +46,14 @@ class EnlaceExternoTest {
         grafo.sembrarPedidos()
     }
 
-    /** A14: resolución del filtro y exportación de los componentes propios. */
+    /** A14: resolución del filtro y exportación de los componentes propios (adaptada en Fase 4). */
     @Test fun laUriAutorizadaSeResuelveAMainActivityYElDetalleNoEstaExportado() {
         val gestor = contextoAplicacion.packageManager
         val ver = Intent(Intent.ACTION_VIEW, Uri.parse(ENLACE_HISTORIAL)).addCategory(Intent.CATEGORY_BROWSABLE)
         val propias = gestor.queryIntentActivities(ver, 0).filter { it.activityInfo.packageName == paquete }
-        assertEquals(listOf(MainActivity::class.java.name), propias.map { it.activityInfo.name })
+        // Fase 4: el filtro pasó de MainActivity a su receptor EnlaceExternoActivity, que reenvía el
+        // enlace a MainActivity. Se conserva la exigencia de un único destino propio.
+        assertEquals(listOf(EnlaceExternoActivity::class.java.name), propias.map { it.activityInfo.name })
 
         for (uri in listOf("veterinariaapp://clientes", "https://pedidos", "veterinariaapp:pedidos")) {
             val otra = Intent(Intent.ACTION_VIEW, Uri.parse(uri)).addCategory(Intent.CATEGORY_BROWSABLE)
@@ -64,7 +66,9 @@ class EnlaceExternoTest {
         val detalle = gestor.getActivityInfo(ComponentName(paquete, DetallePedidoActivity::class.java.name), 0)
         assertFalse("DetallePedidoActivity no se exporta", detalle.exported)
         val principal = gestor.getActivityInfo(ComponentName(paquete, MainActivity::class.java.name), PackageManager.GET_META_DATA)
-        assertTrue("MainActivity se exporta por el launcher y el enlace", principal.exported)
+        assertTrue("MainActivity se exporta por el launcher", principal.exported)
+        val receptor = gestor.getActivityInfo(ComponentName(paquete, EnlaceExternoActivity::class.java.name), 0)
+        assertTrue("El receptor del enlace se exporta", receptor.exported)
     }
 
     /** A15 y A17: apertura del historial con la aplicación cerrada, sin mutaciones ni efectos repetidos. */

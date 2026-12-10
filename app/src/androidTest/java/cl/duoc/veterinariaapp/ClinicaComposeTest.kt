@@ -72,7 +72,8 @@ class ClinicaComposeTest {
             }
         }
         compose.onNodeWithText("Agenda").assertIsDisplayed().performClick()
-        compose.onNodeWithText("En desarrollo").assertIsDisplayed()
+        // Fase 4: la sección Agenda ya no muestra el marcador «En desarrollo», sino el acceso a AgendaActivity.
+        compose.onNodeWithText("Abrir agenda").performScrollTo().assertIsDisplayed()
     }
 
     @Test fun recrearLaActividadConservaRegistroYBorradorDelFormulario() {

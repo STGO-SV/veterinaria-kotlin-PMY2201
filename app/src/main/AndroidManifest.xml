@@ -10,8 +10,8 @@
         android:roundIcon="@mipmap/ic_veterinaria_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.VeterinariaApp">
-        <!-- singleTop: un enlace recibido con la aplicación abierta se entrega a la instancia visible
-             (onNewIntent) en lugar de traer la tarea al frente sin procesarlo o de duplicar la Activity. -->
+        <!-- singleTop: un Intent recibido con MainActivity en la cima se entrega a esa instancia
+             (onNewIntent) en lugar de duplicarla. -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -21,7 +21,18 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
-            <!-- Enlace propio veterinariaapp://pedidos: abre el historial (solo consulta). No es un App Link verificado. -->
+        </activity>
+        <!-- Receptor del enlace propio veterinariaapp://pedidos (solo consulta; no es un App Link
+             verificado). Sin interfaz, en una tarea propia y fuera de Recientes: reenvía la solicitud a
+             MainActivity con CLEAR_TOP y SINGLE_TOP para mostrar el historial aunque otra Activity
+             propia esté visible. -->
+        <activity
+            android:name=".EnlaceExternoActivity"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:theme="@android:style/Theme.NoDisplay">
             <intent-filter>
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
@@ -35,5 +46,10 @@
         <activity
             android:name=".DetallePedidoActivity"
             android:exported="false" />
+        <!-- Agenda veterinaria: solo se abre con un Intent explícito desde MainActivity. -->
+        <activity
+            android:name=".AgendaActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 </manifest>
