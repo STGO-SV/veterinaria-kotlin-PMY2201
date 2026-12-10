@@ -1,0 +1,29 @@
+$ ./gradlew :app:compileReleaseKotlin --console=plain
+Calculating task graph as configuration cache cannot be reused because file 'gradle\libs.versions.toml' has changed.
+> Task :app:preBuild UP-TO-DATE
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :utilidades:processResources NO-SOURCE
+> Task :datos:processResources NO-SOURCE
+> Task :utilidades:compileKotlin UP-TO-DATE
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar UP-TO-DATE
+> Task :app:generateReleaseResources
+> Task :datos:compileKotlin UP-TO-DATE
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :app:generateReleaseBuildConfig
+> Task :datos:jar UP-TO-DATE
+> Task :app:processReleaseNavigationResources
+> Task :app:packageReleaseResources
+> Task :app:parseReleaseLocalResources
+> Task :app:generateReleaseRFile
+> Task :app:kspReleaseKotlin
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:compileReleaseKotlin
+
+BUILD SUCCESSFUL in 13s
+12 actionable tasks: 8 executed, 4 up-to-date
+Configuration cache entry stored.

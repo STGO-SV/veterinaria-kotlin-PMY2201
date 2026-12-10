@@ -1,6 +1,6 @@
 # Semana 8: línea base técnica
 
-Este directorio documenta la auditoría técnica de la Fase 1 de la Semana 8 y la línea base sobre la que se desarrollarán las ampliaciones posteriores. La fase fue exclusivamente diagnóstica: no se modificó código productivo, pruebas, dependencias, manifiestos ni configuración Gradle.
+Este directorio documenta la auditoría técnica de la Fase 1 de la Semana 8 y la línea base sobre la que se desarrollarán las ampliaciones posteriores. La Fase 2, que incorpora la persistencia local con Room, se documenta en [`fase-2/`](fase-2/README.md); el contenido de esta página y de los documentos de Fase 1 se conserva como registro histórico de la línea base. La fase fue exclusivamente diagnóstica: no se modificó código productivo, pruebas, dependencias, manifiestos ni configuración Gradle.
 
 ## Referencia
 
@@ -19,13 +19,15 @@ Los documentos de esta carpeta son vigentes para la línea base indicada. La doc
 | Comprobación | Resultado |
 |---|---|
 | Compilación completa (`--rerun-tasks`) | 86 tareas ejecutadas, código de retorno 0 |
-| Pruebas unitarias | 69 aprobadas de 69, en 11 suites |
+| Pruebas unitarias | 69 aprobadas de 69, en 9 suites[^suites] |
 | Pruebas instrumentadas, Pixel 6 API 35 (Android 15) | 19 aprobadas de 19 |
 | Pruebas instrumentadas, Medium Phone API 37.0 (Android 17) | 19 aprobadas de 19 |
 | Android Lint, variante debug | 0 errores, 8 advertencias |
 | Ejecución de la aplicación en ambos emuladores | Arranque correcto, cinco secciones navegadas, sin excepciones en Logcat |
 
 **Dictamen: línea base validada.** El fundamento y las limitaciones se encuentran en [Resultados de validación](resultados-validacion.md).
+
+[^suites]: Corrección documental registrada en Fase 2: el texto original indicaba «11 suites». Los informes XML preservados corresponden a 9 suites unitarias; 11 es el total de suites si se suman las 2 instrumentadas, como consta en [Resultados de validación](resultados-validacion.md) y en el [Inventario de pruebas](inventario-pruebas.md). El resultado de 69 pruebas aprobadas no cambia.
 
 ## Documentos
 
@@ -39,3 +41,9 @@ Los documentos de esta carpeta son vigentes para la línea base indicada. La doc
 | [Entorno verificado](entorno.md) | Herramientas, versiones, capacidades y procedimiento de reproducción. |
 | [Resultados de validación](resultados-validacion.md) | Resultados por comprobación y dispositivo, limitaciones y artefactos no disponibles. |
 | [Evidencias de Fase 1](evidencias/README.md) | Índice de artefactos preservados, procedencia, tratamiento y manifiesto SHA-256. |
+
+## Fases posteriores
+
+| Fase | Documento | Contenido |
+|---|---|---|
+| Fase 2 | [Persistencia local y estado compartido](fase-2/README.md) | Diseño, esquema, pruebas, validación, trazabilidad y evidencias de la incorporación de Room. |

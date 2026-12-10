@@ -1,0 +1,690 @@
+12-10 15:14:38.785  3518  3716 I TestRunner: started: registraSeleccionaYConfirmaLaCompraDesdeElCatalogo(cl.duoc.veterinariaapp.ClinicaComposeTest)
+12-10 15:14:38.794  3518  3716 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@f785107]
+12-10 15:14:38.797  3518  3716 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 15:14:38.810   717  2606 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@c0cd15c2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 15:14:38.814  1134  1134 D RecentsView: onTaskDisplayChanged: 218, new displayId = 0
+12-10 15:14:38.819   567   598 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x7d4e80a395f0) with descriptor: '(not cached)'
+12-10 15:14:38.824  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-10 15:14:38.825   990  1060 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 15:14:38.827  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-10 15:14:38.827  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-10 15:14:38.827  1134  1134 W SplitSelectStateCtor: Missing session instanceIds
+12-10 15:14:38.827  1134  1134 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 15:14:38.839  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:38.839  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:38.844  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: PRE_ON_CREATE
+12-10 15:14:38.844  3518  3518 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 15:14:38.851   717  1662 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:38.852  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: CREATED
+12-10 15:14:38.853  3518  3518 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@1e7d1f6
+12-10 15:14:38.854  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: STARTED
+12-10 15:14:38.854  3518  3518 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@1e7d1f6
+12-10 15:14:38.859  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: RESUMED
+12-10 15:14:38.860  3518  3518 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@1e7d1f6
+12-10 15:14:38.864  1134  1134 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-10 15:14:38.866   990  1123 I Surface : Creating surface for consumer unnamed-990-19 with slotExpansion=1 for 64 slots
+12-10 15:14:38.866   990  1123 I Surface : Creating surface for consumer VRI[veterinariaapp]#17(BLAST Consumer)17 with slotExpansion=1 for 64 slots
+12-10 15:14:38.870   717  1069 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:38.895  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@a31ac00
+12-10 15:14:38.907  3518  3518 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 15:14:38.939  1134  1200 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=35881] null, [id=217 windowingMode=1 user=0 lastActiveTime=148536] null, [id=218 windowingMode=1 user=0 lastActiveTime=148917] null]
+12-10 15:14:39.017  3518  3518 I Surface : Creating surface for consumer unnamed-3518-21 with slotExpansion=1 for 64 slots
+12-10 15:14:39.019  3518  3518 I Surface : Creating surface for consumer VRI[MainActivity]#21(BLAST Consumer)21 with slotExpansion=1 for 64 slots
+12-10 15:14:39.877   990  1284 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[veterinariaapp]#44) as ready
+12-10 15:14:39.877   990  1284 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[veterinariaapp]#45) as ready
+12-10 15:14:39.903  4368  4368 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 15:14:40.037  3518  4227 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[MainActivity]#56) as ready
+12-10 15:14:40.040  3518  4227 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[MainActivity]#57) as ready
+12-10 15:14:40.046   717   742 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.MainActivity for user 0: +1s236ms
+12-10 15:14:40.235   717   967 I Surface : Creating surface for consumer unnamed-717-8 with slotExpansion=1 for 64 slots
+12-10 15:14:40.235   717   967 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-717-8 with slotExpansion=1 for 64 slots
+12-10 15:14:40.235   717   967 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-10 15:14:40.271   990  1262 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@262ed0a
+12-10 15:14:40.273   535   566 W libbinder.Binder: Binder transaction to android.hardware.graphics.composer3.IComposerClient, function: executeCommands, code: 5, took 1384ms. Data bytes: 196 Reply bytes: 288 Flags: 16
+12-10 15:14:40.296   576   576 W libbinder.Binder: Binder transaction to android.hardware.graphics.allocator.IAllocator, function: allocate2, code: 2, took 1274ms. Data bytes: 292 Reply bytes: 168 Flags: 16
+12-10 15:14:40.352   717   967 E ConsumerBase: [ImageReader-864x1920f1m1-717-8] abandonLocked: ConsumerBase is abandoned!
+12-10 15:14:40.352  1134  1134 I Choreographer: Skipped 88 frames!  The application may be doing too much work on its main thread.
+12-10 15:14:40.353  1134  1134 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-10 15:14:40.367  1134  1491 I HWUI    : Davey! duration=1401ms; Flags=0, FrameTimelineVsyncId=64261, IntendedVsync=148951756778, Vsync=148951756778, InputEventId=0, HandleInputStart=148953523400, AnimationStart=148953553600, PerformTraversalsStart=148953972700, DrawStart=148954061800, FrameDeadline=148985090110, FrameStartTime=148953488300, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=148951756778, SyncQueued=148954236800, SyncStart=148984047900, IssueDrawCommandsStart=148984283800, SwapBuffers=148986378800, FrameCompleted=150383008000, DequeueBufferDuration=29900, QueueBufferDuration=677100, GpuCompleted=150382845700, SwapBuffersCompleted=150383008000, DisplayPresentTime=0, CommandSubmissionCompleted=148986378800, 
+12-10 15:14:40.377   990  1123 I Choreographer: Skipped 90 frames!  The application may be doing too much work on its main thread.
+12-10 15:14:40.410  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:40.413  3518  3518 I Choreographer: Skipped 89 frames!  The application may be doing too much work on its main thread.
+12-10 15:14:40.417   990  1002 I HWUI    : Davey! duration=1456ms; Flags=1, FrameTimelineVsyncId=64232, IntendedVsync=148935090112, Vsync=148935090112, InputEventId=0, HandleInputStart=148943919100, AnimationStart=148943944900, PerformTraversalsStart=148944484100, DrawStart=150350182600, FrameDeadline=148951756778, FrameStartTime=148943906800, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=148935090112, SyncQueued=150350302000, SyncStart=150412083600, IssueDrawCommandsStart=150412217900, SwapBuffers=150412338800, FrameCompleted=150452948500, DequeueBufferDuration=53500, QueueBufferDuration=774300, GpuCompleted=150452948500, SwapBuffersCompleted=150437059300, DisplayPresentTime=0, CommandSubmissionCompleted=150412338800, 
+12-10 15:14:40.417  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:40.418  1134  1134 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 15:14:40.420  1134  1134 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 15:14:40.426   628  3086 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 15:14:40.433   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:40.433  4368  4368 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 15:14:40.434  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 15:14:40.436  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 15:14:40.440  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:14:40.440  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:40.444  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:40.444  3518  4367 I HWUI    : Davey! duration=1564ms; Flags=1, FrameTimelineVsyncId=64268, IntendedVsync=148951756778, Vsync=148968423444, InputEventId=0, HandleInputStart=148980637100, AnimationStart=148980666800, PerformTraversalsStart=148980701800, DrawStart=150446645000, FrameDeadline=148968423444, FrameStartTime=148980620800, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=148968423444, SyncQueued=150479523400, SyncStart=150483796400, IssueDrawCommandsStart=150484102200, SwapBuffers=150489324000, FrameCompleted=150520646400, DequeueBufferDuration=33300, QueueBufferDuration=289000, GpuCompleted=150520646400, SwapBuffersCompleted=150494138100, DisplayPresentTime=0, CommandSubmissionCompleted=150489324000, 
+12-10 15:14:40.444  1134  4571 I HWUI    : Davey! duration=1495ms; Flags=0, FrameTimelineVsyncId=64283, IntendedVsync=148968423444, Vsync=150435090052, InputEventId=0, HandleInputStart=150438807600, AnimationStart=150438835600, PerformTraversalsStart=150441377500, DrawStart=150441745100, FrameDeadline=150401756720, FrameStartTime=150438374100, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=150435090052, SyncQueued=150441969600, SyncStart=150481387400, IssueDrawCommandsStart=150482089400, SwapBuffers=150485467900, FrameCompleted=150502985200, DequeueBufferDuration=25900, QueueBufferDuration=614000, GpuCompleted=150502985200, SwapBuffersCompleted=150489589800, DisplayPresentTime=0, CommandSubmissionCompleted=150485467900, 
+12-10 15:14:40.447  4368  4368 D ViewRootImpl: Skipping stats log for color mode
+12-10 15:14:40.448   990  4607 I HWUI    : Davey! duration=1544ms; Flags=1, FrameTimelineVsyncId=64232, IntendedVsync=148935090112, Vsync=148935090112, InputEventId=0, HandleInputStart=148943919100, AnimationStart=148943944900, PerformTraversalsStart=148944484100, DrawStart=150439559500, FrameDeadline=148968423444, FrameStartTime=148943906800, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=148935090112, SyncQueued=150439640400, SyncStart=150462899400, IssueDrawCommandsStart=150463494400, SwapBuffers=150470304200, FrameCompleted=150503015900, DequeueBufferDuration=46100, QueueBufferDuration=2130200, GpuCompleted=150503015900, SwapBuffersCompleted=150484817900, DisplayPresentTime=0, CommandSubmissionCompleted=150470304200, 
+12-10 15:14:40.454  1134  1134 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-10 15:14:40.454  1134  1134 D BaseDepthController: setSurface:
+12-10 15:14:40.454  1134  1134 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 15:14:40.454  1134  1134 D BaseDepthController: 	mBaseSurface: null
+12-10 15:14:40.455  1134  1134 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 15:14:40.457  1134  1134 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-10 15:14:40.457  1134  1134 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-10 15:14:40.457  1134  1134 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-10 15:14:40.457  1134  1134 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-10 15:14:40.458  1134  1134 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-10 15:14:40.458  1134  1134 D KeyboardStateManager: hideKeyboard
+12-10 15:14:40.458  1134  1134 D KeyboardStateManager: isImeShown: false
+12-10 15:14:40.459  1134  1134 D StatsLog: LAUNCHER_ONSTOP
+12-10 15:14:40.460  1134  1134 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 15:14:40.461   990  4607 I HWUI    : Davey! duration=1564ms; Flags=0, FrameTimelineVsyncId=64254, IntendedVsync=148951756778, Vsync=150451756718, InputEventId=0, HandleInputStart=150463932400, AnimationStart=150463964500, PerformTraversalsStart=150464485300, DrawStart=150464785400, FrameDeadline=150535090048, FrameStartTime=150463139500, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=150451756718, SyncQueued=150464901200, SyncStart=150485028500, IssueDrawCommandsStart=150485156800, SwapBuffers=150493383300, FrameCompleted=150536404600, DequeueBufferDuration=30800700, QueueBufferDuration=4472800, GpuCompleted=150536404600, SwapBuffersCompleted=150531018800, DisplayPresentTime=0, CommandSubmissionCompleted=150493383300, 
+12-10 15:14:40.461  1134  4571 I HWUI    : Davey! duration=1556ms; Flags=0, FrameTimelineVsyncId=64283, IntendedVsync=148968423444, Vsync=150435090052, InputEventId=0, HandleInputStart=150438807600, AnimationStart=150438835600, PerformTraversalsStart=150441377500, DrawStart=150484269100, FrameDeadline=150535090048, FrameStartTime=150438374100, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=150435090052, SyncQueued=150484295000, SyncStart=150495546400, IssueDrawCommandsStart=150495767900, SwapBuffers=150496102000, FrameCompleted=150536419700, DequeueBufferDuration=28338400, QueueBufferDuration=1883500, GpuCompleted=150536419700, SwapBuffersCompleted=150530603200, DisplayPresentTime=0, CommandSubmissionCompleted=150496102000, 
+12-10 15:14:40.463   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.463   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.478  1134  1134 D RecentsView: onTaskRemoved: 217, not handling task stack changes
+12-10 15:14:40.478  1134  1134 D RecentsView: onTaskRemoved: 217, not handling task stack changes
+12-10 15:14:40.482  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:40.577   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.577   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.678   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.679   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.783   717   883 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-10 15:14:40.784   717   891 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 15:14:40.784   717   891 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 15:14:40.785   717   891 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 15:14:40.787  2334  3398 D WM-WorkConstraintsTrack: NetworkRequestConstraintController onCapabilitiesChanged callback
+12-10 15:14:40.789  1616  2315 I BugleRcsEngine: handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[bb31932c-1dfa]>Handler" thread_id=61 ]
+12-10 15:14:40.791  1337  1358 I NullBinder: NullBinder for android.net.action.RECOMMEND_NETWORKS triggering remote TransactionTooLargeException due to Service without Chimera impl, calling uid: 1000, calling pid: 0
+12-10 15:14:40.791  1337  1358 W libbinder.Binder: Large reply transaction of 1056768 bytes, interface descriptor , function: UNKNOWN_FUNCTION_NAME, code: 1, flags: 17
+12-10 15:14:40.793   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.794   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.795  1616  2219 I BugleRcsEngine: Connected state: [1], networkType: [WIFI] [CONTEXT thread_id=56 ]
+12-10 15:14:40.800   717   891 D ConnectivityService: NetReassign [no changes] [c 0] [a 5] [i 1]
+12-10 15:14:40.803  1337  4579 I NearbyMediums: Wifi changed new SSID: "AndroidWifi"
+12-10 15:14:40.803  1337  4579 I NearbyMediums: WifiLanConnectivityInfo is not changed, skip notify.
+12-10 15:14:40.826  1616  2315 I BugleRcsEngine: No RCS Configuration was found in Bugle for simID: redacted-pii:sim_id[chars:20,last3:897] [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=61 ]
+12-10 15:14:40.873   513  4260 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 2951744
+12-10 15:14:40.873   513  4260 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+12-10 15:14:40.873   513  4676 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+12-10 15:14:40.894   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.894   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:40.911  1337  1358 I libbinder.IPCThreadState: oneway function results for code 1 on binder at 0x7720382ee9d0 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-10 15:14:40.996   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.136   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:41.136  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 15:14:41.138   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:41.139  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 15:14:41.146  3518  3518 I AssistStructure: Flattened final assist data: 1032 bytes, containing 1 windows, 6 views
+12-10 15:14:41.148  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-10 15:14:41.149  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:41.152  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:41.155  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:14:41.155  1451  1451 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:14:41.156  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:41.160   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.161  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:41.166  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-10 15:14:41.168  1451  1451 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-10 15:14:41.170  1451  1753 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 15:14:41.191  1140  1140 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1402007269
+12-10 15:14:41.194  1337  1645 I libbinder.IPCThreadState: oneway function results for code 1 on binder at 0x77203829ba20 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-10 15:14:41.236  3518  3518 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-10 15:14:41.247  1451  1451 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=false
+12-10 15:14:41.247  1451  1451 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: en-US, ime_english_united_states
+12-10 15:14:41.247  1451  1451 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-10 15:14:41.248  1451  1451 I AndroidIME: AbstractIme.onActivate():95 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-10 15:14:41.249  1451  1451 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-10 15:14:41.249  1451  1753 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processBeginSession():252 Begin training cache session: cl.duoc.veterinariaapp_-1/
+12-10 15:14:41.250  1451  1451 I Delight5Facilitator: Delight5Facilitator.initializeForIme():745 initializeForIme() : Locale = [en_US], layout = qwerty
+12-10 15:14:41.252  1451  1451 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-10 15:14:41.254  1451  1451 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-10 15:14:41.260  1451  1451 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-10 15:14:41.260  1451  1451 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=1, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-10 15:14:41.260  1451  1451 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-10 15:14:41.260   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.262  1451  1451 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-10 15:14:41.264  1451  1451 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={writing_helper_enable_by_word_revert=false, true=true, enable_number_row=false, device=phone, enable_pk_simulator=false}, className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=obi{#0x7f0b02e5=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=odh@3fed340, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@ab0ce0e, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-10 15:14:41.264  1451  1451 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-10 15:14:41.266  1451  1451 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 15:14:41.266  1451  1451 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 15:14:41.267  1451  1451 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 15:14:41.267  1451  1451 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@eb174ff
+12-10 15:14:41.268  1451  1451 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-10 15:14:41.272  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.274  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-10 15:14:41.275  1451  1451 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={show_comma_key=true, enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, pref_enable_flick_symbols=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, android_software_xr_api_spatial=false, variant=qwerty, free_cursor=false, show_period_key=true, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_pk_simulator=false, enable_preemptive_decode=true}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f1705fa, #0x7f170891], initialStates=0, keyboardViewDefs=[ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0383, type=BODY, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0218, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=26388279066624}, type=WIDGET, helpersCreated={HEADER=nnb@28fef47, BODY=nnb@a1ab374, FLOATING_CANDIDATES=nnb@fc3f09d}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-10 15:14:41.276  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.284  1451  1451 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-10 15:14:41.285  1451  1451 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-10 15:14:41.285  1451  1451 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-10 15:14:41.285  1451  1451 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:14:41.286  1451  1451 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 15:14:41.288  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-10 15:14:41.289  1337  4579 I NearbySharing: Network state changed: NetworkState(isRestricted=false, isOnline=true, isCongested=false, isMetered=false, isWifiConnected=true)
+12-10 15:14:41.292  1451  1451 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 15:14:41.292  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.293  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.294  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.294  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.295  1451  1451 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-10 15:14:41.303  1451  1451 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-10 15:14:41.303  1451  1451 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-10 15:14:41.305  1451  1451 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-10 15:14:41.305  1451  4327 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-10 15:14:41.305  1451  1451 I UniversalDictationUiProvider: UniversalDictationUiProvider.onActivate():63 onActivate() [UD]
+12-10 15:14:41.305  1451  4327 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-10 15:14:41.311  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:41.313  1451  1451 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():384 No private IME option set to start voice input.
+12-10 15:14:41.315  1451  1615 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-10 15:14:41.316  1451  1451 D ImeBackCallbackSender: Register OnBackInvokedCallback with priority=-1 at app window (packageName=cl.duoc.veterinariaapp)
+12-10 15:14:41.318  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@d8a3267
+12-10 15:14:41.329  1451  1451 I Surface : Creating surface for consumer unnamed-1451-14 with slotExpansion=1 for 64 slots
+12-10 15:14:41.330  1451  1451 I Surface : Creating surface for consumer VRI[InputMethod]#14(BLAST Consumer)14 with slotExpansion=1 for 64 slots
+12-10 15:14:41.409  1451  1451 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{152cf39 V.E...... ........ 0,0-1080,116}
+12-10 15:14:41.409  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.411  1451  1451 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{4bda19b V.E...... ........ 0,0-1080,641}
+12-10 15:14:41.411  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.412  1451  1451 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-10 15:14:41.413  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-10 15:14:41.413  1451  1451 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():98 Not show new language banner: no change in enabled input method entries
+12-10 15:14:41.417  1451  1451 I DynamicLayoutHandler: DynamicLayoutHandler.loadDynamicKeys():92 This isn't a dynamic layout.
+12-10 15:14:41.419  1451  1972 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():551 setKeyboardLayout()
+12-10 15:14:41.423   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.428  1451  1451 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=5, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-10 15:14:41.430  1451  1451 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 15:14:41.430  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.430  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.431  1451  1451 I UndoStack: UndoStack.offer$mayClearStack():165 InputContext OTHER_TEXT_CHANGE with content updates to clear undo
+12-10 15:14:41.452  3518  3518 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-10 15:14:41.463  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 15:14:41.525   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.525   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.533  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-10 15:14:41.533  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-10 15:14:41.537  1451  1451 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 15:14:41.537  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.538  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.544   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:41.544  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:14:41.544  1451  1451 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:14:41.544  1451  1451 W SessionManager: SessionManager.endSession():119 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1796926481248, INPUT_SESSION=1796926481156, IME_SESSION=1796926481247, INPUT_VIEW_SESSION=1796926481168}], ending it now.
+12-10 15:14:41.544  1451  1451 W SessionManager: SessionManager.endSession():119 Child session [IME_SESSION] is not ended while ending session [{TRAINING_CACHE_SESSION=1796926481248, INPUT_SESSION=1796926481156, IME_SESSION=1796926481247, INPUT_VIEW_SESSION=1796926481168}], ending it now.
+12-10 15:14:41.545  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:41.548  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:41.551  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, true)
+12-10 15:14:41.553  1451  1451 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-10 15:14:41.556  1451  1451 I AndroidIME: AbstractIme.onDeactivate():213 LatinIme.onDeactivate()
+12-10 15:14:41.556  1451  1753 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 15:14:41.557  1451  1451 W SessionManager: SessionManager.endSession():111 Try to end a not begun session [IME_SESSION].
+12-10 15:14:41.558  1451  1753 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():616 End training cache session: cl.duoc.veterinariaapp_-1/
+12-10 15:14:41.558  1451  1451 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-10 15:14:41.563  1451  1753 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 15:14:41.627   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.627   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.669  1451  1451 W InputConnectionWrapper: InputConnectionWrapper.recordDuration():1689 IPC IC_GET_SURROUNDING_TEXT took 110 ms
+12-10 15:14:41.671  1451  1451 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=true
+12-10 15:14:41.671  1451  1451 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: en-US, ime_english_united_states
+12-10 15:14:41.671  1451  1451 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-10 15:14:41.672  1451  1451 I AndroidIME: AbstractIme.onActivate():95 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-10 15:14:41.673  1451  1753 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processBeginSession():252 Begin training cache session: cl.duoc.veterinariaapp_-1/
+12-10 15:14:41.674  1451  1451 I Delight5Facilitator: Delight5Facilitator.initializeForIme():745 initializeForIme() : Locale = [en_US], layout = qwerty
+12-10 15:14:41.676  1451  1451 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-10 15:14:41.679  1451  1451 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-10 15:14:41.685  1451  1451 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=1, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-10 15:14:41.686  1451  1451 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-10 15:14:41.689  1451  1451 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-10 15:14:41.689  1451  1451 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={writing_helper_enable_by_word_revert=false, true=true, enable_number_row=false, device=phone, enable_pk_simulator=false}, className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=obi{#0x7f0b02e5=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=odh@3fed340, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@ab0ce0e, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-10 15:14:41.689  1451  1451 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-10 15:14:41.691  1451  1451 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 15:14:41.691  1451  1451 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 15:14:41.693  1451  1451 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 15:14:41.693  1451  1451 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@eb174ff
+12-10 15:14:41.693  1451  1451 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-10 15:14:41.699  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.699  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 15:14:41.700  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-10 15:14:41.702  1451  1451 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={show_comma_key=true, enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, pref_enable_flick_symbols=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, android_software_xr_api_spatial=false, variant=qwerty, free_cursor=false, show_period_key=true, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_pk_simulator=false, enable_preemptive_decode=true}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f1705fa, #0x7f170891], initialStates=0, keyboardViewDefs=[ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0383, type=BODY, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0218, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=26388279066624}, type=WIDGET, helpersCreated={HEADER=nnb@28fef47, BODY=nnb@a1ab374, FLOATING_CANDIDATES=nnb@fc3f09d}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-10 15:14:41.704  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.711  1451  1451 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-10 15:14:41.711  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-10 15:14:41.712  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-10 15:14:41.712  1451  1451 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 15:14:41.713  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-10 15:14:41.714  1451  1451 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-10 15:14:41.716  1451  1451 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-10 15:14:41.716  1451  1451 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-10 15:14:41.716  1451  1451 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:14:41.719  1451  1451 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 15:14:41.720  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-10 15:14:41.721  1451  1451 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 15:14:41.721  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.721  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.721  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.721  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.721  1451  1451 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-10 15:14:41.724  1451  1451 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-10 15:14:41.724  1451  1451 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-10 15:14:41.726  1451  1451 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-10 15:14:41.727  1451  4327 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-10 15:14:41.727  1451  4327 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-10 15:14:41.728   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.729   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.730  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:41.732  1451  1451 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():384 No private IME option set to start voice input.
+12-10 15:14:41.733  1451  1610 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-10 15:14:41.744  1451  1451 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{152cf39 V.E...... ........ 0,0-1080,116}
+12-10 15:14:41.744  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.744  1451  1451 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{4bda19b V.E...... ........ 0,0-1080,641}
+12-10 15:14:41.745  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.746  1451  1451 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-10 15:14:41.747  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-10 15:14:41.747  1451  1451 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():98 Not show new language banner: no change in enabled input method entries
+12-10 15:14:41.750  1451  1451 I DynamicLayoutHandler: DynamicLayoutHandler.loadDynamicKeys():92 This isn't a dynamic layout.
+12-10 15:14:41.753  1451  1972 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():551 setKeyboardLayout()
+12-10 15:14:41.753  1451  1451 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 15:14:41.754  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.754  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:41.810  1451  1451 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=5, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-10 15:14:41.813  1451  1451 I UndoStack: UndoStack.offer$mayClearStack():165 InputContext OTHER_TEXT_CHANGE with content updates to clear undo
+12-10 15:14:41.832   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.832   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.860  3518  3518 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-10 15:14:41.862  3518  3518 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@f1611a3]
+12-10 15:14:41.864  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@a31ac00
+12-10 15:14:41.868  3518  3518 D VRI[MainActivity]: WindowInsets changed: ime:null 
+12-10 15:14:41.890  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 15:14:41.942   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:41.942   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.042   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.042   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.142   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.142   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.187  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1661 onFinishInputView(false)
+12-10 15:14:42.190  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-10 15:14:42.191  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-10 15:14:42.192  1451  1451 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-10 15:14:42.192  3518  3518 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@f1611a3]
+12-10 15:14:42.192  1451  1451 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-10 15:14:42.193  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 15:14:42.194  1451  1451 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-10 15:14:42.195  1451  1451 I UniversalDictationUiProvider: UniversalDictationUiProvider.onDeactivate():69 onDeactivate() [UD]
+12-10 15:14:42.196  1451  1451 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-10 15:14:42.198  1451  1451 I AndroidIME: AbstractIme.onDeactivate():213 LatinIme.onDeactivate()
+12-10 15:14:42.200  1451  1753 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 15:14:42.201  1451  1753 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():616 End training cache session: cl.duoc.veterinariaapp_-1/
+12-10 15:14:42.204  1451  1451 I PrimesLoggerHolder: FrameMetricServiceImpl.stopAsFuture():213 Measurement not found: OnConfigurationChanged
+12-10 15:14:42.205  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 15:14:42.206  1451  1451 D ImeBackCallbackSender: Unregister OnBackInvokedCallback at app window (packageName=cl.duoc.veterinariaapp)
+12-10 15:14:42.216  1451  1451 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-10 15:14:42.216  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:42.216  1451  1451 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-10 15:14:42.228   717  1481 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.231   717  2610 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.238   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:42.239  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-10 15:14:42.241  1451  1451 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:14:42.243  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:42.245  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:42.248   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.331   717  1662 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:42.344   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.345  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@d8d7aea
+12-10 15:14:42.346  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@bacd1db
+12-10 15:14:42.364  3518  3518 I Surface : Creating surface for consumer unnamed-3518-22 with slotExpansion=1 for 64 slots
+12-10 15:14:42.366  3518  3518 I Surface : Creating surface for consumer VRI[MainActivity]#22(BLAST Consumer)22 with slotExpansion=1 for 64 slots
+12-10 15:14:42.392   561   606 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 15:14:42.446   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.480   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:42.481  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 15:14:42.482  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 15:14:42.487  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:14:42.488  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:42.492  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:42.526   717  1481 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.526   717  2610 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.546  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 15:14:42.546   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.549   561   619 D AudioFlinger: mixer(0x779a9df4c790) throttle end: throttle time(31)
+12-10 15:14:42.576  3518  4055 D HWUI    : endAllActiveAnimators on 0x772018288250 (UnprojectedRipple) with handle 0x772038234880
+12-10 15:14:42.635   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:42.636  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 15:14:42.642  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 15:14:42.644  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:14:42.646  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:42.647  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:42.658   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.717  1451  1451 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 15:14:42.754   561   606 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 15:14:42.758   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.777   717  2610 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.778   717  1662 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.859   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.938   717  1481 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.938   717  2606 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:42.961   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:42.977  2449  2868 I libbinder.IPCThreadState: oneway function results for code 2 on binder at 0x772038231100 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-10 15:14:43.063   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.108   717   891 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 15:14:43.109   717   891 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 15:14:43.109   717   891 D InetDiagMessage: Destroyed live tcp sockets for uids={10202} in 2ms
+12-10 15:14:43.110   717   891 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 15:14:43.110   717   891 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 15:14:43.110   717   891 D InetDiagMessage: Destroyed live tcp sockets for uids={20202} in 1ms
+12-10 15:14:43.117   561   606 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 15:14:43.175   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.213   717  2606 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:43.213   717  1662 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:43.276   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.295   561   797 W AudioFlinger: createTrack_l(): mismatch between requested flags (00000004) and output flags (00000002)
+12-10 15:14:43.296   561   797 I AF::AfPlaybackCommon: AfPlaybackCommon: creating track with enforcement level 0 reason PRIVILEGED_APP shouldHarden 1
+12-10 15:14:43.301   717  1662 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 15:14:43.301   717  2606 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 15:14:43.376   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.478   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.548   561   606 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 15:14:43.592   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.693   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.711   717  2610 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 15:14:43.711   717  1662 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 15:14:43.789   717   883 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-10 15:14:43.793   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.801  1076  1198 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-10 15:14:43.810  1076  1198 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-10 15:14:43.810  1076  1198 D IpClient/wlan0: interfaceLinkStateChanged: ifindex 16 up
+12-10 15:14:43.894   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:43.932   561   606 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 15:14:43.995   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.012   717  2606 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:44.012   717  1662 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:14:44.109   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.194  1120  1253 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-10 15:14:44.194  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-10 15:14:44.194  1120  1253 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 15:14:44.194  1120  1253 V SatelliteController: satelliteConfigParser is not ready
+12-10 15:14:44.194  1120  1253 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 15:14:44.200  1120  1253 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-10 15:14:44.200  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-10 15:14:44.200  1120  1253 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 15:14:44.200  1120  1253 V SatelliteController: satelliteConfigParser is not ready
+12-10 15:14:44.200  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-10 15:14:44.209  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-10 15:14:44.209  1120  1253 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 15:14:44.209  1120  1253 V SatelliteController: satelliteConfigParser is not ready
+12-10 15:14:44.209  1120  1253 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 15:14:44.210  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-10 15:14:44.210   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.211  1120  1253 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 15:14:44.211  1120  1253 V SatelliteController: satelliteConfigParser is not ready
+12-10 15:14:44.211  1120  1253 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 15:14:44.212  1120  1253 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-10 15:14:44.213  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-10 15:14:44.213  1120  1253 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 15:14:44.213  1120  1253 V SatelliteController: satelliteConfigParser is not ready
+12-10 15:14:44.213  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-10 15:14:44.213  1120  1253 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-10 15:14:44.213  1120  1253 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 15:14:44.213  1120  1253 V SatelliteController: satelliteConfigParser is not ready
+12-10 15:14:44.213  1120  1253 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 15:14:44.228   717  1045 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@ac52ee4e does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 15:14:44.229   561   606 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-10 15:14:44.234  1134  1134 D RecentsView: onTaskDisplayChanged: 219, new displayId = 0
+12-10 15:14:44.240   567  1245 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x7d4e80a34840) with descriptor: '(not cached)'
+12-10 15:14:44.246   990  1060 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 15:14:44.246  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:44.252  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: PAUSED
+12-10 15:14:44.252  3518  3518 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@1e7d1f6
+12-10 15:14:44.256   717  1653 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:44.259   628  3086 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 15:14:44.261  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:44.266  4368  4382 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-10 15:14:44.267  4368  4382 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-10 15:14:44.282  4368  4382 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 15:14:44.294  4368  4382 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 15:14:44.296  4368  4382 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 15:14:44.309   990  1123 I Surface : Creating surface for consumer unnamed-990-20 with slotExpansion=1 for 64 slots
+12-10 15:14:44.311   990  1123 I Surface : Creating surface for consumer VRI[test]#18(BLAST Consumer)18 with slotExpansion=1 for 64 slots
+12-10 15:14:44.391  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:44.401  1134  1200 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=35881] null, [id=218 windowingMode=1 user=0 lastActiveTime=154327] null, [id=219 windowingMode=1 user=0 lastActiveTime=154349] null]
+12-10 15:14:44.408   717  2606 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:44.433  4368  4368 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@1530170
+12-10 15:14:44.434  4368  4368 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 15:14:44.443  4368  4368 I Surface : Creating surface for consumer unnamed-4368-7 with slotExpansion=1 for 64 slots
+12-10 15:14:44.443  4368  4368 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#7(BLAST Consumer)7 with slotExpansion=1 for 64 slots
+12-10 15:14:44.505   717   727 I system_server: Background young concurrent mark compact GC freed 17MB AllocSpace bytes, 6(116KB) LOS objects, 33% free, 39MB/59MB, paused 7.186ms,2.320ms total 107.330ms
+12-10 15:14:44.524  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:44.528  1134  1134 D ViewRootImpl: Skipping stats log for color mode
+12-10 15:14:44.528  1134  1134 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-10 15:14:44.530  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-10 15:14:44.535  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-10 15:14:44.535  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-10 15:14:44.536  1134  1134 D StatsLog: LAUNCHER_ONRESUME
+12-10 15:14:44.538  1134  1134 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 15:14:44.541  1134  1134 I Surface : Creating surface for consumer unnamed-1134-51 with slotExpansion=1 for 64 slots
+12-10 15:14:44.542  1134  1134 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#11(BLAST Consumer)11 with slotExpansion=1 for 64 slots
+12-10 15:14:44.544  1573  1765 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 15:14:44.546  1134  1202 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 15:14:44.546  1134  1134 D BaseDepthController: setSurface:
+12-10 15:14:44.546  1134  1134 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 15:14:44.546  1134  1134 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee
+12-10 15:14:44.546  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.546  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... .......D 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.548  1573  1765 I AiAiEcho: EchoTargets: 
+12-10 15:14:44.548  1573  1765 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 15:14:44.548  1573  1765 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 15:14:44.549  1573  1765 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 15:14:44.552  1573  1765 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 15:14:44.554   990  1262 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@262ed0a
+12-10 15:14:44.633  1134  1200 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=35881] null, [id=218 windowingMode=1 user=0 lastActiveTime=154327] null, [id=219 windowingMode=1 user=0 lastActiveTime=154511] null]
+12-10 15:14:44.641  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:44.652  1134  1134 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:14:44.652  1134  1134 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:14:44.652  1134  1134 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:14:44.652  1134  1134 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:14:44.652  1134  1134 I SsBaseTemplateCard: Secondary card pane is null
+12-10 15:14:44.661   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.677  1134  1134 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-10 15:14:44.677  1134  1134 D LauncherStateManager: 	at com.android.quickstep.util.ScalingWorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:60)
+12-10 15:14:44.677  1134  1134 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:600)
+12-10 15:14:44.677  1134  1134 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-10 15:14:44.677  1134  1134 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-10 15:14:44.677  1134  1134 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-10 15:14:44.678  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.679  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.680  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.681  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.683  1134  1134 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-10 15:14:44.683  1134  1134 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-10 15:14:44.683  1134  1134 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-10 15:14:44.683  1134  1134 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-10 15:14:44.683  1134  1134 D b/311077782: LauncherAnimationRunner.setAnimation
+12-10 15:14:44.683  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.684  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.684  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.684  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.685  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.685  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.686  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.686  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.686  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.686  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.694   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.702  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.702  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.718  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.718  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.730  1134  1134 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 15:14:44.736  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.736   535   566 I RanchuHwc: logCompositionFallbackIfChanged: layer 78 CompositionType fallback from 2 to 1
+12-10 15:14:44.736  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.736   535   566 I RanchuHwc: logCompositionFallbackIfChanged: layer 77 CompositionType fallback from 2 to 1
+12-10 15:14:44.736   535   566 I RanchuHwc: logCompositionFallbackIfChanged: layer 100 CompositionType fallback from 2 to 1
+12-10 15:14:44.736   535   566 I RanchuHwc: logCompositionFallbackIfChanged: layer 101 CompositionType fallback from 2 to 1
+12-10 15:14:44.737   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.737   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.738   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.738   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.738   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.743  1134  1134 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-10 15:14:44.750   717   846 W InputChannel-JNI: Channel already disposed.
+12-10 15:14:44.752  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 15:14:44.753   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.753   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.753   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.753   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.753   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.756  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 15:14:44.760  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:14:44.762   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.762   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.763  1451  1451 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 15:14:44.766  1451  1451 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 15:14:44.767  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.768  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.768   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.768   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.768   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.768   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.768   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.785  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.785   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.785  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.785   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.785   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.785   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.786   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.802   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.802   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.802   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.802   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.802   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.802  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.802  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.819  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.820  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.820   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.821   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.821   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.821   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.821   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.834  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.834  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.836   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.836   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.836   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.836   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.836   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.853  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.853  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.854   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.854   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.854   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.855   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.855   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.862   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.862   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.869  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.869  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.894  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.894  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.905  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.908  1134  1134 D BaseDepthController: setEarlyWakeup: true
+12-10 15:14:44.909  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.930  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.930  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.945  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.945  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.952  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.952  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.968  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.968  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:44.976   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.976   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:44.984  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:44.984  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.002  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.003  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.013   628  3086 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 15:14:45.019  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.019  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.035  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.035  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.051  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.052  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.067  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.067  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.076   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.076   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.084  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.084  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.101  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.101  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.119  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.119  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.135  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.136  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.151  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.151  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.168  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.168  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.178   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.178   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.184  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.184  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.201  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.201  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.218  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.218  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.236  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.236  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.252  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.252  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.268  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.268  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.280   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.280   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.284  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.284  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.302  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.302  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.336  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.336  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.352  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.352  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.384  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.384  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.393   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.393   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.418  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.419  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.469  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.470  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.493   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.493   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.535  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.535  1134  1134 D BaseDepthController: setEarlyWakeup: false
+12-10 15:14:45.535  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.593   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.593   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.695   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.695   567   603 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 15:14:45.702  1134  1134 D ScalingWorkspaceRevealAnim: onAnimationEnd, workspace and hotseat are visible
+12-10 15:14:45.702  1134  1134 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#610)/@0x2e63ee applyImmediately: false
+12-10 15:14:45.702  1134  1134 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{e47408f V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{79c3f1c V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 15:14:45.710  3518  3518 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 15:14:45.714   717   967 I Surface : Creating surface for consumer unnamed-717-9 with slotExpansion=1 for 64 slots
+12-10 15:14:45.715   717   967 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-717-9 with slotExpansion=1 for 64 slots
+12-10 15:14:45.716   717   967 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-10 15:14:45.722  4368  4368 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 15:14:45.730   717   967 E ConsumerBase: [ImageReader-864x1920f1m1-717-9] abandonLocked: ConsumerBase is abandoned!
+12-10 15:14:45.738  4368  4368 D ViewRootImpl: Skipping stats log for color mode
+12-10 15:14:45.740  3518  3518 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-10 15:14:45.741  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: STOPPED
+12-10 15:14:45.742  3518  3518 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@1e7d1f6
+12-10 15:14:45.759  3518  3518 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 15:14:45.763  3518  3518 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@1e7d1f6 in: DESTROYED
+12-10 15:14:45.763  3518  3518 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 15:14:45.767  3518  3716 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@f785107]
+12-10 15:14:45.772  3518  3518 D ViewRootImpl: Skipping stats log for color mode
+12-10 15:14:45.801  3518  3716 I TestRunner: finished: registraSeleccionaYConfirmaLaCompraDesdeElCatalogo(cl.duoc.veterinariaapp.ClinicaComposeTest)

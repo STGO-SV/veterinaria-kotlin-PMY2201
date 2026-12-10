@@ -1,0 +1,12 @@
+00-version | ./gradlew --version | rc=0 | 2s | 2026-12-10T15:04:24-03:00
+01-limpieza | ./gradlew clean --console=plain | rc=0 | 4s | 2026-12-10T15:04:28-03:00
+02-compilacion | ./gradlew :app:assembleDebug :datos:assemble :utilidades:assemble --rerun-tasks --console=plain | rc=0 | 34s | 2026-12-10T15:05:02-03:00
+03-compilacion-pruebas-unitarias | ./gradlew :app:compileDebugUnitTestKotlin :datos:testClasses :utilidades:testClasses --console=plain | rc=0 | 4s | 2026-12-10T15:05:06-03:00
+04-apk-instrumentado | ./gradlew :app:assembleDebugAndroidTest --console=plain | rc=0 | 7s | 2026-12-10T15:05:14-03:00
+05-kotlin-release | ./gradlew :app:compileReleaseKotlin :app:processReleaseMainManifest --console=plain | rc=0 | 11s | 2026-12-10T15:05:25-03:00
+06-pruebas-unitarias | ./gradlew :datos:test :utilidades:test :app:testDebugUnitTest --rerun --continue --console=plain | rc=0 | 5s | 2026-12-10T15:05:30-03:00
+07-lint | ./gradlew :app:lintDebug --rerun --console=plain | rc=0 | 36s | 2026-12-10T15:06:06-03:00
+08-instrumentadas-api-35 | ./gradlew :app:connectedDebugAndroidTest -PdemostrarProgreso=false --console=plain | rc=0 | 118s | 2026-12-10T15:08:04-03:00
+09-supervivencia-api-35 | python docs/semana-8/herramientas/supervivencia_proceso.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk app/build/outputs/apk/debug/app-debug.apk --salida <temporal>/formal/supervivencia/pixel-6-api-35 | rc=0 | 200s | 2026-12-10T15:11:41-03:00
+10-instrumentadas-api-37 | ./gradlew :app:connectedDebugAndroidTest -PdemostrarProgreso=false --console=plain | rc=0 | 175s | 2026-12-10T15:15:51-03:00
+11-supervivencia-api-37 | python docs/semana-8/herramientas/supervivencia_proceso.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk app/build/outputs/apk/debug/app-debug.apk --salida <temporal>/formal/supervivencia/medium-phone-api-37 | rc=0 | 197s | 2026-12-10T15:19:09-03:00

@@ -1,0 +1,881 @@
+12-10 15:06:41.456 15791 15807 I TestRunner: started: carritoRespetaExistenciasEnCatalogoYControlesDeCantidad(cl.duoc.veterinariaapp.ClinicaComposeTest)
+12-10 15:06:41.471  1494  1494 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 15:06:41.490 15791 15807 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@da731f]
+12-10 15:06:41.490  1063  1063 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-10 15:06:41.490  1063  1063 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-10 15:06:41.490  1063  1063 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-10 15:06:41.490  1063  1063 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-10 15:06:41.495 15791 15807 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 15:06:41.515   601  1676 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10224, packageName = null, attributionTag = null, token = android.os.Binder@beffaf2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 15:06:41.533  1319  1698 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 15:06:41.534  1319  1698 I AiAiEcho: EchoTargets: 
+12-10 15:06:41.534  1319  1698 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 15:06:41.534  1319  1698 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 15:06:41.535  1319  1698 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 15:06:41.536  1319  1698 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 15:06:41.537   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:41.538   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:41.542  1063  1416 D EGL_emulation: app_time_stats: avg=2620.30ms min=149.85ms max=5090.75ms count=2
+12-10 15:06:41.551  1319  1698 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 15:06:41.552 15858 15858 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 15:06:41.558   840   945 D SplashScreenView: Build android.window.SplashScreenView{6edadcc V.E...... ......ID 0,0-0,0}
+12-10 15:06:41.558   840   945 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 15:06:41.558   840   945 D SplashScreenView: Branding: view: android.view.View{5ef5815 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 15:06:41.559   840   964 D EGL_emulation: app_time_stats: avg=1314.91ms min=4.85ms max=5172.85ms count=4
+12-10 15:06:41.563  1063  1063 W SplitSelectStateCtor: Missing session instanceIds
+12-10 15:06:41.563  1063  1063 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 15:06:41.566   458   458 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 15:06:41.578  1063  1063 D SsBaseTemplateCard: No text view can be set up
+12-10 15:06:41.579  1063  1063 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:06:41.579  1063  1063 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:06:41.579  1063  1063 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:06:41.580  1063  1063 I SsBaseTemplateCard: Secondary card pane is null
+12-10 15:06:41.584   601   719 I ImeTracker: com.google.android.apps.nexuslauncher:d8a8b53b: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 15:06:41.587   601   719 I ImeTracker: com.google.android.apps.nexuslauncher:d8a8b53b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:41.594  1063  1063 D SearchTargetUtil: query= size=0
+12-10 15:06:41.613  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 15:06:41.619 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: PRE_ON_CREATE
+12-10 15:06:41.619 15791 15791 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 15:06:41.645  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 15:06:41.646  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:06:41.648  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:41.649   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:41.649   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:41.650  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:41.656 15858 15858 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5804380
+12-10 15:06:41.663 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: CREATED
+12-10 15:06:41.663 15791 15791 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3f9db3
+12-10 15:06:41.664 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: STARTED
+12-10 15:06:41.664 15791 15791 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3f9db3
+12-10 15:06:41.678 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: RESUMED
+12-10 15:06:41.679 15791 15791 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3f9db3
+12-10 15:06:41.747   601  1087 W InputManager-JNI: Input channel object '3389776 cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-10 15:06:41.758   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:41.759   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:41.823 15791 15791 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-10 15:06:41.847  1063  1063 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=290, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=cl.duoc.veterinariaapp/.MainActivity }
+12-10 15:06:41.853  1063  1063 I TopTaskTracker: onTaskRemoved: taskId=289
+12-10 15:06:41.853  1063  1063 I TopTaskTracker: onTaskRemoved: taskId=289
+12-10 15:06:41.864   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:41.865   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:41.932  1063  1063 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 15:06:41.954  1063  1063 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 15:06:41.968   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:41.969   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.075   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.075   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.106  1063  1063 D BaseDepthController: setSurface:
+12-10 15:06:42.106  1063  1063 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 15:06:42.106  1063  1063 D BaseDepthController: 	mSurface: null
+12-10 15:06:42.107  1063  1063 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 15:06:42.108  1063  1063 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-10 15:06:42.108  1063  1063 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-10 15:06:42.108  1063  1063 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-10 15:06:42.108  1063  1063 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-10 15:06:42.108  1063  1063 D StatsLog: LAUNCHER_ONSTOP
+12-10 15:06:42.112   840   850 I ndroid.systemui: NativeAlloc concurrent mark compact GC freed 15MB AllocSpace bytes, 16(320KB) LOS objects, 49% free, 18MB/36MB, paused 1.318ms,88.094ms total 559.109ms
+12-10 15:06:42.113  1063  1493 D OneSearchSuggestProvider: Shut down the binder channel
+12-10 15:06:42.116  1063  1063 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 15:06:42.129   601   623 W ziparchive: Unable to open '/data/app/~~SzU1I5oLJaGdl6IfaMIMTA==/cl.duoc.veterinariaapp-MdaxMmfZTmzaN4Kzq2kxYQ==/base.dm': No such file or directory
+12-10 15:06:42.130  1063  1424 I IPCThreadState: oneway function results for code 2 on binder at 0x728df9b71900 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-10 15:06:42.141   601   623 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.MainActivity for user 0: +606ms
+12-10 15:06:42.145   840   944 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e7a6091
+12-10 15:06:42.147   399   469 I netd    : tetherGetStats() -> {[]} <0.42ms>
+12-10 15:06:42.148   601  1695 W InputManager-JNI: Input channel object '165e3e0 Splash Screen cl.duoc.veterinariaapp (client)' was disposed without first being removed with the input manager!
+12-10 15:06:42.178   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.178   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.194   601   719 I ImeTracker: cl.duoc.veterinariaapp:bfcd48d1: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 15:06:42.198   601   719 I ImeTracker: cl.duoc.veterinariaapp:bfcd48d1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:42.203  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 15:06:42.206  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 15:06:42.207  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:06:42.209  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:42.212  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:42.215   840   852 W ndroid.systemui: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pmGVZhOY1w5fsebjpUdELA==/cl.duoc.veterinariaapp.test-i1W7iaSF6OyvNzU6YMsIOw==/base.apk' with 1 weak references
+12-10 15:06:42.227   840   852 W ndroid.systemui: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~3ReS1UuMXyu79LCl_9dCuQ==/cl.duoc.veterinariaapp.test-xCYoCZclMKeMdRp7YR8Zxw==/base.apk' with 1 weak references
+12-10 15:06:42.243   444   498 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 15:06:42.245   601   982 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:42.285   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.285   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.390   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.390   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.472   601   982 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:42.493   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.493   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.597   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.598   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.657   444   562 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 15:06:42.684 15791 15791 D InsetsController: show(ime(), fromIme=false)
+12-10 15:06:42.686  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 15:06:42.686 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:b345cd85: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:42.688 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-10 15:06:42.693 15791 15791 I AssistStructure: Flattened final assist data: 840 bytes, containing 1 windows, 5 views
+12-10 15:06:42.694  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 15:06:42.698  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=8001, inputTypeString=Normal, enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-10 15:06:42.701  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:42.702  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: en-US, ime_english_united_states
+12-10 15:06:42.707  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=8001, inputTypeString=Normal, enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:42.708  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:42.708  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:42.708  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: en-US, ime_english_united_states
+12-10 15:06:42.714  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():2098 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=8001, inputTypeString=Normal, enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-10 15:06:42.717  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:42.718   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.718   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.753  1002  1002 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:487274252
+12-10 15:06:42.757 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:db174646: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-10 15:06:42.758 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-10 15:06:42.762  1041  1815 I IPCThreadState: oneway function results for code 1 on binder at 0x728df9b73dc0 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-10 15:06:42.770  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():206 systemKeyboardHeightRatio:1.000000.
+12-10 15:06:42.771  1223  1223 I AndroidIME: AbstractIme.onActivate():89 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=8001, inputTypeString=Normal, enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-10 15:06:42.772  1223  1223 I Delight5Facilitator: Delight5Facilitator.initializeForIme():747 initializeForIme() : Locale = [en_US], layout = qwerty
+12-10 15:06:42.773  1223  1223 I VoiceInputHandler: VoiceInputHandler.onActivateIme():99 registering TalkbackStateListener
+12-10 15:06:42.774  1223  1223 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():102 cancelShutdown()
+12-10 15:06:42.774  1223  1223 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():114 syncLanguagePacks()
+12-10 15:06:42.775  1223  1223 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1174 inline flag updated to:false
+12-10 15:06:42.775  1223  3373 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():200 maybeScheduleAutoPackDownloadForFallback()
+12-10 15:06:42.775  1223  3373 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():197 maybeScheduleAutoPackDownload() for language tag en-US
+12-10 15:06:42.778  1223  1223 I InputBundle: InputBundle.consumeEvent():884 Skip consuming an event as keyboard status is 0
+12-10 15:06:42.781  1223  1223 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():575 activateKeyboard(): type=prime, status=0, imeDef=ktt{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={enable_number_row=false, device=phone}, className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=ktl{}, processors=kvl@3428adc, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kut@65cf642, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true, supportsAccessPoints=true}
+12-10 15:06:42.781  1223  1223 I KeyboardManager: KeyboardManager.requestKeyboard():234 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign
+12-10 15:06:42.782  1223  1223 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():239 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@8fa13b0
+12-10 15:06:42.783  1223  1223 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():606 doActivateKeyboard(): prime
+12-10 15:06:42.798  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.800  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={enable_more_candidates_view_for_multilingual=false, enable_secondary_symbols=false, variant=qwerty, language=en-US, device=phone, expressions=normal, keyboard_mode=normal, show_secondary_digits=true, enable_preemptive_decode=true, rtl_layout=false}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f170663, #0x7f1708e0], initialStates=0, keyboardViewDefs=[kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e039d, type=BODY, touchable=true, defaultShow=true}, kvb{direction=null, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e01aa, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e0591, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=17592186044419}, type=WIDGET, helpersCreated=[kib@6241c92, kib@900d663, kib@a3fa260, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:42.804  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.809  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.startInputIfInputViewStarted():3728 startInputIfInputViewStarted(): default prime
+12-10 15:06:42.810  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():625 setInputView() : supportsOneHandedMode=true supportsSplitMode=true
+12-10 15:06:42.810  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:42.810  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.811  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.811  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.812  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.813  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:42.813  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.814  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.814  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():613 setInputView() : supportsOneHandedMode=true, supportSplitMode=true
+12-10 15:06:42.822   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.822   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:42.824  1223  1223 I CrowdsourceExtension: CrowdsourceExtension.checkIfDefaultBrowserIsAllowed():110 Failed to get default browser. The default browser may be deactived.
+12-10 15:06:42.825  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019800, callback=cfr@fa89419, lastModifier=2, keyCodes=[56], actions=[0]}
+12-10 15:06:42.825  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019800, callback=cfr@527ef13, lastModifier=2, keyCodes=[56], actions=[0]}
+12-10 15:06:42.826  1223  1223 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():308 Accessory input mode started: null
+12-10 15:06:42.827  1223  1223 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():159 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:06:42.834  1223  1223 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():415 No private IME option set to start voice input.
+12-10 15:06:42.835  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019804, callback=cfr@125ec66, lastModifier=2, keyCodes=[48], actions=[0]}
+12-10 15:06:42.835  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019804, callback=cfr@ec2d8b, lastModifier=2, keyCodes=[48], actions=[0]}
+12-10 15:06:42.851  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:42.852  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:42.852  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:42.926   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:42.927   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.024 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:43.033   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.033   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.040  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{a29d90d V.E...... ........ 0,0-1080,116}
+12-10 15:06:43.046  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{5926691 V.E...... ........ 0,0-1080,641}
+12-10 15:06:43.051  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():115 Not show new language banner: no new languages.
+12-10 15:06:43.054 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:43.056 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:db174646: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.060 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:b345cd85: onShown
+12-10 15:06:43.062  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.063  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.064  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.067  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.073  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:43.087  1223  2086 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():511 setKeyboardLayout()
+12-10 15:06:43.113  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.137   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.140   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.171 15791 15791 D InsetsController: show(ime(), fromIme=false)
+12-10 15:06:43.171   601   719 I ImeTracker: cl.duoc.veterinariaapp:c37fa8a8: onRequestShow at ORIGIN_SERVER reason ATTACH_NEW_INPUT fromUser false
+12-10 15:06:43.173  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:43.175  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:43.176  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:43.177 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:2615d03b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:43.178  1223  1223 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1796926002771, INPUT_SESSION=1796926002708, INPUT_VIEW_SESSION=1796926002714, TRAINING_CACHE_SESSION=1796926002771}], ending it now.
+12-10 15:06:43.178 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:2615d03b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.178  1223  1223 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1796926002771, INPUT_SESSION=1796926002708, INPUT_VIEW_SESSION=1796926002714, TRAINING_CACHE_SESSION=1796926002771}], ending it now.
+12-10 15:06:43.238 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:79989bcd: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-10 15:06:43.239 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-10 15:06:43.241   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.241   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.243  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 15:06:43.245  1223  1223 I InputBundle: InputBundle.consumeEvent():884 Skip consuming an event as keyboard status is 0
+12-10 15:06:43.246  1223  1223 I VoiceInputHandler: VoiceInputHandler.onDeactivateIme():115 unregistering TalkbackStateListener
+12-10 15:06:43.246  1223  1223 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():124 shutdown()
+12-10 15:06:43.248  1223  1856 W ModuleManager: ModuleManager.loadModule():473 Module mgc is not available
+12-10 15:06:43.248  1223  1223 I AndroidIME: AbstractIme.onDeactivate():202 LatinIme.onDeactivate()
+12-10 15:06:43.248 15791 15823 D EGL_emulation: app_time_stats: avg=49.85ms min=1.70ms max=148.90ms count=21
+12-10 15:06:43.249  1223  1223 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-10 15:06:43.249  1223  1223 E SessionManager: SessionManager.beginSession():60 Try to begin a session [IME_SESSION] whose parent [INPUT_VIEW_SESSION] hasn't begun.
+12-10 15:06:43.253  1223  1223 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():575 activateKeyboard(): type=prime, status=0, imeDef=ktt{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132018692, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ktl{}, processors=kvl@3428adc, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kut@8e762ba, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false, supportsAccessPoints=false}
+12-10 15:06:43.254  1223  1223 I KeyboardManager: KeyboardManager.requestKeyboard():234 Creating keyboard prime, imeId=number, cacheKey=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign
+12-10 15:06:43.254  1223  1223 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():239 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@bd9c59
+12-10 15:06:43.255  1223  1223 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():606 doActivateKeyboard(): prime
+12-10 15:06:43.259  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.261  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:43.262  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:43.264  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019800, callback=gnd@b5e2fbb, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 15:06:43.264  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=0, callback=gnd@9f83b16, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 15:06:43.270  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():2098 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:43.273  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:43.283  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():206 systemKeyboardHeightRatio:1.000000.
+12-10 15:06:43.287  1223  1223 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():575 activateKeyboard(): type=prime, status=0, imeDef=ktt{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132018692, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ktl{}, processors=kvl@3428adc, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kut@8e762ba, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false, supportsAccessPoints=false}
+12-10 15:06:43.288  1223  1223 I KeyboardManager: KeyboardManager.requestKeyboard():234 Creating keyboard prime, imeId=number, cacheKey=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign
+12-10 15:06:43.288  1223  1223 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():239 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@bd9c59
+12-10 15:06:43.289  1223  1223 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():606 doActivateKeyboard(): prime
+12-10 15:06:43.290  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.291  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{2e4c2fc V.E...... ......ID 0,0-1080,641}
+12-10 15:06:43.292  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():115 Not show new language banner: no new languages.
+12-10 15:06:43.295  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:43.296  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:43.298  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.startInputIfInputViewStarted():3728 startInputIfInputViewStarted(): default prime
+12-10 15:06:43.298  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():625 setInputView() : supportsOneHandedMode=true supportsSplitMode=true
+12-10 15:06:43.298  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:43.298  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.298  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.299  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.299  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.299  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:43.299  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.300  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.300  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():613 setInputView() : supportsOneHandedMode=true, supportSplitMode=true
+12-10 15:06:43.310  1223  1223 I CrowdsourceExtension: CrowdsourceExtension.checkIfDefaultBrowserIsAllowed():110 Failed to get default browser. The default browser may be deactived.
+12-10 15:06:43.311  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():195 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-10 15:06:43.313  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019800, callback=cfr@527ef13, lastModifier=2, keyCodes=[56], actions=[0]}
+12-10 15:06:43.314  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019800, callback=cfr@1a74b4f, lastModifier=2, keyCodes=[56], actions=[0]}
+12-10 15:06:43.316  1223  1223 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():308 Accessory input mode started: null
+12-10 15:06:43.318  1223  1223 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():159 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:06:43.321  1223  1223 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():81 Current Mic status = {MicIconHidden-PasswordOrNumberOrDateInputType,}
+12-10 15:06:43.323  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019804, callback=cfr@ec2d8b, lastModifier=2, keyCodes=[48], actions=[0]}
+12-10 15:06:43.325  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019804, callback=cfr@164c0c8, lastModifier=2, keyCodes=[48], actions=[0]}
+12-10 15:06:43.334  1223  1223 W InputContextProxy: InputContextProxy.applyClientDiffInternal():940 Ignore [FetchSuggestions] diff due to stale request: 544<545, inputStateId=524, lastInputStateId=525
+12-10 15:06:43.339 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:43.341 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:c37fa8a8: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.344  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.345  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.346  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.349   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.349   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.355  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.357  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.357  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.357  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.385 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:43.387 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:79989bcd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.387  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{2e4c2fc V.E...... ........ 0,0-1080,641}
+12-10 15:06:43.388  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():94 Not show new language banner: not prime keyboard, or the extension not activated.
+12-10 15:06:43.388  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.388  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.389  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.389  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.390  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.390  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.458   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.458   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.534 15791 15791 D InsetsController: show(ime(), fromIme=false)
+12-10 15:06:43.535   601   719 I ImeTracker: cl.duoc.veterinariaapp:a065586: onRequestShow at ORIGIN_SERVER reason ATTACH_NEW_INPUT fromUser false
+12-10 15:06:43.535 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:37417877: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:43.535 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:37417877: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.536  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:43.539  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:43.540  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:43.541  1223  1223 W SessionManager: SessionManager.endSession():96 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1796926003283, INPUT_SESSION=1796926003179, INPUT_VIEW_SESSION=1796926003271}], ending it now.
+12-10 15:06:43.541  1223  1223 W SessionManager: SessionManager.endSession():96 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1796926003283, INPUT_SESSION=1796926003179, INPUT_VIEW_SESSION=1796926003271}], ending it now.
+12-10 15:06:43.563   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.564   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.595 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:c0d166cd: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-10 15:06:43.596 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-10 15:06:43.600  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 15:06:43.605  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():2098 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:43.605  1223  1223 W SessionManager: SessionManager.endSession():88 Try to end a not begun session [IME_SESSION].
+12-10 15:06:43.609  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:43.614  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():206 systemKeyboardHeightRatio:1.000000.
+12-10 15:06:43.614  1223  1223 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():575 activateKeyboard(): type=prime, status=0, imeDef=ktt{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132018692, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ktl{}, processors=kvl@3428adc, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kut@8e762ba, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false, supportsAccessPoints=false}
+12-10 15:06:43.614  1223  1223 I KeyboardManager: KeyboardManager.requestKeyboard():234 Creating keyboard prime, imeId=number, cacheKey=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign
+12-10 15:06:43.620  1223  1223 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():239 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@bd9c59
+12-10 15:06:43.622  1223  1223 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():606 doActivateKeyboard(): prime
+12-10 15:06:43.625  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.625  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:43.625  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:43.626  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.startInputIfInputViewStarted():3728 startInputIfInputViewStarted(): default prime
+12-10 15:06:43.626  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():625 setInputView() : supportsOneHandedMode=true supportsSplitMode=true
+12-10 15:06:43.626  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:43.627  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.627  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.627  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.627  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.627  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:43.628  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.628  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.628  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():613 setInputView() : supportsOneHandedMode=true, supportSplitMode=true
+12-10 15:06:43.637  1223  1223 I CrowdsourceExtension: CrowdsourceExtension.checkIfDefaultBrowserIsAllowed():110 Failed to get default browser. The default browser may be deactived.
+12-10 15:06:43.638  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():195 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-10 15:06:43.639  1223  1223 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():308 Accessory input mode started: null
+12-10 15:06:43.639  1223  1223 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():159 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:06:43.641  1223  1223 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():81 Current Mic status = {MicIconHidden-PasswordOrNumberOrDateInputType,}
+12-10 15:06:43.649 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:43.649 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:a065586: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.650  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:43.651  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.653  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.655  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{2e4c2fc V.E...... ........ 0,0-1080,641}
+12-10 15:06:43.655  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():94 Not show new language banner: not prime keyboard, or the extension not activated.
+12-10 15:06:43.657  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.657  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.657  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.657  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.657  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.658  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.666   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.668 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:43.668 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:c0d166cd: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:43.674   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.702 15791 15791 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-10 15:06:43.707 15791 15791 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@e6b62b4]
+12-10 15:06:43.710 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:43cd6183: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-10 15:06:43.714  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2393 
+12-10 15:06:43.719  1223  1223 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():152 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 15:06:43.722  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:43.722  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:43.725 15791 15791 D InsetsController: hide(ime(), fromIme=true)
+12-10 15:06:43.746   399   469 I netd    : tetherGetStats() -> {[]} <0.56ms>
+12-10 15:06:43.764 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:b07c0766: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-10 15:06:43.765   601   719 I ImeTracker: cl.duoc.veterinariaapp:b07c0766: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:43.765 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:43cd6183: onHidden
+12-10 15:06:43.781   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.781   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.887   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.887   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:43.989   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:43.989   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.024 15791 15791 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@e6b62b4]
+12-10 15:06:44.055   444   498 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 15:06:44.056   601   931 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:44.065 15791 15791 D InsetsController: hide(ime(), fromIme=false)
+12-10 15:06:44.067 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:bad2f16e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:44.068 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:bad2f16e: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:44.074  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-10 15:06:44.075  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:44.077  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:44.077  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:44.078  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019800, callback=gnd@615f66a, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 15:06:44.078  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=0, callback=gnd@74338d1, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 15:06:44.093   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.093   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.198   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.199   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.285 15791 15823 D EGL_emulation: app_time_stats: avg=63.61ms min=10.79ms max=280.75ms count=16
+12-10 15:06:44.292   444   562 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 15:06:44.305   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.305   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.341   444   498 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 15:06:44.341   601   931 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:44.414   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.415   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.458   601   931 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:44.525   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.525   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.606 15791 15796 I .veterinariaapp: Background concurrent mark compact GC freed 8648KB AllocSpace bytes, 2(48KB) LOS objects, 49% free, 8035KB/15MB, paused 4.655ms,6.630ms total 64.060ms
+12-10 15:06:44.629   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.629   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.698   444   562 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 15:06:44.734 15791 15791 D InsetsController: show(ime(), fromIme=false)
+12-10 15:06:44.736 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:2c95649d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:44.736   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.737   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.737 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-10 15:06:44.740  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:44.741  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:44.741  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:44.744 15791 15791 I AssistStructure: Flattened final assist data: 528 bytes, containing 1 windows, 3 views
+12-10 15:06:44.744  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 15:06:44.745  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019800, callback=gnd@615f66a, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 15:06:44.745  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=0, callback=gnd@74338d1, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 15:06:44.752  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():2098 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-10 15:06:44.754  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:44.762   399   469 I netd    : tetherGetStats() -> {[]} <0.72ms>
+12-10 15:06:44.774 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:3e91010b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-10 15:06:44.774 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-10 15:06:44.776  1002  1002 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:1507497240
+12-10 15:06:44.779  1041  1815 I IPCThreadState: oneway function results for code 1 on binder at 0x728df9b52280 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-10 15:06:44.786  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():206 systemKeyboardHeightRatio:1.000000.
+12-10 15:06:44.786  1223  1223 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():575 activateKeyboard(): type=prime, status=0, imeDef=ktt{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132018692, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ktl{}, processors=kvl@3428adc, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kut@8e762ba, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false, supportsAccessPoints=false}
+12-10 15:06:44.787  1223  1223 I KeyboardManager: KeyboardManager.requestKeyboard():234 Creating keyboard prime, imeId=number, cacheKey=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign
+12-10 15:06:44.788  1223  1223 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():239 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@bd9c59
+12-10 15:06:44.788  1223  1223 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():606 doActivateKeyboard(): prime
+12-10 15:06:44.790  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.791  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:44.791  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:44.792  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.startInputIfInputViewStarted():3728 startInputIfInputViewStarted(): default prime
+12-10 15:06:44.792  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():625 setInputView() : supportsOneHandedMode=true supportsSplitMode=true
+12-10 15:06:44.793  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:44.794  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.794  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.794  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.794  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.794  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:44.795  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.795  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.795  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():613 setInputView() : supportsOneHandedMode=true, supportSplitMode=true
+12-10 15:06:44.806  1223  1223 I CrowdsourceExtension: CrowdsourceExtension.checkIfDefaultBrowserIsAllowed():110 Failed to get default browser. The default browser may be deactived.
+12-10 15:06:44.807  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():195 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-10 15:06:44.808  1223  1223 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():308 Accessory input mode started: null
+12-10 15:06:44.809  1223  1223 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():159 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:06:44.813  1223  1223 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():81 Current Mic status = {MicIconHidden-PasswordOrNumberOrDateInputType,}
+12-10 15:06:44.825  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:44.825  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:44.826  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:44.841   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.841   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.868 15791 15791 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-10 15:06:44.876 15791 15791 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@74b0086]
+12-10 15:06:44.877 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:4b900483: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-10 15:06:44.948   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:44.949   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:44.955  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{2e4c2fc V.E...... ........ 0,0-1080,641}
+12-10 15:06:44.956  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():94 Not show new language banner: not prime keyboard, or the extension not activated.
+12-10 15:06:44.959  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:44.961 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:44.965  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:44.967  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:44.967  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:45.001 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:45.001 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:3e91010b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:45.007 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:2c95649d: onShown
+12-10 15:06:45.019  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2393 
+12-10 15:06:45.028 15791 15791 D InsetsController: hide(ime(), fromIme=true)
+12-10 15:06:45.031  1223  1223 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():152 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 15:06:45.060   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.060   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.085  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:45.086  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:45.109 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:efac7886: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-10 15:06:45.110 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:4b900483: onHidden
+12-10 15:06:45.113   601   719 I ImeTracker: cl.duoc.veterinariaapp:efac7886: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:45.145 15791 15791 W FrameTracker: Missed SF frame:UNKNOWN: 66, 229528, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-10 15:06:45.162   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.163   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.266   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.267   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.369   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.369   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.427 15791 15791 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@74b0086]
+12-10 15:06:45.456   444   498 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 15:06:45.458   601  1695 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:45.467 15791 15791 D InsetsController: hide(ime(), fromIme=false)
+12-10 15:06:45.468 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:ce0d8da: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:45.470 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:ce0d8da: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:45.473   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.473   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.478 15791 15823 D EGL_emulation: app_time_stats: avg=61.80ms min=3.16ms max=333.93ms count=18
+12-10 15:06:45.480  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-10 15:06:45.481  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:45.481  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:45.482  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:45.483  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019800, callback=gnd@7f5d77d, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 15:06:45.483  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=0, callback=gnd@a1e4f40, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 15:06:45.578   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.578   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.589   601  1676 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:45.682   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.682   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.765   444   562 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 15:06:45.772 15791 15791 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-10 15:06:45.785   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.785   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.890   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.890   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:45.901 15791 15791 D InsetsController: show(ime(), fromIme=false)
+12-10 15:06:45.904 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:e40f77f2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:45.905 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-10 15:06:45.905  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=1, initialSelEnd=1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-10 15:06:45.906  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:45.906  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:45.907  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 15:06:45.910  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=2132019800, callback=gnd@7f5d77d, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 15:06:45.910  1223  1223 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():183 Unregister key sequence lnk{labelResId=0, callback=gnd@a1e4f40, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 15:06:45.915  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():2098 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=1, initialSelEnd=1, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=9, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-10 15:06:45.918  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:45.933   399   469 I netd    : tetherGetStats() -> {[]} <2.51ms>
+12-10 15:06:45.936 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:e2fde0b2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-10 15:06:45.937 15791 15791 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{56b59a3 VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-10 15:06:45.943  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():206 systemKeyboardHeightRatio:1.000000.
+12-10 15:06:45.945  1223  1223 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():575 activateKeyboard(): type=prime, status=0, imeDef=ktt{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132018692, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, primeKeyboardType=SOFT, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=ktl{}, processors=kvl@3428adc, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, secondaryIme=null, keyboardGroupDef=kut@8e762ba, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false, supportsAccessPoints=false}
+12-10 15:06:45.945  1223  1223 I KeyboardManager: KeyboardManager.requestKeyboard():234 Creating keyboard prime, imeId=number, cacheKey=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign
+12-10 15:06:45.947  1223  1223 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():239 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@bd9c59
+12-10 15:06:45.947  1223  1223 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():606 doActivateKeyboard(): prime
+12-10 15:06:45.949  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.950  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:45.950  1223  1223 W Keyboard: Keyboard.getKeyboardViewHelper():574 null helper is returned: keyboardDef=kuo{processedConditions={language=en-US, show_suggestions=true, device=phone, expressions=normal}, globalConditions={global_theme_key=theme_border_stylesheet_noshadow_gsans_pillkey_silkpopup_hover_light_phone_bottom4dp_navredesign, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f1708be], initialStates=0, keyboardViewDefs=[kvb{direction=LOCALE, id=#0x7f0b014d, isScalable=false, layoutId=#0x7f0e05a0, type=HEADER, touchable=true, defaultShow=false}, kvb{direction=null, id=#0x7f0b014d, isScalable=true, layoutId=#0x7f0e05f4, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e068d, recentKeyLayoutId=0, recentKeyPopupLayoutId=0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated=[kib@c4116d7, kib@df66bc4, null, null], context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.3 s.59 fontWeightAdjustment=0}
+12-10 15:06:45.952  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.startInputIfInputViewStarted():3728 startInputIfInputViewStarted(): default prime
+12-10 15:06:45.952  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():625 setInputView() : supportsOneHandedMode=true supportsSplitMode=true
+12-10 15:06:45.952  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:45.953  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.953  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.954  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.954  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.954  1223  1223 I NormalModeController: NormalModeController.getKeyboardBodyViewHolderPaddingBottom():104 currentPrimeKeyboardType:SOFT systemPaddingBottom:-1
+12-10 15:06:45.955  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.956  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.957  1223  1223 I KeyboardModeManager: KeyboardModeManager.setInputViewKeyboardViewHolderProvider():613 setInputView() : supportsOneHandedMode=true, supportSplitMode=true
+12-10 15:06:45.965  1223  1223 I CrowdsourceExtension: CrowdsourceExtension.checkIfDefaultBrowserIsAllowed():110 Failed to get default browser. The default browser may be deactived.
+12-10 15:06:45.966  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():195 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-10 15:06:45.967  1223  1223 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():308 Accessory input mode started: null
+12-10 15:06:45.968  1223  1223 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():159 keyboard accessory_candidates_consumer is not activated before!
+12-10 15:06:45.971  1223  1223 I CurrentMicStatusHolder: CurrentMicStatusHolder.onStartInputView():81 Current Mic status = {MicIconHidden-PasswordOrNumberOrDateInputType,}
+12-10 15:06:45.985  1223  1223 I KeyboardHeightUtil: KeyboardHeightUtil.calculateMaxKeyboardBodyHeight():45 leave 281 height for app when ime window height:2146, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1749
+12-10 15:06:45.987  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:45.988  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:45.993   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:45.994   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.051 15791 15791 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-10 15:06:46.056 15791 15791 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@c625321]
+12-10 15:06:46.059 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:94f435a5: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-10 15:06:46.097   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.097   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.110 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:46.119  1223  1223 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():494 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{2e4c2fc V.E...... ........ 0,0-1080,641}
+12-10 15:06:46.120  1223  1223 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():94 Not show new language banner: not prime keyboard, or the extension not activated.
+12-10 15:06:46.124  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:46.124  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:46.124  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:46.124  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:46.139 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:e40f77f2: onShown
+12-10 15:06:46.158 15791 15791 D InsetsController: show(ime(), fromIme=true)
+12-10 15:06:46.161 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:e2fde0b2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:46.171  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():2393 
+12-10 15:06:46.174  1223  1223 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():152 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-10 15:06:46.174 15791 15791 D InsetsController: hide(ime(), fromIme=true)
+12-10 15:06:46.210   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.210   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.223  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notifyWithWindow():113 
+12-10 15:06:46.223  1223  1223 I WindowMetricsNotification: WindowMetricsNotification.notify():106 WindowMetricsNotification{bounds=Rect(0, 128 - 1080, 2400), insets=Rect(0, 0 - 0, 126), densityDpi=420, smallestScreenWidthDp=411, displayWidth=1080, displayHeight=2400, xdpi=420.0, ydpi=420.0}; DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 15:06:46.230 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:881ee97a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-10 15:06:46.233 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:94f435a5: onHidden
+12-10 15:06:46.235   601   719 I ImeTracker: cl.duoc.veterinariaapp:881ee97a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:46.314   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.314   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.417   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.418   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.522 15791 15791 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@c625321]
+12-10 15:06:46.523   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.524   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.559   444   498 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 15:06:46.560   601   982 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:46.565 15791 15791 D InsetsController: hide(ime(), fromIme=false)
+12-10 15:06:46.566 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:f2dc9214: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-10 15:06:46.567 15791 15791 I ImeTracker: cl.duoc.veterinariaapp:f2dc9214: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-10 15:06:46.575 15791 15823 D EGL_emulation: app_time_stats: avg=59.55ms min=2.48ms max=291.78ms count=17
+12-10 15:06:46.577  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-10 15:06:46.579  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:46.581  1223  1223 W SessionManager: SessionManager.beginSession():53 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 15:06:46.582  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:46.582  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=2132019800, callback=gnd@2c05f0f, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-10 15:06:46.583  1223  1223 I HardKeyTracker: HardKeyTracker.registerKeySequence():139 Register key sequence lnk{labelResId=0, callback=gnd@929617a, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-10 15:06:46.633   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.633   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.640 15791 15791 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 15:06:46.640 15791 15791 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 15:06:46.738   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.741   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.797   444   562 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 15:06:46.818   601   719 I ImeTracker: cl.duoc.veterinariaapp:8118812f: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 15:06:46.819   601   719 I ImeTracker: cl.duoc.veterinariaapp:8118812f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:46.823  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 15:06:46.826  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 15:06:46.826  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:06:46.827  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:46.828  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:46.841 15791 15791 I ActivityThread: Schedule relaunch activity: cl.duoc.veterinariaapp.MainActivity
+12-10 15:06:46.842 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: PAUSED
+12-10 15:06:46.844 15791 15791 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3f9db3
+12-10 15:06:46.845   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.845   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.846 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: STOPPED
+12-10 15:06:46.846 15791 15791 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@3f9db3
+12-10 15:06:46.862 15791 15791 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@98d9f9f
+12-10 15:06:46.870   601  1462 W InputManager-JNI: Input channel object '3d4433a cl.duoc.veterinariaapp/cl.duoc.veterinariaapp.MainActivity (client)' was disposed without first being removed with the input manager!
+12-10 15:06:46.877 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@3f9db3 in: DESTROYED
+12-10 15:06:46.878 15791 15791 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 15:06:46.881 15791 15791 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@3acd290
+12-10 15:06:46.887   601   627 W WindowManager: container Window{3d4433a u0 cl.duoc.veterinariaapp/cl.duoc.veterinariaapp.MainActivity}does not have a surface
+12-10 15:06:46.894 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: PRE_ON_CREATE
+12-10 15:06:46.894   840   964 D EGL_emulation: app_time_stats: avg=1322.58ms min=15.15ms max=4878.94ms count=4
+12-10 15:06:46.897 15791 15791 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-10 15:06:46.903 15791 15791 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-10 15:06:46.921  1063  1416 D EGL_emulation: app_time_stats: avg=1792.76ms min=189.48ms max=4814.99ms count=3
+12-10 15:06:46.934 15791 15791 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 15:06:46.934 15791 15791 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 15:06:46.943 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: CREATED
+12-10 15:06:46.944 15791 15791 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@2711a5a
+12-10 15:06:46.946 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: STARTED
+12-10 15:06:46.947 15791 15791 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@2711a5a
+12-10 15:06:46.950   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:46.950   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:46.953 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: RESUMED
+12-10 15:06:46.955 15791 15791 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@2711a5a
+12-10 15:06:47.053   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.053   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.159   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.159   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.257   399   469 I netd    : tetherGetStats() -> {[]} <3.75ms>
+12-10 15:06:47.258  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTube/YouTube.apk' with 1 weak references
+12-10 15:06:47.258  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk' with 1 weak references
+12-10 15:06:47.258  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.extservices/priv-app/GoogleExtServices@350820300/GoogleExtServices.apk' with 1 weak references
+12-10 15:06:47.259  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk' with 1 weak references
+12-10 15:06:47.260  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TelephonyProvider/TelephonyProvider.apk' with 1 weak references
+12-10 15:06:47.260  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TelephonyProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.260  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk' with 1 weak references
+12-10 15:06:47.260  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/Velvet/Velvet.apk' with 1 weak references
+12-10 15:06:47.260   601   719 I ImeTracker: cl.duoc.veterinariaapp:23362fbf: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 15:06:47.262   601   719 I ImeTracker: cl.duoc.veterinariaapp:23362fbf: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:47.263  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CalendarProvider/CalendarProvider.apk' with 1 weak references
+12-10 15:06:47.264  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk' with 1 weak references
+12-10 15:06:47.264  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/GoogleExtShared/GoogleExtShared.apk' with 1 weak references
+12-10 15:06:47.264  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk' with 1 weak references
+12-10 15:06:47.264  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/HTMLViewer/HTMLViewer.apk' with 1 weak references
+12-10 15:06:47.264  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CompanionDeviceManager/CompanionDeviceManager.apk' with 1 weak references
+12-10 15:06:47.268  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DownloadProvider/DownloadProvider.apk' with 1 weak references
+12-10 15:06:47.268  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk' with 1 weak references
+12-10 15:06:47.268  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/SoundPickerPrebuilt/SoundPickerPrebuilt.apk' with 1 weak references
+12-10 15:06:47.269  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.mediaprovider/priv-app/MediaProviderGoogle@350820300/MediaProviderGoogle.apk' with 1 weak references
+12-10 15:06:47.269  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SafetyHubPrebuilt/SafetyHubPrebuilt.apk' with 1 weak references
+12-10 15:06:47.270  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DownloadProviderUi/DownloadProviderUi.apk' with 1 weak references
+12-10 15:06:47.270  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/app/OsuLoginGoogle@350820300/OsuLoginGoogle.apk' with 1 weak references
+12-10 15:06:47.270  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/PacProcessor/PacProcessor.apk' with 1 weak references
+12-10 15:06:47.270  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/SimAppDialog/SimAppDialog.apk' with 1 weak references
+12-10 15:06:47.271  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SimAppDialog__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.271  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.adservices/priv-app/AdServicesApkGoogle@350820260/AdServicesApkGoogle.apk' with 1 weak references
+12-10 15:06:47.274   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.274   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.274  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationHole/DisplayCutoutEmulationHoleOverlay.apk' with 1 weak references
+12-10 15:06:47.274  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk' with 1 weak references
+12-10 15:06:47.274  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CertInstaller/CertInstaller.apk' with 1 weak references
+12-10 15:06:47.275  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/talkback/talkback.apk' with 1 weak references
+12-10 15:06:47.275  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/EmulatorTalkBackOverlay/EmulatorTalkBackOverlay.apk' with 1 weak references
+12-10 15:06:47.275  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk' with 1 weak references
+12-10 15:06:47.276  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Camera2/Camera2.apk' with 1 weak references
+12-10 15:06:47.276  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/EasterEgg/EasterEgg.apk' with 1 weak references
+12-10 15:06:47.277  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MtpService/MtpService.apk' with 1 weak references
+12-10 15:06:47.277  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.nfcservices/priv-app/NfcNciApexGoogle@AE3A.240806.043/NfcNciApexGoogle.apk' with 1 weak references
+12-10 15:06:47.277  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Stk/Stk.apk' with 1 weak references
+12-10 15:06:47.277  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~0uu_P6jA4rVhFPlIS7LQgQ==/cl.duoc.pizzeriaapp-3OjEWGBJGzYoSDAfi1_ipg==/base.apk' with 1 weak references
+12-10 15:06:47.277  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltDeskClockGoogle/PrebuiltDeskClockGoogle.apk' with 1 weak references
+12-10 15:06:47.278  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarMode2Button/NavigationBarMode2ButtonOverlay.apk' with 1 weak references
+12-10 15:06:47.278  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16/DevicePersonalizationPrebuiltPixel2021-aiai_20240329.00_RC16.apk' with 1 weak references
+12-10 15:06:47.278  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGmail/PrebuiltGmail.apk' with 1 weak references
+12-10 15:06:47.280  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GooglePermissionController@350820360/GooglePermissionController.apk' with 1 weak references
+12-10 15:06:47.280  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/GooglePermissionControllerOverlay.apk' with 1 weak references
+12-10 15:06:47.281  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.btservices/app/BluetoothGoogle@342010060/BluetoothGoogle.apk' with 1 weak references
+12-10 15:06:47.282  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/SettingsProvider/SettingsProvider.apk' with 1 weak references
+12-10 15:06:47.283  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/LargeScreenSettingsProviderOverlay.apk' with 1 weak references
+12-10 15:06:47.283  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 15:06:47.283  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.283  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/PrintSpooler/PrintSpooler.apk' with 1 weak references
+12-10 15:06:47.283  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BasicDreams/BasicDreams.apk' with 1 weak references
+12-10 15:06:47.283  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02/DeviceIntelligenceNetworkPrebuilt-astrea_20240329.00_RC02.apk' with 1 weak references
+12-10 15:06:47.286  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/InputDevices/InputDevices.apk' with 1 weak references
+12-10 15:06:47.287  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.devicelock/priv-app/DeviceLockControllerGoogle@AE3A.240806.043/DeviceLockControllerGoogle.apk' with 1 weak references
+12-10 15:06:47.287  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 15:06:47.287  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:06:47.288  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleDialer/GoogleDialer.apk' with 1 weak references
+12-10 15:06:47.288  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:47.288  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:47.289  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BuiltInPrintService/BuiltInPrintService.apk' with 1 weak references
+12-10 15:06:47.289  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/BuiltInPrintService__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.289  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~SzU1I5oLJaGdl6IfaMIMTA==/cl.duoc.veterinariaapp-MdaxMmfZTmzaN4Kzq2kxYQ==/base.apk' with 1 weak references
+12-10 15:06:47.290  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CaptivePortalLoginGoogle/CaptivePortalLoginGoogle.apk' with 1 weak references
+12-10 15:06:47.291  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/MusicFX/MusicFX.apk' with 1 weak references
+12-10 15:06:47.293  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Drive/Drive.apk' with 1 weak references
+12-10 15:06:47.294  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Maps/Maps.apk' with 1 weak references
+12-10 15:06:47.294  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/ModuleMetadataGoogle/ModuleMetadataGoogle.apk' with 1 weak references
+12-10 15:06:47.294  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationEmu01/DisplayCutoutEmulationEmu01Overlay.apk' with 1 weak references
+12-10 15:06:47.294  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/AvatarPickerGoogle/AvatarPickerGoogle.apk' with 1 weak references
+12-10 15:06:47.294  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/MarkupGoogle_v2/MarkupGoogle_v2.apk' with 1 weak references
+12-10 15:06:47.294  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/NetworkStackGoogle/NetworkStackGoogle.apk' with 1 weak references
+12-10 15:06:47.295  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.rkpd/priv-app/rkpdapp.google@350820300/rkpdapp.google.apk' with 1 weak references
+12-10 15:06:47.295  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleContacts/GoogleContacts.apk' with 1 weak references
+12-10 15:06:47.297  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Telecom/Telecom.apk' with 1 weak references
+12-10 15:06:47.297  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/Telecom__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.297  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/KeyChain/KeyChain.apk' with 1 weak references
+12-10 15:06:47.297  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~j04wrgAxbaGY6iipTkJuVQ==/com.android.chrome-HrH9GO_kQa91HJP2Yd2GtQ==/Chrome.apk' with 1 weak references
+12-10 15:06:47.298  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~8vGy1wn2zP1oSHu_xixw7g==/com.google.android.trichromelibrary_636771938-wSJSYaArB5XWz7wb89_PWw==/TrichromeLibrary.apk' with 1 weak references
+12-10 15:06:47.298  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk' with 1 weak references
+12-10 15:06:47.298  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PixelThemesStub/PixelThemesStub.apk' with 1 weak references
+12-10 15:06:47.299  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk' with 1 weak references
+12-10 15:06:47.301  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TagGoogle/TagGoogle.apk' with 1 weak references
+12-10 15:06:47.303  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/GoogleTTS/GoogleTTS.apk' with 1 weak references
+12-10 15:06:47.305  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CallLogBackup/CallLogBackup.apk' with 1 weak references
+12-10 15:06:47.305  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/PartnerSetupPrebuilt/PartnerSetupPrebuilt.apk' with 1 weak references
+12-10 15:06:47.305  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk' with 1 weak references
+12-10 15:06:47.305  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/NexusWallpapersStubPrebuilt2018/NexusWallpapersStubPrebuilt2018.apk' with 1 weak references
+12-10 15:06:47.305  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/NexusLauncherRelease/NexusLauncherRelease.apk' with 1 weak references
+12-10 15:06:47.305  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/CarrierDefaultApp/CarrierDefaultApp.apk' with 1 weak references
+12-10 15:06:47.306  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/CredentialManager/CredentialManager.apk' with 1 weak references
+12-10 15:06:47.306  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk' with 1 weak references
+12-10 15:06:47.306  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DeviceAsWebcam/DeviceAsWebcam.apk' with 1 weak references
+12-10 15:06:47.306  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ProxyHandler/ProxyHandler.apk' with 1 weak references
+12-10 15:06:47.307  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.permission/priv-app/GoogleSafetyCenterResources@350820360/GoogleSafetyCenterResources.apk' with 1 weak references
+12-10 15:06:47.307  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/DisplayCutoutEmulationWaterfall/DisplayCutoutEmulationWaterfallOverlay.apk' with 1 weak references
+12-10 15:06:47.307  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/IntentResolver/IntentResolver.apk' with 1 weak references
+12-10 15:06:47.307  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/TransparentNavigationBar/TransparentNavigationBarOverlay.apk' with 1 weak references
+12-10 15:06:47.307  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/E2eeContactKeysProvider/E2eeContactKeysProvider.apk' with 1 weak references
+12-10 15:06:47.308  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.tethering/priv-app/ServiceConnectivityResourcesGoogle@350820300/ServiceConnectivityResourcesGoogle.apk' with 1 weak references
+12-10 15:06:47.308  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/goldfish_overlay_connectivity_google.apk' with 1 weak references
+12-10 15:06:47.308  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk' with 1 weak references
+12-10 15:06:47.308  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk' with 1 weak references
+12-10 15:06:47.309  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/Photos/Photos.apk' with 1 weak references
+12-10 15:06:47.311  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+12-10 15:06:47.313  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ManagedProvisioning/ManagedProvisioning.apk' with 1 weak references
+12-10 15:06:47.314  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/SoundPicker/SoundPicker.apk' with 1 weak references
+12-10 15:06:47.314  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DocumentsUIGoogle/DocumentsUIGoogle.apk' with 1 weak references
+12-10 15:06:47.314  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGoogleTelemetryTvp/PrebuiltGoogleTelemetryTvp.apk' with 1 weak references
+12-10 15:06:47.315  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/MultiDisplayProvider/MultiDisplayProvider.apk' with 1 weak references
+12-10 15:06:47.316  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/DeviceDiagnostics/DeviceDiagnostics.apk' with 1 weak references
+12-10 15:06:47.317  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/DeviceDiagnostics__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.317  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NotesRoleEnabled/NotesRoleEnabledOverlay.apk' with 1 weak references
+12-10 15:06:47.318  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/LiveWallpapersPicker/LiveWallpapersPicker.apk' with 1 weak references
+12-10 15:06:47.318  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/PrebuiltGoogleAdservicesTvp/PrebuiltGoogleAdservicesTvp.apk' with 1 weak references
+12-10 15:06:47.318  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.healthfitness/priv-app/HealthConnectControllerGoogle@350820300/HealthConnectControllerGoogle.apk' with 1 weak references
+12-10 15:06:47.319  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/KidsSupervisionStub/KidsSupervisionStub.apk' with 1 weak references
+12-10 15:06:47.319  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/StorageManager/StorageManager.apk' with 1 weak references
+12-10 15:06:47.320  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/StorageManager__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.320  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BookmarkProvider/BookmarkProvider.apk' with 1 weak references
+12-10 15:06:47.320  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SettingsGoogle/SettingsGoogle.apk' with 1 weak references
+12-10 15:06:47.321  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SettingsGoogle__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.321  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk' with 1 weak references
+12-10 15:06:47.324  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.uwb/priv-app/ServiceUwbResourcesGoogle@350820300/ServiceUwbResourcesGoogle.apk' with 1 weak references
+12-10 15:06:47.325  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/priv-app/ServiceWifiResourcesGoogle@350820300/ServiceWifiResourcesGoogle.apk' with 1 weak references
+12-10 15:06:47.328  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/ThemePicker/ThemePicker.apk' with 1 weak references
+12-10 15:06:47.329  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/WallpaperPickerGoogleRelease/WallpaperPickerGoogleRelease.apk' with 1 weak references
+12-10 15:06:47.331  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/OdadPrebuilt/OdadPrebuilt.apk' with 1 weak references
+12-10 15:06:47.331  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TeleService/TeleService.apk' with 1 weak references
+12-10 15:06:47.331  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/TeleService__sdk_gphone64_x86_64__auto_generated_rro_vendor.apk' with 1 weak references
+12-10 15:06:47.332  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TeleService__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.332  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Shell/Shell.apk' with 1 weak references
+12-10 15:06:47.332  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk' with 1 weak references
+12-10 15:06:47.332  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk' with 1 weak references
+12-10 15:06:47.332  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk' with 1 weak references
+12-10 15:06:47.333  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk' with 1 weak references
+12-10 15:06:47.333  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/FusedLocation/FusedLocation.apk' with 1 weak references
+12-10 15:06:47.334  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk' with 1 weak references
+12-10 15:06:47.334  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/SystemUIGoogle__sdk_gphone64_x86_64__auto_generated_rro_vendor.apk' with 1 weak references
+12-10 15:06:47.334  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIGoogle__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.336  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIEmulationPixel6/SystemUIEmulationPixel6Overlay.apk' with 1 weak references
+12-10 15:06:47.336  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk' with 1 weak references
+12-10 15:06:47.337  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BluetoothMidiService/BluetoothMidiService.apk' with 1 weak references
+12-10 15:06:47.337  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Traceur/Traceur.apk' with 1 weak references
+12-10 15:06:47.337  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@350820300/GoogleCellBroadcastApp.apk' with 1 weak references
+12-10 15:06:47.340  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ContactsProvider/ContactsProvider.apk' with 1 weak references
+12-10 15:06:47.341  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/ContactsProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-10 15:06:47.341  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk' with 1 weak references
+12-10 15:06:47.341  8596  8613 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleRestorePrebuilt-v526684/GoogleRestorePrebuilt-v526684.apk' with 1 weak references
+12-10 15:06:47.345   444   498 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 15:06:47.346   601  1695 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 15
+12-10 15:06:47.358 15791 15791 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7d683a1
+12-10 15:06:47.366   601  1695 W InputManager-JNI: Input channel object '9f18553 cl.duoc.veterinariaapp/cl.duoc.veterinariaapp.MainActivity (client)' was disposed without first being removed with the input manager!
+12-10 15:06:47.380   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.380   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.422   601   719 I ImeTracker: cl.duoc.veterinariaapp:7977d794: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 15:06:47.423   601   719 I ImeTracker: cl.duoc.veterinariaapp:7977d794: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 15:06:47.426  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 15:06:47.432  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 15:06:47.432  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 15:06:47.435  1223  1223 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 15:06:47.436  1223  1223 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 15:06:47.486   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.486   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.577   444   562 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 15:06:47.593   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.593   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.654 15791 15823 D EGL_emulation: app_time_stats: avg=119.30ms min=22.34ms max=257.57ms count=9
+12-10 15:06:47.697   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.697   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.715   601  1676 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10225, packageName = null, attributionTag = null, token = android.os.Binder@beffaf2, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 15:06:47.719 15791 15796 I .veterinariaapp: Background concurrent mark compact GC freed 7726KB AllocSpace bytes, 1(44KB) LOS objects, 49% free, 8211KB/16MB, paused 1.780ms,5.982ms total 51.551ms
+12-10 15:06:47.726   840   945 D SplashScreenView: Build android.window.SplashScreenView{1c32908 V.E...... ......ID 0,0-0,0}
+12-10 15:06:47.726   840   945 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 15:06:47.726   840   945 D SplashScreenView: Branding: view: android.view.View{ac918a1 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 15:06:47.733 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: PAUSED
+12-10 15:06:47.734 15791 15791 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@2711a5a
+12-10 15:06:47.749   458   458 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 15:06:47.766  1063  1063 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=291, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-10 15:06:47.827   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.827   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:47.870 15858 15873 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-10 15:06:47.873 15858 15873 I EGL_emulation: Opening libGLESv2_emulation.so
+12-10 15:06:47.917 15858 15873 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 15:06:47.918 15858 15873 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 15:06:47.933 15791 15791 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-10 15:06:47.952   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:47.952   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:48.057   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:48.057   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:48.147 15791 15791 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 15:06:48.161   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:48.161   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:48.162   601   623 W ziparchive: Unable to open '/data/app/~~3ReS1UuMXyu79LCl_9dCuQ==/cl.duoc.veterinariaapp.test-xCYoCZclMKeMdRp7YR8Zxw==/base.dm': No such file or directory
+12-10 15:06:48.164   601   623 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +447ms
+12-10 15:06:48.166  1063  1063 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=229, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-10 15:06:48.183   458   458 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 15:06:48.197  1063  1063 D StatsLog: LAUNCHER_ONRESUME
+12-10 15:06:48.206  1063  1063 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 15:06:48.215   601  1347 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-10 15:06:48.216  1063  1493 D OneSearchSuggestProvider: 	... 8 more
+12-10 15:06:48.217  1063  1493 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=141, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@d53ffe1
+12-10 15:06:48.224  1063  1063 D BaseDepthController: setSurface:
+12-10 15:06:48.224  1063  1063 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 15:06:48.224  1063  1063 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x7a978c3
+12-10 15:06:48.238 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: STOPPED
+12-10 15:06:48.239 15791 15791 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@2711a5a
+12-10 15:06:48.245  1063  1118 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 15:06:48.248 15791 15791 D AutofillManager: onActivityFinishing(): calling cancelLocked()
+12-10 15:06:48.250 15791 15791 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@2711a5a in: DESTROYED
+12-10 15:06:48.251 15791 15791 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 15:06:48.257 15791 15807 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@da731f]
+12-10 15:06:48.269   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:48.269   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:48.284   601  1695 W InputManager-JNI: Input channel object '5204ef8 cl.duoc.veterinariaapp/cl.duoc.veterinariaapp.MainActivity (client)' was disposed without first being removed with the input manager!
+12-10 15:06:48.330  1494  1494 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 15:06:48.341   399   469 I netd    : tetherGetStats() -> {[]} <0.80ms>
+12-10 15:06:48.364  1063  1063 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-10 15:06:48.364  1063  1063 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-10 15:06:48.364  1063  1063 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-10 15:06:48.364  1063  1063 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-10 15:06:48.371  1319  1698 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 15:06:48.371  1319  1698 I AiAiEcho: EchoTargets: 
+12-10 15:06:48.371  1319  1698 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 15:06:48.371  1319  1698 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 15:06:48.371  1319  1698 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 15:06:48.372  1319  1698 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 15:06:48.373   408 15846 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 15:06:48.373   408 15846 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 15:06:48.376  1319  1698 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 15:06:48.411  1063  1416 D EGL_emulation: app_time_stats: avg=372.20ms min=100.04ms max=930.69ms count=4
+12-10 15:06:48.418  1063  1063 D SsBaseTemplateCard: No text view can be set up
+12-10 15:06:48.419  1063  1063 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:06:48.419  1063  1063 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:06:48.419  1063  1063 D SsBaseTemplateCard: Passed-in item info is null
+12-10 15:06:48.420  1063  1063 I SsBaseTemplateCard: Secondary card pane is null
+12-10 15:06:48.424 15791 15807 I TestRunner: finished: carritoRespetaExistenciasEnCatalogoYControlesDeCantidad(cl.duoc.veterinariaapp.ClinicaComposeTest)

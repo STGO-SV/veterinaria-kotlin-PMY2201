@@ -1,0 +1,242 @@
+{
+  "inicio": "2026-12-10T15:15:52-03:00",
+  "dispositivo": {
+    "modelo": "sdk_gphone64_x86_64",
+    "android": "17",
+    "api": "37",
+    "avd": "Medium_Phone_API_37.0",
+    "huella": "google/sdk_gphone64_x86_64/emu64xa:17/CE2A.260420.051.A2/16418371:user/release-keys"
+  },
+  "pid_inicial": "5088",
+  "base_antes": {
+    "productos": [
+      [
+        "Antiparasitario (gatos y perros)",
+        5900,
+        9
+      ],
+      [
+        "Alimento gato senior",
+        8000,
+        12
+      ],
+      [
+        "Champú hipoalergénico para perros",
+        4500,
+        8
+      ],
+      [
+        "Pelota con cascabel para perros",
+        2000,
+        15
+      ],
+      [
+        "Comedero elevado para gatos",
+        3500,
+        6
+      ]
+    ],
+    "clientes": [
+      [
+        1,
+        "Cliente Ficticio Fase2",
+        "cliente.ficticio@example.cl"
+      ]
+    ],
+    "pedidos": [
+      [
+        1,
+        1,
+        "0.19",
+        5900,
+        0,
+        1121,
+        7021
+      ]
+    ],
+    "lineas_pedido": [
+      [
+        1,
+        "Antiparasitario (gatos y perros)",
+        5900,
+        1,
+        5900
+      ]
+    ],
+    "carrito": [
+      [
+        "Pelota con cascabel para perros",
+        1
+      ]
+    ],
+    "sesion": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "pid_tras_finalizar": "",
+  "mecanismo": "am kill",
+  "ps_tras_finalizar": 0,
+  "pid_final": "6393",
+  "base_despues": {
+    "productos": [
+      [
+        "Antiparasitario (gatos y perros)",
+        5900,
+        9
+      ],
+      [
+        "Alimento gato senior",
+        8000,
+        12
+      ],
+      [
+        "Champú hipoalergénico para perros",
+        4500,
+        8
+      ],
+      [
+        "Pelota con cascabel para perros",
+        2000,
+        15
+      ],
+      [
+        "Comedero elevado para gatos",
+        3500,
+        6
+      ]
+    ],
+    "clientes": [
+      [
+        1,
+        "Cliente Ficticio Fase2",
+        "cliente.ficticio@example.cl"
+      ]
+    ],
+    "pedidos": [
+      [
+        1,
+        1,
+        "0.19",
+        5900,
+        0,
+        1121,
+        7021
+      ]
+    ],
+    "lineas_pedido": [
+      [
+        1,
+        "Antiparasitario (gatos y perros)",
+        5900,
+        1,
+        5900
+      ]
+    ],
+    "carrito": [
+      [
+        "Pelota con cascabel para perros",
+        1
+      ]
+    ],
+    "sesion": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "fin": "2026-12-10T15:19:09-03:00",
+  "comprobaciones": [
+    {
+      "comprobacion": "Proceso inicial en ejecución",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente seleccionado antes del reinicio",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido PED-001 confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Total del pedido antes del reinicio",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente antes del reinicio",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Proceso finalizado tras am kill",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Nuevo proceso con PID distinto",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente registrado recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Selección de cliente recuperada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Resumen de pedidos recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido histórico recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Importe histórico recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Producto pendiente recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Catálogo inicial sin duplicados",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Un cliente, sin duplicados",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Un pedido con una línea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Importes históricos exactos",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Existencias actualizadas",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente persistido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Selección persistida",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Base idéntica antes y después del reinicio",
+      "resultado": "aprobada"
+    }
+  ]
+}

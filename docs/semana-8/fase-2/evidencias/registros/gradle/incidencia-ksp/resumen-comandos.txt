@@ -1,0 +1,7 @@
+00-version | ./gradlew --version | rc=0 | 2s | 2026-12-10T14:59:52-03:00
+01-compilacion | ./gradlew :app:assembleDebug :datos:assemble :utilidades:assemble --rerun-tasks --console=plain | rc=1 | 12s | 2026-12-10T15:00:04-03:00
+02-compilacion-pruebas-unitarias | ./gradlew :app:compileDebugUnitTestKotlin :datos:testClasses :utilidades:testClasses --console=plain | rc=1 | 4s | 2026-12-10T15:00:08-03:00
+03-apk-instrumentado | ./gradlew :app:assembleDebugAndroidTest --console=plain | rc=1 | 3s | 2026-12-10T15:00:11-03:00
+04-kotlin-release | ./gradlew :app:compileReleaseKotlin --console=plain | rc=0 | 14s | 2026-12-10T15:00:25-03:00
+05-pruebas-unitarias | ./gradlew :datos:test :utilidades:test :app:testDebugUnitTest --rerun --continue --console=plain | rc=1 | 3s | 2026-12-10T15:00:28-03:00
+06-lint | ./gradlew :app:lintDebug --rerun --console=plain | rc=1 | 3s | 2026-12-10T15:00:31-03:00

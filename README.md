@@ -11,7 +11,7 @@ Aplicación Android de demostración para registrar clientes y productos, cotiza
 - **Importes.** Desde cuatro unidades del mismo producto se aplica el 10 % al subtotal de esa línea y se trunca al peso. El modelo elige el mayor descuento entre cantidades y promoción activa, con prioridad para cantidades en empate. El IVA de 19 % se redondea al peso con `HALF_UP`. El catálogo inicial se carga sin promoción activa.
 - **Navegación y consultas.** Las cinco secciones usan pestañas y menú, fundidos y una distribución responsiva que ubica el resumen junto a la sección activa cuando hay espacio. El resumen y el historial se pueden actualizar. El indicador muestra la lectura en curso y **Reintentar** permite recuperar una consulta fallida. **Agenda** informa «En desarrollo».
 
-Los datos se conservan en memoria durante el proceso. La compra es simulada y afecta el inventario local de esa sesión.
+Desde la Fase 2 de Semana 8, el catálogo, las existencias, los clientes, el carrito pendiente, el cliente seleccionado y los pedidos se conservan en una base SQLite local gestionada con Room, en el almacenamiento privado de la aplicación, y se recuperan después de cerrar el proceso. La compra sigue siendo simulada y solo afecta el inventario local del dispositivo. [Persistencia local de Fase 2](docs/semana-8/fase-2/README.md)
 
 ## Arquitectura MVVM
 
@@ -60,3 +60,13 @@ Los datos se conservan en memoria durante el proceso. La compra es simulada y af
 | [Pixel 6 API 35](docs/evidencias/semana-7/pruebas/instrumentadas/pixel-6-api-35/TEST-Pixel_6_API_35%28AVD%29%20-%2015.xml) · [Medium Phone API 37](docs/evidencias/semana-7/pruebas/instrumentadas/medium-phone-api-37/TEST-Medium_Phone_API_37.0%28AVD%29%20-%2017.xml) | Informes XML de las dos corridas de instrumentación. |
 
 Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuciones aprobadas**. [Validación de Semana 6](docs/validacion-semana-6.md) · [Validación de Semana 5](docs/validacion-semana-5.md)
+
+## Semana 8
+
+| Recurso | Contenido |
+|---|---|
+| [Línea base de Semana 8](docs/semana-8/README.md) | Auditoría técnica de Fase 1, hallazgos H1 a H12 y evidencias. |
+| [Fase 2: persistencia local y estado compartido](docs/semana-8/fase-2/README.md) | Room, transacciones, estado compartido, pruebas, validación en API 35 y API 37 y evidencias. |
+| [Políticas de documentación](docs/politicas-documentacion.md) | Criterios permanentes de documentación y evidencias del proyecto. |
+
+Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo el párrafo sobre la conservación de datos, actualizado en Fase 2.

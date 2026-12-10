@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-12-10T18:05:28.999Z" hostname="host-local" time="0.14">
+  <properties/>
+  <testcase name="agregarRechazaStockAusenteYCero" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.07"/>
+  <testcase name="agrupaModificaQuitaYVaciaManteniendoOrdenYFichaCanonica" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.005"/>
+  <testcase name="desbordamientosDeLineaSubtotalYTotalNoAlteranLaCompra" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.01"/>
+  <testcase name="consumoAtomicoRechazaTodosLosFaltantesYConservaExistencias" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.004"/>
+  <testcase name="limitesInvalidosNoCreanNiModificanLineas" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.011"/>
+  <testcase name="agregarYEditarAceptanElStockExactoYRechazanElExcesoSinCambiarEstado" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.011"/>
+  <testcase name="requiereClienteRegistradoYCarritoNoVacio" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.005"/>
+  <testcase name="consultaYCambioDeColeccionesExternasNoAlcanzanElEstadoInterno" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.004"/>
+  <testcase name="cotizarCalculaSinConfirmarNiReservarExistencias" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.002"/>
+  <testcase name="promocionUsaFechaDeSantiagoYLaAnotacionDeLaFichaCanonica" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.008"/>
+  <testcase name="reabastecerConDesbordamientoPreservaLasExistencias" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.002"/>
+  <testcase name="confirmaConFichaCanonicaCopiaLineasYActualizaElResumen" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.002"/>
+  <testcase name="confirmarDesdeDosHilosRegistraYConsumeUnaSolaVez" classname="cl.duoc.veterinariaapp.datos.CompraVeterinariaTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

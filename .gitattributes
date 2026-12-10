@@ -5,3 +5,8 @@ docs/evidencias/semana-7/pruebas/**/*.xml -text whitespace=cr-at-eol
 docs/semana-8/evidencias/** -text -diff
 docs/semana-8/evidencias/README.md text diff
 docs/semana-8/evidencias/manifiesto-sha256.txt -text diff
+
+# Conservar byte a byte las evidencias de Fase 2 para su verificación SHA-256.
+docs/semana-8/fase-2/evidencias/** -text -diff
+docs/semana-8/fase-2/evidencias/README.md text diff
+docs/semana-8/fase-2/evidencias/manifiesto-sha256.txt -text diff

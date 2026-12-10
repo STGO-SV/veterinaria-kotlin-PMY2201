@@ -1,0 +1,24 @@
+$ python docs/semana-8/herramientas/supervivencia_proceso.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk app/build/outputs/apk/debug/app-debug.apk --salida <temporal>/formal/supervivencia/pixel-6-api-35
+OK    Proceso inicial en ejecución
+OK    Cliente seleccionado antes del reinicio
+OK    Pedido PED-001 confirmado
+OK    Total del pedido antes del reinicio
+OK    Carrito pendiente antes del reinicio
+OK    Proceso finalizado tras am kill
+OK    Nuevo proceso con PID distinto
+OK    Cliente registrado recuperado
+OK    Selección de cliente recuperada
+OK    Resumen de pedidos recuperado
+OK    Pedido histórico recuperado
+OK    Importe histórico recuperado
+OK    Carrito pendiente recuperado
+OK    Producto pendiente recuperado
+OK    Catálogo inicial sin duplicados
+OK    Un cliente, sin duplicados
+OK    Un pedido con una línea
+OK    Importes históricos exactos
+OK    Existencias actualizadas
+OK    Carrito pendiente persistido
+OK    Selección persistida
+OK    Base idéntica antes y después del reinicio
+22 aprobadas, 0 fallidas
