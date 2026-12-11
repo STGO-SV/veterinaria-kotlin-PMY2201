@@ -1,0 +1,1810 @@
+$ adb -s emulator-5554 shell getprop ro.product.model
+  rc=0 sdk_gphone64_x86_64
+$ adb -s emulator-5554 shell getprop ro.build.version.release
+  rc=0 17
+$ adb -s emulator-5554 shell getprop ro.build.version.sdk
+  rc=0 37
+$ adb -s emulator-5554 shell getprop ro.boot.qemu.avd_name
+  rc=0 Medium_Phone_API_37.0
+$ adb -s emulator-5554 shell settings get system accelerometer_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system user_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system font_scale
+  rc=0 1.0
+$ adb -s emulator-5554 shell cmd uimode night
+  rc=0 Night mode: no
+$ adb -s emulator-5554 shell settings put system accelerometer_rotation 0
+  rc=0 
+$ adb -s emulator-5554 shell settings put system user_rotation 0
+  rc=0 
+$ adb -s emulator-5554 shell pm clear cl.duoc.veterinariaapp
+  rc=0 Success
+$ adb -s emulator-5554 install -r -d <temporal>/ref417/app/build/outputs/apk/debug/app-debug.apk
+  rc=0 Performing Streamed Install
+Success
+$ adb -s emulator-5554 shell pm clear cl.duoc.veterinariaapp
+  rc=0 Success
+$ adb -s emulator-5554 shell dumpsys package cl.duoc.veterinariaapp
+  rc=0 Activity Resolver Table:
+  Schemes:
+      veterinariaapp:
+        fc506ae cl.duoc.veterinariaapp/.MainActivity filter 7cc7fdc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme:
+$ adb -s emulator-5554 shell pm clear cl.duoc.veterinariaapp
+  rc=0 Success
+$ adb -s emulator-5554 shell cmd statusbar collapse
+  rc=0 
+$ adb -s emulator-5554 shell input keyevent KEYCODE_WAKEUP
+  rc=0 
+$ adb -s emulator-5554 shell am start -W -n cl.duoc.veterinariaapp/.MainActivity
+  rc=0 Starting: Intent { cmp=cl.duoc.veterinariaapp/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: cl.duoc.veterinariaapp/.MainActivity
+TotalTime: 3465
+WaitTime: 3470
+Complete
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 108 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 163 1066
+  rc=0 
+$ adb -s emulator-5554 shell input text Cliente%sFicticio%sFase3
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 266 1271
+  rc=0 
+$ adb -s emulator-5554 shell input text cliente.fase3@example.cl
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 230 1855
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 747 1252
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 312 2207
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 324 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 1901
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2065
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2065
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2065
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2240
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 246 2293
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 324 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2289
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 108 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 972 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out screencap -p
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell input keyevent KEYCODE_HOME
+  rc=0 
+$ adb -s emulator-5554 install -r <temporal>/formal4/app-debug-e0f795e.apk
+  rc=0 Performing Streamed Install
+Success
+$ adb -s emulator-5554 shell dumpsys package cl.duoc.veterinariaapp
+  rc=0 Activity Resolver Table:
+  Schemes:
+      veterinariaapp:
+        2cf9025 cl.duoc.veterinariaapp/.EnlaceExternoActivity filter 1e9d5fa
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+        
+$ adb -s emulator-5554 shell am start -W -n cl.duoc.veterinariaapp/.MainActivity
+  rc=0 Starting: Intent { cmp=cl.duoc.veterinariaapp/.MainActivity }
+Warning: Activity not started, its current task has been brought to the front
+Status: ok
+LaunchState: COLD
+Activity: cl.duoc.veterinariaapp/.MainActivity
+TotalTime: 3791
+WaitTime: 3794
+Complete
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{8eccce3 #339 type=standard A=10248:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    fullscreenRequestAllowMode=NONE
+    isSleeping=f
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 108 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 756 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out screencap -p
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 972 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 209 1035
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{8eccce3 #339 type=standard A=10248:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=2}
+    fullscreenRequestAllowMode=NONE
+    mLastPausedA
+$ adb -s emulator-5554 shell sh -c 'TZ=America/Santiago date +%Y-%m-%dT%H:%M:%S'
+  rc=0 2026-12-10T22:05:09
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 191 530
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 135 294
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="android:id/content" class="android.view.ViewGroup" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false
+$ adb -s emulator-5554 shell input tap 485 588
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 309 630
+  rc=0 
+$ adb -s emulator-5554 shell input text Nala
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 297 830
+  rc=0 
+$ adb -s emulator-5554 shell input text Control%sanual
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 201 1137
+  rc=0 
+$ adb -s emulator-5554 shell sh -c 'TZ=America/Santiago date +%Y-%m-%dT%H:%M:%S'
+  rc=0 2026-12-10T22:05:44
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 666 1231
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 899 1861
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 192 1433
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 449 1059
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 673 986
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 779 1888
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 357 1676
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{7fbf033 mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 214 2169
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out screencap -p
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=0 15640
+$ adb -s emulator-5554 shell input keyevent KEYCODE_HOME
+  rc=0 
+$ adb -s emulator-5554 shell am kill cl.duoc.veterinariaapp
+  rc=0 
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=1 
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=1 
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=1 
+$ adb -s emulator-5554 shell am start -W -n cl.duoc.veterinariaapp/.MainActivity -a android.intent.action.MAIN -c android.intent.category.LAUNCHER
+  rc=0 Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=cl.duoc.veterinariaapp/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: cl.duoc.veterinariaapp/.MainActivity
+TotalTime: 3077
+WaitTime: 3079
+Complete
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=0 16946
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{8eccce3 #339 type=standard A=10248:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=3}
+    fullscreenRequestAllowMode=NONE
+    isSleeping=f
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 972 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 209 1035
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{8eccce3 #339 type=standard A=10248:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=4}
+    fullscreenRequestAllowMode=NONE
+    mLastPausedA
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell sh -c 'TZ=America/Santiago date -d "2026-12-10 23:05:00" +%s'
+  rc=0 1796954700
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{8eccce3 #339 type=standard A=10248:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=4}
+    fullscreenRequestAllowMode=NONE
+    mLastPausedA
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 252
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Input Method Manager Service state:
+  mSystemReady=true
+  mInteractive=true
+  mConcurrentMultiUserModeEnabled=false
+  mPreventImeStartupUnlessTextEditor=false
+  mCurrentImeUserId=0
+  mStylusIds=[4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  mMenuController:
+  mClientController:
+    ClientState{355451b mUi
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 246 2069
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell settings put system accelerometer_rotation 1
+  rc=0 
+$ adb -s emulator-5554 shell settings put system user_rotation 1
+  rc=0 
+$ adb -s emulator-5554 shell settings put system font_scale 1.0
+  rc=0 
+$ adb -s emulator-5554 shell cmd uimode night no
+  rc=0 Night mode: no
+$ adb -s emulator-5554 shell settings get system accelerometer_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system user_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system font_scale
+  rc=0 1.0
+$ adb -s emulator-5554 shell cmd uimode night
+  rc=0 Night mode: no

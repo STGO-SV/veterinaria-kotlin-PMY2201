@@ -1,0 +1,71 @@
+OK    Interfaz inicial visible
+OK    Cliente ficticio seleccionado
+OK    Pedido PED-001 confirmado
+OK    Carrito pendiente con un artículo
+OK    Esquema Room versión 2 con la tabla citas vacía
+OK    F12 AgendaActivity rechaza la apertura externa directa
+OK    F01 La sección Agenda ofrece abrir la agenda
+OK    F01 Se abre AgendaActivity
+OK    F01 Estado vacío
+OK    F03 Cliente seleccionado propuesto como valor inicial
+OK    F03 Validación: mascota obligatoria
+OK    F03 Sin citas tras el intento inválido
+OK    F03 Cita para atender registrada
+OK    F03 Cita para reprogramar registrada
+OK    F03 Cita para cancelar registrada
+OK    F03 Tres citas programadas con los horarios elegidos
+OK    F04 Aviso previo de horario ocupado
+OK    F04 Rechazo del intervalo incompatible
+OK    F04 El formulario conserva los datos
+OK    F04 Sin cita adicional
+OK    F05 Acción Reprogramar disponible
+OK    F05 Formulario de reprogramación
+OK    F05 Cita reprogramada
+OK    F06 Acción Cancelar disponible
+OK    F06 Solicita confirmación
+OK    F06 Cita cancelada
+OK    F07 Acción de atención disponible desde la hora de inicio
+OK    F07 Solicita confirmación de atención
+OK    F07 Cita atendida
+OK    F07 Filtro Atendidas muestra la cita
+OK    F07 Filtro Canceladas muestra la cita
+OK    F07 Estados persistidos
+OK    F08 Rotación: AgendaActivity conserva el borrador
+OK    F08 Tema oscuro: se conservan las citas
+OK    F08 Fuente ampliada: se conservan las citas
+OK    F08 Recreaciones sin reiniciar el proceso
+OK    F13 AgendaActivity visible antes del enlace
+OK    F13 El enlace muestra el historial en MainActivity
+OK    F13 La agenda se cierra y queda una sola MainActivity
+OK    F13 El receptor no queda en la pila
+OK    F13 Mismo proceso
+OK    F13 Enlace consecutivo sin duplicar MainActivity
+OK    F13 Atrás no regresa a la agenda cerrada
+OK    F13 Enlace con la aplicación en segundo plano
+OK    F14 DetallePedidoActivity visible
+FALLO F14 El enlace muestra el historial y cierra el detalle
+OK    F15 URI no admitida: aviso en MainActivity
+OK    F15 Sin mutaciones por la URI no admitida
+OK    F13 Aplicación cerrada antes del enlace
+OK    F13 Enlace con la aplicación cerrada muestra el historial
+OK    F09 AgendaActivity abierta antes de finalizar
+FALLO F09 Proceso finalizado con am kill
+FALLO F09 Ningún proceso del paquete
+FALLO F09 Nueva instancia del proceso
+OK    F10 Citas visibles tras el reinicio
+OK    F10 Base idéntica antes de finalizar y tras reiniciar
+OK    F10 Historial recuperado
+OK    F11 Información comercial idéntica a la inicial
+OK    F11 Importes históricos exactos
+OK    F10 Reprogramación persistida (inicio, duración, observaciones)
+OK    F15 Tres citas en total
+OK    F13 AgendaActivity abierta antes de la segunda finalización
+OK    F13 Proceso finalizado antes del enlace
+OK    F13 Tras finalizar el proceso, el enlace muestra el historial
+FALLO F13 Tras finalizar el proceso, sin agenda ni MainActivity duplicada
+OK    F15 Sin mutaciones por el enlace tras finalizar
+OK    Logcat de la aplicación disponible
+OK    Logcat de la aplicación sin nombres, correos, mascotas, motivos ni observaciones
+OK    Toda aparición en Logcat proviene de uiautomator
+OK    Ajustes del sistema restablecidos
+65 aprobadas, 5 fallidas

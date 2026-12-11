@@ -1,0 +1,56 @@
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :datos:processResources NO-SOURCE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :utilidades:processResources NO-SOURCE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:extractProguardFiles
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:checkDebugAarMetadata
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugNavigationResources
+> Task :app:compileDebugNavigationResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :utilidades:compileKotlin
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar
+> Task :app:mergeDebugResources
+> Task :datos:compileKotlin
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :datos:jar
+> Task :app:processDebugResources
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:generateDebugLintReportModel
+> Task :app:generateDebugUnitTestLintModel
+> Task :app:generateDebugAndroidTestLintModel
+> Task :app:lintAnalyzeDebugUnitTest
+> Task :app:lintAnalyzeDebugAndroidTest
+> Task :app:lintAnalyzeDebug
+
+> Task :app:lintReportDebug
+Wrote HTML report to file:///<repositorio>/app/build/reports/lint-results-debug.html
+Wrote SARIF report to file:///<repositorio>/app/build/reports/lint-results-debug.sarif
+
+> Task :app:lintDebug
+
+BUILD SUCCESSFUL in 47s
+34 actionable tasks: 34 executed
+Configuration cache entry reused.

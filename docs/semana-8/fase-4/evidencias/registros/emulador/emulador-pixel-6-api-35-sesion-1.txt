@@ -1,0 +1,260 @@
+INFO         | Android emulator version 37.3.10.0 (build_id 16970787) (CL:N/A)
+INFO         | Graphics backend: gfxstream
+INFO         | Found systemPath %USERPROFILE%\AppData\Local\Android\Sdk\system-images\android-35\google_apis\x86_64\
+INFO         | Increasing RAM size to 2560MB
+INFO         | IPv4 server found: 192.168.1.1
+INFO         | Ignore IPv6 address: 6022:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 6022:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 6022:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 4035:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 4035:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 4035:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 583b:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 583b:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: 583b:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: b841:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: b841:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: b841:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: d047:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: d047:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: d047:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: b84d:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: b84d:342b:4701:0:6022:342b:4701:0
+INFO         | Ignore IPv6 address: b84d:342b:4701:0:6022:342b:4701:0
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'NVIDIA GeForce RTX 2060', type: VK_PHYSICAL_DEVICE_TYPE_DISCRETE_GPU, apiVersion: 1.4.357, driverVersion: 621.47
+
+INFO         | emuglConfig_get_vulkan_hardware_gpu_support_info: Found physical GPU 'AMD Radeon(TM) Graphics', type: VK_PHYSICAL_DEVICE_TYPE_INTEGRATED_GPU, apiVersion: 1.3.260, driverVersion: 2.0.279
+
+INFO         | emuglConfig_init: vulkan_mode_selected:host gles_mode_selected:host
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Pixel_6_API_35` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Pixel_6_API_35` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Pixel_6_API_35` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Pixel_6_API_35` are met
+INFO         | Critical: Failed to load opengl32sw (No se puede encontrar el módulo especificado.) (:0, )
+INFO         | Warning: Software OpenGL failed. Falling back to system OpenGL. (:0, )
+INFO         | Storing crashdata in: %USERPROFILE%\AppData\Local\Temp\\AndroidEmulator\emu-crash-37.3.10.db, detection is enabled for process: 18048
+INFO         | Initializing gfxstream backend
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         | GPU #1
+  Make: 10de
+  Model: NVIDIA GeForce RTX 2060
+  Device ID: 1f15
+
+INFO         | Disabling implicit Vulkan layers to avoid compatibility issues. Set VK_LOADER_LAYERS_DISABLE manually to disable this behavior.
+INFO         | SharedLibrary::open for [%USERPROFILE%\AppData\Local\Android\Sdk\emulator\qemu\windows-x86_64\lib64\vulkan\vulkan-1.dll]
+INFO         | SharedLibrary::open for [%USERPROFILE%\AppData\Local\Android\Sdk\emulator\lib64\vulkan\vulkan-1.dll]
+INFO         | Added library: %USERPROFILE%\AppData\Local\Android\Sdk\emulator\lib64\vulkan\vulkan-1.dll
+INFO         | Selecting Vulkan device: NVIDIA GeForce RTX 2060, Version: 1.4.357
+INFO         | Using Vulkan externalMemoryMode: OpaqueWin32 for VkEmulation
+INFO         | Initializing VkEmulation features:
+INFO         |     glInteropSupported: true
+INFO         |     useDeferredCommands: true
+INFO         |     createResourceWithRequirements: true
+INFO         |     useVulkanComposition: false
+INFO         |     useVulkanNativeSwapchain: false
+INFO         |     enable guestRenderDoc: false
+INFO         |     enable Ycbcr emulation: false
+INFO         |     guestVulkanOnly: false
+INFO         |     useDedicatedAllocations: false
+INFO         |     guestVulkanMaxApiVersion: 1.3.0
+INFO         |     enableProtectedMemoryEmulation: false
+INFO         |     VulkanDisableShaderFloatControls2: disabled ((vk_util::extensionSupported(mDeviceInfo.extensions, VK_KHR_SHADER_FLOAT_CONTROLS_2_EXTENSION_NAME) || mDeviceInfo.physdevProps.apiVersion >= VK_API_VERSION_1_4) && mDeviceInfo.physdevProps.vendorID == 0x1010)
+INFO         | Graphics Adapter Vendor Google (NVIDIA Corporation)
+INFO         | Graphics Adapter Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 2060/PCIe/SSE2)
+INFO         | Graphics API Version OpenGL ES 3.0 (4.5.0 NVIDIA 621.47)
+INFO         | Graphics API Extensions GL_OES_EGL_sync GL_OES_EGL_image GL_OES_EGL_image_external GL_OES_depth24 GL_OES_depth32 GL_OES_element_index_uint GL_OES_texture_float GL_OES_texture_float_linear GL_OES_compressed_paletted_texture GL_OES_compressed_ETC1_RGB8_texture GL_OES_depth_texture GL_OES_texture_half_float GL_OES_texture_half_float_linear GL_OES_packed_depth_stencil GL_OES_vertex_half_float GL_OES_texture_npot GL_OES_rgb8_rgba8 GL_OVR_multiview2 GL_EXT_multiview_texture_multisample GL_EXT_color_buffer_float GL_EXT_color_buffer_half_float GL_EXT_texture_format_BGRA8888 GL_APPLE_texture_format_BGRA8888 GL_EXT_texture_buffer 
+INFO         | Graphics Device Extensions N/A
+INFO         | Disabling sparse binding feature support
+INFO         | Sending adb public key [QAAAAE25Ost72DBQUPBNLnH2gQ3uVLzegLGMVk8rVtu1cHsWBJOAADMnWWSSGVAc9YwXHVGqoDZwiBl13nJL8AmLDi9Ewb/wd6dHPMYqtkQILqNeN9lxmxseSg9Q4/X9wwJv6clm2SkDOYA4GCljDcKixTBiImwE6QtnVuRc7RGslsotHEahLnk1WupOPU55sMHTdqKdsxwnw99lRls55aBuQqjqRL+mheaKGjT5rXmg6gqTlPDpExVwmRCO5iukeGKIz8BgdGKYtew9P40Tj27ij6OAxDAvW/sPLKB8JOIqryftcV0rVNS7EMp9SaFng/RVrNCh/lPLZ7YfZY8UaRTxWWkh7mrRCDTRfLUxqUYO5ysAYNDHw1l3NuNFvzwePp3/WE+1ukmRe6LSfB+EuMwERFZztdkEbonUGGfAvMW/Thf9HuZxJKY8LVLFtyeVR4yXA2QqOhGFpm+52pBoahzr4UirJjdPUSfeAXKGKTk5CjF6FzAoVmBgTClYCcXBKJw6jFOgaov88paY4ujKfIFLMosPEJyWArwuEfNRl+06dQ0et8eHKNqBQ+T2w9zHDcWWT8D62sMp5135FxYPjxSPrlrk6batV5KH5GmkJa/bscjH6k8TVTQkIeqesQXF7Ppqf6f+TyKMxQT3TBEyalfxV7zi4l2Mts893uzBKa70fK3Tzlz4ugEAAQA= @unknown]
+INFO         | Userspace boot properties:
+INFO         |   androidboot.boot_devices=pci0000:00/0000:00:03.0 pci0000:00/0000:00:06.0
+INFO         |   androidboot.dalvik.vm.heapsize=576m
+INFO         |   androidboot.debug.hwui.renderer=skiagl
+INFO         |   androidboot.debug.sf.nobootanimation=1
+INFO         |   androidboot.hardware=ranchu
+INFO         |   androidboot.hardware.gltransport=pipe
+INFO         |   androidboot.hardware.vulkan=ranchu
+INFO         |   androidboot.logcat=*:V
+INFO         |   androidboot.opengles.version=196609
+INFO         |   androidboot.qemu=1
+INFO         |   androidboot.qemu.adb.pubkey=QAAAAE25Ost72DBQUPBNLnH2gQ3uVLzegLGMVk8rVtu1cHsWBJOAADMnWWSSGVAc9YwXHVGqoDZwiBl13nJL8AmLDi9Ewb/wd6dHPMYqtkQILqNeN9lxmxseSg9Q4/X9wwJv6clm2SkDOYA4GCljDcKixTBiImwE6QtnVuRc7RGslsotHEahLnk1WupOPU55sMHTdqKdsxwnw99lRls55aBuQqjqRL+mheaKGjT5rXmg6gqTlPDpExVwmRCO5iukeGKIz8BgdGKYtew9P40Tj27ij6OAxDAvW/sPLKB8JOIqryftcV0rVNS7EMp9SaFng/RVrNCh/lPLZ7YfZY8UaRTxWWkh7mrRCDTRfLUxqUYO5ysAYNDHw1l3NuNFvzwePp3/WE+1ukmRe6LSfB+EuMwERFZztdkEbonUGGfAvMW/Thf9HuZxJKY8LVLFtyeVR4yXA2QqOhGFpm+52pBoahzr4UirJjdPUSfeAXKGKTk5CjF6FzAoVmBgTClYCcXBKJw6jFOgaov88paY4ujKfIFLMosPEJyWArwuEfNRl+06dQ0et8eHKNqBQ+T2w9zHDcWWT8D62sMp5135FxYPjxSPrlrk6batV5KH5GmkJa/bscjH6k8TVTQkIeqesQXF7Ppqf6f+TyKMxQT3TBEyalfxV7zi4l2Mts893uzBKa70fK3Tzlz4ugEAAQA= @unknown
+INFO         |   androidboot.qemu.avd_name=Pixel_6_API_35
+INFO         |   androidboot.qemu.camera_hq_edge_processing=0
+INFO         |   androidboot.qemu.camera_protocol_ver=1
+INFO         |   androidboot.qemu.cpuvulkan.version=4206592
+INFO         |   androidboot.qemu.gltransport.drawFlushInterval=800
+INFO         |   androidboot.qemu.gltransport.name=pipe
+INFO         |   androidboot.qemu.hwcodec.avcdec=2
+INFO         |   androidboot.qemu.hwcodec.hevcdec=2
+INFO         |   androidboot.qemu.hwcodec.vpxdec=2
+INFO         |   androidboot.qemu.settings.system.screen_off_timeout=2147483647
+INFO         |   androidboot.qemu.skin=pixel_6
+INFO         |   androidboot.qemu.virtiowifi=1
+INFO         |   androidboot.qemu.vsync=60
+INFO         |   androidboot.serialno=EMULATOR37X3X10X0
+INFO         |   androidboot.vbmeta.digest=b3271ba499104f4631ae3723913d5c12574e01715fce5b82d60beed097ead264
+INFO         |   androidboot.vbmeta.hash_alg=sha256
+INFO         |   androidboot.vbmeta.size=6720
+INFO         |   androidboot.veritymode=enforcing
+WHPX on Windows 10.0.26300 detected.
+Windows Hypervisor Platform accelerator is operational
+netsim I 12-10 22:54:53.437 netsimd.rs:525 - netsim startup
+netsim I 12-10 22:54:53.438 netsimd.rs:535 - Artifacts: "%USERPROFILE%\\AppData\\Local\\Temp\\netsimd"
+netsim I 12-10 22:54:53.438 netsimd.rs:537 - Args {
+    fd_startup_str: None,
+    connector_instance: None,
+    instance: None,
+    logtostderr: false,
+    dev: false,
+    no_cli_ui: true,
+    no_web_ui: false,
+    http_proxy: None,
+    no_shutdown: false,
+    idle_shutdown_timeout: None,
+    startup_timeout: None,
+    pcap: false,
+    disable_address_reuse: false,
+    verbose: false,
+    version: false,
+    grpc_port: None,
+    http_port: None,
+    hci_port: None,
+    tcp_port: None,
+    ws_port: None,
+    host_dns: Some(
+        "192.168.1.1",
+    ),
+    forward_host_mdns: false,
+    test_beacons: false,
+    no_test_beacons: false,
+    slirp_native: false,
+    no_slirp_native: false,
+    wifi: WifiConfig {
+        wifi_ssid: None,
+        wifi_password: None,
+        wifi_channel: None,
+        wifi_beacon_interval: None,
+        wifi_mode: None,
+    },
+}
+netsim I 12-10 22:54:53.438 netsimd.rs:555 - Netsim Version: 1.0.29+P143620227, OS: windows, Arch: x86_64
+INFO         | Monitoring duration of emulator setup.
+WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
+INFO         | Using security allow list from: %USERPROFILE%\AppData\Local\Android\Sdk\emulator\lib\emulator_access.json
+INFO         | The active JSON Web Key Sets can be found here: %USERPROFILE%\AppData\Local\Temp\avd\running\18048\jwks\f80f0b83-a187-4a06-92fb-e4e52c1b5525\active.jwk
+INFO         | Scanning %USERPROFILE%\AppData\Local\Temp\avd\running\18048\jwks\f80f0b83-a187-4a06-92fb-e4e52c1b5525 for jwk keys.
+INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
+INFO         | Advertising in: %USERPROFILE%\AppData\Local\Temp\avd\running\pid_18048.ini
+INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Successfully initialized netsim WiFi
+INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
+INFO         | setDisplayActiveConfig: id:0, 1080x2400
+INFO         | Checking system compatibility:
+INFO         |   Checking: hasCompatibleHypervisor
+INFO         |      Ok: Hypervisor compatibility to run avd: `Pixel_6_API_35` are met
+INFO         |   Checking: hasSufficientSystem
+INFO         |      Ok: System requirements to run avd: `Pixel_6_API_35` are met
+INFO         |   Checking: hasSufficientHwGpu
+INFO         |      Ok: Hardware GPU requirements to run avd: `Pixel_6_API_35` are passed
+INFO         |   Checking: hasSufficientDiskSpace
+INFO         |      Ok: Disk space requirements to run avd: `Pixel_6_API_35` are met
+WARNING      | getEnvironmentConfig: No environment config is provided
+INFO         | getEnvironmentConfig: Using default virtual scene mode for the environment.
+INFO         | getEnvironmentConfig: Using default configuration for mode mesh3d for the environment.
+INFO         | Initializing a scene with mode: mesh3d, argument: Toren1BD.obj
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+INFO         | GPU Vendor=[Google (NVIDIA Corporation)]
+INFO         | GPU Renderer=[Android Emulator OpenGL ES Translator (NVIDIA GeForce RTX 2060/PCIe/SSE2)]
+INFO         | GPU Version=[OpenGL ES 3.0 (4.5.0 NVIDIA 621.47)]
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_rgbcSensorValueWidget_valueChanged() (:0, )
+INFO         | Warning: QMetaObject::connectSlotsByName: No matching signal for on_posture_valueChanged(int) (:0, )
+INFO         | TouchpadHolder: registering via hw_xr_led agent for instance=00000148A3C0CA00
+INFO         | AVD supportsNativeGLES=1, supportsGuestAngle=1
+INFO         | Created extended window in 365.975ms
+INFO         | Critical: UpdateLayeredWindowIndirect failed for ptDst=(511, -920), size=(375x26), dirty=(375x26 0, 0) (Uno de los dispositivos conectados al sistema no funciona.) (:0, )
+INFO         | Boot completed in 28753 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+INFO         | IPv4 server found: 192.168.1.1
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | IPv4 server found: 192.168.1.1
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | IPv4 server found: 192.168.1.1
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: e05f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: c072:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: d878:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 387f:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 5085:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+INFO         | Ignore IPv6 address: 388b:eba:4801:0:e05f:eba:4801:0
+ERROR        | Failed to find ColorBuffer: 354
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 2813
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 2867
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | Failed to find ColorBuffer: 3234
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | bad color buffer handle 4521
+ERROR        | Failed to find ColorBuffer: 7731
+ERROR        | Failed to bind to texture: invalid color buffer.
+ERROR        | bad color buffer handle 7990
+INFO         | Wait for emulator (pid 18048) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+WARNING      | Not saving state: RAM not mapped as shared
+INFO         | Saving snapshot 'default_boot' took 3 ms
+INFO         | Wait for emulator (pid 18048) 20 seconds to shutdown gracefully before kill;you can set environment variable ANDROID_EMULATOR_WAIT_TIME_BEFORE_KILL(in seconds) to change the default value (20 seconds)
+
+INFO         | removeScene: scene=0x148a1ec9550
+INFO         | removeAll
+WARNING      | Netsim Wifi dns:///localhost:60941 is gone due to Stream removed (CANCELLED)

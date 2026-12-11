@@ -1,0 +1,763 @@
+--------- beginning of main
+12-11 00:47:02.874  4200  4200 I Zygote  : Process 4200 created for cl.duoc.veterinariaapp
+12-11 00:47:02.874  4200  4200 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 00:47:02.898  4200  4200 I .veterinariaapp: Using generational CollectorTypeCMC GC.
+12-11 00:47:02.899  4200  4200 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 00:47:02.899  4200  4200 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 00:47:02.936  4200  4200 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 00:47:03.072  4200  4200 D CompatChangeReporter: Compat change id reported: 333566037; UID 10247; state: ENABLED
+12-11 00:47:03.076  4200  4200 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 00:47:03.076  4200  4200 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 00:47:03.795  4200  4200 D nativeloader: Configuring clns-9 for other apk /data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/lib/x86_64:/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 00:47:03.816  4200  4200 V GraphicsEnvironment: Currently set values for:
+12-11 00:47:03.816  4200  4200 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 00:47:03.816  4200  4200 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 00:47:03.816  4200  4200 V GraphicsEnvironment: cl.duoc.veterinariaapp is not listed in per-application setting
+12-11 00:47:03.817  4200  4200 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 00:47:03.820  4200  4200 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 00:47:03.831  4200  4200 D CompatChangeReporter: Compat change id reported: 407952621; UID 10247; state: ENABLED
+12-11 00:47:03.831  4200  4200 D CompatChangeReporter: Compat change id reported: 419020719; UID 10247; state: ENABLED
+12-11 00:47:04.015  4200  4200 D CompatChangeReporter: Compat change id reported: 458413887; UID 10247; state: ENABLED
+--------- beginning of system
+12-11 00:47:04.026  4200  4232 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 00:47:04.070  4200  4232 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 00:47:04.071  4200  4232 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 00:47:04.072  4200  4232 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 00:47:04.080  4200  4232 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 00:47:04.081  4200  4232 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 00:47:04.254  4200  4200 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 00:47:04.848  4200  4200 D CompatChangeReporter: Compat change id reported: 418924588; UID 10247; state: ENABLED
+12-11 00:47:04.856  4200  4200 W HWUI    : Unknown dataspace 0
+12-11 00:47:04.899  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@78ca452
+12-11 00:47:04.909  4200  4260 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 00:47:06.463  4200  4200 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:47:07.190  4200  4200 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 00:47:08.784  4200  4200 I Surface : Creating surface for consumer unnamed-4200-0 with slotExpansion=1 for 64 slots
+12-11 00:47:08.787  4200  4200 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 00:47:09.157  4200  4200 I .veterinariaapp: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-11 00:47:09.162  4200  4233 I HWUI    : Davey! duration=4277ms; Flags=1, FrameTimelineVsyncId=8649, IntendedVsync=57847473588, Vsync=57864140254, InputEventId=0, HandleInputStart=57872450200, AnimationStart=57872473600, PerformTraversalsStart=57872509600, DrawStart=61898176400, FrameDeadline=57864140254, FrameStartTime=57872429200, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=57864140254, SyncQueued=62027589700, SyncStart=62033984100, IssueDrawCommandsStart=62034204200, SwapBuffers=62119895500, FrameCompleted=62131563500, DequeueBufferDuration=778500, QueueBufferDuration=245600, GpuCompleted=62131563500, SwapBuffersCompleted=62122717100, DisplayPresentTime=0, CommandSubmissionCompleted=62119895500, 
+12-11 00:47:09.262  4200  4200 I Choreographer: Skipped 223 frames!  The application may be doing too much work on its main thread.
+12-11 00:47:09.413  4200  4233 I HWUI    : Davey! duration=3864ms; Flags=0, FrameTimelineVsyncId=8672, IntendedVsync=58514140228, Vsync=62230806746, InputEventId=0, HandleInputStart=62238940600, AnimationStart=62238982200, PerformTraversalsStart=62328374500, DrawStart=62328562600, FrameDeadline=62164140082, FrameStartTime=62237896000, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=62230806746, SyncQueued=62369694800, SyncStart=62370702600, IssueDrawCommandsStart=62370803000, SwapBuffers=62374197500, FrameCompleted=62380126500, DequeueBufferDuration=24500, QueueBufferDuration=2713200, GpuCompleted=62378837800, SwapBuffersCompleted=62380126500, DisplayPresentTime=0, CommandSubmissionCompleted=62374197500, 
+12-11 00:47:09.544  4200  4200 D InsetsController: hide(ime())
+12-11 00:47:09.546  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:623cbe86: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:47:09.577  4200  4320 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 00:47:11.355  4200  4213 I .veterinariaapp: Compiler allocated 5239KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 00:47:13.415  4200  4214 W .veterinariaapp: Suspending all threads took: 9.000ms
+12-11 00:47:13.518  4200  4214 I .veterinariaapp: Background concurrent mark compact GC freed 3964KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 5908KB/11MB, paused 21.623ms,4.482ms total 230.147ms
+12-11 00:47:27.484  4200  4200 D InsetsController: show(ime())
+12-11 00:47:27.485  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:f96cba76: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:47:27.488  4200  4200 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:47:27.510  4200  4200 I AssistStructure: Flattened final assist data: 1032 bytes, containing 1 windows, 6 views
+12-11 00:47:27.548  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:c23c4c59: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:47:27.549  4200  4200 D InsetsController: show(ime())
+12-11 00:47:27.549  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:c23c4c59: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:47:27.550  4200  4200 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:47:28.095  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f06add
+12-11 00:47:28.658  4200  4200 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:47:28.676  4200  4200 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=cl.duoc.veterinariaapp
+12-11 00:47:29.038  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:f96cba76: onShown
+12-11 00:47:30.612  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:b6edfe9c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:47:30.612  4200  4200 D InsetsController: hide(ime())
+12-11 00:47:30.612  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@78ca452
+12-11 00:47:30.612  4200  4200 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:47:30.623  4200  4200 D VRI[MainActivity]: WindowInsets changed: ime:null 
+12-11 00:47:30.643  4200  4200 I ImeTracker: system_server:a2c6d411: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:47:33.838  4200  4200 D InsetsController: show(ime())
+12-11 00:47:33.839  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:55e8c04f: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:47:33.839  4200  4200 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:47:33.899  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:94ce69ed: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:47:33.899  4200  4200 D InsetsController: show(ime())
+12-11 00:47:33.899  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:94ce69ed: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:47:34.116  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@8f06add
+12-11 00:47:34.258  4200  4200 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:47:34.579  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:55e8c04f: onShown
+12-11 00:47:36.468  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:5e449e97: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:47:36.468  4200  4200 D InsetsController: hide(ime())
+12-11 00:47:36.468  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@78ca452
+12-11 00:47:36.469  4200  4200 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:47:36.474  4200  4200 D VRI[MainActivity]: WindowInsets changed: ime:null 
+12-11 00:47:36.494  4200  4200 I ImeTracker: system_server:cf95b8a0: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:47:39.954  4200  4200 D InsetsController: hide(ime())
+12-11 00:47:39.955  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:454376e9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:47:39.955  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:454376e9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:47:40.036  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@e034380
+12-11 00:47:40.036  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@af4edb9
+12-11 00:47:40.066  4200  4200 I Surface : Creating surface for consumer unnamed-4200-1 with slotExpansion=1 for 64 slots
+12-11 00:47:40.066  4200  4200 I Surface : Creating surface for consumer VRI[MainActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-11 00:47:40.218  4200  4200 D InsetsController: hide(ime())
+12-11 00:47:40.218  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:91128298: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:47:45.548  4200  4200 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:47:45.600  4200  4200 D InsetsController: hide(ime())
+12-11 00:47:45.601  4200  4200 I ImeTracker: cl.duoc.veterinariaapp:a098aee: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:49:41.109  5954  5954 I Zygote  : Process 5954 created for cl.duoc.veterinariaapp
+12-11 00:49:41.109  5954  5954 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 00:49:41.129  5954  5954 I .veterinariaapp: Using generational CollectorTypeCMC GC.
+12-11 00:49:41.131  5954  5954 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 00:49:41.131  5954  5954 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 00:49:41.143  5954  5954 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 00:49:41.225  5954  5954 D CompatChangeReporter: Compat change id reported: 333566037; UID 10247; state: ENABLED
+12-11 00:49:41.227  5954  5954 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 00:49:41.227  5954  5954 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 00:49:41.525  5954  5954 D nativeloader: Configuring clns-9 for other apk /data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/lib/x86_64:/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 00:49:41.543  5954  5954 V GraphicsEnvironment: Currently set values for:
+12-11 00:49:41.543  5954  5954 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 00:49:41.543  5954  5954 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 00:49:41.543  5954  5954 V GraphicsEnvironment: cl.duoc.veterinariaapp is not listed in per-application setting
+12-11 00:49:41.543  5954  5954 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 00:49:41.545  5954  5954 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 00:49:41.550  5954  5954 D CompatChangeReporter: Compat change id reported: 407952621; UID 10247; state: ENABLED
+12-11 00:49:41.551  5954  5954 D CompatChangeReporter: Compat change id reported: 419020719; UID 10247; state: ENABLED
+12-11 00:49:41.620  5954  5954 D CompatChangeReporter: Compat change id reported: 458413887; UID 10247; state: ENABLED
+12-11 00:49:41.626  5954  5970 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 00:49:41.692  5954  5970 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 00:49:41.694  5954  5970 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 00:49:41.789  5954  5970 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 00:49:41.796  5954  5970 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 00:49:41.796  5954  5970 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 00:49:41.841  5954  5954 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 00:49:42.170  5954  5975 W .veterinariaapp: Monitor::Inflate: Install failed 0x219dc88
+12-11 00:49:42.173  5954  5974 W .veterinariaapp: Monitor::Inflate: Install failed 0x2192938
+12-11 00:49:42.192  5954  5954 D CompatChangeReporter: Compat change id reported: 418924588; UID 10247; state: ENABLED
+12-11 00:49:42.195  5954  5954 W HWUI    : Unknown dataspace 0
+12-11 00:49:42.213  5954  5980 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 00:49:42.218  5954  5954 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+12-11 00:49:42.220  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@748d020
+12-11 00:49:42.783  5954  5958 I .veterinariaapp: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 00:49:42.909  5954  5954 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:49:43.176  5954  5954 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 00:49:43.928  5954  5954 I Surface : Creating surface for consumer unnamed-5954-0 with slotExpansion=1 for 64 slots
+12-11 00:49:43.930  5954  5954 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 00:49:44.132  5954  5954 I .veterinariaapp: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-11 00:49:44.146  5954  5964 I HWUI    : Davey! duration=2516ms; Flags=1, FrameTimelineVsyncId=38731, IntendedVsync=214597467318, Vsync=215180800628, InputEventId=0, HandleInputStart=215194196700, AnimationStart=215194219500, PerformTraversalsStart=215194501000, DrawStart=217028540000, FrameDeadline=214614133984, FrameStartTime=215193590600, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=215180800628, SyncQueued=217069455200, SyncStart=217070248400, IssueDrawCommandsStart=217070370400, SwapBuffers=217103505200, FrameCompleted=217115048300, DequeueBufferDuration=23900, QueueBufferDuration=204000, GpuCompleted=217115048300, SwapBuffersCompleted=217104912200, DisplayPresentTime=0, CommandSubmissionCompleted=217103505200, 
+12-11 00:49:44.168  5954  5954 I Choreographer: Skipped 107 frames!  The application may be doing too much work on its main thread.
+12-11 00:49:44.298  5954  5963 I HWUI    : Davey! duration=1918ms; Flags=0, FrameTimelineVsyncId=38834, IntendedVsync=215347467288, Vsync=217130800550, InputEventId=0, HandleInputStart=217144721800, AnimationStart=217144761900, PerformTraversalsStart=217218516600, DrawStart=217218843200, FrameDeadline=217147467216, FrameStartTime=217143883800, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=217130800550, SyncQueued=217248511400, SyncStart=217248669300, IssueDrawCommandsStart=217248821500, SwapBuffers=217250274600, FrameCompleted=217266091500, DequeueBufferDuration=36500, QueueBufferDuration=261800, GpuCompleted=217266091500, SwapBuffersCompleted=217251568700, DisplayPresentTime=0, CommandSubmissionCompleted=217250274600, 
+12-11 00:49:44.371  5954  5954 D InsetsController: hide(ime())
+12-11 00:49:44.372  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:46a08cfa: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:49:47.932  5954  6000 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 00:50:07.378  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:50:07.407  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:50:07.655  5954  5954 I Surface : Creating surface for consumer unnamed-5954-1 with slotExpansion=1 for 64 slots
+12-11 00:50:07.655  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-11 00:50:07.865  5954  5954 D InsetsController: hide(ime())
+12-11 00:50:07.865  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f0bc274e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:50:08.244  5954  5954 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 00:50:08.263  5954  5970 D HWUI    : endAllActiveAnimators on 0x739190635a70 (UnprojectedRipple) with handle 0x73918063cc10
+12-11 00:50:15.733  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:50:43.027  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.compose.ui.window.Api33Impl$$ExternalSyntheticLambda0@c121f2d
+12-11 00:50:43.060  5954  5954 I Surface : Creating surface for consumer unnamed-5954-2 with slotExpansion=1 for 64 slots
+12-11 00:50:43.060  5954  5954 I Surface : Creating surface for consumer VRI[Pop-Up Window]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+12-11 00:50:43.100  5954  5954 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 00:50:47.317  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:50:47.324  5954  5970 D HWUI    : endAllActiveAnimators on 0x739190655090 (UnprojectedRipple) with handle 0x73918064e790
+12-11 00:50:47.367  5954  5954 D InsetsController: hide(ime())
+12-11 00:50:47.367  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f3870d62: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:50:50.706  5954  5954 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 00:50:50.741  5954  5954 D InsetsController: show(ime())
+12-11 00:50:50.742  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c07e26b8: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:50:50.744  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:50:50.787  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:630f0fa4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:50:50.789  5954  5954 D InsetsController: show(ime())
+12-11 00:50:50.790  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:630f0fa4: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:50:50.866  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:50:51.042  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:50:51.051  5954  5954 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=cl.duoc.veterinariaapp
+12-11 00:50:51.358  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c07e26b8: onShown
+12-11 00:50:52.711  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:aa0b1a5f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:50:52.711  5954  5954 D InsetsController: hide(ime())
+12-11 00:50:52.712  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:50:52.712  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:50:52.725  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:50:52.744  5954  5954 I ImeTracker: system_server:525a2268: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:50:55.828  5954  5954 D InsetsController: show(ime())
+12-11 00:50:55.829  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:86619ecb: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:50:55.829  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:50:55.856  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:dc3284c2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:50:55.857  5954  5954 D InsetsController: show(ime())
+12-11 00:50:55.857  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:dc3284c2: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:50:55.950  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:50:56.124  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:50:56.441  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:86619ecb: onShown
+12-11 00:50:57.982  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:98838337: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:50:57.982  5954  5954 D InsetsController: hide(ime())
+12-11 00:50:57.982  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:50:57.982  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:50:57.992  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:50:58.010  5954  5954 I ImeTracker: system_server:97e89a4e: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:51:07.098  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@8c707f0
+12-11 00:51:07.098  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@4c9b169
+12-11 00:51:07.398  5954  5954 I Surface : Creating surface for consumer unnamed-5954-3 with slotExpansion=1 for 64 slots
+12-11 00:51:07.398  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+12-11 00:51:07.587  5954  5954 D InsetsController: hide(ime())
+12-11 00:51:07.587  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:ae79a387: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:51:07.587  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:51:15.079  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:51:18.611  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@49066c7
+12-11 00:51:18.611  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@5b694f4
+12-11 00:51:18.729  5954  5954 I Surface : Creating surface for consumer unnamed-5954-4 with slotExpansion=1 for 64 slots
+12-11 00:51:18.730  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#4(BLAST Consumer)4 with slotExpansion=1 for 64 slots
+12-11 00:51:18.885  5954  5954 D InsetsController: hide(ime())
+12-11 00:51:18.885  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:1e594fb1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:51:18.887  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:51:31.883  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:51:41.551  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:51:41.669  5954  5954 D InsetsController: hide(ime())
+12-11 00:51:41.670  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a9adb74e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:51:41.670  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a9adb74e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:51:47.191  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:51:52.839  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.compose.ui.window.Api33Impl$$ExternalSyntheticLambda0@849689c
+12-11 00:51:52.853  5954  5954 I Surface : Creating surface for consumer unnamed-5954-5 with slotExpansion=1 for 64 slots
+12-11 00:51:52.853  5954  5954 I Surface : Creating surface for consumer VRI[Pop-Up Window]#5(BLAST Consumer)5 with slotExpansion=1 for 64 slots
+12-11 00:51:52.898  5954  5954 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 00:51:57.146  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:51:57.148  5954  5970 D HWUI    : endAllActiveAnimators on 0x73919066c5f0 (UnprojectedRipple) with handle 0x739180657730
+12-11 00:51:57.183  5954  5954 D InsetsController: hide(ime())
+12-11 00:51:57.183  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:38f926a8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:52:00.508  5954  5954 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 00:52:00.525  5954  5954 D InsetsController: show(ime())
+12-11 00:52:00.526  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:dd738463: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:52:00.526  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:52:00.553  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a22d78f3: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:52:00.554  5954  5954 D InsetsController: show(ime())
+12-11 00:52:00.554  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a22d78f3: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:52:00.609  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:52:00.775  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:52:01.108  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:dd738463: onShown
+12-11 00:52:02.516  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:ef722a22: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:52:02.516  5954  5954 D InsetsController: hide(ime())
+12-11 00:52:02.516  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:52:02.516  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:52:02.525  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:52:02.548  5954  5954 I ImeTracker: system_server:ab5efc4: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:52:05.660  5954  5954 D InsetsController: show(ime())
+12-11 00:52:05.661  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:270e59b4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:52:05.661  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:52:05.687  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:503e9ae0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:52:05.687  5954  5954 D InsetsController: show(ime())
+12-11 00:52:05.687  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:503e9ae0: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:52:05.737  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:52:05.926  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:52:06.242  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:270e59b4: onShown
+12-11 00:52:07.835  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:7797f20f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:52:07.835  5954  5954 D InsetsController: hide(ime())
+12-11 00:52:07.835  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:52:07.836  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:52:07.842  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:52:07.866  5954  5954 I ImeTracker: system_server:de562b07: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:52:10.940  5954  5954 D InsetsController: show(ime())
+12-11 00:52:10.940  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:bbf431d0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:52:10.940  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:52:10.963  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:e6f051c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:52:10.963  5954  5954 D InsetsController: show(ime())
+12-11 00:52:10.964  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:e6f051c: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:52:11.032  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:52:11.176  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:52:11.510  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:bbf431d0: onShown
+12-11 00:52:13.485  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:5f74f95a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:52:13.485  5954  5954 D InsetsController: hide(ime())
+12-11 00:52:13.485  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:52:13.485  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:52:13.493  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:52:13.511  5954  5954 I ImeTracker: system_server:97cd708d: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:52:22.563  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@4ffd9a7
+12-11 00:52:22.563  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@36abe54
+12-11 00:52:22.724  5954  5959 I .veterinariaapp: Background young concurrent mark compact GC freed 4969KB AllocSpace bytes, 7(140KB) LOS objects, 33% free, 9885KB/14MB, paused 1.848ms,5.151ms total 37.011ms
+12-11 00:52:22.752  5954  5954 I Surface : Creating surface for consumer unnamed-5954-6 with slotExpansion=1 for 64 slots
+12-11 00:52:22.752  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#6(BLAST Consumer)6 with slotExpansion=1 for 64 slots
+12-11 00:52:22.933  5954  5954 D InsetsController: hide(ime())
+12-11 00:52:22.933  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:91e02982: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:52:22.935  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:52:30.512  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:52:34.006  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@b64c6e8
+12-11 00:52:34.006  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@df39101
+12-11 00:52:34.080  5954  5954 I Surface : Creating surface for consumer unnamed-5954-7 with slotExpansion=1 for 64 slots
+12-11 00:52:34.081  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#7(BLAST Consumer)7 with slotExpansion=1 for 64 slots
+12-11 00:52:34.234  5954  5954 D InsetsController: hide(ime())
+12-11 00:52:34.235  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c88b61d0: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:52:34.253  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:52:47.296  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:52:56.930  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:52:57.037  5954  5954 D InsetsController: hide(ime())
+12-11 00:52:57.037  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a0b204f9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:52:57.037  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a0b204f9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:53:02.587  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:53:08.264  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.compose.ui.window.Api33Impl$$ExternalSyntheticLambda0@2f204cd
+12-11 00:53:08.283  5954  5954 I Surface : Creating surface for consumer unnamed-5954-8 with slotExpansion=1 for 64 slots
+12-11 00:53:08.284  5954  5954 I Surface : Creating surface for consumer VRI[Pop-Up Window]#8(BLAST Consumer)8 with slotExpansion=1 for 64 slots
+12-11 00:53:08.337  5954  5954 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 00:53:12.596  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:53:12.600  5954  5970 D HWUI    : endAllActiveAnimators on 0x739190699080 (UnprojectedRipple) with handle 0x73918065c9b0
+12-11 00:53:12.633  5954  5954 D InsetsController: hide(ime())
+12-11 00:53:12.633  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c4fbf162: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:53:16.000  5954  5954 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 00:53:16.016  5954  5954 D InsetsController: show(ime())
+12-11 00:53:16.016  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a4ebe4b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:53:16.016  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:53:16.039  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:2d2ee978: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:53:16.040  5954  5954 D InsetsController: show(ime())
+12-11 00:53:16.040  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:2d2ee978: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:53:16.109  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:53:16.275  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:53:16.591  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:a4ebe4b: onShown
+12-11 00:53:17.908  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c6f147d1: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:53:17.908  5954  5954 D InsetsController: hide(ime())
+12-11 00:53:17.908  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:53:17.908  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:53:17.924  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:53:17.943  5954  5954 I ImeTracker: system_server:19fc78c0: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:53:21.024  5954  5954 D InsetsController: show(ime())
+12-11 00:53:21.024  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:15957fc0: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:53:21.025  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:53:21.047  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:52f52de5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:53:21.048  5954  5954 D InsetsController: show(ime())
+12-11 00:53:21.048  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:52f52de5: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:53:21.108  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:53:21.574  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:53:21.892  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:15957fc0: onShown
+12-11 00:53:23.138  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:5c7809bd: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:53:23.138  5954  5954 D InsetsController: hide(ime())
+12-11 00:53:23.139  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:53:23.139  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:53:23.159  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:53:23.180  5954  5954 I ImeTracker: system_server:2abfea4b: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:53:32.176  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@88e4e1a
+12-11 00:53:32.176  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@27f5d4b
+12-11 00:53:32.316  5954  5954 I Surface : Creating surface for consumer unnamed-5954-9 with slotExpansion=1 for 64 slots
+12-11 00:53:32.317  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#9(BLAST Consumer)9 with slotExpansion=1 for 64 slots
+12-11 00:53:32.484  5954  5954 D InsetsController: hide(ime())
+12-11 00:53:32.485  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c522dac8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:53:32.487  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:53:40.112  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:53:40.245  5954  5959 I .veterinariaapp: Background young concurrent mark compact GC freed 4468KB AllocSpace bytes, 8(168KB) LOS objects, 30% free, 10MB/14MB, paused 1.625ms,6.400ms total 35.708ms
+12-11 00:53:43.650  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@a051b26
+12-11 00:53:43.650  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@7d65367
+12-11 00:53:43.737  5954  5954 I Surface : Creating surface for consumer unnamed-5954-10 with slotExpansion=1 for 64 slots
+12-11 00:53:43.738  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#10(BLAST Consumer)10 with slotExpansion=1 for 64 slots
+12-11 00:53:43.905  5954  5954 D InsetsController: hide(ime())
+12-11 00:53:43.905  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:26baa718: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:53:43.905  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:53:56.896  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:54:06.528  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:54:06.635  5954  5954 D InsetsController: hide(ime())
+12-11 00:54:06.635  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:857f9e8e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:54:06.635  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:857f9e8e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:54:20.692  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:54:26.323  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.compose.ui.window.Api33Impl$$ExternalSyntheticLambda0@335cf5f
+12-11 00:54:26.337  5954  5954 I Surface : Creating surface for consumer unnamed-5954-11 with slotExpansion=1 for 64 slots
+12-11 00:54:26.338  5954  5954 I Surface : Creating surface for consumer VRI[Pop-Up Window]#11(BLAST Consumer)11 with slotExpansion=1 for 64 slots
+12-11 00:54:26.380  5954  5954 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 00:54:30.612  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:54:30.615  5954  5970 D HWUI    : endAllActiveAnimators on 0x739190687bb0 (UnprojectedRipple) with handle 0x73918065da60
+12-11 00:54:30.648  5954  5954 D InsetsController: hide(ime())
+12-11 00:54:30.648  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f6232777: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:54:33.947  5954  5954 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 00:54:33.961  5954  5954 D InsetsController: show(ime())
+12-11 00:54:33.962  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:7b8d06c5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:54:33.962  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:54:33.986  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f67fda55: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:54:33.986  5954  5954 D InsetsController: show(ime())
+12-11 00:54:33.986  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f67fda55: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:54:34.037  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:54:34.243  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:54:34.558  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:7b8d06c5: onShown
+12-11 00:54:35.851  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:1d078c19: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:54:35.851  5954  5954 D InsetsController: hide(ime())
+12-11 00:54:35.851  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:54:35.852  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:54:35.860  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:54:35.879  5954  5954 I ImeTracker: system_server:28598d9f: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:54:38.955  5954  5954 D InsetsController: show(ime())
+12-11 00:54:38.955  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:ac653ca5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:54:38.955  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:54:38.968  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:3cc32008: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:54:38.969  5954  5954 D InsetsController: show(ime())
+12-11 00:54:38.969  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:3cc32008: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:54:39.055  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:54:39.211  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:54:39.524  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:ac653ca5: onShown
+12-11 00:54:41.060  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:23c85287: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:54:41.060  5954  5954 D InsetsController: hide(ime())
+12-11 00:54:41.060  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:54:41.060  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:54:41.073  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:54:41.093  5954  5954 I ImeTracker: system_server:bf910736: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:54:50.078  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@9ed8131
+12-11 00:54:50.079  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@4632016
+12-11 00:54:50.225  5954  5954 I Surface : Creating surface for consumer unnamed-5954-12 with slotExpansion=1 for 64 slots
+12-11 00:54:50.225  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#12(BLAST Consumer)12 with slotExpansion=1 for 64 slots
+12-11 00:54:50.400  5954  5954 D InsetsController: hide(ime())
+12-11 00:54:50.400  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:54427394: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:54:50.403  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:54:57.994  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:55:01.505  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@b8de8a
+12-11 00:55:01.505  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@b40fcfb
+12-11 00:55:01.572  5954  5954 I Surface : Creating surface for consumer unnamed-5954-13 with slotExpansion=1 for 64 slots
+12-11 00:55:01.574  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#13(BLAST Consumer)13 with slotExpansion=1 for 64 slots
+12-11 00:55:01.752  5954  5954 D InsetsController: hide(ime())
+12-11 00:55:01.752  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f62453b6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:55:01.753  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:55:14.780  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:55:39.927  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:55:40.021  5954  5954 D InsetsController: hide(ime())
+12-11 00:55:40.021  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f0bc4cc9: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:55:40.021  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f0bc4cc9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:55:48.905  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:55:54.507  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@1fd844b
+12-11 00:55:54.507  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@4425e28
+12-11 00:55:54.622  5954  5954 I Surface : Creating surface for consumer unnamed-5954-14 with slotExpansion=1 for 64 slots
+12-11 00:55:54.623  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#14(BLAST Consumer)14 with slotExpansion=1 for 64 slots
+12-11 00:55:54.783  5954  5954 D InsetsController: hide(ime())
+12-11 00:55:54.783  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:8d8d5fd9: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:56:02.529  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:56:02.583  5954  5954 D InsetsController: hide(ime())
+12-11 00:56:02.583  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:42ac10a2: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:56:06.040  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@4e8ee38
+12-11 00:56:06.040  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@712ae11
+12-11 00:56:06.105  5954  5954 I Surface : Creating surface for consumer unnamed-5954-15 with slotExpansion=1 for 64 slots
+12-11 00:56:06.106  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#15(BLAST Consumer)15 with slotExpansion=1 for 64 slots
+12-11 00:56:06.269  5954  5954 D InsetsController: hide(ime())
+12-11 00:56:06.270  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:b90fa498: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:56:19.262  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:56:19.317  5954  5954 D InsetsController: hide(ime())
+12-11 00:56:19.317  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:3d385b8: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:56:31.295  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:56:46.029  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@5e2c51b
+12-11 00:56:46.029  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@77e56b8
+12-11 00:56:46.047  5954  5954 I Surface : Creating surface for consumer unnamed-5954-16 with slotExpansion=1 for 64 slots
+12-11 00:56:46.048  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#16(BLAST Consumer)16 with slotExpansion=1 for 64 slots
+12-11 00:56:46.187  5954  5954 D InsetsController: hide(ime())
+12-11 00:56:46.187  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:c423a79e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:56:54.109  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:56:54.174  5954  5954 D InsetsController: hide(ime())
+12-11 00:56:54.174  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:273c520d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:57:11.429  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@9fcecf
+12-11 00:57:11.430  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@828505c
+12-11 00:57:11.449  5954  5954 I Surface : Creating surface for consumer unnamed-5954-17 with slotExpansion=1 for 64 slots
+12-11 00:57:11.450  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#17(BLAST Consumer)17 with slotExpansion=1 for 64 slots
+12-11 00:57:11.583  5954  5954 D InsetsController: hide(ime())
+12-11 00:57:11.583  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:ad63064e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:57:19.469  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:57:19.567  5954  5954 D InsetsController: hide(ime())
+12-11 00:57:19.567  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:64cf4c77: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:58:15.305  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:58:20.933  5954  5954 D InsetsController: show(ime())
+12-11 00:58:20.933  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:6e94aeef: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false userId 0 displayId 0
+12-11 00:58:20.934  5954  5954 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+12-11 00:58:20.945  5954  5954 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 00:58:20.951  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f4e4bee6: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:58:20.951  5954  5954 D InsetsController: show(ime())
+12-11 00:58:20.951  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f4e4bee6: onCancelled at PHASE_CLIENT_REPORT_REQUESTED_VISIBLE_TYPES
+12-11 00:58:20.951  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:58:21.022  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@466a103
+12-11 00:58:21.150  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 00:58:21.474  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:6e94aeef: onShown
+12-11 00:58:22.885  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:fc54098a: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_REQUEST_HIDE_WITH_CONTROL fromUser true userId 0 displayId 0
+12-11 00:58:22.885  5954  5954 D InsetsController: hide(ime())
+12-11 00:58:22.885  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@953f37f
+12-11 00:58:22.886  5954  5954 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+12-11 00:58:22.890  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: ime:null 
+12-11 00:58:22.915  5954  5954 I ImeTracker: system_server:d2d0e3c5: onCancelled at PHASE_CLIENT_ON_CONTROLS_CHANGED
+12-11 00:58:23.868  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@587cf71
+12-11 00:58:23.925  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:58:23.936  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:58:23.980  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:7c4bd58e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false userId 0 displayId 0
+12-11 00:58:23.980  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:7c4bd58e: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-11 00:58:23.981  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@97cb40a
+12-11 00:58:23.998  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 2400x1080 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:58:24.002  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@fc68ae6
+12-11 00:58:24.178  5954  5954 I Surface : Creating surface for consumer unnamed-5954-18 with slotExpansion=1 for 64 slots
+12-11 00:58:24.178  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#18(BLAST Consumer)18 with slotExpansion=1 for 64 slots
+12-11 00:58:24.280  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:58:24.319  5954  5954 D InsetsController: hide(ime())
+12-11 00:58:24.320  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:445d0746: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:58:24.332  5954  5954 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 00:58:31.539  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@97cb40a
+12-11 00:58:31.570  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:58:31.577  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:58:31.595  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@3f391ef
+12-11 00:58:31.600  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:58:31.608  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@86ef7db
+12-11 00:58:31.704  5954  5954 I Surface : Creating surface for consumer unnamed-5954-19 with slotExpansion=1 for 64 slots
+12-11 00:58:31.704  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#19(BLAST Consumer)19 with slotExpansion=1 for 64 slots
+12-11 00:58:31.852  5954  5954 D InsetsController: hide(ime())
+12-11 00:58:31.852  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:ddcfd452: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:58:39.611  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@3f391ef
+12-11 00:58:40.716  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:58:40.722  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:58:40.743  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@c6047ab
+12-11 00:58:40.751  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:58:40.854  5954  5954 I Surface : Creating surface for consumer unnamed-5954-20 with slotExpansion=1 for 64 slots
+12-11 00:58:40.854  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#20(BLAST Consumer)20 with slotExpansion=1 for 64 slots
+12-11 00:58:40.987  5954  5954 D InsetsController: hide(ime())
+12-11 00:58:40.987  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:7e2b7711: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:58:54.254  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:58:54.265  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:58:54.285  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@7fdd32
+12-11 00:58:54.290  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:58:54.335  5954  5959 W .veterinariaapp: Cleared Reference was only reachable from finalizer (only reported once)
+12-11 00:58:54.401  5954  5954 I Surface : Creating surface for consumer unnamed-5954-21 with slotExpansion=1 for 64 slots
+12-11 00:58:54.402  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#21(BLAST Consumer)21 with slotExpansion=1 for 64 slots
+12-11 00:58:54.552  5954  5954 D InsetsController: hide(ime())
+12-11 00:58:54.552  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:8f5c9834: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:58:57.351  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:58:57.358  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:58:57.387  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@66fc0c
+12-11 00:58:57.397  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:58:57.475  5954  5954 I Surface : Creating surface for consumer unnamed-5954-22 with slotExpansion=1 for 64 slots
+12-11 00:58:57.476  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#22(BLAST Consumer)22 with slotExpansion=1 for 64 slots
+12-11 00:58:57.618  5954  5954 D InsetsController: hide(ime())
+12-11 00:58:57.618  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:353e677d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:10.838  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:59:10.848  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:59:10.870  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@851b953
+12-11 00:59:10.876  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:59:10.963  5954  5954 I Surface : Creating surface for consumer unnamed-5954-23 with slotExpansion=1 for 64 slots
+12-11 00:59:10.964  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#23(BLAST Consumer)23 with slotExpansion=1 for 64 slots
+12-11 00:59:11.124  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:11.124  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:77317502: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:13.999  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:59:14.038  5954  5954 I Surface : Creating surface for consumer unnamed-5954-24 with slotExpansion=1 for 64 slots
+12-11 00:59:14.040  5954  5954 I Surface : Creating surface for consumer VRI[MainActivity]#24(BLAST Consumer)24 with slotExpansion=1 for 64 slots
+12-11 00:59:14.281  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:14.281  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:12a84de5: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:14.532  5954  5954 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 00:59:14.534  5954  5954 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-11 00:59:14.544  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:59:14.546  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:59:23.367  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:23.367  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:2bf3b283: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:28.748  5954  5954 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 00:59:28.810  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:59:28.812  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:59:29.853  5954  5970 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 00:59:29.853  5954  5970 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 00:59:29.885  5954  5970 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 00:59:29.891  5954  5970 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 00:59:29.891  5954  5970 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 00:59:29.989  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@53f1fef
+12-11 00:59:29.994  5954  5954 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:59:30.091  5954  5954 I Surface : Creating surface for consumer unnamed-5954-25 with slotExpansion=1 for 64 slots
+12-11 00:59:30.092  5954  5954 I Surface : Creating surface for consumer VRI[MainActivity]#25(BLAST Consumer)25 with slotExpansion=1 for 64 slots
+12-11 00:59:30.269  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:30.269  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:12f1db12: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:36.942  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@83a55cc
+12-11 00:59:36.954  5954  5954 D VRI[DetallePedidoActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:59:36.983  5954  5954 I Surface : Creating surface for consumer unnamed-5954-26 with slotExpansion=1 for 64 slots
+12-11 00:59:36.983  5954  5954 I Surface : Creating surface for consumer VRI[DetallePedidoActivity]#26(BLAST Consumer)26 with slotExpansion=1 for 64 slots
+12-11 00:59:37.228  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:37.228  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:483a1379: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:37.596  5954  5954 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 00:59:37.627  5954  5970 D HWUI    : endAllActiveAnimators on 0x7391906529f0 (UnprojectedRipple) with handle 0x73918064a770
+12-11 00:59:40.203  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:59:40.213  5954  5954 I Surface : Creating surface for consumer unnamed-5954-27 with slotExpansion=1 for 64 slots
+12-11 00:59:40.214  5954  5954 I Surface : Creating surface for consumer VRI[MainActivity]#27(BLAST Consumer)27 with slotExpansion=1 for 64 slots
+12-11 00:59:40.443  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:40.443  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:d2692e0d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:40.711  5954  5954 D VRI[DetallePedidoActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 00:59:40.737  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 00:59:40.739  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 00:59:58.814  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@6d2bbf2
+12-11 00:59:58.819  5954  5954 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 00:59:58.885  5954  5954 I Surface : Creating surface for consumer unnamed-5954-28 with slotExpansion=1 for 64 slots
+12-11 00:59:58.887  5954  5954 I Surface : Creating surface for consumer VRI[AgendaActivity]#28(BLAST Consumer)28 with slotExpansion=1 for 64 slots
+12-11 00:59:59.117  5954  5954 D InsetsController: hide(ime())
+12-11 00:59:59.117  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:f1bed46b: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 00:59:59.498  5954  5954 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 00:59:59.509  5954  5970 D HWUI    : endAllActiveAnimators on 0x7391906529f0 (UnprojectedRipple) with handle 0x73918065f050
+12-11 01:00:00.167  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 01:00:00.179  5954  5954 I Surface : Creating surface for consumer unnamed-5954-29 with slotExpansion=1 for 64 slots
+12-11 01:00:00.179  5954  5954 I Surface : Creating surface for consumer VRI[MainActivity]#29(BLAST Consumer)29 with slotExpansion=1 for 64 slots
+12-11 01:00:00.319  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@89b9104
+12-11 01:00:00.319  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@d8426ed
+12-11 01:00:00.349  5954  5954 I Surface : Creating surface for consumer unnamed-5954-30 with slotExpansion=1 for 64 slots
+12-11 01:00:00.351  5954  5954 I Surface : Creating surface for consumer VRI[MainActivity]#30(BLAST Consumer)30 with slotExpansion=1 for 64 slots
+12-11 01:00:00.485  5954  5954 D InsetsController: hide(ime())
+12-11 01:00:00.485  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:b4c092b6: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:00:00.662  5954  5954 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:00:00.691  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 01:00:00.694  5954  5954 D ViewRootImpl: Skipping stats log for color mode
+12-11 01:00:09.392  5954  5954 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 01:00:09.434  5954  5954 D InsetsController: hide(ime())
+12-11 01:00:09.434  5954  5954 I ImeTracker: cl.duoc.veterinariaapp:95b072dd: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:00:11.821 11978 11978 I Zygote  : Process 11978 created for cl.duoc.veterinariaapp
+12-11 01:00:11.821 11978 11978 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:00:11.835 11978 11978 I .veterinariaapp: Using generational CollectorTypeCMC GC.
+12-11 01:00:11.835 11978 11978 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:00:11.835 11978 11978 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 01:00:11.844 11978 11978 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:00:11.901 11978 11978 D CompatChangeReporter: Compat change id reported: 333566037; UID 10247; state: ENABLED
+12-11 01:00:11.903 11978 11978 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:00:11.903 11978 11978 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:00:12.190 11978 11978 D nativeloader: Configuring clns-9 for other apk /data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/lib/x86_64:/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:00:12.206 11978 11978 V GraphicsEnvironment: Currently set values for:
+12-11 01:00:12.206 11978 11978 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:00:12.206 11978 11978 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:00:12.206 11978 11978 V GraphicsEnvironment: cl.duoc.veterinariaapp is not listed in per-application setting
+12-11 01:00:12.206 11978 11978 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 01:00:12.207 11978 11978 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:00:12.212 11978 11978 D CompatChangeReporter: Compat change id reported: 407952621; UID 10247; state: ENABLED
+12-11 01:00:12.213 11978 11978 D CompatChangeReporter: Compat change id reported: 419020719; UID 10247; state: ENABLED
+12-11 01:00:12.280 11978 11978 D CompatChangeReporter: Compat change id reported: 458413887; UID 10247; state: ENABLED
+12-11 01:00:12.288 11978 11991 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 01:00:12.294 11978 11978 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 01:00:12.340 11978 11991 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 01:00:12.340 11978 11991 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 01:00:12.381 11978 11991 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:00:12.387 11978 11991 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:00:12.387 11978 11991 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:00:12.957 11978 11978 D CompatChangeReporter: Compat change id reported: 418924588; UID 10247; state: ENABLED
+12-11 01:00:12.961 11978 11978 W HWUI    : Unknown dataspace 0
+12-11 01:00:12.978 11978 12002 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:00:12.987 11978 11978 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@26556f
+12-11 01:00:13.629 11978 11982 I .veterinariaapp: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 01:00:13.678 11978 11978 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 01:00:14.050 11978 11978 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 01:00:14.721 11978 11978 I Surface : Creating surface for consumer unnamed-11978-0 with slotExpansion=1 for 64 slots
+12-11 01:00:14.723 11978 11978 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 01:00:14.896 11978 11978 I .veterinariaapp: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-11 01:00:14.916 11978 11988 I HWUI    : Davey! duration=1934ms; Flags=1, FrameTimelineVsyncId=145462, IntendedVsync=845947442064, Vsync=845947442064, InputEventId=0, HandleInputStart=845961976600, AnimationStart=845962060400, PerformTraversalsStart=845962092600, DrawStart=847783344500, FrameDeadline=845964108730, FrameStartTime=845961945700, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=845947442064, SyncQueued=847831907900, SyncStart=847832911400, IssueDrawCommandsStart=847833258800, SwapBuffers=847867617600, FrameCompleted=847882759300, DequeueBufferDuration=26800, QueueBufferDuration=300000, GpuCompleted=847882759300, SwapBuffersCompleted=847869185400, DisplayPresentTime=0, CommandSubmissionCompleted=847867617600, 
+12-11 01:00:14.935 11978 11978 I Choreographer: Skipped 107 frames!  The application may be doing too much work on its main thread.
+12-11 01:00:15.097 11978 11988 I HWUI    : Davey! duration=1950ms; Flags=0, FrameTimelineVsyncId=145500, IntendedVsync=846114108724, Vsync=847897441986, InputEventId=0, HandleInputStart=847911021100, AnimationStart=847911047200, PerformTraversalsStart=848015558800, DrawStart=848015738800, FrameDeadline=847914108652, FrameStartTime=847910444100, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=847897441986, SyncQueued=848048017400, SyncStart=848048218300, IssueDrawCommandsStart=848048302500, SwapBuffers=848049193100, FrameCompleted=848065212600, DequeueBufferDuration=25200, QueueBufferDuration=200900, GpuCompleted=848065212600, SwapBuffersCompleted=848050249900, DisplayPresentTime=0, CommandSubmissionCompleted=848049193100, 
+12-11 01:00:15.178 11978 11978 D InsetsController: hide(ime())
+12-11 01:00:15.178 11978 11978 I ImeTracker: cl.duoc.veterinariaapp:b50f75e: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:00:18.343 11978 12043 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:00:19.490 12057 12057 I Zygote  : Process 12057 created for cl.duoc.veterinariaapp
+12-11 01:00:19.490 12057 12057 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:00:19.503 12057 12057 I .veterinariaapp: Using generational CollectorTypeCMC GC.
+12-11 01:00:19.503 12057 12057 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:00:19.503 12057 12057 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 01:00:19.518 12057 12057 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:00:19.549 12057 12057 D CompatChangeReporter: Compat change id reported: 333566037; UID 10247; state: ENABLED
+12-11 01:00:19.550 12057 12057 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:00:19.550 12057 12057 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:00:19.868 12057 12057 D nativeloader: Configuring clns-9 for other apk /data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/lib/x86_64:/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:00:19.884 12057 12057 V GraphicsEnvironment: Currently set values for:
+12-11 01:00:19.884 12057 12057 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:00:19.884 12057 12057 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:00:19.884 12057 12057 V GraphicsEnvironment: cl.duoc.veterinariaapp is not listed in per-application setting
+12-11 01:00:19.885 12057 12057 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 01:00:19.886 12057 12057 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:00:19.891 12057 12057 D CompatChangeReporter: Compat change id reported: 407952621; UID 10247; state: ENABLED
+12-11 01:00:19.891 12057 12057 D CompatChangeReporter: Compat change id reported: 419020719; UID 10247; state: ENABLED
+12-11 01:00:19.955 12057 12057 D CompatChangeReporter: Compat change id reported: 458413887; UID 10247; state: ENABLED
+12-11 01:00:19.961 12057 12072 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 01:00:20.051 12057 12072 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 01:00:20.052 12057 12072 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 01:00:20.053 12057 12072 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:00:20.059 12057 12072 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:00:20.059 12057 12072 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:00:20.075 12057 12057 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 01:00:20.465 12057 12057 D CompatChangeReporter: Compat change id reported: 418924588; UID 10247; state: ENABLED
+12-11 01:00:20.469 12057 12057 W HWUI    : Unknown dataspace 0
+12-11 01:00:20.493 12057 12057 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-11 01:00:20.496 12057 12057 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@533d39b
+12-11 01:00:20.497 12057 12081 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:00:21.174 12057 12062 I .veterinariaapp: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 01:00:21.226 12057 12057 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 01:00:21.485 12057 12057 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 01:00:22.149 12057 12057 I Surface : Creating surface for consumer unnamed-12057-0 with slotExpansion=1 for 64 slots
+12-11 01:00:22.150 12057 12057 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 01:00:22.316 12057 12057 I .veterinariaapp: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-11 01:00:22.332 12057 12068 I HWUI    : Davey! duration=2366ms; Flags=1, FrameTimelineVsyncId=146422, IntendedVsync=852930775118, Vsync=853464108430, InputEventId=0, HandleInputStart=853469571500, AnimationStart=853469601900, PerformTraversalsStart=853469894400, DrawStart=855208119700, FrameDeadline=852947441784, FrameStartTime=853468788800, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=853464108430, SyncQueued=855253645200, SyncStart=855255056000, IssueDrawCommandsStart=855255162600, SwapBuffers=855287354700, FrameCompleted=855298687400, DequeueBufferDuration=25200, QueueBufferDuration=658400, GpuCompleted=855298687400, SwapBuffersCompleted=855289004300, DisplayPresentTime=0, CommandSubmissionCompleted=855287354700, 
+12-11 01:00:22.353 12057 12057 I Choreographer: Skipped 100 frames!  The application may be doing too much work on its main thread.
+12-11 01:00:22.483 12057 12069 I HWUI    : Davey! duration=1801ms; Flags=0, FrameTimelineVsyncId=146737, IntendedVsync=853647441756, Vsync=855314108356, InputEventId=0, HandleInputStart=855329221200, AnimationStart=855329243800, PerformTraversalsStart=855413725800, DrawStart=855413895600, FrameDeadline=855330775022, FrameStartTime=855328807500, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=855314108356, SyncQueued=855444632900, SyncStart=855445565900, IssueDrawCommandsStart=855445623800, SwapBuffers=855446204000, FrameCompleted=855449420200, DequeueBufferDuration=27000, QueueBufferDuration=437200, GpuCompleted=855449420200, SwapBuffersCompleted=855447230100, DisplayPresentTime=0, CommandSubmissionCompleted=855446204000, 
+12-11 01:00:22.559 12057 12057 D InsetsController: hide(ime())
+12-11 01:00:22.559 12057 12057 I ImeTracker: cl.duoc.veterinariaapp:11acd1d1: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:00:26.262 12057 12100 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:00:38.368 12057 12057 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@d223918
+12-11 01:00:38.397 12057 12057 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 01:00:38.636 12057 12057 I Surface : Creating surface for consumer unnamed-12057-1 with slotExpansion=1 for 64 slots
+12-11 01:00:38.637 12057 12057 I Surface : Creating surface for consumer VRI[AgendaActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+12-11 01:00:39.010 12057 12057 D InsetsController: hide(ime())
+12-11 01:00:39.010 12057 12057 I ImeTracker: cl.duoc.veterinariaapp:3761ac1d: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:00:39.247 12057 12057 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:00:39.260 12057 12072 D HWUI    : endAllActiveAnimators on 0x739190630d30 (UnprojectedRipple) with handle 0x73918064c240
+12-11 01:00:40.846 12057 12057 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:00:43.036 12277 12277 I Zygote  : Process 12277 created for cl.duoc.veterinariaapp
+12-11 01:00:43.036 12277 12277 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:00:43.050 12277 12277 I .veterinariaapp: Using generational CollectorTypeCMC GC.
+12-11 01:00:43.051 12277 12277 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:00:43.051 12277 12277 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 01:00:43.063 12277 12277 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:00:43.117 12277 12277 D CompatChangeReporter: Compat change id reported: 333566037; UID 10247; state: ENABLED
+12-11 01:00:43.119 12277 12277 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:00:43.119 12277 12277 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:00:43.448 12277 12277 D nativeloader: Configuring clns-9 for other apk /data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/lib/x86_64:/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:00:43.468 12277 12277 V GraphicsEnvironment: Currently set values for:
+12-11 01:00:43.468 12277 12277 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:00:43.468 12277 12277 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:00:43.468 12277 12277 V GraphicsEnvironment: cl.duoc.veterinariaapp is not listed in per-application setting
+12-11 01:00:43.468 12277 12277 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 01:00:43.469 12277 12277 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:00:43.475 12277 12277 D CompatChangeReporter: Compat change id reported: 407952621; UID 10247; state: ENABLED
+12-11 01:00:43.476 12277 12277 D CompatChangeReporter: Compat change id reported: 419020719; UID 10247; state: ENABLED
+12-11 01:00:43.548 12277 12277 D CompatChangeReporter: Compat change id reported: 458413887; UID 10247; state: ENABLED
+12-11 01:00:43.554 12277 12291 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 01:00:43.598 12277 12277 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 01:00:43.606 12277 12291 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 01:00:43.607 12277 12291 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 01:00:43.609 12277 12291 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:00:43.614 12277 12291 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:00:43.614 12277 12291 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:00:44.062 12277 12299 D CompatChangeReporter: Compat change id reported: 418924588; UID 10247; state: ENABLED
+12-11 01:00:44.135 12277 12277 W HWUI    : Unknown dataspace 0
+12-11 01:00:44.151 12277 12277 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+12-11 01:00:44.151 12277 12306 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:00:44.153 12277 12277 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@22cb39e
+12-11 01:00:44.775 12277 12281 I .veterinariaapp: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 01:00:44.859 12277 12277 D VRI[AgendaActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 01:00:45.226 12277 12277 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 01:00:45.545 12277 12277 I Surface : Creating surface for consumer unnamed-12277-0 with slotExpansion=1 for 64 slots
+12-11 01:00:45.547 12277 12277 I Surface : Creating surface for consumer VRI[AgendaActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 01:00:45.701 12277 12277 I .veterinariaapp: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-11 01:00:45.717 12277 12289 I HWUI    : Davey! duration=2139ms; Flags=1, FrameTimelineVsyncId=151737, IntendedVsync=876530774174, Vsync=877114107484, InputEventId=0, HandleInputStart=877126936600, AnimationStart=877126982200, PerformTraversalsStart=877127478200, DrawStart=878583617000, FrameDeadline=876547440840, FrameStartTime=877126157500, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=877114107484, SyncQueued=878617522000, SyncStart=878629366700, IssueDrawCommandsStart=878629546700, SwapBuffers=878672649200, FrameCompleted=878681805000, DequeueBufferDuration=33500, QueueBufferDuration=230100, GpuCompleted=878681805000, SwapBuffersCompleted=878674251200, DisplayPresentTime=0, CommandSubmissionCompleted=878672649200, 
+12-11 01:00:45.719 12277 12277 I Choreographer: Skipped 83 frames!  The application may be doing too much work on its main thread.
+12-11 01:00:46.016 12277 12286 I HWUI    : Davey! duration=1685ms; Flags=0, FrameTimelineVsyncId=151770, IntendedVsync=877297440810, Vsync=878680774088, InputEventId=0, HandleInputStart=878694894500, AnimationStart=878694916700, PerformTraversalsStart=878757853700, DrawStart=878757977600, FrameDeadline=878714107420, FrameStartTime=878694248500, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=878680774088, SyncQueued=878963515200, SyncStart=878963856300, IssueDrawCommandsStart=878964084600, SwapBuffers=878967901200, FrameCompleted=878983052900, DequeueBufferDuration=89300, QueueBufferDuration=763300, GpuCompleted=878983052900, SwapBuffersCompleted=878973976600, DisplayPresentTime=0, CommandSubmissionCompleted=878967901200, 
+12-11 01:00:46.017 12277 12277 D InsetsController: hide(ime())
+12-11 01:00:46.017 12277 12277 I ImeTracker: cl.duoc.veterinariaapp:253b8450: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:00:49.296 12277 12315 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:01:10.247 12277 12277 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:01:12.386 12553 12553 I Zygote  : Process 12553 created for cl.duoc.veterinariaapp
+12-11 01:01:12.386 12553 12553 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:01:12.400 12553 12553 I .veterinariaapp: Using generational CollectorTypeCMC GC.
+12-11 01:01:12.400 12553 12553 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:01:12.400 12553 12553 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-11 01:01:12.416 12553 12553 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:01:12.460 12553 12553 D CompatChangeReporter: Compat change id reported: 333566037; UID 10247; state: ENABLED
+12-11 01:01:12.464 12553 12553 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:01:12.464 12553 12553 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:01:12.743 12553 12553 D nativeloader: Configuring clns-9 for other apk /data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/lib/x86_64:/data/app/~~xaAEeV0OuslizVcW_E7mFA==/cl.duoc.veterinariaapp-WueD4W_QMUHPvToqI9scBQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:01:12.760 12553 12553 V GraphicsEnvironment: Currently set values for:
+12-11 01:01:12.760 12553 12553 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:01:12.761 12553 12553 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:01:12.761 12553 12553 V GraphicsEnvironment: cl.duoc.veterinariaapp is not listed in per-application setting
+12-11 01:01:12.761 12553 12553 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+12-11 01:01:12.762 12553 12553 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:01:12.767 12553 12553 D CompatChangeReporter: Compat change id reported: 407952621; UID 10247; state: ENABLED
+12-11 01:01:12.767 12553 12553 D CompatChangeReporter: Compat change id reported: 419020719; UID 10247; state: ENABLED
+12-11 01:01:12.835 12553 12553 D CompatChangeReporter: Compat change id reported: 458413887; UID 10247; state: ENABLED
+12-11 01:01:12.841 12553 12566 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+12-11 01:01:12.848 12553 12553 D DesktopExperienceFlags: Toggle override initialized to: false
+12-11 01:01:12.893 12553 12566 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 01:01:12.893 12553 12566 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 01:01:12.895 12553 12566 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:01:12.901 12553 12566 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:01:12.901 12553 12566 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:01:13.487 12553 12572 W .veterinariaapp: Monitor::Inflate: Install failed 0x2214270
+12-11 01:01:13.487 12553 12570 W .veterinariaapp: Monitor::Inflate: Install failed 0x22416a8
+12-11 01:01:13.518 12553 12553 D CompatChangeReporter: Compat change id reported: 418924588; UID 10247; state: ENABLED
+12-11 01:01:13.526 12553 12553 W HWUI    : Unknown dataspace 0
+12-11 01:01:13.546 12553 12576 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 01:01:13.553 12553 12553 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@134627c
+12-11 01:01:14.359 12553 12553 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 01:01:14.447 12553 12557 I .veterinariaapp: Compiler allocated 5250KB to compile void android.view.ViewRootImpl.performTraversals(long)
+12-11 01:01:14.663 12553 12553 I HWUI    : Using FreeType backend (prop=Auto)
+12-11 01:01:15.052 12553 12553 I Surface : Creating surface for consumer unnamed-12553-0 with slotExpansion=1 for 64 slots
+12-11 01:01:15.053 12553 12553 I Surface : Creating surface for consumer VRI[MainActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+12-11 01:01:15.213 12553 12553 I .veterinariaapp: hiddenapi: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (runtime_flags=0, domain=platform, api=unsupported) from Landroidx/compose/ui/platform/AndroidComposeView$Companion; (domain=app, TargetSdkVersion=37) using reflection: allowed
+12-11 01:01:15.230 12553 12562 I HWUI    : Davey! duration=1682ms; Flags=1, FrameTimelineVsyncId=155297, IntendedVsync=906514106308, Vsync=906514106308, InputEventId=0, HandleInputStart=906528070000, AnimationStart=906528112300, PerformTraversalsStart=906528162400, DrawStart=908114351500, FrameDeadline=906530772974, FrameStartTime=906528049200, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=906514106308, SyncQueued=908147116400, SyncStart=908149908800, IssueDrawCommandsStart=908150106000, SwapBuffers=908184021900, FrameCompleted=908199142500, DequeueBufferDuration=62700, QueueBufferDuration=248900, GpuCompleted=908199142500, SwapBuffersCompleted=908185959800, DisplayPresentTime=0, CommandSubmissionCompleted=908184021900, 
+12-11 01:01:15.240 12553 12553 I Choreographer: Skipped 92 frames!  The application may be doing too much work on its main thread.
+12-11 01:01:15.382 12553 12562 I HWUI    : Davey! duration=1668ms; Flags=0, FrameTimelineVsyncId=155312, IntendedVsync=906680772968, Vsync=908214106240, InputEventId=0, HandleInputStart=908215821300, AnimationStart=908215853500, PerformTraversalsStart=908300780400, DrawStart=908301118500, FrameDeadline=908230772906, FrameStartTime=908215345900, FrameInterval=16666666, WorkloadTarget=16666666, AnimationTime=908214106240, SyncQueued=908329014500, SyncStart=908329440100, IssueDrawCommandsStart=908329796200, SwapBuffers=908331262800, FrameCompleted=908349775400, DequeueBufferDuration=275700, QueueBufferDuration=244000, GpuCompleted=908349775400, SwapBuffersCompleted=908332817300, DisplayPresentTime=0, CommandSubmissionCompleted=908331262800, 
+12-11 01:01:15.516 12553 12553 D InsetsController: hide(ime())
+12-11 01:01:15.516 12553 12553 I ImeTracker: cl.duoc.veterinariaapp:74622950: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-11 01:01:18.496 12553 12610 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:01:23.596 12553 12558 W .veterinariaapp: Cleared Reference was only reachable from finalizer (only reported once)

@@ -1,0 +1,777 @@
+--------- beginning of main
+12-11 01:02:49.157  3188  3188 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:02:49.201  3188  3188 I .veterinariaapp: Using CollectorTypeCMC GC.
+12-11 01:02:49.203  3188  3188 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:02:49.203  3188  3188 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-11 01:02:49.261  3188  3188 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:02:49.342  3188  3188 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:02:49.342  3188  3188 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:02:49.345  3188  3188 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:02:49.346  3188  3188 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:02:49.857  3188  3188 D nativeloader: Configuring clns-7 for other apk /data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/lib/x86_64:/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:02:49.884  3188  3188 V GraphicsEnvironment: Currently set values for:
+12-11 01:02:49.884  3188  3188 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:02:49.885  3188  3188 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:02:49.885  3188  3188 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-11 01:02:49.885  3188  3188 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:02:50.560  3188  3188 W HWUI    : Unknown dataspace 0
+12-11 01:02:50.573  3188  3188 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+12-11 01:02:53.069  3188  3222 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:02:53.073  3188  3222 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:02:53.088  3188  3222 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:02:53.088  3188  3222 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:02:53.174  3188  3222 I Gralloc4: mapper 4.x is not supported
+12-11 01:02:53.342  3188  3188 W .veterinariaapp: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+12-11 01:02:53.363  3188  3205 I HWUI    : Davey! duration=3359ms; Flags=1, FrameTimelineVsyncId=3830, IntendedVsync=55569488660, Vsync=56152821970, InputEventId=0, HandleInputStart=56162136000, AnimationStart=56162163000, PerformTraversalsStart=56162401200, DrawStart=58791293000, FrameDeadline=55586155326, FrameInterval=56161455000, FrameStartTime=16666666, SyncQueued=58869347100, SyncStart=58878073600, IssueDrawCommandsStart=58881401400, SwapBuffers=58920605500, FrameCompleted=58937448100, DequeueBufferDuration=421000, QueueBufferDuration=271800, GpuCompleted=58937448100, SwapBuffersCompleted=58922550600, DisplayPresentTime=16960825855817, CommandSubmissionCompleted=58920605500, 
+12-11 01:02:53.431  3188  3188 I Choreographer: Skipped 156 frames!  The application may be doing too much work on its main thread.
+12-11 01:02:53.588  3188  3200 I HWUI    : Davey! duration=2750ms; Flags=0, FrameTimelineVsyncId=3867, IntendedVsync=56419488626, Vsync=59019488522, InputEventId=0, HandleInputStart=59020578700, AnimationStart=59020628200, PerformTraversalsStart=59107556900, DrawStart=59107739900, FrameDeadline=58969488524, FrameInterval=59019528000, FrameStartTime=16666666, SyncQueued=59138299400, SyncStart=59139627300, IssueDrawCommandsStart=59139818700, SwapBuffers=59157996700, FrameCompleted=59171434000, DequeueBufferDuration=21400, QueueBufferDuration=973500, GpuCompleted=59171434000, SwapBuffersCompleted=59159647900, DisplayPresentTime=20611548058296, CommandSubmissionCompleted=59157996700, 
+12-11 01:02:54.489  3188  3192 I .veterinariaapp: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-11 01:02:55.678  3188  3341 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:02:57.451  3188  3222 D EGL_emulation: app_time_stats: avg=586.93ms min=4.56ms max=3265.34ms count=7
+12-11 01:03:00.039  3188  3193 I .veterinariaapp: Background concurrent mark compact GC freed 4548KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 5914KB/11MB, paused 1.477ms,6.043ms total 57.307ms
+12-11 01:03:01.209  3188  3222 D EGL_emulation: app_time_stats: avg=3757.06ms min=3757.06ms max=3757.06ms count=1
+12-11 01:03:03.210  3188  3188 W .veterinariaapp: Accessing hidden method Landroid/view/ViewTreeObserver;->dispatchOnScrollChanged()V (unsupported, reflection, allowed)
+12-11 01:03:12.029  3188  3188 D InsetsController: show(ime(), fromIme=false)
+12-11 01:03:12.033  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:e2b033ab: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:03:12.037  3188  3188 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7dec5fa VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:03:12.080  3188  3222 D EGL_emulation: app_time_stats: avg=2712.92ms min=5.03ms max=10825.63ms count=4
+12-11 01:03:12.096  3188  3188 I AssistStructure: Flattened final assist data: 1032 bytes, containing 1 windows, 6 views
+12-11 01:03:12.161  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:bc00f6e7: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:03:12.161  3188  3188 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7dec5fa VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:03:13.024  3188  3188 D InsetsController: show(ime(), fromIme=true)
+12-11 01:03:13.060  3188  3188 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=cl.duoc.veterinariaapp
+12-11 01:03:13.098  3188  3222 D EGL_emulation: app_time_stats: avg=203.41ms min=7.14ms max=438.77ms count=5
+12-11 01:03:13.099  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:bc00f6e7: onShown
+12-11 01:03:14.108  3188  3222 D EGL_emulation: app_time_stats: avg=38.19ms min=2.12ms max=150.18ms count=25
+12-11 01:03:15.305  3188  3222 D EGL_emulation: app_time_stats: avg=52.06ms min=10.26ms max=286.85ms count=22
+12-11 01:03:15.770  3188  3188 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:03:15.805  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:38b33674: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:03:15.809  3188  3188 I ImeTracker: com.google.android.inputmethod.latin:588a53b: onHidden
+12-11 01:03:16.802  3188  3222 D EGL_emulation: app_time_stats: avg=297.23ms min=4.14ms max=504.03ms count=5
+12-11 01:03:18.319  3188  3222 D EGL_emulation: app_time_stats: avg=505.37ms min=499.07ms max=517.26ms count=3
+12-11 01:03:18.889  3188  3188 D InsetsController: show(ime(), fromIme=false)
+12-11 01:03:18.890  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:d2158430: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:03:18.892  3188  3188 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7dec5fa VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:03:18.926  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:12b74b37: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:03:18.927  3188  3188 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7dec5fa VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:03:19.242  3188  3188 D InsetsController: show(ime(), fromIme=true)
+12-11 01:03:19.246  3188  3188 D InsetsController: show(ime(), fromIme=true)
+12-11 01:03:19.251  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:12b74b37: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:03:19.273  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:d2158430: onShown
+12-11 01:03:19.418  3188  3222 D EGL_emulation: app_time_stats: avg=120.07ms min=2.92ms max=499.92ms count=9
+12-11 01:03:20.554  3188  3222 D EGL_emulation: app_time_stats: avg=39.69ms min=2.62ms max=500.67ms count=25
+12-11 01:03:21.094  3188  3188 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:03:21.119  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:8b743ce3: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:03:21.121  3188  3188 I ImeTracker: com.google.android.inputmethod.latin:ad2789e3: onHidden
+12-11 01:03:21.853  3188  3222 D EGL_emulation: app_time_stats: avg=214.60ms min=2.37ms max=516.79ms count=6
+12-11 01:03:23.352  3188  3222 D EGL_emulation: app_time_stats: avg=499.73ms min=498.07ms max=501.19ms count=3
+12-11 01:03:23.495  3188  3188 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:03:24.354  3188  3222 D EGL_emulation: app_time_stats: avg=500.69ms min=498.39ms max=502.99ms count=2
+12-11 01:03:24.500  3188  3188 D InsetsController: hide(ime(), fromIme=false)
+12-11 01:03:24.502  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:acd632b7: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:03:24.503  3188  3188 I ImeTracker: cl.duoc.veterinariaapp:acd632b7: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:03:24.620  3188  3188 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:03:24.620  3188  3188 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:03:26.051  3188  3188 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:03:26.788  3188  3222 D EGL_emulation: app_time_stats: avg=1024.16ms min=31.71ms max=2016.62ms count=2
+12-11 01:03:29.516  3188  3188 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:03:30.105  3188  3188 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@63aa892
+12-11 01:03:30.179  3188  3222 D EGL_emulation: app_time_stats: avg=968.98ms min=5.38ms max=5392.99ms count=6
+12-11 01:03:31.365  3188  3188 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:03:37.257  3188  3222 D EGL_emulation: app_time_stats: avg=7077.43ms min=7077.43ms max=7077.43ms count=1
+12-11 01:03:37.292  3188  3193 I .veterinariaapp: Background concurrent mark compact GC freed 5237KB AllocSpace bytes, 10(200KB) LOS objects, 49% free, 6435KB/12MB, paused 1.791ms,5.074ms total 52.132ms
+12-11 01:03:42.766  3188  3222 D EGL_emulation: app_time_stats: avg=1371.55ms min=1.87ms max=5430.25ms count=4
+12-11 01:03:44.305  3188  3222 D EGL_emulation: app_time_stats: avg=256.51ms min=5.66ms max=1352.54ms count=6
+12-11 01:03:45.719  3188  3222 D EGL_emulation: app_time_stats: avg=83.08ms min=10.68ms max=1147.97ms count=17
+12-11 01:03:47.137  3188  3222 D EGL_emulation: app_time_stats: avg=83.32ms min=11.75ms max=1148.60ms count=17
+12-11 01:03:48.571  3188  3222 D EGL_emulation: app_time_stats: avg=79.53ms min=14.56ms max=1147.97ms count=18
+12-11 01:03:52.139  3188  3222 D EGL_emulation: app_time_stats: avg=198.08ms min=11.07ms max=3283.50ms count=18
+12-11 01:03:57.771  3188  3222 D EGL_emulation: app_time_stats: avg=1117.47ms min=2.33ms max=5551.06ms count=5
+12-11 01:04:03.435  3188  3222 D EGL_emulation: app_time_stats: avg=1415.83ms min=17.05ms max=5597.88ms count=4
+12-11 01:04:09.106  3188  3222 D EGL_emulation: app_time_stats: avg=1417.32ms min=13.65ms max=5602.94ms count=4
+12-11 01:04:15.020  3188  3222 D EGL_emulation: app_time_stats: avg=1478.19ms min=17.43ms max=5834.03ms count=4
+12-11 01:04:18.372  3188  3222 D EGL_emulation: app_time_stats: avg=92.94ms min=8.59ms max=2750.21ms count=36
+12-11 01:04:21.646  3188  3222 D EGL_emulation: app_time_stats: avg=654.52ms min=7.46ms max=3209.60ms count=5
+12-11 01:04:23.173  3188  3222 D EGL_emulation: app_time_stats: avg=250.77ms min=2.45ms max=1337.17ms count=6
+12-11 01:04:24.571  3188  3222 D EGL_emulation: app_time_stats: avg=82.12ms min=14.26ms max=1132.93ms count=17
+12-11 01:04:25.986  3188  3222 D EGL_emulation: app_time_stats: avg=83.08ms min=14.25ms max=1145.46ms count=17
+12-11 01:04:27.387  3188  3222 D EGL_emulation: app_time_stats: avg=82.27ms min=14.39ms max=1131.87ms count=17
+12-11 01:04:31.171  3188  3222 D EGL_emulation: app_time_stats: avg=222.48ms min=13.84ms max=3516.71ms count=17
+12-11 01:04:34.806  3188  3222 D EGL_emulation: app_time_stats: avg=67.13ms min=9.41ms max=2717.36ms count=54
+12-11 01:04:38.190  3188  3222 D EGL_emulation: app_time_stats: avg=187.93ms min=9.07ms max=3103.73ms count=18
+12-11 01:04:43.576  3188  3222 D EGL_emulation: app_time_stats: avg=893.50ms min=2.57ms max=5304.57ms count=6
+12-11 01:04:45.104  3188  3222 D EGL_emulation: app_time_stats: avg=303.02ms min=7.12ms max=1418.17ms count=5
+12-11 01:04:46.504  3188  3222 D EGL_emulation: app_time_stats: avg=38.70ms min=13.19ms max=799.68ms count=36
+12-11 01:04:47.904  3188  3222 D EGL_emulation: app_time_stats: avg=82.21ms min=13.67ms max=1132.51ms count=17
+12-11 01:04:49.337  3188  3222 D EGL_emulation: app_time_stats: avg=79.29ms min=13.20ms max=1149.20ms count=18
+12-11 01:04:53.136  3188  3222 D EGL_emulation: app_time_stats: avg=223.30ms min=14.77ms max=3530.38ms count=17
+12-11 01:04:56.490  3188  3222 D EGL_emulation: app_time_stats: avg=95.72ms min=13.57ms max=2767.11ms count=35
+12-11 01:05:10.524  3188  3222 D EGL_emulation: app_time_stats: avg=3508.36ms min=18.39ms max=13968.24ms count=4
+12-11 01:05:12.055  3188  3222 D EGL_emulation: app_time_stats: avg=302.61ms min=2.02ms max=1419.26ms count=5
+12-11 01:05:13.470  3188  3222 D EGL_emulation: app_time_stats: avg=83.15ms min=13.69ms max=1148.02ms count=17
+12-11 01:05:14.886  3188  3222 D EGL_emulation: app_time_stats: avg=78.62ms min=13.64ms max=1131.92ms count=18
+12-11 01:05:16.303  3188  3222 D EGL_emulation: app_time_stats: avg=83.25ms min=13.51ms max=1147.04ms count=17
+12-11 01:05:21.842  3188  3222 D EGL_emulation: app_time_stats: avg=307.59ms min=13.75ms max=5253.76ms count=18
+12-11 01:05:23.403  3188  3222 D EGL_emulation: app_time_stats: avg=258.92ms min=2.39ms max=1416.31ms count=6
+12-11 01:05:24.837  3188  3222 D EGL_emulation: app_time_stats: avg=79.64ms min=14.25ms max=1149.27ms count=18
+12-11 01:05:26.237  3188  3222 D EGL_emulation: app_time_stats: avg=82.20ms min=12.84ms max=1132.26ms count=17
+12-11 01:05:27.653  3188  3222 D EGL_emulation: app_time_stats: avg=83.22ms min=13.68ms max=1147.77ms count=17
+12-11 01:05:29.056  4943  4943 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:05:29.098  4943  4943 I .veterinariaapp: Using CollectorTypeCMC GC.
+12-11 01:05:29.099  4943  4943 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:05:29.099  4943  4943 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-11 01:05:29.120  4943  4943 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:05:29.179  4943  4943 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:05:29.179  4943  4943 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:05:29.180  4943  4943 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:05:29.180  4943  4943 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:05:29.494  4943  4943 D nativeloader: Configuring clns-7 for other apk /data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/lib/x86_64:/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:05:29.512  4943  4943 V GraphicsEnvironment: Currently set values for:
+12-11 01:05:29.512  4943  4943 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:05:29.512  4943  4943 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:05:29.512  4943  4943 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-11 01:05:29.513  4943  4943 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:05:30.165  4943  4943 W HWUI    : Unknown dataspace 0
+12-11 01:05:30.438  4943  4948 I .veterinariaapp: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-11 01:05:31.987  4943  4958 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:05:31.989  4943  4958 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:05:32.003  4943  4958 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:05:32.003  4943  4958 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:05:32.056  4943  4958 I Gralloc4: mapper 4.x is not supported
+12-11 01:05:32.196  4943  4943 W .veterinariaapp: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+12-11 01:05:32.208  4943  4953 I HWUI    : Davey! duration=2016ms; Flags=1, FrameTimelineVsyncId=17482, IntendedVsync=215769482252, Vsync=215769482252, InputEventId=0, HandleInputStart=215772046800, AnimationStart=215772082300, PerformTraversalsStart=215772119800, DrawStart=217674355600, FrameDeadline=215786148918, FrameInterval=215772036700, FrameStartTime=16666666, SyncQueued=217752303700, SyncStart=217753669300, IssueDrawCommandsStart=217754758500, SwapBuffers=217781754800, FrameCompleted=217787302300, DequeueBufferDuration=34600, QueueBufferDuration=450600, GpuCompleted=217787302300, SwapBuffersCompleted=217782881000, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=217781754800, 
+12-11 01:05:32.236  4943  4943 I Choreographer: Skipped 113 frames!  The application may be doing too much work on its main thread.
+12-11 01:05:32.370  4943  4970 I HWUI    : Davey! duration=2016ms; Flags=0, FrameTimelineVsyncId=17504, IntendedVsync=215936148912, Vsync=217819482170, InputEventId=0, HandleInputStart=217826104100, AnimationStart=217826128800, PerformTraversalsStart=217904495600, DrawStart=217904634200, FrameDeadline=217819482170, FrameInterval=217824783800, FrameStartTime=16666666, SyncQueued=217933957200, SyncStart=217934465600, IssueDrawCommandsStart=217934713100, SwapBuffers=217947240000, FrameCompleted=217953301100, DequeueBufferDuration=35800, QueueBufferDuration=740200, GpuCompleted=217953301100, SwapBuffersCompleted=217950148100, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=217947240000, 
+12-11 01:05:35.320  4943  4980 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:05:40.163  4943  4943 I .veterinariaapp: Waiting for a blocking GC ClassLinker
+12-11 01:05:40.182  4943  4943 I .veterinariaapp: WaitForGcToComplete blocked ClassLinker on Background for 18.487ms
+12-11 01:05:40.219  4943  4958 D EGL_emulation: app_time_stats: avg=1333.63ms min=2.26ms max=7583.84ms count=6
+12-11 01:05:41.388  4943  4958 D EGL_emulation: app_time_stats: avg=1168.01ms min=1168.01ms max=1168.01ms count=1
+12-11 01:05:42.955  4943  4943 W .veterinariaapp: Accessing hidden method Landroid/view/ViewTreeObserver;->dispatchOnScrollChanged()V (unsupported, reflection, allowed)
+12-11 01:05:55.488  4943  4958 D EGL_emulation: app_time_stats: avg=2349.76ms min=13.07ms max=13860.62ms count=6
+12-11 01:05:56.074  4943  4943 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:05:57.854  4943  4958 D EGL_emulation: app_time_stats: avg=651.23ms min=26.95ms max=1866.66ms count=3
+12-11 01:06:03.704  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:06:03.726  4943  4958 D EGL_emulation: app_time_stats: avg=5871.45ms min=5871.45ms max=5871.45ms count=1
+12-11 01:06:03.910  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:06:03.910  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:06:14.665  4943  4958 D EGL_emulation: app_time_stats: avg=2732.71ms min=3.73ms max=10575.35ms count=4
+12-11 01:06:15.943  4943  4958 D EGL_emulation: app_time_stats: avg=311.14ms min=2.14ms max=1224.80ms count=4
+12-11 01:06:17.339  4943  4958 D EGL_emulation: app_time_stats: avg=82.04ms min=10.03ms max=1133.04ms count=17
+12-11 01:06:18.738  4943  4958 D EGL_emulation: app_time_stats: avg=82.21ms min=13.93ms max=1132.75ms count=17
+12-11 01:06:20.155  4943  4958 D EGL_emulation: app_time_stats: avg=78.54ms min=14.05ms max=1134.21ms count=18
+12-11 01:06:30.879  4943  4958 D EGL_emulation: app_time_stats: avg=630.74ms min=13.88ms max=10455.37ms count=17
+12-11 01:06:30.882  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:06:30.882  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:06:30.973  4943  4943 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 01:06:33.096  4943  4958 D EGL_emulation: app_time_stats: avg=1069.87ms min=59.21ms max=2080.54ms count=2
+12-11 01:06:34.105  4943  4958 D EGL_emulation: app_time_stats: avg=1008.83ms min=1008.83ms max=1008.83ms count=1
+12-11 01:06:35.083  4943  4958 D EGL_emulation: app_time_stats: avg=1400.77ms min=40.19ms max=4039.84ms count=3
+12-11 01:06:35.091  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@28b8a8b
+12-11 01:06:38.531  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:06:38.535  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:25b17523: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:06:38.539  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:06:38.557  4943  4943 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 01:06:38.558  4943  4958 D EGL_emulation: app_time_stats: avg=1158.09ms min=40.03ms max=3387.35ms count=3
+12-11 01:06:38.598  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:545465a5: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:06:38.599  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:06:38.777  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:06:38.786  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:06:38.786  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:545465a5: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:06:38.807  4943  4943 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=cl.duoc.veterinariaapp
+12-11 01:06:38.820  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:25b17523: onShown
+12-11 01:06:39.635  4943  4958 D EGL_emulation: app_time_stats: avg=152.93ms min=15.24ms max=550.00ms count=7
+12-11 01:06:40.519  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:06:40.554  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:3febc32f: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:06:40.557  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:9cbff721: onHidden
+12-11 01:06:40.787  4943  4958 D EGL_emulation: app_time_stats: avg=103.72ms min=4.99ms max=294.80ms count=11
+12-11 01:06:41.803  4943  4958 D EGL_emulation: app_time_stats: avg=507.81ms min=499.17ms max=516.44ms count=2
+12-11 01:06:42.803  4943  4958 D EGL_emulation: app_time_stats: avg=499.35ms min=497.04ms max=501.66ms count=2
+12-11 01:06:43.638  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:06:43.639  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:372fc40d: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:06:43.640  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:06:43.671  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5cf4461a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:06:43.672  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:06:43.809  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:06:43.825  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:06:43.825  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5cf4461a: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:06:43.827  4943  4958 D EGL_emulation: app_time_stats: avg=170.53ms min=13.11ms max=497.49ms count=6
+12-11 01:06:43.833  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:372fc40d: onShown
+12-11 01:06:44.828  4943  4958 D EGL_emulation: app_time_stats: avg=110.99ms min=8.18ms max=500.29ms count=9
+12-11 01:06:45.750  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:06:45.788  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a92a2b2c: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:06:45.791  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:1b31e421: onHidden
+12-11 01:06:46.005  4943  4958 D EGL_emulation: app_time_stats: avg=81.12ms min=4.29ms max=294.60ms count=14
+12-11 01:06:47.020  4943  4958 D EGL_emulation: app_time_stats: avg=101.48ms min=15.09ms max=497.69ms count=10
+12-11 01:06:48.287  4943  4958 D EGL_emulation: app_time_stats: avg=115.12ms min=13.76ms max=517.19ms count=11
+12-11 01:06:49.065  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:06:49.519  4943  4958 D EGL_emulation: app_time_stats: avg=68.25ms min=10.63ms max=499.91ms count=18
+12-11 01:06:50.800  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:06:51.035  4943  4958 D EGL_emulation: app_time_stats: avg=75.72ms min=14.86ms max=517.19ms count=20
+12-11 01:06:52.035  4943  4958 D EGL_emulation: app_time_stats: avg=52.56ms min=13.45ms max=500.87ms count=19
+12-11 01:06:53.037  4943  4958 D EGL_emulation: app_time_stats: avg=500.42ms min=498.90ms max=501.93ms count=2
+12-11 01:06:54.079  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:06:54.552  4943  4958 D EGL_emulation: app_time_stats: avg=504.94ms min=497.50ms max=517.14ms count=3
+12-11 01:06:54.714  4943  4949 W .veterinariaapp: Cleared Reference was only reachable from finalizer (only reported once)
+12-11 01:06:54.759  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:06:54.759  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:06:56.030  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:06:58.084  4943  4958 D EGL_emulation: app_time_stats: avg=984.13ms min=18.32ms max=2528.36ms count=3
+12-11 01:06:59.216  4943  4958 D EGL_emulation: app_time_stats: avg=1131.29ms min=1131.29ms max=1131.29ms count=1
+12-11 01:07:02.869  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@b73821b
+12-11 01:07:02.950  4943  4958 D EGL_emulation: app_time_stats: avg=1396.48ms min=6.02ms max=7727.18ms count=6
+12-11 01:07:03.973  4943  4958 D EGL_emulation: app_time_stats: avg=335.96ms min=5.96ms max=504.86ms count=3
+12-11 01:07:05.469  4943  4958 D EGL_emulation: app_time_stats: avg=498.41ms min=494.67ms max=501.62ms count=3
+12-11 01:07:06.398  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:07:06.398  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:07:06.595  4943  4958 D EGL_emulation: app_time_stats: avg=374.96ms min=186.27ms max=498.84ms count=3
+12-11 01:07:09.653  4943  4958 D EGL_emulation: app_time_stats: avg=1539.37ms min=14.15ms max=3064.59ms count=2
+12-11 01:07:12.919  4943  4958 D EGL_emulation: app_time_stats: avg=3265.44ms min=3265.44ms max=3265.44ms count=1
+12-11 01:07:16.190  4943  4958 D EGL_emulation: app_time_stats: avg=1090.33ms min=16.69ms max=3127.63ms count=3
+12-11 01:07:19.636  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@33fa9d0
+12-11 01:07:19.671  4943  4958 D EGL_emulation: app_time_stats: avg=4358.54ms min=11.76ms max=13047.48ms count=3
+12-11 01:07:20.735  4943  4958 D EGL_emulation: app_time_stats: avg=265.98ms min=8.75ms max=517.93ms count=4
+12-11 01:07:22.235  4943  4958 D EGL_emulation: app_time_stats: avg=499.67ms min=498.20ms max=500.84ms count=3
+12-11 01:07:23.238  4943  4958 D EGL_emulation: app_time_stats: avg=167.01ms min=7.91ms max=499.51ms count=6
+12-11 01:07:24.454  4943  4958 D EGL_emulation: app_time_stats: avg=405.33ms min=218.07ms max=501.06ms count=3
+12-11 01:07:25.751  4943  4958 D EGL_emulation: app_time_stats: avg=68.15ms min=10.41ms max=515.14ms count=19
+12-11 01:07:26.753  4943  4958 D EGL_emulation: app_time_stats: avg=52.65ms min=13.27ms max=497.04ms count=19
+12-11 01:07:27.769  4943  4958 D EGL_emulation: app_time_stats: avg=508.03ms min=499.14ms max=516.92ms count=2
+12-11 01:07:29.198  4943  4958 D EGL_emulation: app_time_stats: avg=476.08ms min=428.79ms max=502.42ms count=3
+12-11 01:07:29.269  4943  4943 D InsetsController: hide(ime(), fromIme=false)
+12-11 01:07:29.270  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5e045953: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:07:29.270  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5e045953: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:07:34.806  4943  4958 D EGL_emulation: app_time_stats: avg=1118.16ms min=2.89ms max=5469.02ms count=5
+12-11 01:07:34.849  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:07:34.849  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:07:40.445  4943  4958 D EGL_emulation: app_time_stats: avg=1403.52ms min=6.39ms max=5507.88ms count=4
+12-11 01:07:40.447  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:07:40.447  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:07:40.513  4943  4943 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 01:07:42.713  4943  4958 D EGL_emulation: app_time_stats: avg=1102.08ms min=20.83ms max=2183.33ms count=2
+12-11 01:07:43.720  4943  4958 D EGL_emulation: app_time_stats: avg=1005.67ms min=1005.67ms max=1005.67ms count=1
+12-11 01:07:44.691  4943  4958 D EGL_emulation: app_time_stats: avg=1415.44ms min=16.62ms max=4147.06ms count=3
+12-11 01:07:44.695  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@f34dc62
+12-11 01:07:48.138  4943  4943 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 01:07:48.147  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:07:48.149  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:32c28a84: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:07:48.150  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:07:48.157  4943  4958 D EGL_emulation: app_time_stats: avg=1155.17ms min=21.51ms max=3396.22ms count=3
+12-11 01:07:48.177  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:e11bef03: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:07:48.177  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:07:48.323  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:07:48.339  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:07:48.339  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:e11bef03: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:07:48.349  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:32c28a84: onShown
+12-11 01:07:49.169  4943  4958 D EGL_emulation: app_time_stats: avg=144.26ms min=9.62ms max=499.55ms count=7
+12-11 01:07:50.069  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:07:50.102  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5b959b4b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:07:50.103  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:1505dd66: onHidden
+12-11 01:07:50.285  4943  4958 D EGL_emulation: app_time_stats: avg=107.14ms min=2.86ms max=305.03ms count=10
+12-11 01:07:51.785  4943  4958 D EGL_emulation: app_time_stats: avg=500.01ms min=498.89ms max=500.89ms count=3
+12-11 01:07:52.803  4943  4958 D EGL_emulation: app_time_stats: avg=508.47ms min=499.72ms max=517.22ms count=2
+12-11 01:07:53.177  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:07:53.178  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:89cdba49: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:07:53.179  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:07:53.191  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:99b56460: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:07:53.191  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:07:53.345  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:07:53.367  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:99b56460: onShown
+12-11 01:07:54.202  4943  4958 D EGL_emulation: app_time_stats: avg=172.64ms min=5.02ms max=500.86ms count=8
+12-11 01:07:55.238  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:07:55.260  4943  4958 D EGL_emulation: app_time_stats: avg=48.84ms min=1.79ms max=281.90ms count=19
+12-11 01:07:55.270  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:6686dd12: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:07:55.271  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:503d22e5: onHidden
+12-11 01:07:56.502  4943  4958 D EGL_emulation: app_time_stats: avg=310.54ms min=17.91ms max=509.37ms count=4
+12-11 01:07:58.003  4943  4958 D EGL_emulation: app_time_stats: avg=500.26ms min=499.00ms max=502.59ms count=3
+12-11 01:07:58.305  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:07:58.306  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:2c21fc1a: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:07:58.307  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:07:58.317  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:1d8f8fee: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:07:58.318  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:07:58.464  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:07:58.485  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:07:58.486  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:1d8f8fee: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:07:58.500  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:2c21fc1a: onShown
+12-11 01:07:58.595  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:07:59.336  4943  4958 D EGL_emulation: app_time_stats: avg=144.83ms min=1.87ms max=501.44ms count=9
+12-11 01:08:00.348  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:08:00.370  4943  4958 D EGL_emulation: app_time_stats: avg=31.24ms min=9.01ms max=280.34ms count=33
+12-11 01:08:00.615  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:08:00.657  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:d4d732ee: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:08:00.659  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:4a07599: onHidden
+12-11 01:08:01.385  4943  4958 D EGL_emulation: app_time_stats: avg=200.20ms min=5.99ms max=499.42ms count=5
+12-11 01:08:02.386  4943  4958 D EGL_emulation: app_time_stats: avg=500.04ms min=498.07ms max=502.00ms count=2
+12-11 01:08:03.387  4943  4958 D EGL_emulation: app_time_stats: avg=500.43ms min=496.75ms max=504.11ms count=2
+12-11 01:08:03.615  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:08:04.888  4943  4958 D EGL_emulation: app_time_stats: avg=500.10ms min=499.41ms max=500.93ms count=3
+12-11 01:08:05.515  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:08:05.902  4943  4958 D EGL_emulation: app_time_stats: avg=507.21ms min=500.12ms max=514.30ms count=2
+12-11 01:08:07.402  4943  4958 D EGL_emulation: app_time_stats: avg=499.75ms min=499.11ms max=500.16ms count=3
+12-11 01:08:08.402  4943  4958 D EGL_emulation: app_time_stats: avg=499.92ms min=497.56ms max=502.27ms count=2
+12-11 01:08:08.746  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:08:09.418  4943  4958 D EGL_emulation: app_time_stats: avg=507.79ms min=499.71ms max=515.87ms count=2
+12-11 01:08:09.558  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:08:09.558  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:08:10.905  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:08:12.885  4943  4958 D EGL_emulation: app_time_stats: avg=1582.90ms min=25.13ms max=3140.68ms count=2
+12-11 01:08:14.019  4943  4958 D EGL_emulation: app_time_stats: avg=1133.48ms min=1133.48ms max=1133.48ms count=1
+12-11 01:08:17.636  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@440723f
+12-11 01:08:17.712  4943  4958 D EGL_emulation: app_time_stats: avg=1375.76ms min=1.88ms max=7907.54ms count=6
+12-11 01:08:18.736  4943  4958 D EGL_emulation: app_time_stats: avg=338.37ms min=7.74ms max=506.32ms count=3
+12-11 01:08:20.238  4943  4958 D EGL_emulation: app_time_stats: avg=500.42ms min=498.10ms max=501.61ms count=3
+12-11 01:08:21.108  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:08:21.108  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:08:21.262  4943  4958 D EGL_emulation: app_time_stats: avg=341.24ms min=140.87ms max=497.81ms count=3
+12-11 01:08:24.385  4943  4958 D EGL_emulation: app_time_stats: avg=1574.96ms min=17.98ms max=3131.94ms count=2
+12-11 01:08:27.643  4943  4958 D EGL_emulation: app_time_stats: avg=3256.45ms min=3256.45ms max=3256.45ms count=1
+12-11 01:08:30.939  4943  4958 D EGL_emulation: app_time_stats: avg=1096.54ms min=8.32ms max=3153.59ms count=3
+12-11 01:08:34.422  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e1df799
+12-11 01:08:34.455  4943  4958 D EGL_emulation: app_time_stats: avg=3291.95ms min=2.31ms max=13150.98ms count=4
+12-11 01:08:35.519  4943  4958 D EGL_emulation: app_time_stats: avg=265.73ms min=8.47ms max=516.68ms count=4
+12-11 01:08:37.019  4943  4958 D EGL_emulation: app_time_stats: avg=499.65ms min=498.59ms max=500.23ms count=3
+12-11 01:08:38.036  4943  4958 D EGL_emulation: app_time_stats: avg=166.68ms min=8.34ms max=499.44ms count=6
+12-11 01:08:39.237  4943  4958 D EGL_emulation: app_time_stats: avg=400.20ms min=201.01ms max=501.81ms count=3
+12-11 01:08:40.536  4943  4958 D EGL_emulation: app_time_stats: avg=68.28ms min=14.42ms max=500.73ms count=19
+12-11 01:08:41.536  4943  4958 D EGL_emulation: app_time_stats: avg=52.52ms min=13.56ms max=501.43ms count=19
+12-11 01:08:42.551  4943  4958 D EGL_emulation: app_time_stats: avg=507.66ms min=500.06ms max=515.26ms count=2
+12-11 01:08:43.553  4943  4958 D EGL_emulation: app_time_stats: avg=500.39ms min=499.72ms max=501.06ms count=2
+12-11 01:08:44.074  4943  4943 D InsetsController: hide(ime(), fromIme=false)
+12-11 01:08:44.075  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a6ede1aa: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:08:44.075  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a6ede1aa: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:08:49.638  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:08:49.638  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:08:49.680  4943  4958 D EGL_emulation: app_time_stats: avg=1219.82ms min=2.85ms max=5542.26ms count=5
+12-11 01:08:55.255  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:08:55.255  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:08:55.259  4943  4958 D EGL_emulation: app_time_stats: avg=1859.61ms min=10.42ms max=5555.68ms count=3
+12-11 01:08:55.322  4943  4943 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 01:08:57.523  4943  4958 D EGL_emulation: app_time_stats: avg=1102.68ms min=27.06ms max=2178.29ms count=2
+12-11 01:08:58.537  4943  4958 D EGL_emulation: app_time_stats: avg=1012.30ms min=1012.30ms max=1012.30ms count=1
+12-11 01:08:59.504  4943  4958 D EGL_emulation: app_time_stats: avg=1414.83ms min=25.28ms max=4141.01ms count=3
+12-11 01:08:59.507  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@bdd9b05
+12-11 01:09:02.959  4943  4943 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 01:09:02.974  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:09:02.977  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:52e3174c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:09:02.977  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:09:02.984  4943  4958 D EGL_emulation: app_time_stats: avg=1160.07ms min=18.14ms max=3427.24ms count=3
+12-11 01:09:02.986  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a299f0af: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:09:02.986  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:09:03.168  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:09:03.201  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a299f0af: onShown
+12-11 01:09:04.001  4943  4958 D EGL_emulation: app_time_stats: avg=144.29ms min=8.95ms max=499.35ms count=7
+12-11 01:09:04.829  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:09:04.852  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:ecce21fd: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:09:04.855  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:9ac5a0f9: onHidden
+12-11 01:09:05.072  4943  4958 D EGL_emulation: app_time_stats: avg=133.79ms min=11.93ms max=298.35ms count=8
+12-11 01:09:06.085  4943  4958 D EGL_emulation: app_time_stats: avg=506.08ms min=499.36ms max=512.81ms count=2
+12-11 01:09:07.086  4943  4958 D EGL_emulation: app_time_stats: avg=500.30ms min=499.98ms max=500.63ms count=2
+12-11 01:09:07.905  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:09:07.906  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:8e231578: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:09:07.907  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:09:07.917  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:6731e2c2: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:09:07.917  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:09:08.054  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:09:08.057  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:09:08.058  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:6731e2c2: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:09:08.083  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:8e231578: onShown
+12-11 01:09:08.091  4943  4943 W FrameTracker: Missed SF frame:PREDICTION_ERROR, 38428, 0, CUJ=J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:09:08.092  4943  4958 D EGL_emulation: app_time_stats: avg=135.74ms min=2.26ms max=499.52ms count=7
+12-11 01:09:09.109  4943  4958 D EGL_emulation: app_time_stats: avg=85.27ms min=2.13ms max=503.52ms count=11
+12-11 01:09:09.916  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:09:09.955  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:60f0090e: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:09:09.956  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:575a66af: onHidden
+12-11 01:09:10.156  4943  4958 D EGL_emulation: app_time_stats: avg=125.16ms min=4.30ms max=289.30ms count=8
+12-11 01:09:11.670  4943  4958 D EGL_emulation: app_time_stats: avg=504.43ms min=484.22ms max=516.90ms count=3
+12-11 01:09:13.169  4943  4958 D EGL_emulation: app_time_stats: avg=499.44ms min=498.75ms max=500.69ms count=3
+12-11 01:09:13.449  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:09:14.170  4943  4958 D EGL_emulation: app_time_stats: avg=499.61ms min=498.50ms max=500.72ms count=2
+12-11 01:09:15.187  4943  4958 D EGL_emulation: app_time_stats: avg=508.61ms min=500.86ms max=516.37ms count=2
+12-11 01:09:16.686  4943  4958 D EGL_emulation: app_time_stats: avg=499.48ms min=497.35ms max=500.99ms count=3
+12-11 01:09:17.687  4943  4958 D EGL_emulation: app_time_stats: avg=499.96ms min=497.90ms max=502.01ms count=2
+12-11 01:09:18.327  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:09:18.703  4943  4958 D EGL_emulation: app_time_stats: avg=507.86ms min=500.69ms max=515.02ms count=2
+12-11 01:09:18.942  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:09:18.942  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:09:20.201  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:09:22.287  4943  4958 D EGL_emulation: app_time_stats: avg=1576.99ms min=11.78ms max=3142.19ms count=2
+12-11 01:09:23.402  4943  4958 D EGL_emulation: app_time_stats: avg=1114.62ms min=1114.62ms max=1114.62ms count=1
+12-11 01:09:25.563  4943  4958 D EGL_emulation: app_time_stats: avg=539.82ms min=15.92ms max=2093.20ms count=4
+12-11 01:09:27.018  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7efc7ff
+12-11 01:09:27.095  4943  4958 D EGL_emulation: app_time_stats: avg=1392.22ms min=2.16ms max=7893.17ms count=6
+12-11 01:09:28.122  4943  4958 D EGL_emulation: app_time_stats: avg=341.89ms min=8.07ms max=520.58ms count=3
+12-11 01:09:29.617  4943  4958 D EGL_emulation: app_time_stats: avg=498.41ms min=496.80ms max=499.82ms count=3
+12-11 01:09:30.456  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:09:30.456  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:09:30.624  4943  4958 D EGL_emulation: app_time_stats: avg=199.72ms min=3.08ms max=500.62ms count=5
+12-11 01:09:33.735  4943  4958 D EGL_emulation: app_time_stats: avg=1578.72ms min=18.63ms max=3138.81ms count=2
+12-11 01:09:36.975  4943  4958 D EGL_emulation: app_time_stats: avg=3239.92ms min=3239.92ms max=3239.92ms count=1
+12-11 01:09:40.240  4943  4958 D EGL_emulation: app_time_stats: avg=1086.31ms min=6.85ms max=3121.82ms count=3
+12-11 01:09:43.687  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@b48a891
+12-11 01:09:43.715  4943  4958 D EGL_emulation: app_time_stats: avg=6532.64ms min=3.02ms max=13062.26ms count=2
+12-11 01:09:44.770  4943  4958 D EGL_emulation: app_time_stats: avg=262.03ms min=6.48ms max=518.71ms count=4
+12-11 01:09:46.267  4943  4958 D EGL_emulation: app_time_stats: avg=499.09ms min=498.85ms max=499.53ms count=3
+12-11 01:09:47.268  4943  4958 D EGL_emulation: app_time_stats: avg=166.51ms min=16.96ms max=500.35ms count=6
+12-11 01:09:48.284  4943  4958 D EGL_emulation: app_time_stats: avg=508.02ms min=498.33ms max=517.71ms count=2
+12-11 01:09:49.285  4943  4958 D EGL_emulation: app_time_stats: avg=52.54ms min=12.44ms max=498.70ms count=19
+12-11 01:09:50.285  4943  4958 D EGL_emulation: app_time_stats: avg=52.55ms min=12.48ms max=500.94ms count=19
+12-11 01:09:51.803  4943  4958 D EGL_emulation: app_time_stats: avg=505.76ms min=499.28ms max=518.50ms count=3
+12-11 01:09:53.301  4943  4958 D EGL_emulation: app_time_stats: avg=499.35ms min=498.58ms max=500.49ms count=3
+12-11 01:09:53.398  4943  4943 D InsetsController: hide(ime(), fromIme=false)
+12-11 01:09:53.399  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:991277b: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:09:53.399  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:991277b: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:09:55.558  4943  4958 D EGL_emulation: app_time_stats: avg=447.43ms min=4.33ms max=2119.91ms count=5
+12-11 01:09:56.837  4943  4958 D EGL_emulation: app_time_stats: avg=1278.67ms min=1278.67ms max=1278.67ms count=1
+12-11 01:09:58.270  4943  4958 D EGL_emulation: app_time_stats: avg=79.53ms min=8.48ms max=1148.83ms count=18
+12-11 01:09:59.671  4943  4958 D EGL_emulation: app_time_stats: avg=82.30ms min=13.48ms max=1129.89ms count=17
+12-11 01:10:01.069  4943  4958 D EGL_emulation: app_time_stats: avg=82.20ms min=14.64ms max=1132.44ms count=17
+12-11 01:10:07.476  4943  4958 D EGL_emulation: app_time_stats: avg=376.66ms min=14.14ms max=6137.79ms count=17
+12-11 01:10:07.504  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:10:07.504  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:10:13.129  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:10:13.129  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:10:13.129  4943  4958 D EGL_emulation: app_time_stats: avg=1408.65ms min=2.09ms max=5558.86ms count=4
+12-11 01:10:13.187  4943  4943 I AssistStructure: Flattened final assist data: 1272 bytes, containing 2 windows, 8 views
+12-11 01:10:15.389  4943  4958 D EGL_emulation: app_time_stats: avg=1102.58ms min=20.19ms max=2184.98ms count=2
+12-11 01:10:16.404  4943  4958 D EGL_emulation: app_time_stats: avg=1013.87ms min=1013.87ms max=1013.87ms count=1
+12-11 01:10:17.380  4943  4958 D EGL_emulation: app_time_stats: avg=1414.58ms min=19.79ms max=4155.77ms count=3
+12-11 01:10:17.387  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5863ba5
+12-11 01:10:20.831  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:10:20.832  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:db8e2c8c: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:10:20.833  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:10:20.839  4943  4943 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 01:10:20.839  4943  4958 D EGL_emulation: app_time_stats: avg=1152.90ms min=22.15ms max=3400.63ms count=3
+12-11 01:10:20.858  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:88920bd1: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:10:20.858  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:10:21.009  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:10:21.011  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:10:21.011  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:88920bd1: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:10:21.034  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:db8e2c8c: onShown
+12-11 01:10:21.851  4943  4958 D EGL_emulation: app_time_stats: avg=144.52ms min=7.66ms max=500.62ms count=7
+12-11 01:10:22.683  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:10:22.718  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:9b90998: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:10:22.721  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:69e5e2: onHidden
+12-11 01:10:22.937  4943  4958 D EGL_emulation: app_time_stats: avg=134.40ms min=13.10ms max=294.11ms count=8
+12-11 01:10:23.952  4943  4958 D EGL_emulation: app_time_stats: avg=507.11ms min=497.32ms max=516.90ms count=2
+12-11 01:10:24.952  4943  4958 D EGL_emulation: app_time_stats: avg=500.01ms min=499.67ms max=500.34ms count=2
+12-11 01:10:25.755  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:10:25.757  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a759f7ab: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:10:25.758  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:10:25.768  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:6badf5a4: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:10:25.768  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:10:25.908  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:10:25.921  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:10:25.921  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:6badf5a4: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:10:25.934  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:a759f7ab: onShown
+12-11 01:10:26.286  4943  4958 D EGL_emulation: app_time_stats: avg=159.72ms min=5.99ms max=499.37ms count=8
+12-11 01:10:27.486  4943  4958 D EGL_emulation: app_time_stats: avg=77.42ms min=1.89ms max=499.77ms count=14
+12-11 01:10:27.741  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:10:27.767  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:29155ed2: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:10:27.769  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:db473c50: onHidden
+12-11 01:10:28.502  4943  4958 D EGL_emulation: app_time_stats: avg=254.00ms min=19.51ms max=514.47ms count=4
+12-11 01:10:29.503  4943  4958 D EGL_emulation: app_time_stats: avg=500.07ms min=484.79ms max=515.35ms count=2
+12-11 01:10:30.503  4943  4958 D EGL_emulation: app_time_stats: avg=500.29ms min=499.22ms max=501.35ms count=2
+12-11 01:10:31.282  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:10:32.002  4943  4958 D EGL_emulation: app_time_stats: avg=499.53ms min=498.14ms max=501.67ms count=3
+12-11 01:10:32.961  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:10:33.019  4943  4958 D EGL_emulation: app_time_stats: avg=508.00ms min=501.29ms max=514.70ms count=2
+12-11 01:10:34.020  4943  4958 D EGL_emulation: app_time_stats: avg=500.33ms min=499.37ms max=501.28ms count=2
+12-11 01:10:35.520  4943  4958 D EGL_emulation: app_time_stats: avg=499.97ms min=498.54ms max=501.96ms count=3
+12-11 01:10:36.179  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:10:36.535  4943  4958 D EGL_emulation: app_time_stats: avg=507.06ms min=499.12ms max=515.01ms count=2
+12-11 01:10:36.691  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:10:36.691  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:10:38.013  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:10:40.026  4943  4958 D EGL_emulation: app_time_stats: avg=1589.04ms min=13.43ms max=3164.65ms count=2
+12-11 01:10:41.086  4943  4958 D EGL_emulation: app_time_stats: avg=1059.68ms min=1059.68ms max=1059.68ms count=1
+12-11 01:10:44.651  4943  4958 D EGL_emulation: app_time_stats: avg=887.15ms min=16.32ms max=3490.93ms count=4
+12-11 01:10:44.669  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@99c279f
+12-11 01:10:44.745  4943  4958 D EGL_emulation: app_time_stats: avg=1362.11ms min=2.84ms max=7824.83ms count=6
+12-11 01:10:45.767  4943  4958 D EGL_emulation: app_time_stats: avg=340.33ms min=7.57ms max=515.51ms count=3
+12-11 01:10:46.769  4943  4958 D EGL_emulation: app_time_stats: avg=500.63ms min=498.32ms max=502.93ms count=2
+12-11 01:10:47.769  4943  4958 D EGL_emulation: app_time_stats: avg=500.04ms min=499.58ms max=500.50ms count=2
+12-11 01:10:48.126  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:10:48.126  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:10:51.404  4943  4958 D EGL_emulation: app_time_stats: avg=1575.20ms min=12.16ms max=3138.24ms count=2
+12-11 01:10:54.641  4943  4958 D EGL_emulation: app_time_stats: avg=3236.13ms min=3236.13ms max=3236.13ms count=1
+12-11 01:10:57.909  4943  4958 D EGL_emulation: app_time_stats: avg=1085.24ms min=4.78ms max=3121.92ms count=3
+12-11 01:11:01.369  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@c1b0cec
+12-11 01:11:01.398  4943  4958 D EGL_emulation: app_time_stats: avg=2266.47ms min=2.41ms max=13077.33ms count=6
+12-11 01:11:02.436  4943  4958 D EGL_emulation: app_time_stats: avg=259.58ms min=13.68ms max=502.29ms count=4
+12-11 01:11:03.451  4943  4958 D EGL_emulation: app_time_stats: avg=507.43ms min=499.48ms max=515.39ms count=2
+12-11 01:11:04.855  4943  4958 D EGL_emulation: app_time_stats: avg=467.64ms min=404.13ms max=500.28ms count=3
+12-11 01:11:05.953  4943  4958 D EGL_emulation: app_time_stats: avg=182.79ms min=14.08ms max=501.55ms count=6
+12-11 01:11:06.968  4943  4958 D EGL_emulation: app_time_stats: avg=506.01ms min=499.90ms max=512.13ms count=2
+12-11 01:11:07.968  4943  4958 D EGL_emulation: app_time_stats: avg=500.14ms min=498.79ms max=501.49ms count=2
+12-11 01:11:09.469  4943  4958 D EGL_emulation: app_time_stats: avg=78.62ms min=14.21ms max=501.34ms count=19
+12-11 01:11:10.485  4943  4958 D EGL_emulation: app_time_stats: avg=56.21ms min=13.20ms max=430.39ms count=18
+12-11 01:11:11.986  4943  4958 D EGL_emulation: app_time_stats: avg=500.24ms min=499.23ms max=501.12ms count=3
+12-11 01:11:12.987  4943  4958 D EGL_emulation: app_time_stats: avg=500.25ms min=498.69ms max=501.81ms count=2
+12-11 01:11:14.502  4943  4958 D EGL_emulation: app_time_stats: avg=187.68ms min=5.39ms max=517.72ms count=8
+12-11 01:11:15.506  4943  4958 D EGL_emulation: app_time_stats: avg=501.83ms min=500.19ms max=503.46ms count=2
+12-11 01:11:16.509  4943  4958 D EGL_emulation: app_time_stats: avg=501.42ms min=495.53ms max=507.31ms count=2
+12-11 01:11:18.019  4943  4958 D EGL_emulation: app_time_stats: avg=503.23ms min=493.75ms max=517.33ms count=3
+12-11 01:11:19.519  4943  4958 D EGL_emulation: app_time_stats: avg=499.78ms min=499.47ms max=500.07ms count=3
+12-11 01:11:20.520  4943  4958 D EGL_emulation: app_time_stats: avg=500.27ms min=499.60ms max=500.94ms count=2
+12-11 01:11:21.536  4943  4958 D EGL_emulation: app_time_stats: avg=508.08ms min=498.83ms max=517.33ms count=2
+12-11 01:11:22.538  4943  4958 D EGL_emulation: app_time_stats: avg=52.63ms min=15.60ms max=501.09ms count=19
+12-11 01:11:24.034  4943  4958 D EGL_emulation: app_time_stats: avg=71.16ms min=15.36ms max=499.72ms count=21
+12-11 01:11:25.035  4943  4958 D EGL_emulation: app_time_stats: avg=500.03ms min=499.19ms max=500.87ms count=2
+12-11 01:11:26.052  4943  4958 D EGL_emulation: app_time_stats: avg=508.44ms min=500.37ms max=516.52ms count=2
+12-11 01:11:26.430  4943  4943 D InsetsController: hide(ime(), fromIme=false)
+12-11 01:11:26.430  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:2f76e717: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:11:26.431  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:2f76e717: onCancelled at PHASE_CLIENT_APPLY_ANIMATION
+12-11 01:11:27.704  4943  4958 D EGL_emulation: app_time_stats: avg=550.71ms min=8.70ms max=1266.81ms count=3
+12-11 01:11:29.120  4943  4958 D EGL_emulation: app_time_stats: avg=78.55ms min=9.28ms max=1130.34ms count=18
+12-11 01:11:30.535  4943  4958 D EGL_emulation: app_time_stats: avg=78.53ms min=14.71ms max=1131.78ms count=18
+12-11 01:11:31.970  4943  4958 D EGL_emulation: app_time_stats: avg=79.67ms min=14.49ms max=1147.10ms count=18
+12-11 01:11:35.308  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:11:35.308  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:11:35.337  4943  4958 D EGL_emulation: app_time_stats: avg=197.89ms min=11.60ms max=3098.81ms count=17
+12-11 01:11:40.926  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:11:40.926  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:11:40.943  4943  4958 D EGL_emulation: app_time_stats: avg=5604.79ms min=5604.79ms max=5604.79ms count=1
+12-11 01:11:44.253  4943  4958 D EGL_emulation: app_time_stats: avg=1571.90ms min=12.64ms max=3131.16ms count=2
+12-11 01:11:45.369  4943  4958 D EGL_emulation: app_time_stats: avg=1115.78ms min=1115.78ms max=1115.78ms count=1
+12-11 01:11:48.984  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e1b8152
+12-11 01:11:49.012  4943  4958 D EGL_emulation: app_time_stats: avg=2017.23ms min=8.78ms max=7857.69ms count=4
+12-11 01:11:52.439  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:11:52.439  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:11:52.452  4943  4958 D EGL_emulation: app_time_stats: avg=3439.53ms min=3439.53ms max=3439.53ms count=1
+12-11 01:11:55.721  4943  4958 D EGL_emulation: app_time_stats: avg=1577.46ms min=9.25ms max=3145.67ms count=2
+12-11 01:11:58.975  4943  4958 D EGL_emulation: app_time_stats: avg=3253.72ms min=3253.72ms max=3253.72ms count=1
+12-11 01:12:05.702  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@1199569
+12-11 01:12:05.720  4943  4958 D EGL_emulation: app_time_stats: avg=3308.49ms min=1.91ms max=13098.06ms count=4
+12-11 01:12:09.143  4943  4958 D EGL_emulation: app_time_stats: avg=3422.15ms min=3422.15ms max=3422.15ms count=1
+12-11 01:12:17.691  4943  4958 D EGL_emulation: app_time_stats: avg=2135.26ms min=11.35ms max=8482.60ms count=4
+12-11 01:12:21.204  4943  4958 D EGL_emulation: app_time_stats: avg=874.33ms min=3.00ms max=3393.82ms count=4
+12-11 01:12:22.603  4943  4958 D EGL_emulation: app_time_stats: avg=82.21ms min=14.01ms max=1132.58ms count=17
+12-11 01:12:24.021  4943  4958 D EGL_emulation: app_time_stats: avg=78.64ms min=14.36ms max=1132.33ms count=18
+12-11 01:12:25.420  4943  4958 D EGL_emulation: app_time_stats: avg=82.13ms min=14.56ms max=1132.09ms count=17
+12-11 01:12:29.008  4943  4958 D EGL_emulation: app_time_stats: avg=210.94ms min=12.93ms max=3319.15ms count=17
+12-11 01:12:32.342  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:12:32.342  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:12:32.362  4943  4958 D EGL_emulation: app_time_stats: avg=83.71ms min=9.53ms max=2690.10ms count=40
+12-11 01:12:40.508  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e677986
+12-11 01:12:40.538  4943  4958 D EGL_emulation: app_time_stats: avg=2039.52ms min=5.55ms max=8068.16ms count=4
+12-11 01:12:46.603  4943  4958 D EGL_emulation: app_time_stats: avg=2019.96ms min=3.53ms max=6015.83ms count=3
+12-11 01:12:48.036  4943  4958 D EGL_emulation: app_time_stats: avg=41.95ms min=8.84ms max=862.78ms count=34
+12-11 01:12:49.437  4943  4958 D EGL_emulation: app_time_stats: avg=82.29ms min=14.43ms max=1132.47ms count=17
+12-11 01:12:50.853  4943  4958 D EGL_emulation: app_time_stats: avg=78.61ms min=13.66ms max=1127.68ms count=18
+12-11 01:12:54.471  4943  4958 D EGL_emulation: app_time_stats: avg=200.86ms min=13.36ms max=3333.19ms count=18
+12-11 01:12:55.573  4943  4958 D EGL_emulation: app_time_stats: avg=32.32ms min=14.03ms max=534.43ms count=34
+12-11 01:12:57.809  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:12:57.809  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:12:57.826  4943  4958 D EGL_emulation: app_time_stats: avg=2252.76ms min=2252.76ms max=2252.76ms count=1
+12-11 01:13:05.939  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9fc5d6a
+12-11 01:13:05.968  4943  4958 D EGL_emulation: app_time_stats: avg=2035.08ms min=15.23ms max=8040.18ms count=4
+12-11 01:13:11.802  4943  4958 D EGL_emulation: app_time_stats: avg=2917.09ms min=22.91ms max=5811.27ms count=2
+12-11 01:13:15.404  4943  4958 D EGL_emulation: app_time_stats: avg=211.77ms min=9.41ms max=3333.51ms count=17
+12-11 01:13:18.971  4943  4958 D EGL_emulation: app_time_stats: avg=209.76ms min=14.47ms max=3300.25ms count=17
+12-11 01:13:22.538  4943  4958 D EGL_emulation: app_time_stats: avg=209.74ms min=15.22ms max=3298.98ms count=17
+12-11 01:13:25.574  4943  4958 D EGL_emulation: app_time_stats: avg=178.45ms min=10.35ms max=2768.69ms count=17
+12-11 01:13:29.464  4943  4958 D EGL_emulation: app_time_stats: avg=162.02ms min=10.98ms max=2960.02ms count=24
+12-11 01:13:39.746  4943  4958 D EGL_emulation: app_time_stats: avg=2565.67ms min=4.71ms max=10226.32ms count=4
+12-11 01:13:50.026  4943  4958 D EGL_emulation: app_time_stats: avg=2569.54ms min=7.04ms max=10220.63ms count=4
+12-11 01:13:51.337  4943  4958 D EGL_emulation: app_time_stats: avg=252.76ms min=2.43ms max=1249.96ms count=5
+12-11 01:13:52.753  4943  4958 D EGL_emulation: app_time_stats: avg=78.43ms min=9.52ms max=1132.30ms count=18
+12-11 01:13:54.169  4943  4958 D EGL_emulation: app_time_stats: avg=83.19ms min=12.65ms max=1147.90ms count=17
+12-11 01:13:55.572  4943  4958 D EGL_emulation: app_time_stats: avg=82.47ms min=13.42ms max=1135.57ms count=17
+12-11 01:14:01.900  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:14:01.900  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:14:01.933  4943  4958 D EGL_emulation: app_time_stats: avg=374.06ms min=13.65ms max=6093.99ms count=17
+12-11 01:14:07.502  4943  4943 D InsetsController: show(ime(), fromIme=false)
+12-11 01:14:07.502  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:8bbc402b: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT_BY_INSETS_API fromUser false
+12-11 01:14:07.503  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT_BY_INSETS_API
+12-11 01:14:07.510  4943  4958 D EGL_emulation: app_time_stats: avg=1851.64ms min=3.01ms max=5540.74ms count=3
+12-11 01:14:07.511  4943  4943 I AssistStructure: Flattened final assist data: 1048 bytes, containing 1 windows, 6 views
+12-11 01:14:07.516  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:236a689e: onRequestShow at ORIGIN_CLIENT reason SHOW_SOFT_INPUT fromUser false
+12-11 01:14:07.520  4943  4943 D InputMethodManager: showSoftInput() view=androidx.compose.ui.platform.AndroidComposeView{7030a3f VFED..... .F....ID 0,0-1080,2400 aid=1073741824} flags=0 reason=SHOW_SOFT_INPUT
+12-11 01:14:07.978  4943  4943 D InsetsController: show(ime(), fromIme=true)
+12-11 01:14:08.002  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:236a689e: onShown
+12-11 01:14:08.538  4943  4958 D EGL_emulation: app_time_stats: avg=139.40ms min=1.60ms max=499.65ms count=7
+12-11 01:14:09.434  4943  4943 D InsetsController: hide(ime(), fromIme=true)
+12-11 01:14:09.468  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:e8d66173: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT_ON_ANIMATION_STATE_CHANGED fromUser false
+12-11 01:14:09.470  4943  4943 I ImeTracker: com.google.android.inputmethod.latin:dd503668: onHidden
+12-11 01:14:09.475  4943  4943 W FrameTracker: Missed SF frame:UNKNOWN: 80, 63210, 0, CUJ=J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 01:14:09.686  4943  4958 D EGL_emulation: app_time_stats: avg=81.82ms min=2.45ms max=282.43ms count=13
+12-11 01:14:10.463  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5531ded
+12-11 01:14:10.496  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:14:10.564  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5bc7ed62: onRequestHide at ORIGIN_CLIENT reason HIDE_SOFT_INPUT fromUser false
+12-11 01:14:10.570  4943  4943 I ImeTracker: cl.duoc.veterinariaapp:5bc7ed62: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-11 01:14:10.576  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:14:10.576  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:14:14.635  4943  4958 D EGL_emulation: app_time_stats: avg=952.95ms min=2.74ms max=3737.72ms count=4
+12-11 01:14:18.191  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@6e028ad
+12-11 01:14:18.253  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:14:18.310  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:14:18.310  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:14:19.716  4943  4943 E FrameTracker: force finish cuj, time out: J<IME_INSETS_HIDE_ANIMATION::1@1@cl.duoc.veterinariaapp>
+12-11 01:14:21.402  4943  4958 D EGL_emulation: app_time_stats: avg=709.32ms min=8.05ms max=2790.07ms count=4
+12-11 01:14:25.187  4943  4958 D EGL_emulation: app_time_stats: avg=3784.91ms min=3784.91ms max=3784.91ms count=1
+12-11 01:14:26.238  4943  4958 D EGL_emulation: app_time_stats: avg=1051.13ms min=1051.13ms max=1051.13ms count=1
+12-11 01:14:27.336  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@fe9b0b9
+12-11 01:14:27.372  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:14:32.919  4943  4958 D EGL_emulation: app_time_stats: avg=2669.66ms min=1249.66ms max=4089.67ms count=2
+12-11 01:14:34.354  4943  4958 D EGL_emulation: app_time_stats: avg=79.58ms min=14.76ms max=1149.93ms count=18
+12-11 01:14:35.787  4943  4958 D EGL_emulation: app_time_stats: avg=79.44ms min=12.98ms max=1148.75ms count=18
+12-11 01:14:37.203  4943  4958 D EGL_emulation: app_time_stats: avg=82.80ms min=13.29ms max=1147.34ms count=17
+12-11 01:14:40.895  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@1a743f7
+12-11 01:14:40.923  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:14:44.014  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@f4874ae
+12-11 01:14:44.047  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:14:49.520  4943  4958 D EGL_emulation: app_time_stats: avg=2629.01ms min=1234.66ms max=4023.37ms count=2
+12-11 01:14:50.937  4943  4958 D EGL_emulation: app_time_stats: avg=78.22ms min=11.77ms max=1132.33ms count=18
+12-11 01:14:52.337  4943  4958 D EGL_emulation: app_time_stats: avg=81.71ms min=11.21ms max=1132.12ms count=17
+12-11 01:14:53.736  4943  4958 D EGL_emulation: app_time_stats: avg=81.75ms min=13.05ms max=1130.66ms count=17
+12-11 01:14:55.575  4943  4958 D EGL_emulation: app_time_stats: avg=101.92ms min=13.74ms max=1553.95ms count=18
+12-11 01:14:57.473  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@330f819
+12-11 01:14:57.489  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:15:00.647  4943  4948 I .veterinariaapp: Compiler allocated 4219KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-11 01:15:00.921  4943  4943 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:15:00.945  4943  4943 D AutofillManager: onActivityFinishing(): calling cancelLocked()
+12-11 01:15:00.945  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@cc04ad1
+12-11 01:15:04.124  4943  4949 I .veterinariaapp: Background concurrent mark compact GC freed 6627KB AllocSpace bytes, 11(220KB) LOS objects, 49% free, 10MB/20MB, paused 666us,6.693ms total 57.510ms
+12-11 01:15:10.011  4943  4958 D EGL_emulation: app_time_stats: avg=1319.82ms min=5.21ms max=9126.92ms count=7
+12-11 01:15:14.520  4943  4943 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:15:14.578  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@10b4655
+12-11 01:15:16.700  4943  4943 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 01:15:16.745  4943  4958 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:15:16.746  4943  4958 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:15:16.777  4943  4958 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:15:16.777  4943  4958 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:15:20.351  4943  4958 D EGL_emulation: app_time_stats: avg=553.00ms min=2.61ms max=3197.29ms count=6
+12-11 01:15:23.778  4943  4958 D EGL_emulation: app_time_stats: avg=3426.98ms min=3426.98ms max=3426.98ms count=1
+12-11 01:15:24.158  4943  4943 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:15:26.105  4943  4958 D EGL_emulation: app_time_stats: avg=716.11ms min=29.89ms max=2049.90ms count=3
+12-11 01:15:27.428  4943  4943 D VRI[DetallePedidoActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:15:27.447  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@bbc36b5
+12-11 01:15:45.781  4943  4958 D EGL_emulation: app_time_stats: avg=2639.12ms min=1.81ms max=9216.82ms count=7
+12-11 01:15:46.108  4943  4943 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:15:47.241  4943  4943 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-11 01:15:47.241  4943  4943 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-11 01:15:47.424  4943  4943 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:15:47.449  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@317d5e3
+12-11 01:15:56.399  4943  4943 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@f05aa6d
+12-11 01:15:58.826 10404 10404 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:15:58.846 10404 10404 I .veterinariaapp: Using CollectorTypeCMC GC.
+12-11 01:15:58.846 10404 10404 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:15:58.846 10404 10404 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-11 01:15:58.861 10404 10404 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:15:58.898 10404 10404 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:15:58.898 10404 10404 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:15:58.899 10404 10404 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:15:58.899 10404 10404 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:15:59.182 10404 10404 D nativeloader: Configuring clns-7 for other apk /data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/lib/x86_64:/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:15:59.199 10404 10404 V GraphicsEnvironment: Currently set values for:
+12-11 01:15:59.199 10404 10404 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:15:59.200 10404 10404 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:15:59.200 10404 10404 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-11 01:15:59.200 10404 10404 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:15:59.870 10404 10404 W HWUI    : Unknown dataspace 0
+12-11 01:16:00.024 10404 10408 I .veterinariaapp: Compiler allocated 4219KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-11 01:16:00.450 10404 10408 I .veterinariaapp: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-11 01:16:01.627 10404 10418 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:16:01.629 10404 10418 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:16:01.638 10404 10418 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:16:01.639 10404 10418 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:16:01.711 10404 10418 I Gralloc4: mapper 4.x is not supported
+12-11 01:16:01.830 10404 10404 W .veterinariaapp: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+12-11 01:16:01.840 10404 10415 I HWUI    : Davey! duration=1945ms; Flags=1, FrameTimelineVsyncId=73714, IntendedVsync=845469457064, Vsync=845469457064, InputEventId=0, HandleInputStart=845475311400, AnimationStart=845475338600, PerformTraversalsStart=845475464300, DrawStart=847326124100, FrameDeadline=845486123730, FrameInterval=845475271500, FrameStartTime=16666666, SyncQueued=847379451600, SyncStart=847385361100, IssueDrawCommandsStart=847386555200, SwapBuffers=847414452800, FrameCompleted=847420846900, DequeueBufferDuration=30400, QueueBufferDuration=216800, GpuCompleted=847420846900, SwapBuffersCompleted=847415409600, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=847414452800, 
+12-11 01:16:01.879 10404 10404 I Choreographer: Skipped 108 frames!  The application may be doing too much work on its main thread.
+12-11 01:16:02.040 10404 10437 I HWUI    : Davey! duration=1968ms; Flags=0, FrameTimelineVsyncId=73751, IntendedVsync=845652790390, Vsync=847452790318, InputEventId=0, HandleInputStart=847468999100, AnimationStart=847469021200, PerformTraversalsStart=847573730300, DrawStart=847573883300, FrameDeadline=847452790318, FrameInterval=847468188400, FrameStartTime=16666666, SyncQueued=847601203400, SyncStart=847601593400, IssueDrawCommandsStart=847601745500, SwapBuffers=847604529400, FrameCompleted=847621502100, DequeueBufferDuration=25000, QueueBufferDuration=1033400, GpuCompleted=847621502100, SwapBuffersCompleted=847606456900, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=847604529400, 
+12-11 01:16:05.089 10404 10455 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:16:05.219 10404 10418 D EGL_emulation: app_time_stats: avg=482.58ms min=2.47ms max=2881.55ms count=7
+12-11 01:16:06.611 10473 10473 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:16:06.628 10473 10473 I .veterinariaapp: Using CollectorTypeCMC GC.
+12-11 01:16:06.629 10473 10473 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:16:06.629 10473 10473 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-11 01:16:06.643 10473 10473 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:16:06.679 10473 10473 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:16:06.679 10473 10473 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:16:06.680 10473 10473 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:16:06.680 10473 10473 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:16:06.937 10473 10473 D nativeloader: Configuring clns-7 for other apk /data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/lib/x86_64:/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:16:06.953 10473 10473 V GraphicsEnvironment: Currently set values for:
+12-11 01:16:06.953 10473 10473 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:16:06.953 10473 10473 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:16:06.953 10473 10473 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-11 01:16:06.954 10473 10473 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:16:07.490 10473 10473 W HWUI    : Unknown dataspace 0
+12-11 01:16:07.968 10473 10477 I .veterinariaapp: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-11 01:16:09.259 10473 10486 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:16:09.260 10473 10486 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:16:09.295 10473 10486 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:16:09.296 10473 10486 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:16:09.365 10473 10486 I Gralloc4: mapper 4.x is not supported
+12-11 01:16:09.486 10473 10473 W .veterinariaapp: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+12-11 01:16:09.509 10473 10483 I HWUI    : Davey! duration=2466ms; Flags=1, FrameTimelineVsyncId=74181, IntendedVsync=852619456778, Vsync=853086123426, InputEventId=0, HandleInputStart=853087517400, AnimationStart=853087566200, PerformTraversalsStart=853088075600, DrawStart=854978726300, FrameDeadline=852636123444, FrameInterval=853086990400, FrameStartTime=16666666, SyncQueued=855041647100, SyncStart=855042796300, IssueDrawCommandsStart=855043863400, SwapBuffers=855071061200, FrameCompleted=855087014900, DequeueBufferDuration=38600, QueueBufferDuration=251900, GpuCompleted=855087014900, SwapBuffersCompleted=855072691300, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=855071061200, 
+12-11 01:16:09.535 10473 10473 I Choreographer: Skipped 112 frames!  The application may be doing too much work on its main thread.
+12-11 01:16:09.670 10473 10484 I HWUI    : Davey! duration=2000ms; Flags=0, FrameTimelineVsyncId=74257, IntendedVsync=853252790086, Vsync=855119456678, InputEventId=0, HandleInputStart=855125226700, AnimationStart=855125268600, PerformTraversalsStart=855207524900, DrawStart=855207678700, FrameDeadline=855119456678, FrameInterval=855124072000, FrameStartTime=16666666, SyncQueued=855237407300, SyncStart=855237848000, IssueDrawCommandsStart=855238004500, SwapBuffers=855246788200, FrameCompleted=855253969300, DequeueBufferDuration=113900, QueueBufferDuration=546000, GpuCompleted=855253969300, SwapBuffersCompleted=855248162300, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=855246788200, 
+12-11 01:16:13.064 10473 10505 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:16:14.890 10473 10486 D EGL_emulation: app_time_stats: avg=896.10ms min=1.70ms max=4935.80ms count=6
+12-11 01:16:16.070 10473 10486 D EGL_emulation: app_time_stats: avg=1178.88ms min=1178.88ms max=1178.88ms count=1
+12-11 01:16:17.621 10473 10473 W .veterinariaapp: Accessing hidden method Landroid/view/ViewTreeObserver;->dispatchOnScrollChanged()V (unsupported, reflection, allowed)
+12-11 01:16:25.465 10473 10486 D EGL_emulation: app_time_stats: avg=1564.55ms min=9.21ms max=9162.06ms count=6
+12-11 01:16:26.096 10473 10473 I Choreographer: Skipped 32 frames!  The application may be doing too much work on its main thread.
+12-11 01:16:26.224 10473 10473 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:16:27.024 10473 10473 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:16:30.176 10664 10664 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:16:30.195 10664 10664 I .veterinariaapp: Using CollectorTypeCMC GC.
+12-11 01:16:30.195 10664 10664 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:16:30.195 10664 10664 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-11 01:16:30.220 10664 10664 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:16:30.266 10664 10664 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:16:30.266 10664 10664 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:16:30.268 10664 10664 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:16:30.268 10664 10664 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:16:30.545 10664 10664 D nativeloader: Configuring clns-7 for other apk /data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/lib/x86_64:/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:16:30.561 10664 10664 V GraphicsEnvironment: Currently set values for:
+12-11 01:16:30.561 10664 10664 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:16:30.561 10664 10664 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:16:30.561 10664 10664 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-11 01:16:30.561 10664 10664 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:16:31.166 10664 10664 W HWUI    : Unknown dataspace 0
+12-11 01:16:31.583 10664 10669 I .veterinariaapp: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-11 01:16:32.902 10664 10680 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:16:32.904 10664 10680 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:16:32.947 10664 10680 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:16:32.948 10664 10680 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:16:33.024 10664 10680 I Gralloc4: mapper 4.x is not supported
+12-11 01:16:33.142 10664 10664 W .veterinariaapp: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+12-11 01:16:33.155 10664 10664 I Choreographer: Skipped 108 frames!  The application may be doing too much work on its main thread.
+12-11 01:16:33.157 10664 10677 I HWUI    : Davey! duration=1965ms; Flags=1, FrameTimelineVsyncId=76424, IntendedVsync=876769455812, Vsync=876769455812, InputEventId=0, HandleInputStart=876773061900, AnimationStart=876773107600, PerformTraversalsStart=876773149200, DrawStart=878639408300, FrameDeadline=876786122478, FrameInterval=876773043300, FrameStartTime=16666666, SyncQueued=878693322600, SyncStart=878695094800, IssueDrawCommandsStart=878696398500, SwapBuffers=878725204700, FrameCompleted=878736776900, DequeueBufferDuration=23000, QueueBufferDuration=276500, GpuCompleted=878736776900, SwapBuffersCompleted=878727561500, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=878725204700, 
+12-11 01:16:36.519 10664 10696 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp
+12-11 01:16:38.769 10664 10680 D EGL_emulation: app_time_stats: avg=1876.83ms min=9.40ms max=5312.63ms count=3
+12-11 01:16:47.323 10664 10680 D EGL_emulation: app_time_stats: avg=8553.47ms min=8553.47ms max=8553.47ms count=1
+12-11 01:16:55.143 10664 10680 D EGL_emulation: app_time_stats: avg=1945.36ms min=2.44ms max=7770.77ms count=4
+12-11 01:16:56.653 10664 10664 D VRI[AgendaActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 01:16:59.766 10908 10908 I .veterinariaapp: Late-enabling -Xcheck:jni
+12-11 01:16:59.780 10908 10908 I .veterinariaapp: Using CollectorTypeCMC GC.
+12-11 01:16:59.782 10908 10908 W .veterinariaapp: Unexpected CPU variant for x86: x86_64.
+12-11 01:16:59.782 10908 10908 W .veterinariaapp: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-11 01:16:59.796 10908 10908 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-11 01:16:59.835 10908 10908 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+12-11 01:16:59.835 10908 10908 D ApplicationLoaders: Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+12-11 01:16:59.837 10908 10908 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:16:59.837 10908 10908 W ziparchive: Unable to open '/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.dm': No such file or directory
+12-11 01:17:00.108 10908 10908 D nativeloader: Configuring clns-7 for other apk /data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/lib/x86_64:/data/app/~~PoDmcgMsOBCV6DSVS8OpLg==/cl.duoc.veterinariaapp-tIMlBw8CmLGsVtXE53ghOg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/cl.duoc.veterinariaapp
+12-11 01:17:00.127 10908 10908 V GraphicsEnvironment: Currently set values for:
+12-11 01:17:00.127 10908 10908 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+12-11 01:17:00.127 10908 10908 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+12-11 01:17:00.128 10908 10908 V GraphicsEnvironment: Global.Settings values are invalid: number of packages: 0, number of values: 0
+12-11 01:17:00.129 10908 10908 V GraphicsEnvironment: Neither updatable production driver nor prerelease driver is supported.
+12-11 01:17:00.870 10908 10908 W HWUI    : Unknown dataspace 0
+12-11 01:17:00.979 10908 10912 I .veterinariaapp: Compiler allocated 4219KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+12-11 01:17:01.406 10908 10912 I .veterinariaapp: Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+12-11 01:17:02.363 10908 10922 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 01:17:02.364 10908 10922 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 01:17:02.374 10908 10922 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 01:17:02.375 10908 10922 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 01:17:02.454 10908 10922 I Gralloc4: mapper 4.x is not supported
+12-11 01:17:02.578 10908 10908 W .veterinariaapp: Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+12-11 01:17:02.597 10908 10918 I HWUI    : Davey! duration=1684ms; Flags=1, FrameTimelineVsyncId=77445, IntendedVsync=906469454624, Vsync=906469454624, InputEventId=0, HandleInputStart=906478751800, AnimationStart=906478775100, PerformTraversalsStart=906478809400, DrawStart=908076049900, FrameDeadline=906486121290, FrameInterval=906478676200, FrameStartTime=16666666, SyncQueued=908115539600, SyncStart=908133024400, IssueDrawCommandsStart=908134327200, SwapBuffers=908162589400, FrameCompleted=908171261800, DequeueBufferDuration=22800, QueueBufferDuration=279200, GpuCompleted=908171261800, SwapBuffersCompleted=908163618400, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=908162589400, 
+12-11 01:17:02.626 10908 10908 I Choreographer: Skipped 93 frames!  The application may be doing too much work on its main thread.
+12-11 01:17:02.755 10908 10918 I HWUI    : Davey! duration=1683ms; Flags=0, FrameTimelineVsyncId=77467, IntendedVsync=906652787950, Vsync=908202787888, InputEventId=0, HandleInputStart=908215489200, AnimationStart=908215536100, PerformTraversalsStart=908291466400, DrawStart=908291617900, FrameDeadline=908202787888, FrameInterval=908214967100, FrameStartTime=16666666, SyncQueued=908316804600, SyncStart=908317344800, IssueDrawCommandsStart=908320481900, SwapBuffers=908323584000, FrameCompleted=908337184600, DequeueBufferDuration=23400, QueueBufferDuration=306400, GpuCompleted=908337184600, SwapBuffersCompleted=908324762900, DisplayPresentTime=144115222452437076, CommandSubmissionCompleted=908323584000, 
+12-11 01:17:05.969 10908 10922 D EGL_emulation: app_time_stats: avg=480.99ms min=1.92ms max=2897.46ms count=7
+12-11 01:17:06.178 10908 10961 D ProfileInstaller: Installing profile for cl.duoc.veterinariaapp

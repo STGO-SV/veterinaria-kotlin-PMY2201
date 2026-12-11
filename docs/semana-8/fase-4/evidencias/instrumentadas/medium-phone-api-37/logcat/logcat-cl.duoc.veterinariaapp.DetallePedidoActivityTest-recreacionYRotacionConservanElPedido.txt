@@ -1,0 +1,898 @@
+12-10 21:43:43.725  4188  4205 I TestRunner: started: recreacionYRotacionConservanElPedido(cl.duoc.veterinariaapp.DetallePedidoActivityTest)
+12-10 21:43:43.734  4188  4205 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@b2fba33]
+12-10 21:43:43.740  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:43.748   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:43.748   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:43.808  4188  4205 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 21:43:43.815   712  1812 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@50331926 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 21:43:43.818  1138  1138 D RecentsView: onTaskDisplayChanged: 248, new displayId = 0
+12-10 21:43:43.825   987  1043 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 21:43:43.831  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:43.832  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:43.832  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-10 21:43:43.832  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-10 21:43:43.833  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-10 21:43:43.833  1138  1138 W SplitSelectStateCtor: Missing session instanceIds
+12-10 21:43:43.834  1138  1138 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 21:43:43.835   712  1812 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:43.836   564  1272 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x789ffb027a10) with descriptor: '(not cached)'
+12-10 21:43:43.849  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: PRE_ON_CREATE
+12-10 21:43:43.849  4188  4188 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 21:43:43.864   987  1147 I Surface : Creating surface for consumer unnamed-987-49 with slotExpansion=1 for 64 slots
+12-10 21:43:43.864   987  1147 I Surface : Creating surface for consumer VRI[veterinariaapp]#47(BLAST Consumer)47 with slotExpansion=1 for 64 slots
+12-10 21:43:43.868  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: CREATED
+12-10 21:43:43.868  4188  4188 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@747717f
+12-10 21:43:43.868  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: STARTED
+12-10 21:43:43.868  4188  4188 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@747717f
+12-10 21:43:43.869  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: RESUMED
+12-10 21:43:43.869  4188  4188 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@747717f
+12-10 21:43:43.876   712  1812 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:43.883  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@25b897c
+12-10 21:43:43.896  4188  4188 D VRI[DetallePedidoActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 21:43:43.942  1138  1138 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-10 21:43:43.950  1138  1197 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=31382] null, [id=247 windowingMode=1 user=0 lastActiveTime=191490] null, [id=248 windowingMode=1 user=0 lastActiveTime=192887] null]
+12-10 21:43:43.953   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:43.953   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:43.965  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:43.969  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:43.978  4188  4188 I Surface : Creating surface for consumer unnamed-4188-51 with slotExpansion=1 for 64 slots
+12-10 21:43:43.980  4188  4188 I Surface : Creating surface for consumer VRI[DetallePedidoActivity]#51(BLAST Consumer)51 with slotExpansion=1 for 64 slots
+12-10 21:43:44.057   712   735 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.DetallePedidoActivity for user 0: +242ms
+12-10 21:43:44.063   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.063   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.089   712   841 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:44.091  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 21:43:44.092  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 21:43:44.095  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 21:43:44.096  1429  1429 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-10 21:43:44.097  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 21:43:44.163   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.164   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.244  1138  1138 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 21:43:44.245   987  1277 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@f6b43cd
+12-10 21:43:44.257  1138  1138 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 21:43:44.270   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.270   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.276  1138  1138 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-10 21:43:44.276  1138  1138 D BaseDepthController: setSurface:
+12-10 21:43:44.276  1138  1138 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 21:43:44.276  1138  1138 D BaseDepthController: 	mBaseSurface: null
+12-10 21:43:44.276  1138  1138 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 21:43:44.278  1138  1138 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-10 21:43:44.278  1138  1138 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-10 21:43:44.278  1138  1138 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-10 21:43:44.278  1138  1138 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-10 21:43:44.278  1138  1138 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-10 21:43:44.278  1138  1138 D KeyboardStateManager: hideKeyboard
+12-10 21:43:44.279  1138  1138 D KeyboardStateManager: isImeShown: false
+12-10 21:43:44.279  1138  1138 D StatsLog: LAUNCHER_ONSTOP
+12-10 21:43:44.279  1138  1138 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 21:43:44.285  1138  1152 W System  : A resource failed to call release. 
+12-10 21:43:44.285  1138  1152 W System  : A resource failed to call release. 
+12-10 21:43:44.285  1138  1152 W System  : A resource failed to call release. 
+12-10 21:43:44.383   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.383   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.436   511  4284 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 4164864
+12-10 21:43:44.436   511  4284 D android.hardware.audio@7.1-impl.ranchu: ~TinyalsaSink: joining consumeThread
+12-10 21:43:44.436   511  4739 D android.hardware.audio@7.1-impl.ranchu: consumeThread: exiting
+12-10 21:43:44.484   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.484   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:44.598   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.008  4188  4188 I ActivityThread: Schedule relaunch activity: cl.duoc.veterinariaapp.DetallePedidoActivity
+12-10 21:43:45.009  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: PAUSED
+12-10 21:43:45.009  4188  4188 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@747717f
+12-10 21:43:45.011  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: STOPPED
+12-10 21:43:45.011  4188  4188 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@747717f
+12-10 21:43:45.015  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 21:43:45.016  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@747717f in: DESTROYED
+12-10 21:43:45.016  4188  4188 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 21:43:45.020  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: PRE_ON_CREATE
+12-10 21:43:45.020  4188  4188 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-10 21:43:45.020  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@d02665d
+12-10 21:43:45.029  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: CREATED
+12-10 21:43:45.029  4188  4188 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@1966834
+12-10 21:43:45.030  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: STARTED
+12-10 21:43:45.030  4188  4188 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@1966834
+12-10 21:43:45.032  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: RESUMED
+12-10 21:43:45.032  4188  4188 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@1966834
+12-10 21:43:45.065  1329  2053 I libbinder.IPCThreadState: oneway function results for code 1 on binder at 0x792cd80966e0 will be dropped but finished with status UNKNOWN_TRANSACTION and reply parcel size 80
+12-10 21:43:45.096   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.200   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.336  1429  1429 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdownVoiceInternal():148 shutdownVoiceInternal()
+12-10 21:43:45.336  1429  1429 W NotificationCenter: NotificationCenter.unregisterListener():480 Listener iyg@5d34a29 was not registered for notification class pcy
+12-10 21:43:45.531   564   770 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x789ffb0328b0) with descriptor: '(not cached)'
+12-10 21:43:45.576   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.576   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.576   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.583   712   738 I Surface : Creating surface for consumer unnamed-712-24 with slotExpansion=1 for 64 slots
+12-10 21:43:45.583   712   738 I Surface : Creating surface for consumer ImageReader-1080x2400f1m1-712-24 with slotExpansion=1 for 64 slots
+12-10 21:43:45.584   712   738 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-10 21:43:45.596   712   738 E ConsumerBase: [ImageReader-1080x2400f1m1-712-24] abandonLocked: ConsumerBase is abandoned!
+12-10 21:43:45.599   712   738 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 21:43:45.599   712   738 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 21:43:45.605   712   738 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+12-10 21:43:45.605  1429  1429 I AppBase : AppBase.onConfigurationChanged():291 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.210 fontWeightAdjustment=0}
+12-10 21:43:45.605  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.157 fontWeightAdjustment=0} displayId=0
+12-10 21:43:45.606  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: PAUSED
+12-10 21:43:45.606   712   831 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606   712   831 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:45.606  4188  4188 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@1966834
+12-10 21:43:45.608  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: | configDiff={} displayId=0
+12-10 21:43:45.608  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: isTaskbarEnabled()=True displayId=0
+12-10 21:43:45.608  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: call recreateTaskbars displayId=0
+12-10 21:43:45.608  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay displayId=0
+12-10 21:43:45.609  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: getting device profile displayId=0
+12-10 21:43:45.609  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: destroying taskbar displayId=0
+12-10 21:43:45.609  1138  1138 D PerDisplayTaskbarResource: destroyTaskbarForDisplay displayId=0
+12-10 21:43:45.609  1138  1138 D CueBarController: CuebarController destroy
+12-10 21:43:45.610  1138  1138 D TaskbarOverlayController: onDestroy: 	at com.android.launcher3.taskbar.PerDisplayTaskbarResource.destroyTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:407)
+12-10 21:43:45.610  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl.recreateTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:167)
+12-10 21:43:45.610  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl$$ExternalSyntheticLambda24.invoke(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:45)
+12-10 21:43:45.611   987   987 I NoBackGesture: Config changed: newConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.219 fontWeightAdjustment=0} lastReportedConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.153 fontWeightAdjustment=0}
+12-10 21:43:45.611  1138  1138 D TaskbarOverlayController: onDestroy: Was window already present? false
+12-10 21:43:45.611  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: isTaskbarEnabled=true [dp != null]=true mUserUnlocked=true dp.isTaskbarPresent=false isTaskbarEnabled=true displayExists=true displayId=0
+12-10 21:43:45.612  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: creating taskbar displayId=0
+12-10 21:43:45.613  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1139 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.157 fontWeightAdjustment=0}
+12-10 21:43:45.613  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1140 device real metrics: DisplayMetrics{density=2.625, width=2400, height=1080, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 21:43:45.613  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1148 Maybe update OEM display config because of configuration change
+12-10 21:43:45.613  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.notifyCurrentInputMethodEntryOnContextChanged():557 notifyCurrentInputMethodEntryOnContextChanged()
+12-10 21:43:45.613  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.notifyCurrentInputMethodEntryOnContextChanged():574 Notify current input method entry changed on context change
+12-10 21:43:45.614  1429  1429 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-US, source: UNSPECIFIED
+12-10 21:43:45.614  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: STOPPED
+12-10 21:43:45.614  4188  4188 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@1966834
+12-10 21:43:45.615   987   987 I NoBackGesture: NavbarController: newConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.219 fontWeightAdjustment=0} mTaskbarDelegate initialized=true willApplyConfigToNavbars=false navBarCount=0
+12-10 21:43:45.619   987   987 D ShadeStateTraceLogger: New configuration change from Shade window. smallestScreenWidthDp: 411, densityDpi: 420
+12-10 21:43:45.621  1429  1429 I KeyboardContextProvider: KeyboardContextProvider$KeyboardContextCache.createKeyboardContext():173 createKeyboardContext(): en-US, man@93d003a(com.android.inputmethod.latin.LatinIME@582eac4), {1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.157 fontWeightAdjustment=0}
+12-10 21:43:45.621  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=false, keyboardContextChanged=true
+12-10 21:43:45.621  1429  1429 I KeyboardContextProvider: KeyboardContextProvider.setBaseContextAndInvalidKeyboardContextCache():88 setBaseContextAndInvalidKeyboardContextCache(): com.android.inputmethod.latin.LatinIME@582eac4
+12-10 21:43:45.625  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2786 resetLanguages(): languages=null, conditionName=orientation
+12-10 21:43:45.625  1429  1429 I ImeDefCache: ImeDefCache.clearCacheForLanguages():430 clearCacheForLanguages: languagesToClear=null, conditionName=orientation
+12-10 21:43:45.625  1429  1429 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():421 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-10 21:43:45.626  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2797 Clear cache for languages: null, changed=false
+12-10 21:43:45.626  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():748 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-10 21:43:45.627  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():878 update loading task with resetImplicitlyEnabledEntries is false
+12-10 21:43:45.627  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 21:43:45.628  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@1966834 in: DESTROYED
+12-10 21:43:45.628  4188  4188 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 21:43:45.629  1429  1429 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():900 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-10 21:43:45.635  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.changeCurrentInputMethodEntry():3006 Set current input method entry: source=UNSPECIFIED, entryChanged=false, enablePersist=true, ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=landscape_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:45.635  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.loadAdditionalImeDefsForCurrentEntry():3037 loadAdditionalImeDefsForCurrentEntry(): ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=landscape_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:45.635  1429  1630 I PerLanguageDataDownloader: PerLanguageDataDownloader.downloadDataInternal():168 downloading Data for en
+12-10 21:43:45.636  1429  1429 I InputMethodEntryManager: InputMethodEntryManager$6.onSuccess():3060 Success load additional ImeDefs, entryChanged=false, additionalImeDefsChanged=false, [obp{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={writing_helper_enable_by_word_revert=false, variant=qwerty, true=true, language=en-US, enable_number_row=true, device=phone, enable_number_row_in_password=true, enable_pk_simulator=false}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019351, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@a10aac8, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019288, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@bd5bd77, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=number_password, language=und-Latn-x-number-password, languageTag=und-Latn-x-number-password, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019289, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@ac61de4, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=phone_number, language=und-Latn-x-phone-number, languageTag=und-Latn-x-phone-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019385, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@f618102, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=date_time, language=und-Latn-x-date-time, languageTag=und-Latn-x-date-time, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132017753, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@b5eba13, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}]
+12-10 21:43:45.636  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.onSuccessLoadingAdditionalImeDefs():3136 Additional ImeDefs have been loaded, maybe notify entry change: false
+12-10 21:43:45.636  1429  1630 I ManifestedDataDownloader: ManifestedDataDownloader.download():67 downloading manifest https://www.gstatic.com/android/keyboard/modelpack/proactiveek/embedding_gemma/2025120304/en_manifest.json
+12-10 21:43:45.636  1429  1429 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-US, source: UNSPECIFIED
+12-10 21:43:45.640  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=false, keyboardContextChanged=false
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: No service published for: ethernet
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:176)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$169.createService(SystemServiceRegistry.java:2654)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2784)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:2297)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2450)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:991)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1849)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2830)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2804)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:558)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1372)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:2050)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(LoadedApk.java:0)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:1095)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:397)
+12-10 21:43:45.645  1045  1139 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+12-10 21:43:45.648  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2539 Skip the entry change as the input method entry is consider as not changed.
+12-10 21:43:45.648  1429  1429 W NotificationCenter: NotificationCenter$NotificationQueue.notifyPendingNotificationsOnExecutor():877 Heavy notify work detected on UI thread: [pcn->rhp] takes 24ms
+12-10 21:43:45.649  1429  1429 I DeviceModeModule: DeviceModeModule.calculateAndNotify():237 Device mode 'phone' from display metrics 'DisplayMetrics{density=0.0, width=1080, height=2400, scaledDensity=0.0, xdpi=420.0, ydpi=420.0}' or smallestScreenWidthDp: 411
+12-10 21:43:45.650  4188  4188 D ViewRootImpl: Skipping stats log for color mode
+12-10 21:43:45.651  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1170 changedMask : 20000480
+12-10 21:43:45.652  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.clearInputMethodServiceData():1125 clearInputMethodServiceData for configurationChange
+12-10 21:43:45.654  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory com.google.android.libraries.inputmethod.motioneventhandler.BasicMotionEventHandler
+12-10 21:43:45.654  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .motioneventhandler.BasicMotionEventHandler
+12-10 21:43:45.654  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .motioneventhandler.scrubmove.ScrubDeleteMotionEventHandler
+12-10 21:43:45.654  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .motioneventhandler.scrubmove.ScrubMoveMotionEventHandler
+12-10 21:43:45.654  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory com.google.android.libraries.inputmethod.motioneventhandler.BasicMotionEventHandler
+12-10 21:43:45.655  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .motioneventhandler.BasicMotionEventHandler
+12-10 21:43:45.655  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .libs.latin5.handler.LatinMotionEventHandler
+12-10 21:43:45.655  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .libs.latin5.handler.LatinPreemptiveDecodeHandler
+12-10 21:43:45.657  1138  1138 W SystemServiceRegistry: No service published for: personal_context
+12-10 21:43:45.658  1138  1138 W AmbientCueRepository: spoonBarOptedIn not found, default to enabled
+12-10 21:43:45.658  1138  1138 D LauncherAmbientCueVM: onUnfilteredActionsChange: []
+12-10 21:43:45.660  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .libs.latin5.handler.LatinGestureMotionEventHandler
+12-10 21:43:45.661  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .motioneventhandler.scrubmove.ScrubDeleteMotionEventHandler
+12-10 21:43:45.661  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .inlinesuggestion.InlineSuggestionScrubSpaceMotionEventHandler
+12-10 21:43:45.661  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():562 Created handler instance from HiltMotionEventHandlerFactory .motioneventhandler.scrubmove.ScrubMoveMotionEventHandler
+12-10 21:43:45.661  1429  1429 I MotionEventHandlerManager: MotionEventHandlerManager.newHandlerInstance():574 Created handler instance from reflection .libs.latin5.handler.LatinKeyboardLayoutHandler: com.google.android.apps.inputmethod.libs.latin5.handler.LatinKeyboardLayoutHandler@2368caf
+12-10 21:43:45.662  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.discardAllKeyboardViewAndInputView():1361 discardAllKeyboardViewAndInputView()
+12-10 21:43:45.664  1429  1429 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-10 21:43:45.665  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in hvy
+12-10 21:43:45.665  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in hvy.
+12-10 21:43:45.665  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in hvy
+12-10 21:43:45.666  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: PRE_ON_CREATE
+12-10 21:43:45.666  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in fhn
+12-10 21:43:45.666  4188  4188 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-10 21:43:45.666  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in fhn.
+12-10 21:43:45.666  1429  1903 I DownloadManager: DownloadManager.completeDownload():434 Download for __PEKB_manifest_pek_blocklist__en scheduled with params nzl[allowMetered=true, requireCharging=false, foreground=false, immediately=true, priority=0]
+12-10 21:43:45.666  1429  1903 I DownloadManager: DownloadManager.startDownload():518 start download of __PEKB_manifest_pek_blocklist__en
+12-10 21:43:45.666  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in fhn
+12-10 21:43:45.666  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in hyx
+12-10 21:43:45.666  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in hyx.
+12-10 21:43:45.666  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in hyx
+12-10 21:43:45.667  1429  1429 I WindowMetricsHelper: WindowMetricsHelper.predictAndNotify():121 Window metrics predicted by cache.
+12-10 21:43:45.667  1429  1903 I DownloadManager: DownloadManager$4.onSuccess():587 download for __PEKB_manifest_pek_blocklist__en is finished with files # rjf@d749362
+12-10 21:43:45.667  1429  1429 I DeviceModeModule: DeviceModeModule.calculateAndNotify():237 Device mode 'phone' from display metrics 'DisplayMetrics{density=0.0, width=2400, height=1080, scaledDensity=0.0, xdpi=420.0, ydpi=420.0}' or smallestScreenWidthDp: 411
+12-10 21:43:45.668  1429  1429 I GoogleInputMethodService: GoogleInputMethodService$8.onWindowMetricsChanged():835 windowMetrics: bounds() = Rect(0, 63 - 2400, 1080), insets() = Rect(0, 0 - 0, 126)
+12-10 21:43:45.668  1429  1429 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-10 21:43:45.668  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: CREATED
+12-10 21:43:45.668  4188  4188 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f
+12-10 21:43:45.670  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: STARTED
+12-10 21:43:45.670  4188  4188 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f
+12-10 21:43:45.671  1429  1768 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213994 -> 0_resource_name_obfuscated : WaitTime = 3 ms : RunTime = 2 ms
+12-10 21:43:45.671  1429  1768 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213997 -> 0_resource_name_obfuscated : WaitTime = 5 ms : RunTime = 0 ms
+12-10 21:43:45.672  1429  1769 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213998 -> 0_resource_name_obfuscated : WaitTime = 5 ms : RunTime = 1 ms
+12-10 21:43:45.673  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.initializeInputMethodServiceData():890 initializeInputMethodServiceData for ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=landscape_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:45.674  1429  1429 I Gm3ColorTokenStyleSheetProvider: Gm3ColorTokenStyleSheetProvider.isHigherContrastMode():326 Detected higher contrast mode: 72.432045
+12-10 21:43:45.674  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: RESUMED
+12-10 21:43:45.674  4188  4188 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f
+12-10 21:43:45.675  1429  1569 I ManifestedDataDownloader: ManifestedDataDownloader.checkVersionAndDownload():98 filegroup __PEKB_pek_blocklist__en with version 2025120304 is already downloaded
+12-10 21:43:45.679  1429  1429 I KeyboardThemeProvider: KeyboardThemeProvider.applyKeyboardTheme():27 Apply keyboard theme: theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_MODE=1,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LANDSCAPE,LIGHT_THEME=true,ORIENTATION=2,PHYSICAL_DIAGONAL=6.2061567,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-10 21:43:45.680  1138  1138 D AmbientCueRepository: connectToAce: connecting TO ACE and registering
+12-10 21:43:45.680  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.getAdditionalImeDefs():2453 getAdditionalImeDefs() called, flag enabled: false, isUserUnlocked: true
+12-10 21:43:45.680  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.getAdditionalImeDefs():2461 OptimizeAdditionalImeDefLoadingFlag disabled, retrieving additional ImeDefs synchronously for entry: ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=landscape_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:45.681  1429  1429 I InputBundle: InputBundle.prefetchKeyboard():669 prefetchKeyboard: prime
+12-10 21:43:45.681  1429  1429 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 21:43:45.681  1429  1429 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 21:43:45.681  1429  1429 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 21:43:45.683  1429  1569 I PerLanguageDataDownloader: PerLanguageDataDownloader$2.onSuccess():188 Data en downloaded with version 2025120304
+12-10 21:43:45.683  1429  1429 I KeyboardInterfacePrivate: IKeyboard.createKeyboard():67 Keyboard created from HiltKeyboardFactory: com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard
+12-10 21:43:45.683  1429  1429 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 21:43:45.683   712  1063 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:45.684  1138  1138 D AllAppsStore: setApps: apps.length=21
+12-10 21:43:45.684  1138  1138 D AllAppsStore: notifyUpdate: notifying listeners
+12-10 21:43:45.685  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-10 21:43:45.685  1429  1429 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 21:43:45.685  1429  1429 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-10 21:43:45.685  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Settings sectionName: S
+12-10 21:43:45.686  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Photos sectionName: P
+12-10 21:43:45.687  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Battery sectionName: B
+12-10 21:43:45.687  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-10 21:43:45.688  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gmail sectionName: G
+12-10 21:43:45.688  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 21:43:45.688  1429  1837 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: 2022081613
+12-10 21:43:45.688  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gemini sectionName: G
+12-10 21:43:45.690  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Drive sectionName: D
+12-10 21:43:45.690  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Clock sectionName: C
+12-10 21:43:45.691  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Contacts sectionName: C
+12-10 21:43:45.692  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Calendar sectionName: C
+12-10 21:43:45.692  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Maps sectionName: M
+12-10 21:43:45.692  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube Music sectionName: Y
+12-10 21:43:45.692  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube sectionName: Y
+12-10 21:43:45.693  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Google sectionName: G
+12-10 21:43:45.694  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Android System Intelligence sectionName: A
+12-10 21:43:45.694  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Digital Wellbeing sectionName: D
+12-10 21:43:45.695  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@6c1e7f
+12-10 21:43:45.696  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Conversations sectionName: C
+12-10 21:43:45.697  1138  1138 D TaskbarManager: createTaskbarUIControllerForRecentsViewContainer displayId=0 mPrimaryDisplayId=0
+12-10 21:43:45.698  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding rootView displayId=0
+12-10 21:43:45.698  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding root layout displayId=0
+12-10 21:43:45.703  1429  1770 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 21:43:45.706  4188  4188 D VRI[DetallePedidoActivity]: WindowInsets changed: 2400x1080 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 21:43:45.711  1138  1138 D PerDisplayTaskbarResource: onDisplayInfoChanged: Rotation changed displayId=0
+12-10 21:43:45.711  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay displayId=0
+12-10 21:43:45.711  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: getting device profile displayId=0
+12-10 21:43:45.712  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: destroying taskbar displayId=0
+12-10 21:43:45.712  1138  1138 D PerDisplayTaskbarResource: destroyTaskbarForDisplay displayId=0
+12-10 21:43:45.712  1138  1138 D CueBarController: CuebarController destroy
+12-10 21:43:45.712  1138  1138 D TaskbarOverlayController: onDestroy: 	at com.android.launcher3.taskbar.PerDisplayTaskbarResource.destroyTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:407)
+12-10 21:43:45.712  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl.recreateTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:167)
+12-10 21:43:45.712  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl$$ExternalSyntheticLambda29.accept(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:76)
+12-10 21:43:45.713  1138  1138 D TaskbarOverlayController: onDestroy: Was window already present? false
+12-10 21:43:45.713  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: isTaskbarEnabled=true [dp != null]=true mUserUnlocked=true dp.isTaskbarPresent=false isTaskbarEnabled=true displayExists=true displayId=0
+12-10 21:43:45.713  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: creating taskbar displayId=0
+12-10 21:43:45.718  1429  1837 I SP      : Syncing emoticon_content_description (2022081613) with slices: [7a635888cb828dfa2fc744b7b9b50f04], metadata: false
+12-10 21:43:45.724  1138  1138 W SystemServiceRegistry: No service published for: personal_context
+12-10 21:43:45.725  1138  1138 W AmbientCueRepository: spoonBarOptedIn not found, default to enabled
+12-10 21:43:45.727  1138  1138 D LauncherAmbientCueVM: onUnfilteredActionsChange: []
+12-10 21:43:45.732  1138  1138 D AmbientCueRepository: connectToAce: connecting TO ACE and registering
+12-10 21:43:45.733  1429  1770 W LatinCommonMetricsProcessor: LatinCommonMetricsProcessor.processInputMethodEntryChanged():2568 The new entry is equal to the old entry
+12-10 21:43:45.739  1138  1138 D AllAppsStore: setApps: apps.length=21
+12-10 21:43:45.739  1138  1138 D AllAppsStore: notifyUpdate: notifying listeners
+12-10 21:43:45.740  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Settings sectionName: S
+12-10 21:43:45.741  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Photos sectionName: P
+12-10 21:43:45.741  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Battery sectionName: B
+12-10 21:43:45.743  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-10 21:43:45.744  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gmail sectionName: G
+12-10 21:43:45.744  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gemini sectionName: G
+12-10 21:43:45.746  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Drive sectionName: D
+12-10 21:43:45.746  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Clock sectionName: C
+12-10 21:43:45.747  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Contacts sectionName: C
+12-10 21:43:45.748  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Calendar sectionName: C
+12-10 21:43:45.748  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Maps sectionName: M
+12-10 21:43:45.750  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube Music sectionName: Y
+12-10 21:43:45.750  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube sectionName: Y
+12-10 21:43:45.751  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Google sectionName: G
+12-10 21:43:45.751  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Android System Intelligence sectionName: A
+12-10 21:43:45.751  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Digital Wellbeing sectionName: D
+12-10 21:43:45.752  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Conversations sectionName: C
+12-10 21:43:45.755  1138  1138 D TaskbarManager: createTaskbarUIControllerForRecentsViewContainer displayId=0 mPrimaryDisplayId=0
+12-10 21:43:45.756  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding rootView displayId=0
+12-10 21:43:45.756  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding root layout displayId=0
+12-10 21:43:45.760  4188  4188 I Surface : Creating surface for consumer unnamed-4188-52 with slotExpansion=1 for 64 slots
+12-10 21:43:45.760  1138  1138 D BubbleBarView: BubbleBar RTL properties changed, new layoutDirection=0 previous layoutDirection=-1
+12-10 21:43:45.760  4188  4188 I Surface : Creating surface for consumer VRI[DetallePedidoActivity]#52(BLAST Consumer)52 with slotExpansion=1 for 64 slots
+12-10 21:43:45.780  1429  1837 I SP      : Sync for emoticon_content_description succeeded in 72 ms: no changes
+12-10 21:43:45.780  1429  1837 I SP      : GC for 'emoticon_content_description' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-10 21:43:45.834   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.909  1108  1250 D SatelliteController: isInCarrierRoamingNbIotNtn: satellite is disabled
+12-10 21:43:45.909  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-10 21:43:45.909  1108  1250 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 21:43:45.909  1108  1250 V SatelliteController: satelliteConfigParser is not ready
+12-10 21:43:45.909  1108  1250 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 21:43:45.909  1108  1250 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-10 21:43:45.909  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-10 21:43:45.909  1108  1250 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 21:43:45.909  1108  1250 V SatelliteController: satelliteConfigParser is not ready
+12-10 21:43:45.909  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-10 21:43:45.910  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-10 21:43:45.910  1108  1250 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 21:43:45.910  1108  1250 V SatelliteController: satelliteConfigParser is not ready
+12-10 21:43:45.910  1108  1250 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 21:43:45.911  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectType: Checking connect type from PLMN config for subId: 1
+12-10 21:43:45.911  1108  1250 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 21:43:45.911  1108  1250 V SatelliteController: satelliteConfigParser is not ready
+12-10 21:43:45.911  1108  1250 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 21:43:45.912  1108  1250 D SatelliteController: getSatellitePerPlmnConfiguration: invalid subId or not supported via carrier.
+12-10 21:43:45.912  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectType: config: null
+12-10 21:43:45.912  1108  1250 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 21:43:45.912  1108  1250 V SatelliteController: satelliteConfigParser is not ready
+12-10 21:43:45.912  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectTypeViaConfigUpdater: return null (satelliteConfig is null)
+12-10 21:43:45.913  1108  1250 D SatelliteController: getCarrierRoamingNtnConnectType: Falling back to global carrier config connect type: 0
+12-10 21:43:45.913  1108  1250 D TelephonyConfigUpdateInstallReceiver: getConfigParser: domain=satellite
+12-10 21:43:45.913  1108  1250 V SatelliteController: satelliteConfigParser is not ready
+12-10 21:43:45.913  1108  1250 D SatelliteController: isSatelliteAttachSupportedViaConfigupdater: return null (satelliteConfig is null)
+12-10 21:43:45.935   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.953   712   841 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:45.955  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 21:43:45.955  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 21:43:45.959  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 21:43:45.960  1429  1429 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-10 21:43:45.960  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 21:43:45.974   533   557 I RanchuHwc: logCompositionFallbackIfChanged: layer 231 CompositionType fallback from 3 to 1
+12-10 21:43:45.975   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:45.986   987   987 D SsCardRecyclerViewAdapter: Updating Smartspace targets to targets for Lockscreen
+12-10 21:43:45.992   987   987 D SsCardRecyclerViewAdapter: Updating Smartspace targets to targets for Lockscreen
+12-10 21:43:45.993   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:45.994   987   987 E DateSmartspaceView: No tap action can be set up
+12-10 21:43:45.996   987   987 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@5a56777
+12-10 21:43:45.996   987   987 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@5a56777
+12-10 21:43:45.997   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:45.999   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.001   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:46.002   987   987 E DateSmartspaceView: No tap action can be set up
+12-10 21:43:46.003   987   987 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@5a56777
+12-10 21:43:46.007   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:46.008   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.011   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:46.014  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:46.014  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:46.014  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:46.014  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:46.014  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:46.015  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:46.015  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:46.015  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:46.015  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:46.016  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:46.018  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:46.019  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:46.023   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.030   712   881 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-10 21:43:46.031  1138  1138 D LauncherAmbientCueVM: Debounced empty action: updating state
+12-10 21:43:46.034  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:46.034  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:46.034  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:46.034  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:46.034  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:46.034  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:46.034  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:46.034  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:46.034  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:46.035  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:46.035  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:46.036  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:46.040   533   557 I RanchuHwc: logCompositionFallbackIfChanged: layer 235 CompositionType fallback from 3 to 1
+12-10 21:43:46.040   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.040   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.040   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.040   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.044  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:46.045   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.045  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:46.045  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:46.045  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:46.047  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:46.048  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:46.048  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:46.048  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:46.048  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:46.050  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:46.051  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:46.052  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:46.059   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.059   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.059   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.059   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.074   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.074   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.074   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.090   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.090   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.091   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.108   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.108   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.108   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.124   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.124   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.124   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.140   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.140   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.140   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.145   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.157   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.157   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.157   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.174   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.174   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.175   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.191   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.191   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.191   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.208   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.208   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.208   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.224   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.224   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.224   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.249   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.351   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.452   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.630   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.679   564  1160 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x789ffb034b10) with descriptor: '(not cached)'
+12-10 21:43:46.718   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.718   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.718   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:46.723   712   738 I Surface : Creating surface for consumer unnamed-712-25 with slotExpansion=1 for 64 slots
+12-10 21:43:46.723   712   738 I Surface : Creating surface for consumer ImageReader-2400x1080f1m1-712-25 with slotExpansion=1 for 64 slots
+12-10 21:43:46.724   712   738 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-10 21:43:46.736   712   738 E ConsumerBase: [ImageReader-2400x1080f1m1-712-25] abandonLocked: ConsumerBase is abandoned!
+12-10 21:43:46.739   712   738 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 21:43:46.740   712   738 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 21:43:46.747   987   987 I NoBackGesture: Config changed: newConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.285 fontWeightAdjustment=0} lastReportedConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w914dp h411dp 420dpi nrml long compactNeeded land finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 2400, 1080) mAppBounds=Rect(0, 0 - 2400, 1080) mMaxBounds=Rect(0, 0 - 2400, 1080) mDisplayRotation=ROTATION_90 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_90} s.219 fontWeightAdjustment=0}
+12-10 21:43:46.748   987   987 I NoBackGesture: NavbarController: newConfig={1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.285 fontWeightAdjustment=0} mTaskbarDelegate initialized=true willApplyConfigToNavbars=false navBarCount=0
+12-10 21:43:46.748  1429  1429 I AppBase : AppBase.onConfigurationChanged():291 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.276 fontWeightAdjustment=0}
+12-10 21:43:46.748   712   738 I InputManager-JNI: Viewport [0] to add: local:4619827259835644672, isActive: true
+12-10 21:43:46.750   712   831 I InputReader: Reconfiguring input devices, changes=DISPLAY_INFO
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_11' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: PAUSED
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_10' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_9' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_8' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750  4188  4188 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_7' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_6' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_5' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_4' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_3' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750   712   831 I InputReader: Touch device 'virtio_input_multi_touch_2' could not query the properties of its associated display.  The device will be inoperable until the display size becomes available.
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.223 fontWeightAdjustment=0} displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: | configDiff={} displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: isTaskbarEnabled()=True displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: onConfigurationChanged: call recreateTaskbars displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: getting device profile displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: destroying taskbar displayId=0
+12-10 21:43:46.750  1138  1138 D PerDisplayTaskbarResource: destroyTaskbarForDisplay displayId=0
+12-10 21:43:46.752  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1139 onConfigurationChanged() : NewConfig = {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.223 fontWeightAdjustment=0}
+12-10 21:43:46.752   712  1063 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@3bb8f1b2 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 21:43:46.752   987   987 D ShadeStateTraceLogger: New configuration change from Shade window. smallestScreenWidthDp: 411, densityDpi: 420
+12-10 21:43:46.752  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1140 device real metrics: DisplayMetrics{density=2.625, width=1080, height=2400, scaledDensity=2.625, xdpi=420.0, ydpi=420.0}
+12-10 21:43:46.753  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1148 Maybe update OEM display config because of configuration change
+12-10 21:43:46.753  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.notifyCurrentInputMethodEntryOnContextChanged():557 notifyCurrentInputMethodEntryOnContextChanged()
+12-10 21:43:46.753  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.notifyCurrentInputMethodEntryOnContextChanged():574 Notify current input method entry changed on context change
+12-10 21:43:46.755  1138  1138 D CueBarController: CuebarController destroy
+12-10 21:43:46.755  1429  1429 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-US, source: UNSPECIFIED
+12-10 21:43:46.759  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: STOPPED
+12-10 21:43:46.759  4188  4188 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f
+12-10 21:43:46.759  1138  1138 D TaskbarOverlayController: onDestroy: 	at com.android.launcher3.taskbar.PerDisplayTaskbarResource.destroyTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:407)
+12-10 21:43:46.759  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl.recreateTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:167)
+12-10 21:43:46.759  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl$$ExternalSyntheticLambda24.invoke(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:45)
+12-10 21:43:46.759  1138  1138 D TaskbarOverlayController: onDestroy: Was window already present? false
+12-10 21:43:46.759  1429  1429 I KeyboardContextProvider: KeyboardContextProvider$KeyboardContextCache.createKeyboardContext():173 createKeyboardContext(): en-US, man@8594087(com.android.inputmethod.latin.LatinIME@582eac4), {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-10 21:43:46.759  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: isTaskbarEnabled=true [dp != null]=true mUserUnlocked=true dp.isTaskbarPresent=false isTaskbarEnabled=true displayExists=true displayId=0
+12-10 21:43:46.759  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=false, keyboardContextChanged=true
+12-10 21:43:46.759  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: creating taskbar displayId=0
+12-10 21:43:46.759  1429  1429 I KeyboardContextProvider: KeyboardContextProvider.setBaseContextAndInvalidKeyboardContextCache():88 setBaseContextAndInvalidKeyboardContextCache(): com.android.inputmethod.latin.LatinIME@582eac4
+12-10 21:43:46.760  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2786 resetLanguages(): languages=null, conditionName=orientation
+12-10 21:43:46.760  1429  1429 I ImeDefCache: ImeDefCache.clearCacheForLanguages():430 clearCacheForLanguages: languagesToClear=null, conditionName=orientation
+12-10 21:43:46.760  1429  1429 I AdditionalImeDefCache: AdditionalImeDefCache.clearAdditionalImeDefsForCondition():421 clearAdditionalImeDefsForCondition() clear additional ImeDefs: []
+12-10 21:43:46.760  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.resetLanguages():2797 Clear cache for languages: null, changed=false
+12-10 21:43:46.761  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.startLoadingInputMethodEntrySettings():748 Start loading input method entry settings: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}]
+12-10 21:43:46.762  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.updateInputMethodEntrySettingsLoadingTask():878 update loading task with resetImplicitlyEnabledEntries is false
+12-10 21:43:46.762  1429  1429 I InputMethodEntryManager: InputMethodEntryManager$4.onSuccess():900 Success load entries: [LanguageTagVariantTuple{languageTag=en-US, variant=qwerty}], resetImplicitlyEnabledEntries=false, initialized=true
+12-10 21:43:46.764  1429  1837 I SP      : Registering emoticon_content_description.2022081613, url: https://www.gstatic.com/android/keyboard/emoticon_content_desc/202208161305/superpacks_manifest.json, constraints: W:*:*:*, flags: bg, requested: 2022081613, current: 2022081613
+12-10 21:43:46.766  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.changeCurrentInputMethodEntry():3006 Set current input method entry: source=UNSPECIFIED, entryChanged=false, enablePersist=true, ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:46.766  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.loadAdditionalImeDefsForCurrentEntry():3037 loadAdditionalImeDefsForCurrentEntry(): ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:46.766  1429  1429 I InputMethodEntryManager: InputMethodEntryManager$6.onSuccess():3060 Success load additional ImeDefs, entryChanged=false, additionalImeDefsChanged=false, [obp{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={writing_helper_enable_by_word_revert=false, variant=qwerty, true=true, language=en-US, enable_number_row=true, device=phone, enable_number_row_in_password=true, enable_pk_simulator=false}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019351, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@a10aac8, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019288, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@bd5bd77, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=number_password, language=und-Latn-x-number-password, languageTag=und-Latn-x-number-password, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019289, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@ac61de4, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=phone_number, language=und-Latn-x-phone-number, languageTag=und-Latn-x-phone-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019385, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@f618102, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}, obp{stringId=date_time, language=und-Latn-x-date-time, languageTag=und-Latn-x-date-time, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132017753, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@dd97611, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@b5eba13, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}]
+12-10 21:43:46.767  1429  1569 I PerLanguageDataDownloader: PerLanguageDataDownloader.downloadDataInternal():168 downloading Data for en
+12-10 21:43:46.767  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.onSuccessLoadingAdditionalImeDefs():3136 Additional ImeDefs have been loaded, maybe notify entry change: false
+12-10 21:43:46.767  1429  1569 I ManifestedDataDownloader: ManifestedDataDownloader.download():67 downloading manifest https://www.gstatic.com/android/keyboard/modelpack/proactiveek/embedding_gemma/2025120304/en_manifest.json
+12-10 21:43:46.767  1429  1429 I SystemSubtypesReportModule: SystemSubtypesReportModule$2.onCurrentInputMethodEntryChanged():150 entry: en-US, source: UNSPECIFIED
+12-10 21:43:46.768  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 21:43:46.769  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2521 onCurrentInputMethodEntryChanged(): imeDefsChanged=false, entryLanguageVariantChanged=false, keyboardContextChanged=false
+12-10 21:43:46.770  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@d11338f in: DESTROYED
+12-10 21:43:46.770  4188  4188 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 21:43:46.772  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onCurrentInputMethodEntryChanged():2539 Skip the entry change as the input method entry is consider as not changed.
+12-10 21:43:46.775  1429  1429 I DeviceModeModule: DeviceModeModule.calculateAndNotify():237 Device mode 'phone' from display metrics 'DisplayMetrics{density=0.0, width=2400, height=1080, scaledDensity=0.0, xdpi=420.0, ydpi=420.0}' or smallestScreenWidthDp: 411
+12-10 21:43:46.776  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onConfigurationChanged():1170 changedMask : 20000480
+12-10 21:43:46.776  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.clearInputMethodServiceData():1125 clearInputMethodServiceData for configurationChange
+12-10 21:43:46.776  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.discardAllKeyboardViewAndInputView():1361 discardAllKeyboardViewAndInputView()
+12-10 21:43:46.776  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in hvy
+12-10 21:43:46.776  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in hvy.
+12-10 21:43:46.776  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in hvy
+12-10 21:43:46.777  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in fhn
+12-10 21:43:46.777  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in fhn.
+12-10 21:43:46.777  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in fhn
+12-10 21:43:46.777  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.maybeDestroyExistingKeyboardGroupManager():536 Destroy existing keyboard group manager in hyx
+12-10 21:43:46.778  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension$3.onSuccess():556 KeyboardGroupManager destroyed in hyx.
+12-10 21:43:46.778  1429  1429 I AbstractOpenableExtension: AbstractOpenableExtension.createKeyboardGroupManagerListenableFuture():121 Create keyboard group manager listenable future in hyx
+12-10 21:43:46.778  1429  1429 I WindowMetricsHelper: WindowMetricsHelper.predictAndNotify():121 Window metrics predicted by cache.
+12-10 21:43:46.778  1429  1429 I DeviceModeModule: DeviceModeModule.calculateAndNotify():237 Device mode 'phone' from display metrics 'DisplayMetrics{density=0.0, width=1080, height=2400, scaledDensity=0.0, xdpi=420.0, ydpi=420.0}' or smallestScreenWidthDp: 411
+12-10 21:43:46.779  1429  1429 I GoogleInputMethodService: GoogleInputMethodService$8.onWindowMetricsChanged():835 windowMetrics: bounds() = Rect(0, 63 - 1080, 2400), insets() = Rect(0, 0 - 0, 126)
+12-10 21:43:46.779  1429  1429 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-10 21:43:46.782  1429  1769 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213994 -> 0_resource_name_obfuscated : WaitTime = 6 ms : RunTime = 0 ms
+12-10 21:43:46.783  1429  1837 I SP      : Syncing emoticon_content_description (2022081613) with slices: [7a635888cb828dfa2fc744b7b9b50f04], metadata: false
+12-10 21:43:46.784  1429  1771 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213998 -> 0_resource_name_obfuscated : WaitTime = 5 ms : RunTime = 1 ms
+12-10 21:43:46.784  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.initializeInputMethodServiceData():890 initializeInputMethodServiceData for ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:46.784  4188  4188 D ViewRootImpl: Skipping stats log for color mode
+12-10 21:43:46.784  1429  1429 I Gm3ColorTokenStyleSheetProvider: Gm3ColorTokenStyleSheetProvider.isHigherContrastMode():326 Detected higher contrast mode: 72.432045
+12-10 21:43:46.787  1429  1768 I KeyboardGroupDefParser: KeyboardGroupDefParser.parseKeyboardGroupDef():73 parseKeyboardGroupDef() 2132213997 -> 0_resource_name_obfuscated : WaitTime = 8 ms : RunTime = 1 ms
+12-10 21:43:46.787  1429  1429 I KeyboardThemeProvider: KeyboardThemeProvider.applyKeyboardTheme():27 Apply keyboard theme: theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-10 21:43:46.787  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.getAdditionalImeDefs():2453 getAdditionalImeDefs() called, flag enabled: false, isUserUnlocked: true
+12-10 21:43:46.787  1429  1429 I InputMethodEntryManager: InputMethodEntryManager.getAdditionalImeDefs():2461 OptimizeAdditionalImeDefLoadingFlag disabled, retrieving additional ImeDefs synchronously for entry: ngl{languageTag=en-US, variant=qwerty, hasLocalizedResources=true, conditionCacheKey=_android_software_xr_api_spatial=false_app_first_start_timestamp=1795546209204_cache_additional_ime_defs_for_condition_change=false_cache_ime_defs_for_condition_change=false_deprecate_long_press_space_for_ime_picker=false_device=phone_device_size=default_enable_more_candidates_view_for_multilingual=false_enable_number_row=false_enable_number_row_in_password=true_enable_pk_simulator=false_enable_pk_simulator_setting=false_enable_preemptive_decode=true_enable_scrub_move=true_enable_secondary_digits=true_enable_secondary_symbols=false_expressions=normal_four_or_more_letter_rows=false_free_cursor=false_free_cursor_spacebar_popup=false_keyboard_font_size_setting=_keyboard_mode=normal_language=en-US_layout_9key_split=false_orientation=portrait_physical_keyboard=qwerty_pk_simulator_vk_ready=false_pref_enable_flick_symbols=false_rtl_layout=false_show_comma_key=true_show_period_key=true_show_secondary_digits=true_show_suggestion_strip=true_show_suggestions=true_split_with_duplicate_keys=true_true=true_variant=qwerty_writing_helper_enable_by_word_revert=false, imeDef.stringId=ime_english_united_states, imeDef.className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, imeDef.languageTag=en-US}
+12-10 21:43:46.787  1429  1429 I InputBundle: InputBundle.prefetchKeyboard():669 prefetchKeyboard: prime
+12-10 21:43:46.787  1429  1429 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 21:43:46.787  1429  1429 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 21:43:46.788  1429  1429 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-10 21:43:46.788  1429  1429 I KeyboardInterfacePrivate: IKeyboard.createKeyboard():67 Keyboard created from HiltKeyboardFactory: com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard
+12-10 21:43:46.788  1429  1429 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: und-Latn-x-number, number
+12-10 21:43:46.791  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-10 21:43:46.791  1429  1429 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-10 21:43:46.792  1429  1429 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-10 21:43:46.793  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: PRE_ON_CREATE
+12-10 21:43:46.793  4188  4188 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-10 21:43:46.794  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 21:43:46.795   712  1063 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:46.798  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: CREATED
+12-10 21:43:46.798  4188  4188 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6
+12-10 21:43:46.799  1429  1429 W PrimesLoggerHolder: FrameMetricServiceImpl.start():170 measurement already started: MeasurementKey{rawStringEventName=null, noPiiEventName=OnConfigurationChanged, isActivity=false}
+12-10 21:43:46.799  1138  1138 W SystemServiceRegistry: No service published for: personal_context
+12-10 21:43:46.800  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: STARTED
+12-10 21:43:46.800  4188  4188 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6
+12-10 21:43:46.801  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: RESUMED
+12-10 21:43:46.801  4188  4188 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6
+12-10 21:43:46.802  1138  1138 W AmbientCueRepository: spoonBarOptedIn not found, default to enabled
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: No service published for: ethernet
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.ServiceManager.getServiceOrThrow(ServiceManager.java:176)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$169.createService(SystemServiceRegistry.java:2654)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry$CachedServiceFetcher.getService(SystemServiceRegistry.java:2784)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.SystemServiceRegistry.getSystemService(SystemServiceRegistry.java:2297)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.ContextImpl.getSystemService(ContextImpl.java:2450)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.content.ContextWrapper.getSystemService(ContextWrapper.java:991)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.isEthernetSupported(Tethering.java:1849)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.makeSupportedDownstreams(Tethering.java:2830)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateSupportedDownstreams(Tethering.java:2804)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.updateConfiguration(Tethering.java:558)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering.-$$Nest$mupdateConfiguration(Tethering.java:0)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at com.android.networkstack.tethering.Tethering$StateReceiver.onReceive(Tethering.java:1372)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.lambda$getRunnable$0(LoadedApk.java:2050)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args.$r8$lambda$mcNAAl1SQ4MyJPyDg8TJ2x2h0Rk(LoadedApk.java:0)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.Handler.handleCallback(Handler.java:1095)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.Looper.loop(Looper.java:397)
+12-10 21:43:46.803  1045  1139 E SystemServiceRegistry: 	at android.os.HandlerThread.run(HandlerThread.java:139)
+12-10 21:43:46.806  1138  1138 D LauncherAmbientCueVM: onUnfilteredActionsChange: []
+12-10 21:43:46.811   712  1978 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:46.814   987  1147 I Surface : Creating surface for consumer unnamed-987-50 with slotExpansion=1 for 64 slots
+12-10 21:43:46.815  1138  1138 D AmbientCueRepository: connectToAce: connecting TO ACE and registering
+12-10 21:43:46.815   987  1147 I Surface : Creating surface for consumer VRI[test]#48(BLAST Consumer)48 with slotExpansion=1 for 64 slots
+12-10 21:43:46.819  1138  1138 D AllAppsStore: setApps: apps.length=21
+12-10 21:43:46.819  1138  1138 D AllAppsStore: notifyUpdate: notifying listeners
+12-10 21:43:46.822  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Settings sectionName: S
+12-10 21:43:46.822  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Photos sectionName: P
+12-10 21:43:46.823  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Battery sectionName: B
+12-10 21:43:46.823  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-10 21:43:46.823  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gmail sectionName: G
+12-10 21:43:46.823  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gemini sectionName: G
+12-10 21:43:46.823  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Drive sectionName: D
+12-10 21:43:46.823  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Clock sectionName: C
+12-10 21:43:46.824  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Contacts sectionName: C
+12-10 21:43:46.824  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Calendar sectionName: C
+12-10 21:43:46.824  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Maps sectionName: M
+12-10 21:43:46.824  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube Music sectionName: Y
+12-10 21:43:46.824  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube sectionName: Y
+12-10 21:43:46.824  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Google sectionName: G
+12-10 21:43:46.825  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Android System Intelligence sectionName: A
+12-10 21:43:46.825  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Digital Wellbeing sectionName: D
+12-10 21:43:46.825  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Conversations sectionName: C
+12-10 21:43:46.828  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: PAUSED
+12-10 21:43:46.828  4188  4188 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6
+12-10 21:43:46.829  1429  1903 I DownloadManager: DownloadManager.completeDownload():434 Download for __PEKB_manifest_pek_blocklist__en scheduled with params nzl[allowMetered=true, requireCharging=false, foreground=false, immediately=true, priority=0]
+12-10 21:43:46.829  1429  1770 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-10 21:43:46.829  1429  1903 I DownloadManager: DownloadManager.startDownload():518 start download of __PEKB_manifest_pek_blocklist__en
+12-10 21:43:46.830  1138  1138 D TaskbarManager: createTaskbarUIControllerForRecentsViewContainer displayId=0 mPrimaryDisplayId=0
+12-10 21:43:46.831  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding rootView displayId=0
+12-10 21:43:46.831  1429  1903 I DownloadManager: DownloadManager$4.onSuccess():587 download for __PEKB_manifest_pek_blocklist__en is finished with files # rjf@d749362
+12-10 21:43:46.831  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding root layout displayId=0
+12-10 21:43:46.836  4311  4337 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-10 21:43:46.837  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@29c1994
+12-10 21:43:46.838  4311  4337 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-10 21:43:46.869  1429  1770 W LatinCommonMetricsProcessor: LatinCommonMetricsProcessor.processInputMethodEntryChanged():2568 The new entry is equal to the old entry
+12-10 21:43:46.872  1138  1138 D PerDisplayTaskbarResource: onDisplayInfoChanged: Rotation changed displayId=0
+12-10 21:43:46.872  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay displayId=0
+12-10 21:43:46.872  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: getting device profile displayId=0
+12-10 21:43:46.875  4188  4188 D VRI[DetallePedidoActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 21:43:46.875  1429  1573 I ManifestedDataDownloader: ManifestedDataDownloader.checkVersionAndDownload():98 filegroup __PEKB_pek_blocklist__en with version 2025120304 is already downloaded
+12-10 21:43:46.876  1429  1573 I PerLanguageDataDownloader: PerLanguageDataDownloader$2.onSuccess():188 Data en downloaded with version 2025120304
+12-10 21:43:46.880  4311  4337 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 21:43:46.872  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: destroying taskbar displayId=0
+12-10 21:43:46.882  1138  1138 D PerDisplayTaskbarResource: destroyTaskbarForDisplay displayId=0
+12-10 21:43:46.890  4311  4337 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 21:43:46.890  4311  4337 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 21:43:46.902  1138  1138 D CueBarController: CuebarController destroy
+12-10 21:43:46.903  1138  1138 D TaskbarOverlayController: onDestroy: 	at com.android.launcher3.taskbar.PerDisplayTaskbarResource.destroyTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:407)
+12-10 21:43:46.903  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl.recreateTaskbarForDisplay(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:167)
+12-10 21:43:46.903  1138  1138 D TaskbarOverlayController: 	at com.android.launcher3.taskbar.TaskbarManagerImpl$$ExternalSyntheticLambda29.accept(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:76)
+12-10 21:43:46.903  1138  1138 D TaskbarOverlayController: onDestroy: Was window already present? false
+12-10 21:43:46.903  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: isTaskbarEnabled=true [dp != null]=true mUserUnlocked=true dp.isTaskbarPresent=false isTaskbarEnabled=true displayExists=true displayId=0
+12-10 21:43:46.903  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: creating taskbar displayId=0
+12-10 21:43:46.930  1429  1837 I SP      : Sync for emoticon_content_description succeeded in 157 ms: no changes
+12-10 21:43:46.932  1429  1837 I SP      : GC for 'emoticon_content_description' (10) with ttl of 0 ms took 0 ms (0/0/0)
+12-10 21:43:46.946  1138  1138 W SystemServiceRegistry: No service published for: personal_context
+12-10 21:43:46.946  1138  1138 W AmbientCueRepository: spoonBarOptedIn not found, default to enabled
+12-10 21:43:46.947  1138  1138 D LauncherAmbientCueVM: onUnfilteredActionsChange: []
+12-10 21:43:46.962  4188  4188 I Surface : Creating surface for consumer unnamed-4188-53 with slotExpansion=1 for 64 slots
+12-10 21:43:46.963  4188  4188 I Surface : Creating surface for consumer VRI[DetallePedidoActivity]#53(BLAST Consumer)53 with slotExpansion=1 for 64 slots
+12-10 21:43:46.966  1138  1197 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=31382] null, [id=248 windowingMode=1 user=0 lastActiveTime=195810] null, [id=249 windowingMode=1 user=0 lastActiveTime=195879] null]
+12-10 21:43:46.967  1138  1138 D AmbientCueRepository: connectToAce: connecting TO ACE and registering
+12-10 21:43:46.968  1138  1138 D AllAppsStore: setApps: apps.length=21
+12-10 21:43:46.968  1138  1138 D AllAppsStore: notifyUpdate: notifying listeners
+12-10 21:43:46.970  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Settings sectionName: S
+12-10 21:43:46.970  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Photos sectionName: P
+12-10 21:43:46.970  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Battery sectionName: B
+12-10 21:43:46.971  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Chrome sectionName: C
+12-10 21:43:46.971  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gmail sectionName: G
+12-10 21:43:46.978  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Gemini sectionName: G
+12-10 21:43:46.978  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Drive sectionName: D
+12-10 21:43:46.978  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Clock sectionName: C
+12-10 21:43:46.982  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Contacts sectionName: C
+12-10 21:43:46.983  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Calendar sectionName: C
+12-10 21:43:46.984  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Maps sectionName: M
+12-10 21:43:46.984  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube Music sectionName: Y
+12-10 21:43:46.984  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: YouTube sectionName: Y
+12-10 21:43:46.985  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Google sectionName: G
+12-10 21:43:46.985  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Android System Intelligence sectionName: A
+12-10 21:43:46.986  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Digital Wellbeing sectionName: D
+12-10 21:43:46.986  1138  1138 D AlphabeticIndexCompat: computeSectionName: cs: Conversations sectionName: C
+12-10 21:43:46.987  1138  1138 D TaskbarManager: createTaskbarUIControllerForRecentsViewContainer displayId=0 mPrimaryDisplayId=0
+12-10 21:43:46.987  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding rootView displayId=0
+12-10 21:43:46.990  1138  1138 D PerDisplayTaskbarResource: recreateTaskbarForDisplay: adding root layout displayId=0
+12-10 21:43:46.997  1138  1138 D BubbleBarView: BubbleBar RTL properties changed, new layoutDirection=0 previous layoutDirection=-1
+12-10 21:43:47.024   533   557 I RanchuHwc: logCompositionFallbackIfChanged: layer 237 CompositionType fallback from 3 to 1
+12-10 21:43:47.025   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.030   712  1991 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:47.035   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.046  4311  4311 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@c83d893
+12-10 21:43:47.046  4311  4311 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-10 21:43:47.054  4311  4311 I Surface : Creating surface for consumer unnamed-4311-22 with slotExpansion=1 for 64 slots
+12-10 21:43:47.054  4311  4311 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#22(BLAST Consumer)22 with slotExpansion=1 for 64 slots
+12-10 21:43:47.069   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.103   533   557 I RanchuHwc: logCompositionFallbackIfChanged: layer 239 CompositionType fallback from 3 to 1
+12-10 21:43:47.104   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.104   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.143   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.174   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.191   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.200  1138  1138 D RecentsView: onTaskDisplayChanged: 249, new displayId = 0
+12-10 21:43:47.202  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.203  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.207   712   735 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +446ms
+12-10 21:43:47.209   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.210   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.211  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.211  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.203   987  1043 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-10 21:43:47.235  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.236  1138  1138 D ViewRootImpl: Skipping stats log for color mode
+12-10 21:43:47.238  1138  1138 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-10 21:43:47.239  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-10 21:43:47.240   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.240   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.240  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-10 21:43:47.241  1138  1138 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 21:43:47.249   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.250   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.256  1138  1138 I Surface : Creating surface for consumer unnamed-1138-65 with slotExpansion=1 for 64 slots
+12-10 21:43:47.257  1138  1138 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#26(BLAST Consumer)26 with slotExpansion=1 for 64 slots
+12-10 21:43:47.257   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.257   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.262  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.262  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.262  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.262  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.262  1138  1138 I SsBaseTemplateCard: Secondary card pane is null
+12-10 21:43:47.264  1138  1138 D BaseDepthController: setSurface:
+12-10 21:43:47.264  1138  1138 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 21:43:47.264  1138  1138 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1398)/@0x268030a
+12-10 21:43:47.264  1138  1138 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1398)/@0x268030a applyImmediately: false
+12-10 21:43:47.265  1138  1138 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{af2877b V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{2ad5998 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-10 21:43:47.270   987  1277 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@f6b43cd
+12-10 21:43:47.279   987  1277 D WallpaperService: onSurfaceChanged(android.service.wallpaper.WallpaperService$Engine$1@e2b9564, 2, 922, 1024): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@f6b43cd
+12-10 21:43:47.279   987  1277 D WallpaperService: onSurfaceRedrawNeeded(android.service.wallpaper.WallpaperService$Engine$1@e2b9564): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@f6b43cd
+12-10 21:43:47.280  4188  4188 D VRI[DetallePedidoActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 21:43:47.340  1138  1197 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=31382] null, [id=248 windowingMode=1 user=0 lastActiveTime=195810] null, [id=249 windowingMode=1 user=0 lastActiveTime=196250] null]
+12-10 21:43:47.348  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-10 21:43:47.348  1138  1138 D StatsLog: LAUNCHER_ONRESUME
+12-10 21:43:47.348  1138  1138 D LauncherAmbientCueVM: Debounced empty action: updating state
+12-10 21:43:47.351  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.359  1138  1201 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 21:43:47.363   712  4238 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-10 21:43:47.363   712  4238 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-10 21:43:47.364   712  4238 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 21:43:47.366  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: STOPPED
+12-10 21:43:47.367  4188  4188 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6
+12-10 21:43:47.377   564   579 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x789ffb0325f0) with descriptor: '(not cached)'
+12-10 21:43:47.377  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.377  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.377  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.377  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.381  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.381   712  4238 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 21:43:47.385  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:47.387   712  4238 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 21:43:47.389   987   987 D SsCardRecyclerViewAdapter: Updating Smartspace targets to targets for Lockscreen
+12-10 21:43:47.360   712   712 W GrallocUploadTh: type=1400 audit(0.0:38): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=404 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-10 21:43:47.396   712   888 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+12-10 21:43:47.396  4188  4188 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-10 21:43:47.396   712   888 D InetDiagMessage: Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+12-10 21:43:47.396   712   888 D InetDiagMessage: Destroyed live tcp sockets for uids={10168} in 2ms
+12-10 21:43:47.396  4188  4188 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@327d8f6 in: DESTROYED
+12-10 21:43:47.396   987   987 D SsCardRecyclerViewAdapter: Updating Smartspace targets to targets for Lockscreen
+12-10 21:43:47.396  4188  4188 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 21:43:47.397   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:47.399   987   987 E DateSmartspaceView: No tap action can be set up
+12-10 21:43:47.399   987   987 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@5a56777
+12-10 21:43:47.400   987   987 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@5a56777
+12-10 21:43:47.400   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:47.401   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:47.401   987   987 E DateSmartspaceView: No tap action can be set up
+12-10 21:43:47.408  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.409  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.409  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.409  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.409  1138  1138 I SsBaseTemplateCard: Secondary card pane is null
+12-10 21:43:47.413   987   987 W AlarmManager: Unrecognized alarm listener com.google.android.systemui.smartspace.KeyguardZenAlarmViewController$showNextAlarm$1@5a56777
+12-10 21:43:47.415   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:47.417   987   987 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-10 21:43:47.422  1138  1138 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-10 21:43:47.422  1138  1138 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-10 21:43:47.422  1138  1138 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-10 21:43:47.422  1138  1138 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-10 21:43:47.423  1138  1138 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-10 21:43:47.423  1138  1138 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:19)
+12-10 21:43:47.423  1138  1138 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:10)
+12-10 21:43:47.423  1138  1138 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:753)
+12-10 21:43:47.423  1138  1138 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-10 21:43:47.423  1138  1138 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-10 21:43:47.424  1138  1138 D b/311077782: LauncherAnimationRunner.setAnimation
+12-10 21:43:47.432  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.432  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.432  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.432  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.433  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.433  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.433  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.433  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.433  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.433  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.437  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:47.438  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:47.453   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.453   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.460   712  1812 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-10 21:43:47.456   712   712 W binder:712_11: type=1400 audit(0.0:39): avc:  denied  { read } for  name="u:object_r:vendor_default_prop:s0" dev="tmpfs" ino=404 scontext=u:r:system_server:s0 tcontext=u:object_r:vendor_default_prop:s0 tclass=file permissive=0
+12-10 21:43:47.465   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.465   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.477  4188  4188 D ViewRootImpl: Skipping stats log for color mode
+12-10 21:43:47.484  1138  1138 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-10 21:43:47.487  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.487  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.487  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.487  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.491  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.491  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.492  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.492  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.492  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.492  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.498  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-10 21:43:47.500   712   841 W InputChannel-JNI: Channel already disposed.
+12-10 21:43:47.501  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-10 21:43:47.503   621  1804 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-10 21:43:47.503  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:47.504  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:47.505  1429  1429 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 21:43:47.510  1429  1429 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-10 21:43:47.511  1429  1429 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-10 21:43:47.522  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.523  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.523  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.523  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.523  1138  1138 I SsBaseTemplateCard: Secondary card pane is null
+12-10 21:43:47.532  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.532  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.532  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.532  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.532  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.534  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.534  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.534  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.534  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.534  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.535  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.535  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.535  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.535  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.535  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.536  1537  1890 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 21:43:47.536  1537  1890 I AiAiEcho: EchoTargets: 
+12-10 21:43:47.536  1537  1890 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 21:43:47.536  1537  1890 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 21:43:47.536  1537  1890 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 21:43:47.537  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:47.540  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:47.540   987   987 W KeyguardRootViewBinder: Skipping onNotificationContainerBoundsChanged during transition
+12-10 21:43:47.542  1138  1138 D RecentsView: onTaskRemoved: 248, not handling task stack changes
+12-10 21:43:47.542  1138  1138 D RecentsView: onTaskRemoved: 248, not handling task stack changes
+12-10 21:43:47.543  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-10 21:43:47.544  1537  1890 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 21:43:47.544  1138  1150 I s.nexuslauncher: Background young concurrent mark compact GC freed 1670KB AllocSpace bytes, 2(104KB) LOS objects, 18% free, 6375KB/7823KB, paused 10.742ms,1.919ms total 97.576ms
+12-10 21:43:47.547  4188  4205 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@b2fba33]
+12-10 21:43:47.559  1138  1138 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-10 21:43:47.567   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.567   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.567   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.567   564   589 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-10 21:43:47.570  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.570  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.570  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.570  1138  1138 D SsBaseTemplateCard: Passed-in item info is null
+12-10 21:43:47.570  1138  1138 I SsBaseTemplateCard: Secondary card pane is null
+12-10 21:43:47.570  4188  4205 I TestRunner: finished: recreacionYRotacionConservanElPedido(cl.duoc.veterinariaapp.DetallePedidoActivityTest)

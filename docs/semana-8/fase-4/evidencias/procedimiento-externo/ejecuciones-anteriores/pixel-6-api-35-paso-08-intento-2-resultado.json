@@ -1,0 +1,654 @@
+{
+  "inicio": "2026-12-10T20:37:05-03:00",
+  "dispositivo": {
+    "modelo": "sdk_gphone64_x86_64",
+    "android": "15",
+    "api": "35",
+    "avd": "Pixel_6_API_35",
+    "huella": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys",
+    "zona": "America/Santiago"
+  },
+  "identidad_shell": "uid=2000(shell) gid=2000(shell) groups=2000(shell),1004(input),1007(log),1011(adb),1015(sdcard_rw),1028(sdcard_r),1078(ext_data_rw),1079(ext_obb_rw),3001(net_bt_admin),3002(net_bt),3003(inet),3006(net_bw_stats),3009(readproc),3011(uhid),3012(readtracefs) context=u:r:shell:s0",
+  "ajustes_originales": {
+    "accelerometer_rotation": "1",
+    "user_rotation": "1",
+    "font_scale": "1.0",
+    "night": "Night mode: no"
+  },
+  "base_inicial": {
+    "productos": [
+      [
+        "Antiparasitario (gatos y perros)",
+        5900,
+        10
+      ],
+      [
+        "Alimento gato senior",
+        8000,
+        8
+      ],
+      [
+        "Champú hipoalergénico para perros",
+        4500,
+        8
+      ],
+      [
+        "Pelota con cascabel para perros",
+        2000,
+        14
+      ],
+      [
+        "Comedero elevado para gatos",
+        3500,
+        6
+      ]
+    ],
+    "clientes": [
+      [
+        1,
+        "Cliente Ficticio Fase3",
+        "cliente.fase3@example.cl"
+      ]
+    ],
+    "pedidos": [
+      [
+        1,
+        1,
+        "0.19",
+        34000,
+        3200,
+        5852,
+        36652
+      ]
+    ],
+    "lineas_pedido": [
+      [
+        1,
+        "Alimento gato senior",
+        8000,
+        4,
+        32000
+      ],
+      [
+        1,
+        "Pelota con cascabel para perros",
+        2000,
+        1,
+        2000
+      ]
+    ],
+    "carrito": [
+      [
+        "Pelota con cascabel para perros",
+        1
+      ]
+    ],
+    "sesion": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "version_esquema": 2,
+  "hora_local_inicio": "2026-12-10T20:40:10",
+  "plan": {
+    "atender": [
+      "2026-12-10T20:45:00",
+      15
+    ],
+    "reprogramar": [
+      "2026-12-10T21:45:00",
+      30
+    ],
+    "conflicto": [
+      "2026-12-10T22:00:00",
+      30
+    ],
+    "reprogramada": [
+      "2026-12-10T22:45:00",
+      45
+    ],
+    "cancelar": [
+      "2026-12-11T00:05:00",
+      30
+    ]
+  },
+  "agenda_directa": "Starting: Intent { cmp=cl.duoc.veterinariaapp/.AgendaActivity }\n\nException occurred while executing 'start':\njava.lang.SecurityException: Permission Denial: starting Intent { flg=0x10000000 cmp=cl.duoc.veterinariaapp/.AgendaActivity } from null (pid=17335, uid=2000) not exported from uid 10232\n\tat com.android.server.wm.ActivityTaskSupervisor.checkStartAnyActivityPermission(ActivityTaskSupervisor.java:1170)\n\tat com.android.server.wm.ActivityStarter.executeRequest(ActivityStarter.java:1118)\n\tat com.android.server.wm.ActivityStarter.execute(ActivityStarter.java:782)\n\tat com.android.server.wm.ActivityTaskManagerService.startActivityAndWait(ActivityTaskManagerService.java:1582)\n\tat com.android.server.am.ActivityManagerService.startActivityAndWait(ActivityManagerService.java:3348)\n\tat com.android.server.am.ActivityManagerShellCommand.runStartActivity(ActivityManagerShellCommand.java:795)\n\tat com.android.server.am.ActivityManagerShellCommand.onCommand(ActivityManagerShellCommand.java:246)\n\tat com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)\n\tat android.os.ShellCommand.exec(ShellCommand.java:38)\n\tat com.android.server.am.ActivityManagerService.onShellCommand(ActivityManagerService.java:10471)\n\tat android.os.Binder.shellCommand(Binder.java:1230)\n\tat android.os.Binder.onTransact(Binder.java:1043)\n\tat android.app.IActivityManager$Stub.onTransact(IActivityManager.java:5675)\n\tat com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2812)\n\tat android.os.Binder.execTransactInternal(Binder.java:1505)\n\tat android.os.Binder.execTransact(Binder.java:1444)",
+  "dumpsys_package_extracto": [
+    "33d823a cl.duoc.veterinariaapp/.EnlaceExternoActivity filter 1ba4eeb",
+    "98be5c cl.duoc.veterinariaapp/.MainActivity filter 2314565"
+  ],
+  "pila_con_agenda": [
+    [
+      "cl.duoc.veterinariaapp/.AgendaActivity",
+      "567"
+    ],
+    [
+      "cl.duoc.veterinariaapp/.MainActivity",
+      "567"
+    ]
+  ],
+  "citas_registradas": [
+    [
+      1,
+      1,
+      "Toby",
+      "Control anual",
+      1796946300000,
+      15,
+      "PROGRAMADA",
+      null
+    ],
+    [
+      2,
+      1,
+      "Luna",
+      "Control anual",
+      1796949900000,
+      30,
+      "PROGRAMADA",
+      "Observacion ficticia de prueba"
+    ],
+    [
+      3,
+      1,
+      "Kira",
+      "Control anual",
+      1796958300000,
+      30,
+      "PROGRAMADA",
+      null
+    ]
+  ],
+  "espera_atencion_segundos": 0,
+  "estados_tras_operaciones": {
+    "Toby": "ATENDIDA",
+    "Luna": "PROGRAMADA",
+    "Kira": "CANCELADA"
+  },
+  "enlace_con_agenda": {
+    "salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... (has extras) }\nStatus: ok\nLaunchState: WARM\nActivity: cl.duoc.veterinariaapp/.MainActivity\nTotalTime: 1178\nWaitTime: 1204\nComplete",
+    "superior": "cl.duoc.veterinariaapp/.MainActivity",
+    "pila": [
+      [
+        "cl.duoc.veterinariaapp/.MainActivity",
+        "567"
+      ]
+    ]
+  },
+  "atras_tras_enlace": {
+    "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity",
+    "pila": [],
+    "pid": "15921"
+  },
+  "enlace_con_detalle": {
+    "salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... }\nStatus: ok\nLaunchState: WARM\nActivity: cl.duoc.veterinariaapp/.MainActivity\nTotalTime: 1038\nWaitTime: 1048\nComplete",
+    "superior": "cl.duoc.veterinariaapp/.MainActivity",
+    "pila": [
+      [
+        "cl.duoc.veterinariaapp/.MainActivity",
+        "571"
+      ]
+    ]
+  },
+  "enlace_invalido_con_agenda": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... (has extras) }\nStatus: ok\nLaunchState: UNKNOWN (0)\nActivity: cl.duoc.veterinariaapp/.EnlaceExternoActivity\nWaitTime: 252\nComplete",
+  "pid_antes_de_finalizar": "22929",
+  "ordenes_am_kill": 3,
+  "pid_tras_finalizar": "",
+  "reinicio": "Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=cl.duoc.veterinariaapp/.MainActivity }\nStatus: ok\nLaunchState: COLD\nActivity: cl.duoc.veterinariaapp/.MainActivity\nTotalTime: 4653\nWaitTime: 4655\nComplete",
+  "pid_tras_reinicio": "23155",
+  "activity_restaurada": "cl.duoc.veterinariaapp/.MainActivity",
+  "base_final": {
+    "productos": [
+      [
+        "Antiparasitario (gatos y perros)",
+        5900,
+        10
+      ],
+      [
+        "Alimento gato senior",
+        8000,
+        8
+      ],
+      [
+        "Champú hipoalergénico para perros",
+        4500,
+        8
+      ],
+      [
+        "Pelota con cascabel para perros",
+        2000,
+        14
+      ],
+      [
+        "Comedero elevado para gatos",
+        3500,
+        6
+      ]
+    ],
+    "clientes": [
+      [
+        1,
+        "Cliente Ficticio Fase3",
+        "cliente.fase3@example.cl"
+      ]
+    ],
+    "pedidos": [
+      [
+        1,
+        1,
+        "0.19",
+        34000,
+        3200,
+        5852,
+        36652
+      ]
+    ],
+    "lineas_pedido": [
+      [
+        1,
+        "Alimento gato senior",
+        8000,
+        4,
+        32000
+      ],
+      [
+        1,
+        "Pelota con cascabel para perros",
+        2000,
+        1,
+        2000
+      ]
+    ],
+    "carrito": [
+      [
+        "Pelota con cascabel para perros",
+        1
+      ]
+    ],
+    "sesion": [
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "citas_finales": [
+    [
+      1,
+      1,
+      "Toby",
+      "Control anual",
+      1796946300000,
+      15,
+      "ATENDIDA",
+      null
+    ],
+    [
+      2,
+      1,
+      "Luna",
+      "Control anual",
+      1796953500000,
+      45,
+      "PROGRAMADA",
+      "Observacion ficticia de prueba"
+    ],
+    [
+      3,
+      1,
+      "Kira",
+      "Control anual",
+      1796958300000,
+      30,
+      "CANCELADA",
+      null
+    ]
+  ],
+  "ordenes_am_kill_segunda_finalizacion": 1,
+  "pid_segunda_finalizacion": [
+    "23155",
+    ""
+  ],
+  "enlace_tras_finalizar": {
+    "salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... }\nStatus: ok\nLaunchState: COLD\nActivity: cl.duoc.veterinariaapp/.MainActivity\nTotalTime: 4851\nWaitTime: 4854\nComplete",
+    "superior": "cl.duoc.veterinariaapp/.MainActivity",
+    "pila": [
+      [
+        "cl.duoc.veterinariaapp/.MainActivity",
+        "575"
+      ],
+      [
+        "cl.duoc.veterinariaapp/.AgendaActivity",
+        "575"
+      ],
+      [
+        "cl.duoc.veterinariaapp/.MainActivity",
+        "575"
+      ]
+    ],
+    "pid": "23517"
+  },
+  "uid_aplicacion": "10232",
+  "logcat_apariciones_proceso_aplicacion": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 0,
+    "Observacion ficticia de prueba": 0,
+    "Control anual": 0,
+    "Toby": 0,
+    "Luna": 0,
+    "Milo": 0,
+    "Kira": 0
+  },
+  "logcat_lineas_proceso_aplicacion": 918,
+  "logcat_apariciones_totales": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 3,
+    "Observacion ficticia de prueba": 0,
+    "Control anual": 0,
+    "Toby": 0,
+    "Luna": 0,
+    "Milo": 0,
+    "Kira": 0
+  },
+  "logcat_apariciones_uiautomator": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 3,
+    "Observacion ficticia de prueba": 0,
+    "Control anual": 0,
+    "Toby": 0,
+    "Luna": 0,
+    "Milo": 0,
+    "Kira": 0
+  },
+  "ajustes_finales": {
+    "accelerometer_rotation": "1",
+    "user_rotation": "1",
+    "font_scale": "1.0",
+    "night": "Night mode: no"
+  },
+  "fin": "2026-12-10T20:54:21-03:00",
+  "comprobaciones": [
+    {
+      "comprobacion": "Interfaz inicial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente ficticio seleccionado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido PED-001 confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente con un artículo",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Esquema Room versión 2 con la tabla citas vacía",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F12 AgendaActivity rechaza la apertura externa directa",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F01 La sección Agenda ofrece abrir la agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F01 Se abre AgendaActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F01 Estado vacío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Cliente seleccionado propuesto como valor inicial",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Validación: mascota obligatoria",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Sin citas tras el intento inválido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Cita para atender registrada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Cita para reprogramar registrada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Cita para cancelar registrada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F03 Tres citas programadas con los horarios elegidos",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F04 Aviso previo de horario ocupado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F04 Rechazo del intervalo incompatible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F04 El formulario conserva los datos",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F04 Sin cita adicional",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F05 Acción Reprogramar disponible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F05 Formulario de reprogramación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F05 Cita reprogramada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F06 Acción Cancelar disponible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F06 Solicita confirmación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F06 Cita cancelada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F07 Acción de atención disponible desde la hora de inicio",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F07 Solicita confirmación de atención",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F07 Cita atendida",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F07 Filtro Atendidas muestra la cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F07 Filtro Canceladas muestra la cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F07 Estados persistidos",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F08 Rotación: AgendaActivity conserva el borrador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F08 Tema oscuro: se conservan las citas",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F08 Fuente ampliada: se conservan las citas",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F08 Recreaciones sin reiniciar el proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 AgendaActivity visible antes del enlace",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 El enlace muestra el historial en MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 La agenda se cierra y queda una sola MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 El receptor no queda en la pila",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Mismo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Enlace consecutivo sin duplicar MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Atrás no regresa a la agenda cerrada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Enlace con la aplicación en segundo plano",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F14 DetallePedidoActivity visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F14 El enlace muestra el historial y cierra el detalle",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F15 URI no admitida: aviso en MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F15 Sin mutaciones por la URI no admitida",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Aplicación cerrada antes del enlace",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Enlace con la aplicación cerrada muestra el historial",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F09 AgendaActivity abierta antes de finalizar",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F09 Proceso finalizado con am kill",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F09 Ningún proceso del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F09 Nueva instancia del proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F10 Citas visibles tras el reinicio",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F10 Base idéntica antes de finalizar y tras reiniciar",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F10 Historial recuperado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F11 Información comercial idéntica a la inicial",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F11 Importes históricos exactos",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F10 Reprogramación persistida (inicio, duración, observaciones)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F15 Tres citas en total",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 AgendaActivity abierta antes de la segunda finalización",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Proceso finalizado antes del enlace",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Tras finalizar el proceso, el enlace muestra el historial",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "F13 Tras finalizar el proceso, sin agenda ni MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "F15 Sin mutaciones por el enlace tras finalizar",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Logcat de la aplicación disponible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Logcat de la aplicación sin nombres, correos, mascotas, motivos ni observaciones",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Toda aparición en Logcat proviene de uiautomator",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Ajustes del sistema restablecidos",
+      "resultado": "aprobada"
+    }
+  ]
+}

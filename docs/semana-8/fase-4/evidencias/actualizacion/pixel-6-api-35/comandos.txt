@@ -1,0 +1,1309 @@
+$ adb -s emulator-5554 shell getprop ro.product.model
+  rc=0 sdk_gphone64_x86_64
+$ adb -s emulator-5554 shell getprop ro.build.version.release
+  rc=0 15
+$ adb -s emulator-5554 shell getprop ro.build.version.sdk
+  rc=0 35
+$ adb -s emulator-5554 shell getprop ro.boot.qemu.avd_name
+  rc=0 Pixel_6_API_35
+$ adb -s emulator-5554 shell settings get system accelerometer_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system user_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system font_scale
+  rc=0 1.0
+$ adb -s emulator-5554 shell cmd uimode night
+  rc=0 Night mode: no
+$ adb -s emulator-5554 shell settings put system accelerometer_rotation 0
+  rc=0 
+$ adb -s emulator-5554 shell settings put system user_rotation 0
+  rc=0 
+$ adb -s emulator-5554 shell pm clear cl.duoc.veterinariaapp
+  rc=0 Success
+$ adb -s emulator-5554 install -r -d <temporal>/ref417/app/build/outputs/apk/debug/app-debug.apk
+  rc=0 Performing Streamed Install
+Success
+$ adb -s emulator-5554 shell pm clear cl.duoc.veterinariaapp
+  rc=0 Success
+$ adb -s emulator-5554 shell dumpsys package cl.duoc.veterinariaapp
+  rc=0 Activity Resolver Table:
+  Schemes:
+      veterinariaapp:
+        93a7237 cl.duoc.veterinariaapp/.MainActivity filter a58050d
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+          Scheme:
+$ adb -s emulator-5554 shell pm clear cl.duoc.veterinariaapp
+  rc=0 Success
+$ adb -s emulator-5554 shell cmd statusbar collapse
+  rc=0 
+$ adb -s emulator-5554 shell input keyevent KEYCODE_WAKEUP
+  rc=0 
+$ adb -s emulator-5554 shell am start -W -n cl.duoc.veterinariaapp/.MainActivity
+  rc=0 Starting: Intent { cmp=cl.duoc.veterinariaapp/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: cl.duoc.veterinariaapp/.MainActivity
+TotalTime: 7545
+WaitTime: 7558
+Complete
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 108 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 163 1131
+  rc=0 
+$ adb -s emulator-5554 shell input text Cliente%sFicticio%sFase3
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 266 1336
+  rc=0 
+$ adb -s emulator-5554 shell input text cliente.fase3@example.cl
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 230 1920
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 747 1285
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 312 2272
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 324 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 1966
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2130
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2130
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2130
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 2327
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 246 2069
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 324 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 253 1859
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 108 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 972 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out screencap -p
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell input keyevent KEYCODE_HOME
+  rc=0 
+$ adb -s emulator-5554 install -r <temporal>/formal4/app-debug-e0f795e.apk
+  rc=0 Performing Streamed Install
+Success
+$ adb -s emulator-5554 shell dumpsys package cl.duoc.veterinariaapp
+  rc=0 Activity Resolver Table:
+  Schemes:
+      veterinariaapp:
+        16641ef cl.duoc.veterinariaapp/.EnlaceExternoActivity filter e7b14fc
+          Action: "android.intent.action.VIEW"
+          Category: "android.intent.category.DEFAULT"
+          Category: "android.intent.category.BROWSABLE"
+        
+$ adb -s emulator-5554 shell am start -W -n cl.duoc.veterinariaapp/.MainActivity
+  rc=0 Starting: Intent { cmp=cl.duoc.veterinariaapp/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: cl.duoc.veterinariaapp/.MainActivity
+TotalTime: 5511
+WaitTime: 5512
+Complete
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{aee7339 #611 type=standard A=10232:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=1}
+    mLastNonFullscreenBounds=Rect(276, 692 - 804, 17
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 108 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 756 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out screencap -p
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 972 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 209 1100
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{aee7339 #611 type=standard A=10232:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=2}
+    mLastPausedActivity: ActivityRecord{3dadde7 u0 c
+$ adb -s emulator-5554 shell sh -c 'TZ=America/Santiago date +%Y-%m-%dT%H:%M:%S'
+  rc=0 2026-12-10T21:37:54
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 191 595
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 135 359
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="android:id/content" class="android.view.ViewGroup" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false
+$ adb -s emulator-5554 shell input tap 485 653
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 309 695
+  rc=0 
+$ adb -s emulator-5554 shell input text Nala
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 297 895
+  rc=0 
+$ adb -s emulator-5554 shell input text Control%sanual
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 201 1202
+  rc=0 
+$ adb -s emulator-5554 shell sh -c 'TZ=America/Santiago date +%Y-%m-%dT%H:%M:%S'
+  rc=0 2026-12-10T21:38:34
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 666 1264
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 899 1894
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 192 1498
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 383 1157
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 310 1381
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 779 1920
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 357 1741
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 214 2169
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out screencap -p
+  rc=0 <binario>
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=0 11077
+$ adb -s emulator-5554 shell input keyevent KEYCODE_HOME
+  rc=0 
+$ adb -s emulator-5554 shell am kill cl.duoc.veterinariaapp
+  rc=0 
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=1 
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=1 
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=1 
+$ adb -s emulator-5554 shell am start -W -n cl.duoc.veterinariaapp/.MainActivity -a android.intent.action.MAIN -c android.intent.category.LAUNCHER
+  rc=0 Starting: Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] cmp=cl.duoc.veterinariaapp/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: cl.duoc.veterinariaapp/.MainActivity
+TotalTime: 4782
+WaitTime: 4786
+Complete
+$ adb -s emulator-5554 shell pidof cl.duoc.veterinariaapp
+  rc=0 12254
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{aee7339 #611 type=standard A=10232:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=3}
+    mLastNonFullscreenBounds=Rect(276, 692 - 804, 17
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 972 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 209 1100
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{aee7339 #611 type=standard A=10232:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=4}
+    mLastPausedActivity: ActivityRecord{74ff158 u0 c
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell sh -c 'TZ=America/Santiago date -d "2026-12-10 22:40:00" +%s'
+  rc=0 1796953200
+$ adb -s emulator-5554 shell input keyevent KEYCODE_BACK
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys activity activities
+  rc=0 ACTIVITY MANAGER ACTIVITIES (dumpsys activity activities)
+Display #0 (activities from top to bottom):
+  * Task{aee7339 #611 type=standard A=10232:cl.duoc.veterinariaapp U=0 visible=true visibleRequested=true mode=fullscreen translucent=false sz=4}
+    mLastPausedActivity: ActivityRecord{916cd3c u0 c
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 540 317
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 840 540 1800 300
+  rc=0 
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell dumpsys input_method
+  rc=0 Current Input Method Manager state:
+  Input Methods:
+  InputMethod #0:
+    mId=com.google.android.tts/com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.VoiceInputMethodService mSettingsActivityName=com.google.android.apps.speech.tts.googletts.settings.asr.voiceime.ui.VoiceImeSetting
+$ adb -s emulator-5554 shell wm size
+  rc=0 Physical size: 1080x2400
+$ adb -s emulator-5554 shell input swipe 540 1800 540 840 300
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 shell input tap 246 2069
+  rc=0 
+$ adb -s emulator-5554 shell uiautomator dump /sdcard/jerarquia-fase2.xml
+  rc=0 UI hierchary dumped to: /sdcard/jerarquia-fase2.xml
+$ adb -s emulator-5554 exec-out cat /sdcard/jerarquia-fase2.xml
+  rc=0 <?xml version='1.0' encoding='UTF-8' standalone='yes' ?><hierarchy rotation="0"><node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="cl.duoc.veterinariaapp" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="fal
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-wal
+  rc=0 <binario>
+$ adb -s emulator-5554 exec-out run-as cl.duoc.veterinariaapp cat databases/veterinaria.db-shm
+  rc=0 <binario>
+$ adb -s emulator-5554 shell settings put system accelerometer_rotation 1
+  rc=0 
+$ adb -s emulator-5554 shell settings put system user_rotation 1
+  rc=0 
+$ adb -s emulator-5554 shell settings put system font_scale 1.0
+  rc=0 
+$ adb -s emulator-5554 shell cmd uimode night no
+  rc=0 Night mode: no
+$ adb -s emulator-5554 shell settings get system accelerometer_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system user_rotation
+  rc=0 1
+$ adb -s emulator-5554 shell settings get system font_scale
+  rc=0 1.0
+$ adb -s emulator-5554 shell cmd uimode night
+  rc=0 Night mode: no

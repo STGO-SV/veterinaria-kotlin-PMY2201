@@ -1,6 +1,6 @@
 # Semana 8: línea base técnica
 
-Este directorio documenta la auditoría técnica de la Fase 1 de la Semana 8 y la línea base sobre la que se desarrollarán las ampliaciones posteriores. La Fase 2, que incorpora la persistencia local con Room, se documenta en [`fase-2/`](fase-2/README.md), y la Fase 3, que incorpora Activities e Intents, en [`fase-3/`](fase-3/README.md); el contenido de esta página y de los documentos de Fase 1 se conserva como registro histórico de la línea base. La fase fue exclusivamente diagnóstica: no se modificó código productivo, pruebas, dependencias, manifiestos ni configuración Gradle.
+Este directorio documenta la auditoría técnica de la Fase 1 de la Semana 8 y la línea base sobre la que se desarrollarán las ampliaciones posteriores. La Fase 2, que incorpora la persistencia local con Room, se documenta en [`fase-2/`](fase-2/README.md), la Fase 3, que incorpora Activities e Intents, en [`fase-3/`](fase-3/README.md), y la Fase 4, que incorpora la agenda veterinaria, en [`fase-4/`](fase-4/README.md); el contenido de esta página y de los documentos de Fase 1 se conserva como registro histórico de la línea base. La fase fue exclusivamente diagnóstica: no se modificó código productivo, pruebas, dependencias, manifiestos ni configuración Gradle.
 
 ## Referencia
 
@@ -48,3 +48,4 @@ Los documentos de esta carpeta son vigentes para la línea base indicada. La doc
 |---|---|---|
 | Fase 2 | [Persistencia local y estado compartido](fase-2/README.md) | Diseño, esquema, pruebas, validación, trazabilidad y evidencias de la incorporación de Room. |
 | Fase 3 | [Activities, Intents e integración externa](fase-3/README.md) | Activity de detalle de pedidos, Intents explícito e implícito, enlace `veterinariaapp://pedidos`, validación de entradas externas, pruebas, validación y evidencias. |
+| Fase 4 | [Agenda veterinaria y gestión persistente de citas](fase-4/README.md) | `AgendaActivity`, dominio y reglas de citas, persistencia y migración Room, corrección del enlace externo con otra Activity visible, resolución de H7, pruebas, validación, actualización desde Fase 3 y evidencias. |

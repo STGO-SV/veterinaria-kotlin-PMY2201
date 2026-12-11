@@ -1,0 +1,232 @@
+12-10 20:16:29.876  6861  6876 I TestRunner: started: conservaElAccesoAAgendaConFuenteAmpliada(cl.duoc.veterinariaapp.NavegacionSemana6Test)
+12-10 20:16:29.883  6861  6876 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@a2f7854]
+12-10 20:16:29.886  6861  6876 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-10 20:16:29.896   596  1686 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10230, packageName = null, attributionTag = null, token = android.os.Binder@f41af1c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 20:16:29.919   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:29.921   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:29.927  6905  7539 I HWUI    : Davey! duration=1986ms; Flags=1, FrameTimelineVsyncId=243165, IntendedVsync=1291211972262, Vsync=1291211972262, InputEventId=0, HandleInputStart=1291219787600, AnimationStart=1291219812800, PerformTraversalsStart=1291219879100, DrawStart=1292861361600, FrameDeadline=1291228638928, FrameInterval=1291219770900, FrameStartTime=16666666, SyncQueued=1292861504800, SyncStart=1292892609700, IssueDrawCommandsStart=1292892979300, SwapBuffers=1292933512600, FrameCompleted=1293229958700, DequeueBufferDuration=35859100, QueueBufferDuration=303600, GpuCompleted=1293229958700, SwapBuffersCompleted=1293143066600, DisplayPresentTime=0, CommandSubmissionCompleted=1292933512600, 
+12-10 20:16:29.984   511   570 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 20:16:30.012   839   942 D SplashScreenView: Build android.window.SplashScreenView{9a80f7a V.E...... ......ID 0,0-0,0}
+12-10 20:16:30.012   839   942 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 20:16:30.012   839   942 D SplashScreenView: Branding: view: android.view.View{3a1f32b G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 20:16:30.027   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.028   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.131   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.131   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.164   839   941 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@5aded3c
+12-10 20:16:30.167   596  1686 W InputManager-JNI: Input channel object 'd07c27e Splash Screen cl.duoc.veterinariaapp.test (client)' was disposed without first being removed with the input manager!
+12-10 20:16:30.235   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.236   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.343   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.343   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.464   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.464   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.565   596  1686 W system_server: Long monitor contention with owner android.display (622) at void com.android.server.wm.ActivityRecord$1.run()(ActivityRecord.java:1053) waiters=0 in int com.android.server.wm.ActivityClientController.getDisplayId(android.os.IBinder) for 129ms
+12-10 20:16:30.567   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.571   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.585  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: PRE_ON_CREATE
+12-10 20:16:30.589  6861  6861 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-10 20:16:30.595  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: CREATED
+12-10 20:16:30.595  6861  6861 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@c0e8cd8
+12-10 20:16:30.604  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: STARTED
+12-10 20:16:30.604  6861  6861 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@c0e8cd8
+12-10 20:16:30.607  1080  1080 D SsBaseTemplateCard: No text view can be set up
+12-10 20:16:30.607  1080  1080 D SsBaseTemplateCard: Passed-in item info is null
+12-10 20:16:30.608  1080  1080 D SsBaseTemplateCard: Passed-in item info is null
+12-10 20:16:30.608  1080  1080 D SsBaseTemplateCard: Passed-in item info is null
+12-10 20:16:30.608  1080  1080 I SsBaseTemplateCard: Secondary card pane is null
+12-10 20:16:30.609  1080  1080 I TopTaskTracker: onTaskRemoved: taskId=532
+12-10 20:16:30.609  1080  1080 I TopTaskTracker: onTaskRemoved: taskId=532
+12-10 20:16:30.615  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: RESUMED
+12-10 20:16:30.621   402  3665 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 24720448
+12-10 20:16:30.624   393   393 I netd    : tetherGetStats() -> {[]} <1.40ms>
+12-10 20:16:30.629  6861  6861 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@c0e8cd8
+12-10 20:16:30.677   402  7720 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-10 20:16:30.679   402  7720 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-10 20:16:30.685  1080  1080 W SplitSelectStateCtor: Missing session instanceIds
+12-10 20:16:30.685  1080  1080 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-10 20:16:30.686  1080  1080 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=534, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=cl.duoc.veterinariaapp/androidx.activity.ComponentActivity }
+12-10 20:16:30.686  1080  1080 I Choreographer: Skipped 37 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:31.130  1080  1080 D SearchTargetUtil: query= size=0
+12-10 20:16:31.180   839  1101 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[veterinariaapp]#88) as ready
+12-10 20:16:31.182   839  1101 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[veterinariaapp]#89) as ready
+12-10 20:16:31.216   839   941 I Choreographer: Skipped 62 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:31.717  1080  1252 I HWUI    : Davey! duration=737ms; Flags=1, FrameTimelineVsyncId=243331, IntendedVsync=1293211972182, Vsync=1293211972182, InputEventId=0, HandleInputStart=1293212813700, AnimationStart=1293212874600, PerformTraversalsStart=1293212906800, DrawStart=1293633875400, FrameDeadline=1293228638848, FrameInterval=1293212798900, FrameStartTime=16666666, SyncQueued=1293635471900, SyncStart=1294015472100, IssueDrawCommandsStart=1294015730700, SwapBuffers=1294017302800, FrameCompleted=1294329950400, DequeueBufferDuration=44200, QueueBufferDuration=9333700, GpuCompleted=1294329950400, SwapBuffersCompleted=1294142704500, DisplayPresentTime=0, CommandSubmissionCompleted=1294017302800, 
+12-10 20:16:31.744   596  1692 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in void com.android.server.wm.WindowOrganizerController.finishTransition(android.os.IBinder, android.window.WindowContainerTransaction) for 515ms
+12-10 20:16:31.773  6905  6905 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 20:16:31.774   596   622 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=2 in void com.android.server.wm.ActivityRecord$2.run() for 354ms
+12-10 20:16:31.777   596   623 I Choreographer: Skipped 35 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:31.781   596   615 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=1 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 562ms
+12-10 20:16:31.802   596   619 W ziparchive: Unable to open '/data/app/~~q3ZMHP7gS7uDgcdJXmO8dA==/cl.duoc.veterinariaapp-8FS0_ncn4zDyK0QJNJgOOA==/base.dm': No such file or directory
+12-10 20:16:31.812   596   619 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/androidx.activity.ComponentActivity for user 0: +1s907ms
+12-10 20:16:31.848   393   393 I netd    : tetherGetStats() -> {[]} <0.55ms>
+12-10 20:16:31.886   839  1007 D EGL_emulation: app_time_stats: avg=1151.11ms min=341.62ms max=1960.60ms count=2
+12-10 20:16:31.947   511  2087 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 20:16:31.959  1080  1080 D BaseDepthController: setSurface:
+12-10 20:16:31.959  1080  1080 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 20:16:31.959  1080  1080 D BaseDepthController: 	mSurface: null
+12-10 20:16:31.960  1080  1080 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-10 20:16:31.966   839   844 I ndroid.systemui: NativeAlloc concurrent mark compact GC freed 5402KB AllocSpace bytes, 4(80KB) LOS objects, 49% free, 18MB/36MB, paused 2.138ms,5.025ms total 180.940ms
+12-10 20:16:31.967  1080  1080 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-10 20:16:31.967  1080  1080 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-10 20:16:31.967  1080  1080 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-10 20:16:31.967  1080  1080 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-10 20:16:31.967  1080  1080 D StatsLog: LAUNCHER_ONSTOP
+12-10 20:16:31.976  1080  1542 D OneSearchSuggestProvider: Shut down the binder channel
+12-10 20:16:31.976  1080  1080 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-10 20:16:31.979  1080  1080 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 20:16:31.983  1080  3930 I IPCThreadState: oneway function results for code 2 on binder at 0x7dd5b1a165e0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-10 20:16:32.010  1080  1080 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-10 20:16:32.064   839   848 I HWUI    : Davey! duration=1507ms; Flags=1, FrameTimelineVsyncId=243516, IntendedVsync=1293745305494, Vsync=1293745305494, InputEventId=0, HandleInputStart=1293758104200, AnimationStart=1293758139800, PerformTraversalsStart=1293758205100, DrawStart=1294355957200, FrameDeadline=1293761972160, FrameInterval=1293758091700, FrameStartTime=16666666, SyncQueued=1294356069800, SyncStart=1294417509700, IssueDrawCommandsStart=1294417645500, SwapBuffers=1294418062300, FrameCompleted=1295314272900, DequeueBufferDuration=24400, QueueBufferDuration=352900, GpuCompleted=1295314272900, SwapBuffersCompleted=1294798698900, DisplayPresentTime=0, CommandSubmissionCompleted=1294418062300, 
+12-10 20:16:32.129  6861  6861 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-10 20:16:32.184   596   610 I system_server: NativeAlloc concurrent mark compact GC freed 7776KB AllocSpace bytes, 21(420KB) LOS objects, 46% free, 27MB/51MB, paused 1.782ms,2.913ms total 212.406ms
+12-10 20:16:32.588   839  2046 I HWUI    : Davey! duration=732ms; Flags=0, FrameTimelineVsyncId=243684, IntendedVsync=1294811972118, Vsync=1294811972118, InputEventId=0, HandleInputStart=1294815031100, AnimationStart=1294815139400, PerformTraversalsStart=1294815494400, DrawStart=1294815701700, FrameDeadline=1294828638784, FrameInterval=1294814981000, FrameStartTime=16666666, SyncQueued=1294829498400, SyncStart=1294940710500, IssueDrawCommandsStart=1294940919000, SwapBuffers=1295351954400, FrameCompleted=1295655209000, DequeueBufferDuration=28000, QueueBufferDuration=418100, GpuCompleted=1295655209000, SwapBuffersCompleted=1295472058300, DisplayPresentTime=0, CommandSubmissionCompleted=1295351954400, 
+12-10 20:16:32.597  6861  7007 I HWUI    : Davey! duration=1190ms; Flags=1, FrameTimelineVsyncId=243595, IntendedVsync=1294278638806, Vsync=1294295305472, InputEventId=0, HandleInputStart=1294304952300, AnimationStart=1294304979100, PerformTraversalsStart=1294305012900, DrawStart=1294910176100, FrameDeadline=1294295305472, FrameInterval=1294304937400, FrameStartTime=16666666, SyncQueued=1294911295400, SyncStart=1295106346800, IssueDrawCommandsStart=1295106502700, SwapBuffers=1295106765600, FrameCompleted=1295664292500, DequeueBufferDuration=55600, QueueBufferDuration=963900, GpuCompleted=1295664292500, SwapBuffersCompleted=1295317093500, DisplayPresentTime=-4716562064248235183, CommandSubmissionCompleted=1295106765600, 
+12-10 20:16:32.615  6905  6905 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@97b398c
+12-10 20:16:32.639   596  1686 W InputManager-JNI: Input channel object 'b33d0c4 cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-10 20:16:32.641  6905  6905 I Choreographer: Skipped 33 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:32.648  1080  1080 I TopTaskTracker: onTaskRemoved: taskId=533
+12-10 20:16:32.648  1080  1080 I TopTaskTracker: onTaskRemoved: taskId=533
+12-10 20:16:32.791   596   716 I ImeTracker: cl.duoc.veterinariaapp:b5f14132: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 20:16:32.792   596   716 I ImeTracker: cl.duoc.veterinariaapp:b5f14132: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 20:16:32.796   839   941 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@317a946
+12-10 20:16:32.799  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 20:16:32.804   596   615 W InputManager-JNI: Input channel object 'e0278c0 Splash Screen cl.duoc.veterinariaapp (client)' was disposed without first being removed with the input manager!
+12-10 20:16:32.807  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 20:16:32.807  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 20:16:32.809  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 20:16:32.820  1229  1229 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 20:16:33.052   459   771 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 20:16:33.053   596   615 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 20:16:33.218   459   569 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 20:16:33.311   839  1007 D EGL_emulation: app_time_stats: avg=267.99ms min=91.44ms max=529.25ms count=3
+12-10 20:16:33.481  6861  6861 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-10 20:16:33.481  6861  6861 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-10 20:16:33.579  6861  6879 D EGL_emulation: app_time_stats: avg=223.92ms min=7.96ms max=718.95ms count=6
+12-10 20:16:33.587   839   846 W ndroid.systemui: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~GnMgRhkth1pDB4uRjPIsMQ==/cl.duoc.veterinariaapp.test-dvyuZgbjOwFrk6lUiHBxjQ==/base.apk' with 1 weak references
+12-10 20:16:34.319  6861  6861 I Choreographer: Skipped 49 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:34.434  6861  7007 I HWUI    : Davey! duration=1003ms; Flags=1, FrameTimelineVsyncId=244029, IntendedVsync=1296661972044, Vsync=1297061972028, InputEventId=0, HandleInputStart=1297064195800, AnimationStart=1297064218200, PerformTraversalsStart=1297064359900, DrawStart=1297605460900, FrameDeadline=1296678638710, FrameInterval=1297064035000, FrameStartTime=16666666, SyncQueued=1297609397800, SyncStart=1297856986600, IssueDrawCommandsStart=1297857547900, SwapBuffers=1297857711400, FrameCompleted=1297913235400, DequeueBufferDuration=24400, QueueBufferDuration=284900, GpuCompleted=1297913235400, SwapBuffersCompleted=1297900738000, DisplayPresentTime=0, CommandSubmissionCompleted=1297857711400, 
+12-10 20:16:34.549  6861  7007 I HWUI    : Davey! duration=842ms; Flags=0, FrameTimelineVsyncId=244071, IntendedVsync=1297078638694, Vsync=1297895305328, InputEventId=0, HandleInputStart=1297905487000, AnimationStart=1297905510300, PerformTraversalsStart=1297905541200, DrawStart=1297906773600, FrameDeadline=1297211972022, FrameInterval=1297904893000, FrameStartTime=16666666, SyncQueued=1297907395800, SyncStart=1298016308700, IssueDrawCommandsStart=1298016503800, SwapBuffers=1298018032700, FrameCompleted=1298030216000, DequeueBufferDuration=83500, QueueBufferDuration=249800, GpuCompleted=1298030216000, SwapBuffersCompleted=1298019975900, DisplayPresentTime=2276177485294810069, CommandSubmissionCompleted=1298018032700, 
+12-10 20:16:34.609  6861  6879 D EGL_emulation: app_time_stats: avg=514.57ms min=175.00ms max=854.14ms count=2
+12-10 20:16:34.615   596   716 I ImeTracker: cl.duoc.veterinariaapp:2316f350: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 20:16:34.616   596   716 I ImeTracker: cl.duoc.veterinariaapp:2316f350: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 20:16:34.627  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 20:16:34.632  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 20:16:34.633  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 20:16:34.636  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 20:16:34.637  1229  1229 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 20:16:35.035   459   771 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-10 20:16:35.039   596   998 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-10 20:16:35.052   459   569 D AudioFlinger: mixer(0x71d04b6138e0) throttle end: throttle time(34)
+12-10 20:16:35.121  6861  6861 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@c2fcf69
+12-10 20:16:35.260   459   569 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-10 20:16:35.277   596   998 W InputManager-JNI: Input channel object 'e00d205 Pop-Up Window (client)' was disposed without first being removed with the input manager!
+12-10 20:16:35.536   596   998 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10231, packageName = null, attributionTag = null, token = android.os.Binder@f41af1c, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-10 20:16:35.552   839   942 D SplashScreenView: Build android.window.SplashScreenView{9cd0f84 V.E...... ......ID 0,0-0,0}
+12-10 20:16:35.552   839   942 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-10 20:16:35.552   839   942 D SplashScreenView: Branding: view: android.view.View{b22036d G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-10 20:16:35.556   596   716 I ImeTracker: cl.duoc.veterinariaapp:759de573: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 20:16:35.557   596   716 I ImeTracker: cl.duoc.veterinariaapp:759de573: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 20:16:35.558  1080  1080 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=535, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-10 20:16:35.566  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 20:16:35.566  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: PAUSED
+12-10 20:16:35.566  6861  6861 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@c0e8cd8
+12-10 20:16:35.580  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 20:16:35.581  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 20:16:35.585   511   570 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 20:16:35.585  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 20:16:35.589  1229  1229 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 20:16:35.592   393   393 I netd    : tetherGetStats() -> {[]} <0.41ms>
+12-10 20:16:35.668  6905  6918 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-10 20:16:35.668  6905  6918 I EGL_emulation: Opening libGLESv2_emulation.so
+12-10 20:16:35.763   465   465 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-10 20:16:35.767  6905  6918 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-10 20:16:35.768  6905  6918 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-10 20:16:36.613   839  1101 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[test]#90) as ready
+12-10 20:16:36.628   839  1101 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[test]#91) as ready
+12-10 20:16:36.653   839   941 I Choreographer: Skipped 62 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:36.666  6905  6922 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(wmsSync-VRI[InstrumentationActivityInvoker$EmptyActivity]#96) as ready
+12-10 20:16:36.667  6905  6922 E SurfaceSyncGroup: Failed to receive transaction ready in 1000ms. Marking SurfaceSyncGroup(VRI[InstrumentationActivityInvoker$EmptyActivity]#97) as ready
+12-10 20:16:37.265   839  2046 I HWUI    : Davey! duration=749ms; Flags=1, FrameTimelineVsyncId=244318, IntendedVsync=1299145305278, Vsync=1299161971944, InputEventId=0, HandleInputStart=1299169022200, AnimationStart=1299185570900, PerformTraversalsStart=1299185644600, DrawStart=1299634731700, FrameDeadline=1299161971944, FrameInterval=1299169011500, FrameStartTime=16666666, SyncQueued=1299634814300, SyncStart=1299992757100, IssueDrawCommandsStart=1299996509400, SwapBuffers=1299996709400, FrameCompleted=1300252258400, DequeueBufferDuration=138600, QueueBufferDuration=2826200, GpuCompleted=1300252258400, SwapBuffersCompleted=1300233324600, DisplayPresentTime=0, CommandSubmissionCompleted=1299996709400, 
+12-10 20:16:37.268   596  1657 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 631ms
+12-10 20:16:37.273   596  1428 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=1 in void com.android.server.wm.TaskPersister$TaskWriteQueueItem.process() for 626ms
+12-10 20:16:37.278   596   998 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=2 in android.window.WindowContextInfo com.android.server.wm.WindowManagerService.attachWindowContextToDisplayContent(android.app.IApplicationThread, android.os.IBinder, int) for 612ms
+12-10 20:16:37.308  1080  1080 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=229, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-10 20:16:37.325  1080  1080 D StatsLog: LAUNCHER_ONRESUME
+12-10 20:16:37.326   596   623 I Choreographer: Skipped 40 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:37.329  6861  6861 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 20:16:37.330  1080  1080 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-10 20:16:37.334   596  1382 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-10 20:16:37.340  1080  1542 D OneSearchSuggestProvider: 	... 8 more
+12-10 20:16:37.345  1080  1542 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=589, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@b7a5986
+12-10 20:16:37.362  1080  1080 D BaseDepthController: setSurface:
+12-10 20:16:37.362  1080  1080 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-10 20:16:37.362  1080  1080 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0xe6c33ed
+12-10 20:16:37.397  1561  1561 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 20:16:37.407   393   393 I netd    : tetherGetStats() -> {[]} <0.52ms>
+12-10 20:16:37.503  1319  1441 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 20:16:37.504  1319  1441 I AiAiEcho: EchoTargets: 
+12-10 20:16:37.504  1319  1441 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 20:16:37.504  1319  1441 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 20:16:37.504  1319  1441 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 20:16:37.505  1319  1441 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 20:16:37.512  1319  1441 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 20:16:37.558   839  1007 D EGL_emulation: app_time_stats: avg=1327.86ms min=3.17ms max=3976.68ms count=3
+12-10 20:16:37.567  1080  1112 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 20:16:37.742  6905  7413 I HWUI    : Davey! duration=1520ms; Flags=1, FrameTimelineVsyncId=244368, IntendedVsync=1299228638608, Vsync=1299228638608, InputEventId=0, HandleInputStart=1299233922200, AnimationStart=1299233946200, PerformTraversalsStart=1299234023500, DrawStart=1300590101000, FrameDeadline=1299245305274, FrameInterval=1299233904800, FrameStartTime=16666666, SyncQueued=1300590207600, SyncStart=1300730938400, IssueDrawCommandsStart=1300732599800, SwapBuffers=1300777832900, FrameCompleted=1300889388800, DequeueBufferDuration=72800, QueueBufferDuration=394400, GpuCompleted=1300889388800, SwapBuffersCompleted=1300849263900, DisplayPresentTime=0, CommandSubmissionCompleted=1300777832900, 
+12-10 20:16:38.275   402  3665 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 24963072
+12-10 20:16:38.282  1080  1080 D SsBaseTemplateCard: No text view can be set up
+12-10 20:16:38.283  1080  1080 D SsBaseTemplateCard: Passed-in item info is null
+12-10 20:16:38.284  1080  1080 D SsBaseTemplateCard: Passed-in item info is null
+12-10 20:16:38.285  1080  1080 D SsBaseTemplateCard: Passed-in item info is null
+12-10 20:16:38.285  1080  1080 I SsBaseTemplateCard: Secondary card pane is null
+12-10 20:16:38.359  1080  1080 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-10 20:16:38.359  1080  1080 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-10 20:16:38.359  1080  1080 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-10 20:16:38.359  1080  1080 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-10 20:16:38.703  1080  1495 D EGL_emulation: app_time_stats: avg=7101.58ms min=159.20ms max=14043.96ms count=2
+12-10 20:16:38.807  1080  1252 I HWUI    : Davey! duration=1023ms; Flags=1, FrameTimelineVsyncId=244474, IntendedVsync=1300911971874, Vsync=1300911971874, InputEventId=0, HandleInputStart=1300915402700, AnimationStart=1300915424400, PerformTraversalsStart=1300915455700, DrawStart=1301489726900, FrameDeadline=1300928638540, FrameInterval=1300915391600, FrameStartTime=16666666, SyncQueued=1301490311700, SyncStart=1301628500000, IssueDrawCommandsStart=1301628841000, SwapBuffers=1301630031600, FrameCompleted=1302073584700, DequeueBufferDuration=51200, QueueBufferDuration=1237500, GpuCompleted=1302073584700, SwapBuffersCompleted=1301859193300, DisplayPresentTime=0, CommandSubmissionCompleted=1301630031600, 
+12-10 20:16:38.807  1080  1080 D SearchTargetUtil: query= size=0
+12-10 20:16:38.933   596   615 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=0 in void com.android.server.wm.WindowManagerService.reportSystemGestureExclusionChanged(com.android.server.wm.Session, android.view.IWindow, java.util.List) for 647ms
+12-10 20:16:38.936   596  1692 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=1 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 644ms
+12-10 20:16:38.937   596   622 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=2 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 625ms
+12-10 20:16:38.939   596  1657 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowSurfacePlacer$Traverser.run()(WindowSurfacePlacer.java:58) waiters=3 in void com.android.server.wm.ActivityClientController.activityIdle(android.os.IBinder, android.content.res.Configuration, boolean) for 593ms
+12-10 20:16:38.945   596   716 I ImeTracker: com.google.android.apps.nexuslauncher:cb1bd34e: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 20:16:38.946   596   623 I Choreographer: Skipped 39 frames!  The application may be doing too much work on its main thread.
+12-10 20:16:38.946   596   716 I ImeTracker: com.google.android.apps.nexuslauncher:cb1bd34e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 20:16:38.957  6905  6905 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 20:16:38.971  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 20:16:38.975   839  1007 D EGL_emulation: app_time_stats: avg=627.47ms min=383.88ms max=871.05ms count=2
+12-10 20:16:38.978  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: STOPPED
+12-10 20:16:38.980  6861  6861 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@c0e8cd8
+12-10 20:16:38.992  6861  6861 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@c0e8cd8 in: DESTROYED
+12-10 20:16:38.992  6861  6861 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-10 20:16:38.995  6861  6876 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@a2f7854]
+12-10 20:16:38.996  6861  6861 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@7f6c3fa
+12-10 20:16:39.000  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 20:16:39.001  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 20:16:39.003  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 20:16:39.004  1229  1229 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 20:16:39.049   393   393 I netd    : tetherGetStats() -> {[]} <0.59ms>
+12-10 20:16:39.053   511   570 W IPCThreadState: Sending oneway calls to frozen process.
+12-10 20:16:39.074   596  1686 W InputManager-JNI: Input channel object 'e118a33 cl.duoc.veterinariaapp/androidx.activity.ComponentActivity (client)' was disposed without first being removed with the input manager!
+12-10 20:16:39.097  6861  6876 I TestRunner: finished: conservaElAccesoAAgendaConFuenteAmpliada(cl.duoc.veterinariaapp.NavegacionSemana6Test)

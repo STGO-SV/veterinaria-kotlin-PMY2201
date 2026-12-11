@@ -1,0 +1,39 @@
+12-10 20:18:35.931  6861  6876 I TestRunner: started: mantieneLaIntegridadEntreClientesYCitas(cl.duoc.veterinariaapp.persistencia.AgendaRoomTest)
+12-10 20:18:35.970  1080  1080 D StatsLog: LAUNCHER_ONRESUME
+12-10 20:18:35.973  1080  1080 I TopTaskTracker: onTaskRemoved: taskId=552
+12-10 20:18:35.973  1080  1080 I TopTaskTracker: onTaskRemoved: taskId=552
+12-10 20:18:36.017   596  1382 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-10 20:18:36.021  1080  1542 D OneSearchSuggestProvider: 	... 8 more
+12-10 20:18:36.023  1080  1542 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=625, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@1076595
+12-10 20:18:36.025  1080  1112 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-10 20:18:36.037  1319  1441 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-10 20:18:36.038  1319  1441 I AiAiEcho: EchoTargets: 
+12-10 20:18:36.038  1319  1441 I AiAiEcho: Filtered by AiAi flag check: 
+12-10 20:18:36.038  1319  1441 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 20:18:36.038  1319  1441 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-10 20:18:36.039  1319  1441 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-10 20:18:36.040  1319  1441 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-10 20:18:36.064   393   393 I netd    : tetherGetStats() -> {[]} <0.47ms>
+12-10 20:18:36.072  1561  1561 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-10 20:18:36.326  1080  1495 D EGL_emulation: app_time_stats: avg=21076.79ms min=21076.79ms max=21076.79ms count=1
+12-10 20:18:36.329  1080  1091 I HWUI    : Davey! duration=939ms; Flags=1, FrameTimelineVsyncId=261151, IntendedVsync=1418345300510, Vsync=1418345300510, InputEventId=0, HandleInputStart=1418359234800, AnimationStart=1418359273400, PerformTraversalsStart=1418359318100, DrawStart=1419053257000, FrameDeadline=1418361967176, FrameInterval=1418359222100, FrameStartTime=16666666, SyncQueued=1419053761100, SyncStart=1419332008200, IssueDrawCommandsStart=1419333255800, SwapBuffers=1419334220800, FrameCompleted=1419562713700, DequeueBufferDuration=57700, QueueBufferDuration=335200, GpuCompleted=1419562713700, SwapBuffersCompleted=1419553134700, DisplayPresentTime=0, CommandSubmissionCompleted=1419334220800, 
+12-10 20:18:36.415  6861  6876 I TestRunner: finished: mantieneLaIntegridadEntreClientesYCitas(cl.duoc.veterinariaapp.persistencia.AgendaRoomTest)

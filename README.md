@@ -15,6 +15,8 @@ Desde la Fase 2 de Semana 8, el catálogo, las existencias, los clientes, el car
 
 Desde la Fase 3, cada pedido del historial se puede abrir con **Abrir pedido** en una pantalla de detalle independiente, que muestra sus líneas e importes históricos y permite compartir un resumen sin datos personales mediante el selector del sistema. El enlace `veterinariaapp://pedidos` abre el historial desde otras aplicaciones; cualquier otro enlace se rechaza sin realizar cambios. [Activities e Intents de Fase 3](docs/semana-8/fase-3/README.md)
 
+Desde la Fase 4, la sección **Agenda** abre con **Abrir agenda** una agenda veterinaria en una pantalla independiente: permite registrar, consultar, reprogramar, marcar como atendidas y cancelar citas de los clientes registrados, sin superposiciones de horario y en el horario de Santiago de Chile. Las citas se conservan en la misma base local, y la actualización desde la versión anterior mantiene los datos comerciales. El enlace `veterinariaapp://pedidos` muestra el historial aunque esté abierta la agenda o el detalle de un pedido. [Agenda veterinaria de Fase 4](docs/semana-8/fase-4/README.md)
+
 ## Arquitectura MVVM
 
 | Módulo | Responsabilidad | Dependencias internas |
@@ -70,6 +72,7 @@ Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuc
 | [Línea base de Semana 8](docs/semana-8/README.md) | Auditoría técnica de Fase 1, hallazgos H1 a H12 y evidencias. |
 | [Fase 2: persistencia local y estado compartido](docs/semana-8/fase-2/README.md) | Room, transacciones, estado compartido, pruebas, validación en API 35 y API 37 y evidencias. |
 | [Fase 3: Activities, Intents e integración externa](docs/semana-8/fase-3/README.md) | Detalle de pedidos en una Activity independiente, compartir el resumen de un pedido, enlace `veterinariaapp://pedidos`, pruebas, validación y evidencias. |
+| [Fase 4: agenda veterinaria y gestión persistente de citas](docs/semana-8/fase-4/README.md) | `AgendaActivity`, reglas de disponibilidad, persistencia y migración Room de citas, corrección del enlace externo, pruebas, validación, actualización y evidencias. |
 | [Políticas de documentación](docs/politicas-documentacion.md) | Criterios permanentes de documentación y evidencias del proyecto. |
 
-Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo los párrafos sobre la conservación de datos y el detalle de pedidos, agregados en Fase 2 y Fase 3.
+Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo los párrafos sobre la conservación de datos y el detalle de pedidos, agregados en Fase 2, Fase 3 y Fase 4.

@@ -1,0 +1,18 @@
+12-10 20:18:36.600  6861  6876 I TestRunner: started: registrosConcurrentesIncompatiblesProducenUnaSolaCita(cl.duoc.veterinariaapp.persistencia.AgendaRoomTest)
+12-10 20:18:36.709  1080  1080 D SearchTargetUtil: query= size=0
+12-10 20:18:36.712   839  1007 D EGL_emulation: app_time_stats: avg=14228.40ms min=14228.40ms max=14228.40ms count=1
+12-10 20:18:36.713   596   623 I Choreographer: Skipped 44 frames!  The application may be doing too much work on its main thread.
+12-10 20:18:36.717   596  1685 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=3 in android.app.ActivityTaskManager$RootTaskInfo com.android.server.wm.ActivityTaskManagerService.getFocusedRootTaskInfo() for 738ms
+12-10 20:18:36.718   596  1694 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=4 in void com.android.server.wm.ActivityTaskManagerService.setRunningRemoteTransitionDelegate(android.app.IApplicationThread) for 669ms
+12-10 20:18:36.720   596  1428 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=5 in void com.android.server.wm.TaskPersister$TaskWriteQueueItem.process() for 577ms
+12-10 20:18:36.721   596  1671 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=6 in void com.android.server.wm.BLASTSyncEngine$SyncGroup$1CommitCallback.onCommitted(android.view.SurfaceControl$Transaction) for 429ms
+12-10 20:18:36.727   596   674 W system_server: Long monitor contention with owner android.anim (623) at void com.android.server.wm.WindowAnimator.lambda$new$1(long)(WindowAnimator.java:103) waiters=7 in int com.android.server.wm.WindowManagerService$LocalService.getDisplayIdForWindow(android.os.IBinder) for 194ms
+12-10 20:18:36.740  6905  6905 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-10 20:18:36.747   596   716 I ImeTracker: com.google.android.apps.nexuslauncher:19ed4208: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-10 20:18:36.749   596   716 I ImeTracker: com.google.android.apps.nexuslauncher:19ed4208: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-10 20:18:36.751  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-10 20:18:36.757  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-10 20:18:36.758  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-10 20:18:36.761  1229  1229 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-10 20:18:36.761  1229  1229 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-10 20:18:36.835  6861  6876 I TestRunner: finished: registrosConcurrentesIncompatiblesProducenUnaSolaCita(cl.duoc.veterinariaapp.persistencia.AgendaRoomTest)
