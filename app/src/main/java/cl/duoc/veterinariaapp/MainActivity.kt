@@ -20,6 +20,12 @@ import androidx.lifecycle.ViewModelProvider
  * enlace con `CLEAR_TOP` + `SINGLE_TOP`, de modo que esta misma instancia lo recibe aunque
  * [DetallePedidoActivity] o [AgendaActivity] estuvieran encima (el sistema las finaliza).
  *
+ * La raíz de la tarea es siempre el Intent del ícono (`MAIN`/`LAUNCHER`): el lanzador lo emite y
+ * [EnlaceExternoActivity] lo envía antes del enlace. Así, pulsar el ícono con otra Activity propia
+ * encima recupera la tarea tal como estaba, sin agregar otra instancia (corrección de L8, Fase 4B).
+ * Si esta instancia está en la cima, ese Intent llega a [onNewIntent] y se trata como un arranque
+ * ordinario.
+ *
  * Cada Intent recibido se interpreta con [interpretarSolicitudExterna] una sola vez: al crear la
  * Activity sin estado guardado y en [onNewIntent]. Tras una recreación (configuración o finalización
  * del proceso) el Intent original no se vuelve a aplicar; la sección visible se restaura desde el
