@@ -1,0 +1,53 @@
+$ ./gradlew :app:compileDebugUnitTestKotlin :datos:testClasses :utilidades:testClasses --rerun-tasks --console=plain (HEAD b05ddad219b12674ad4a12c64581014f1a800cf8)
+Reusing configuration cache.
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :datos:processResources NO-SOURCE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :utilidades:processResources NO-SOURCE
+> Task :app:preDebugUnitTestBuild UP-TO-DATE
+> Task :utilidades:processTestResources NO-SOURCE
+> Task :datos:processTestResources NO-SOURCE
+> Task :app:mapDebugSourceSetPaths
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:extractDeepLinksDebug
+> Task :app:generateDebugResources
+> Task :app:generateDebugBuildConfig
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugNavigationResources
+> Task :app:checkDebugAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :utilidades:compileKotlin
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar
+> Task :app:mergeDebugResources
+> Task :utilidades:compileTestKotlin
+> Task :utilidades:compileTestJava NO-SOURCE
+> Task :utilidades:testClasses UP-TO-DATE
+> Task :app:processDebugResources
+> Task :datos:compileKotlin
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :datos:jar
+> Task :datos:compileTestKotlin
+> Task :datos:compileTestJava NO-SOURCE
+> Task :datos:testClasses UP-TO-DATE
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kspDebugUnitTestKotlin
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:compileDebugUnitTestKotlin
+
+BUILD SUCCESSFUL in 17s
+29 actionable tasks: 29 executed
+Configuration cache entry reused.

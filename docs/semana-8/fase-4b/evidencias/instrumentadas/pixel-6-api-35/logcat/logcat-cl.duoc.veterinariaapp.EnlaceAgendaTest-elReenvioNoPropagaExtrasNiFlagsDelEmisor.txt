@@ -1,0 +1,26 @@
+12-11 12:42:21.106  3398  3441 I TestRunner: started: elReenvioNoPropagaExtrasNiFlagsDelEmisor(cl.duoc.veterinariaapp.EnlaceAgendaTest)
+12-11 12:42:21.127  3398  3441 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@acf9d63]
+12-11 12:42:21.137  1037  1037 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-11 12:42:21.137  1037  1037 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-11 12:42:21.137  1037  1037 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-11 12:42:21.137  1037  1037 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-11 12:42:21.151  1037  1442 D EGL_emulation: app_time_stats: avg=1283.06ms min=179.54ms max=2386.58ms count=2
+12-11 12:42:21.178  1037  1037 D SearchTargetUtil: query= size=0
+12-11 12:42:21.198   599   722 I ImeTracker: com.google.android.apps.nexuslauncher:870af6ed: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-11 12:42:21.200   599   722 I ImeTracker: com.google.android.apps.nexuslauncher:870af6ed: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-11 12:42:21.203  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-11 12:42:21.205  3538  3538 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:42:21.241  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-11 12:42:21.241  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 12:42:21.245  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-11 12:42:21.246  1230  1230 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-11 12:42:21.308   846   976 D EGL_emulation: app_time_stats: avg=819.55ms min=6.26ms max=2638.08ms count=4
+12-11 12:42:21.308  3538  3538 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@f981994
+12-11 12:42:21.314   599  1877 W InputManager-JNI: Input channel object '113d171 cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-11 12:42:21.318   509   509 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 12:42:21.320   599  1788 W InputManager-JNI: Input channel object '2feaa83 Splash Screen cl.duoc.veterinariaapp.test (client)' was disposed without first being removed with the input manager!
+12-11 12:42:21.329  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=308
+12-11 12:42:21.329  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=308
+12-11 12:42:21.343   846   914 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@dedca86
+12-11 12:42:21.367  3398  3441 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@acf9d63]
+12-11 12:42:21.382  3398  3441 I TestRunner: finished: elReenvioNoPropagaExtrasNiFlagsDelEmisor(cl.duoc.veterinariaapp.EnlaceAgendaTest)

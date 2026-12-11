@@ -1,0 +1,904 @@
+12-11 15:52:13.480  4317  4337 I TestRunner: started: recrearLaActividadConservaRegistroYBorradorDelFormulario(cl.duoc.veterinariaapp.ClinicaComposeTest)
+12-11 15:52:13.481  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:13.489  4317  4337 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@70faa0d]
+12-11 15:52:13.495  4317  4337 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-11 15:52:13.508   714  1810 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@bb022ed1 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 15:52:13.513  1146  1146 D RecentsView: onTaskDisplayChanged: 246, new displayId = 0
+12-11 15:52:13.516  2477  2749 D WM-WorkConstraintsTrack: NetworkRequestConstraintController send initial capabilities
+12-11 15:52:13.520   562   856 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x76daed236450) with descriptor: '(not cached)'
+12-11 15:52:13.521  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-11 15:52:13.522  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-11 15:52:13.524  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-11 15:52:13.525   996  1018 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-11 15:52:13.526  1146  1146 W SplitSelectStateCtor: Missing session instanceIds
+12-11 15:52:13.527  1146  1146 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-11 15:52:13.529  2477  2749 D WM-GreedyScheduler: Constraints not met: Cancelling work ID WorkGenerationalId(workSpecId=19b2e6fe-a2ec-4cef-a30c-76eadc204b5f, generation=0)
+12-11 15:52:13.546  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: PRE_ON_CREATE
+12-11 15:52:13.546  4317  4317 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-11 15:52:13.549   714  1531 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:13.553  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: CREATED
+12-11 15:52:13.554  4317  4317 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@45e86d4
+12-11 15:52:13.555  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: STARTED
+12-11 15:52:13.555  4317  4317 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@45e86d4
+12-11 15:52:13.556  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: RESUMED
+12-11 15:52:13.557  4317  4317 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@45e86d4
+12-11 15:52:13.567   996  1045 I Surface : Creating surface for consumer unnamed-996-47 with slotExpansion=1 for 64 slots
+12-11 15:52:13.568   996  1045 I Surface : Creating surface for consumer VRI[veterinariaapp]#45(BLAST Consumer)45 with slotExpansion=1 for 64 slots
+12-11 15:52:13.571   714  1064 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:13.596  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:13.598  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:13.599  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@282300f
+12-11 15:52:13.600  1146  1146 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-11 15:52:13.609  4317  4317 D VRI[MainActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 15:52:13.636  4425  4425 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 15:52:13.646   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:13.646   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:13.656  1146  1214 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=32394] null, [id=245 windowingMode=1 user=0 lastActiveTime=205168] null, [id=246 windowingMode=1 user=0 lastActiveTime=205512] null]
+12-11 15:52:13.674  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:13.678  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:13.686   620  2471 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-11 15:52:13.717  1146  1146 D WorkspaceRevealAnim: onAnimationEnd: workspace alpha = 1.0
+12-11 15:52:13.725  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:13.726  4317  4317 I Surface : Creating surface for consumer unnamed-4317-49 with slotExpansion=1 for 64 slots
+12-11 15:52:13.727  4317  4317 I Surface : Creating surface for consumer VRI[MainActivity]#49(BLAST Consumer)49 with slotExpansion=1 for 64 slots
+12-11 15:52:13.799   714   737 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.MainActivity for user 0: +294ms
+12-11 15:52:13.807  4425  4425 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 15:52:13.810   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:13.811   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:13.814  4425  4425 D ViewRootImpl: Skipping stats log for color mode
+12-11 15:52:13.823  1146  1146 D RecentsView: onTaskRemoved: 245, not handling task stack changes
+12-11 15:52:13.823  1146  1146 D RecentsView: onTaskRemoved: 245, not handling task stack changes
+12-11 15:52:13.831   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:13.835  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:13.837  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:13.839  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 15:52:13.839  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:13.842  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:13.845  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:13.912   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:13.912   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:13.955  1146  1146 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 15:52:13.957   996  1222 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@6d38afd
+12-11 15:52:13.963   714   970 I Surface : Creating surface for consumer unnamed-714-22 with slotExpansion=1 for 64 slots
+12-11 15:52:13.963   714   970 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-714-22 with slotExpansion=1 for 64 slots
+12-11 15:52:13.963   714   970 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-11 15:52:13.969  1146  1146 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-11 15:52:13.973   714   970 E ConsumerBase: [ImageReader-864x1920f1m1-714-22] abandonLocked: ConsumerBase is abandoned!
+12-11 15:52:13.982  1146  1146 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-11 15:52:13.982  1146  1146 D BaseDepthController: setSurface:
+12-11 15:52:13.982  1146  1146 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 15:52:13.982  1146  1146 D BaseDepthController: 	mBaseSurface: null
+12-11 15:52:13.982  1146  1146 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-11 15:52:13.983  1146  1146 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-11 15:52:13.983  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-11 15:52:13.983  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-11 15:52:13.983  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-11 15:52:13.983  1146  1146 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-11 15:52:13.983  1146  1146 D KeyboardStateManager: hideKeyboard
+12-11 15:52:13.983  1146  1146 D KeyboardStateManager: isImeShown: false
+12-11 15:52:13.983  1146  1146 D StatsLog: LAUNCHER_ONSTOP
+12-11 15:52:13.984  1146  1146 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-11 15:52:14.013   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.013   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.124   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.124   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.226   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.226   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.326   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.429   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.520   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:14.522  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:14.523   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:14.523  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:14.529  4317  4317 I AssistStructure: Flattened final assist data: 1032 bytes, containing 1 windows, 6 views
+12-11 15:52:14.529  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-11 15:52:14.531  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:14.533  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:14.537  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-11 15:52:14.537  1432  1432 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-11 15:52:14.538  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:14.541   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.541  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:14.545  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-11 15:52:14.547  1432  1432 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-11 15:52:14.550  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:14.566  1165  1165 V InlineSuggestionRenderService: handleDestroySuggestionViews called for 0:398671181
+12-11 15:52:14.597  4317  4317 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 15:52:14.605  1432  1432 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=false
+12-11 15:52:14.605  1432  1432 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: en-US, ime_english_united_states
+12-11 15:52:14.605  1432  1432 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-11 15:52:14.605  1432  1432 I AndroidIME: AbstractIme.onActivate():95 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208001, inputTypeString=Normal[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-11 15:52:14.606  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:14.606  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processBeginSession():252 Begin training cache session: cl.duoc.veterinariaapp_-1/
+12-11 15:52:14.607  1432  1432 I Delight5Facilitator: Delight5Facilitator.initializeForIme():745 initializeForIme() : Locale = [en_US], layout = qwerty
+12-11 15:52:14.610  1432  1432 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-11 15:52:14.611  1432  1432 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-11 15:52:14.616  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:14.617  1432  1432 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=1, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-11 15:52:14.617  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:14.619  1432  1432 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-11 15:52:14.619  1432  1432 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={writing_helper_enable_by_word_revert=false, true=true, enable_number_row=false, device=phone, enable_pk_simulator=false}, className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=obi{#0x7f0b02e5=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=odh@63367b6, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@68a3d55, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-11 15:52:14.619  1432  1432 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-11 15:52:14.619  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:14.619  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:14.620  1432  1432 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:14.620  1432  1432 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@aa7d11b
+12-11 15:52:14.620  1432  1432 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-11 15:52:14.624  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.624  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-11 15:52:14.625  1432  1432 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={show_comma_key=true, enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, pref_enable_flick_symbols=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, android_software_xr_api_spatial=false, variant=qwerty, free_cursor=false, show_period_key=true, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_pk_simulator=false, enable_preemptive_decode=true}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f1705fa, #0x7f170891], initialStates=0, keyboardViewDefs=[ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0383, type=BODY, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0218, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=26388279066624}, type=WIDGET, helpersCreated={HEADER=nnb@33375e0, BODY=nnb@613a099, FLOATING_CANDIDATES=nnb@a02f5e}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-11 15:52:14.626  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.631  1432  1432 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-11 15:52:14.631  1432  1432 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-11 15:52:14.632  1432  1432 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-11 15:52:14.632  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-11 15:52:14.634  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:14.635  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-11 15:52:14.637  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:14.637  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.638  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.638  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.638  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.638  1432  1432 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-11 15:52:14.640  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-11 15:52:14.640  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-11 15:52:14.641  1432  1432 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-11 15:52:14.641  1432  1432 I UniversalDictationUiProvider: UniversalDictationUiProvider.onActivate():63 onActivate() [UD]
+12-11 15:52:14.641  1432  4506 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-11 15:52:14.641  1432  4506 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-11 15:52:14.643   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.644  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:14.647  1432  1432 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():384 No private IME option set to start voice input.
+12-11 15:52:14.647  1432  1506 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-11 15:52:14.649  1432  1432 D ImeBackCallbackSender: Register OnBackInvokedCallback with priority=-1 at app window (packageName=cl.duoc.veterinariaapp)
+12-11 15:52:14.650  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@e8efe4c
+12-11 15:52:14.657  1432  1432 I Surface : Creating surface for consumer unnamed-1432-25 with slotExpansion=1 for 64 slots
+12-11 15:52:14.657  1432  1432 I Surface : Creating surface for consumer VRI[InputMethod]#25(BLAST Consumer)25 with slotExpansion=1 for 64 slots
+12-11 15:52:14.707   714   885 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-11 15:52:14.726  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{a3d1a2c V.E...... ........ 0,0-1080,116}
+12-11 15:52:14.726  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.727  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{49f2411 V.E...... ........ 0,0-1080,641}
+12-11 15:52:14.728  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.730  1432  1432 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-11 15:52:14.731  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-11 15:52:14.732  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():98 Not show new language banner: no change in enabled input method entries
+12-11 15:52:14.735  1432  1432 I DynamicLayoutHandler: DynamicLayoutHandler.loadDynamicKeys():92 This isn't a dynamic layout.
+12-11 15:52:14.737  1432  1904 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():551 setKeyboardLayout()
+12-11 15:52:14.740  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:14.741  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.741  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.743   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.746  1432  1432 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=5, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-11 15:52:14.749  1432  1432 I UndoStack: UndoStack.offer$mayClearStack():165 InputContext OTHER_TEXT_CHANGE with content updates to clear undo
+12-11 15:52:14.768  4317  4317 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 15:52:14.806  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:14.807  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:14.821  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-11 15:52:14.821  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:14.822  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.822  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:14.844   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.844   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.901  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@282300f
+12-11 15:52:14.912  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-11 15:52:14.912  1432  1432 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-11 15:52:14.912  1432  1432 W SessionManager: SessionManager.endSession():119 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1797015134605, INPUT_VIEW_SESSION=1797015134546, INPUT_SESSION=1797015134538, TRAINING_CACHE_SESSION=1797015134605}], ending it now.
+12-11 15:52:14.912  1432  1432 W SessionManager: SessionManager.endSession():119 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1797015134605, INPUT_VIEW_SESSION=1797015134546, INPUT_SESSION=1797015134538, TRAINING_CACHE_SESSION=1797015134605}], ending it now.
+12-11 15:52:14.913   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:14.915  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:14.917  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:14.917  4317  4317 D VRI[MainActivity]: WindowInsets changed: ime:null 
+12-11 15:52:14.920  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-11 15:52:14.923  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:14.924  1432  1432 I AndroidIME: AbstractIme.onDeactivate():213 LatinIme.onDeactivate()
+12-11 15:52:14.925  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:14.925  1432  1432 W SessionManager: SessionManager.endSession():111 Try to end a not begun session [IME_SESSION].
+12-11 15:52:14.926  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():616 End training cache session: cl.duoc.veterinariaapp_-1/
+12-11 15:52:14.926  1432  1432 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-11 15:52:14.932  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:14.945   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:14.946   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.005  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@e8efe4c
+12-11 15:52:15.006   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:15.011  4317  4317 D VRI[MainActivity]: WindowInsets changed: ime:[0,0,0,883] 
+12-11 15:52:15.025  1432  1432 I InputContextChangeTracker: InputContextChangeTracker.fixLyingSelectionRangeFromSurroundingText():1678 fixLyingSelectionRangeFromSurroundingText(): [-1, -1]([-1, -1]) -> [0, 0]([0, 0])
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: Build configuration failed!
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: java.lang.IllegalArgumentException: Must pass in a valid surface control if only instrument surface; 
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.jank.InteractionJankMonitor$Configuration.validate(InteractionJankMonitor.java:946)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.jank.InteractionJankMonitor$Configuration.<init>(InteractionJankMonitor.java:882)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.jank.InteractionJankMonitor$Configuration.<init>(InteractionJankMonitor.java:0)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.jank.InteractionJankMonitor$Configuration$Builder.build(InteractionJankMonitor.java:852)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.jank.InteractionJankMonitor.begin(InteractionJankMonitor.java:400)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.view.inputmethod.ImeTracker$ImeJankTracker.lambda$onRequestAnimation$0(ImeTracker.java:970)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.view.inputmethod.ImeTracker$ImeJankTracker$$ExternalSyntheticLambda0.run(D8$$SyntheticClass:0)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Handler.handleCallback(Handler.java:1095)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.TestLooperManager.execute(TestLooperManager.java:165)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at androidx.test.espresso.base.TestLooperManagerCompat.execute(TestLooperManagerCompat.java:119)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at androidx.test.espresso.base.Interrogator.loopAndInterrogate(Interrogator.java:128)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at androidx.test.espresso.base.UiControllerImpl.loopUntil(UiControllerImpl.java:513)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at androidx.test.espresso.base.UiControllerImpl.loopMainThreadUntilIdle(UiControllerImpl.java:434)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at androidx.test.espresso.Espresso.lambda$onIdle$2(Espresso.java:340)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at androidx.test.espresso.Espresso$$ExternalSyntheticLambda1.call(D8$$SyntheticClass:0)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at java.util.concurrent.FutureTask.run(FutureTask.java:328)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Handler.handleCallback(Handler.java:1095)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Handler.dispatchMessageImpl(Handler.java:135)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Handler.dispatchMessage(Handler.java:125)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Looper.loopOnce(Looper.java:296)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.os.Looper.loop(Looper.java:397)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at android.app.ActivityThread.main(ActivityThread.java:9523)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at java.lang.reflect.Method.invoke(Native Method)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:575)
+12-11 15:52:15.025  4317  4317 D InteractionJankMonitor: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:939)
+12-11 15:52:15.027  1432  1432 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=true
+12-11 15:52:15.027  1432  1432 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: und-Latn-x-password, password
+12-11 15:52:15.028  1432  1432 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-11 15:52:15.029  1432  1432 I AndroidIME: AbstractIme.onActivate():95 PasswordIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-11 15:52:15.029  1432  1432 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-11 15:52:15.030  1432  1432 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=password, language=und-Latn-x-password, languageTag=und-Latn-x-password, processedConditions={writing_helper_enable_by_word_revert=false, variant=qwerty, true=true, language=en-US, enable_number_row=true, device=phone, enable_number_row_in_password=true, enable_pk_simulator=false}, className=com.google.android.libraries.inputmethod.ime.password.PasswordIme, label=2132019351, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@63367b6, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@a40ccb7, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}
+12-11 15:52:15.031  1432  1432 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=password, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-11 15:52:15.031  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891, #0x7f1706ba], defIdsCacheKey=[2132215290, 2132215953, 2132215482]}
+12-11 15:52:15.032  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891, #0x7f1706ba], defIdsCacheKey=[2132215290, 2132215953, 2132215482]}
+12-11 15:52:15.034  1432  1432 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891, #0x7f1706ba], defIdsCacheKey=[2132215290, 2132215953, 2132215482]}
+12-11 15:52:15.034  1432  1432 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPasswordKeyboard@848b90d
+12-11 15:52:15.034  1432  1432 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-11 15:52:15.041  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.041  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:15.043  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.044  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.044  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.045  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.045  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.046  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-11 15:52:15.046  1432  1432 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={show_comma_key=true, enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, pref_enable_flick_symbols=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, expressions=normal, android_software_xr_api_spatial=false, variant=qwerty, free_cursor=false, show_period_key=true, enable_number_row=true, device=phone, keyboard_mode=normal, show_secondary_digits=false, enable_pk_simulator=false, enable_preemptive_decode=true}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPasswordKeyboard, resourceIds=[#0x7f1705fa, #0x7f170891, #0x7f1706ba], initialStates=0, keyboardViewDefs=[ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e02bd, type=BODY, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0218, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=26388279066624}, type=WIDGET, helpersCreated={HEADER=nnb@7a0a9e4, BODY=nnb@d83fe4d, FLOATING_CANDIDATES=nnb@53ced02}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-11 15:52:15.047  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.048  1432  1432 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-11 15:52:15.048  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:15.049  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:15.051  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.051  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-11 15:52:15.053  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-11 15:52:15.056  1432  1432 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-11 15:52:15.056  1432  1432 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-11 15:52:15.057  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-11 15:52:15.058  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.059  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-11 15:52:15.060   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.060  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.060  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.060  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.060  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.061  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.061  1432  1432 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-11 15:52:15.061  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():189 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-11 15:52:15.064  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-11 15:52:15.064  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-11 15:52:15.065  1432  1432 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-11 15:52:15.066  1432  4506 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-11 15:52:15.066  1432  4506 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-11 15:52:15.066  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@66370fe, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.066  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@738b05f, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.067  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@23628b6, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.067  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@43af9b7, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.068  1432  1432 W AccessPointsManager: AccessPointsManager.addAccessPoint():1097 The holder controller #0x7f0b248b is not registered
+12-11 15:52:15.070  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:15.070  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@e539375, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.070  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@2019f0a, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.071  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@e12988d, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.071  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@2741a42, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.074  1432  1432 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():384 No private IME option set to start voice input.
+12-11 15:52:15.075  1432  1568 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-11 15:52:15.083  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-11 15:52:15.083  1432  1432 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-11 15:52:15.083  1432  1432 W SessionManager: SessionManager.endSession():119 Child session [INPUT_VIEW_SESSION] is not ended while ending session [{IME_SESSION=1797015135028, INPUT_VIEW_SESSION=1797015134925, INPUT_SESSION=1797015134914}], ending it now.
+12-11 15:52:15.083  1432  1432 W SessionManager: SessionManager.endSession():119 Child session [IME_SESSION] is not ended while ending session [{IME_SESSION=1797015135028, INPUT_VIEW_SESSION=1797015134925, INPUT_SESSION=1797015134914}], ending it now.
+12-11 15:52:15.084  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:15.086  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:15.091  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, true)
+12-11 15:52:15.091  1432  1432 I AndroidIME: AbstractIme.onDeactivate():213 PasswordIme.onDeactivate()
+12-11 15:52:15.091  1432  1432 W SessionManager: SessionManager.endSession():111 Try to end a not begun session [IME_SESSION].
+12-11 15:52:15.093  1432  1432 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-11 15:52:15.095  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:15.100  1432  1432 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=true
+12-11 15:52:15.100  1432  1432 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: en-US, ime_english_united_states
+12-11 15:52:15.100  1432  1432 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-11 15:52:15.101  1432  1432 I AndroidIME: AbstractIme.onActivate():95 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-11 15:52:15.102  1432  1432 I Delight5Facilitator: Delight5Facilitator.initializeForIme():745 initializeForIme() : Locale = [en_US], layout = qwerty
+12-11 15:52:15.102  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processBeginSession():252 Begin training cache session: cl.duoc.veterinariaapp_-1/
+12-11 15:52:15.105  1432  1432 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-11 15:52:15.108  1432  1432 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-11 15:52:15.112  1432  1432 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=1, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-11 15:52:15.112  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:15.115  1432  1432 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-11 15:52:15.115  1432  1432 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={writing_helper_enable_by_word_revert=false, true=true, enable_number_row=false, device=phone, enable_pk_simulator=false}, className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=obi{#0x7f0b02e5=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=odh@63367b6, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@68a3d55, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-11 15:52:15.116  1432  1432 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-11 15:52:15.116  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:15.118  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:15.118  1432  1432 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:15.118  1432  1432 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@aa7d11b
+12-11 15:52:15.119  1432  1432 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-11 15:52:15.120  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{5321bb1 V.E...... ........ 0,0-1080,116}
+12-11 15:52:15.120  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.122  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:15.122  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:15.127  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.127  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{42dfe53 V.E...... ........ 0,0-1080,730}
+12-11 15:52:15.127  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.128  1432  1432 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-11 15:52:15.128  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-11 15:52:15.128  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():88 Not show new language banner: not prime keyboard, or the extension not activated.
+12-11 15:52:15.129  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:15.130  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.131  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.131  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.132  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.132  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.133  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-11 15:52:15.134  1432  1432 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={show_comma_key=true, enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, pref_enable_flick_symbols=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, android_software_xr_api_spatial=false, variant=qwerty, free_cursor=false, show_period_key=true, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_pk_simulator=false, enable_preemptive_decode=true}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f1705fa, #0x7f170891], initialStates=0, keyboardViewDefs=[ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0383, type=BODY, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0218, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=26388279066624}, type=WIDGET, helpersCreated={HEADER=nnb@33375e0, BODY=nnb@613a099, FLOATING_CANDIDATES=nnb@a02f5e}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-11 15:52:15.135  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.141  1432  1432 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-11 15:52:15.143  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:15.143  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:15.145  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.146  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-11 15:52:15.148  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-11 15:52:15.150  1432  1432 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-11 15:52:15.151  1432  1432 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-11 15:52:15.151  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-11 15:52:15.153  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.154  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-11 15:52:15.156  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.156  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.157  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.158  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.158  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.158  1432  1432 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-11 15:52:15.158   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.158   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.160  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-11 15:52:15.161  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-11 15:52:15.162  1432  1432 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-11 15:52:15.163  1432  4506 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-11 15:52:15.164  1432  4506 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-11 15:52:15.164  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@23628b6, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.165  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@43af9b7, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.165  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@cb99c87, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.166  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@22f7b4, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.166  1432  1432 W AccessPointsManager: AccessPointsManager.addAccessPoint():1097 The holder controller #0x7f0b248b is not registered
+12-11 15:52:15.168  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:15.169  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@e12988d, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.169  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@2741a42, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.169  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@31df752, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:15.169  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@897a23, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:15.171  1432  1432 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():384 No private IME option set to start voice input.
+12-11 15:52:15.173  1432  1516 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-11 15:52:15.175  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1661 onFinishInputView(false)
+12-11 15:52:15.177  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:15.177  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:15.178  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.178  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-11 15:52:15.180  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-11 15:52:15.181  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-11 15:52:15.183  1432  1432 I UniversalDictationUiProvider: UniversalDictationUiProvider.onDeactivate():69 onDeactivate() [UD]
+12-11 15:52:15.184  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:15.187  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:15.187  1432  1432 I AndroidIME: AbstractIme.onDeactivate():213 LatinIme.onDeactivate()
+12-11 15:52:15.188  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():616 End training cache session: cl.duoc.veterinariaapp_-1/
+12-11 15:52:15.188  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():657 No input action collection in this session, skip logging.
+12-11 15:52:15.192  1432  1432 I PrimesLoggerHolder: FrameMetricServiceImpl.stopAsFuture():213 Measurement not found: OnConfigurationChanged
+12-11 15:52:15.192  1432  1432 D ImeBackCallbackSender: Unregister OnBackInvokedCallback at app window (packageName=cl.duoc.veterinariaapp)
+12-11 15:52:15.196  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-11 15:52:15.197  1432  1432 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-11 15:52:15.200  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:15.205  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@282300f
+12-11 15:52:15.209  1432  1432 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=false
+12-11 15:52:15.209  1432  1432 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: en-US, ime_english_united_states
+12-11 15:52:15.209  1432  1432 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-11 15:52:15.210  1432  1432 I AndroidIME: AbstractIme.onActivate():95 LatinIme.onActivate() : EditorInfo = EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=208021, inputTypeString=EmailAddress[AutoCorrect], enableLearning=true, autoCorrection=true, autoComplete=true, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}, IncognitoMode = false, DeviceLocked = false
+12-11 15:52:15.211  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:15.211  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processBeginSession():252 Begin training cache session: cl.duoc.veterinariaapp_-1/
+12-11 15:52:15.212  1432  1432 I Delight5Facilitator: Delight5Facilitator.initializeForIme():745 initializeForIme() : Locale = [en_US], layout = qwerty
+12-11 15:52:15.214  1432  1432 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-11 15:52:15.215  1432  1432 I LatinIme: LatinIme.updateEnableInlineSuggestionsOnDecoderSideFlags():1277 inline flag updated to:false
+12-11 15:52:15.219  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:15.219  1432  1432 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=1, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-11 15:52:15.220  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:15.223  1432  1432 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-11 15:52:15.223  1432  1432 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=ime_english_united_states, language=en-US, languageTag=en-US, processedConditions={writing_helper_enable_by_word_revert=false, true=true, enable_number_row=false, device=phone, enable_pk_simulator=false}, className=com.google.android.apps.inputmethod.libs.latin5.LatinIme, label=0, keyEventInterpreter=null, inlineComposing=true, autoCapital=true, announceAutoSelectedCandidate=true, statusIcon=0, indicatorIcon=0, indicatorLabel=US, displayAppCompletions=true, extraValues=obi{#0x7f0b02e5=TypedValue{t=0x3/d=0x0 "com.google.android.apps.inputmethod.libs.latin5.LatinIme"}}, processors=odh@63367b6, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=true, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@68a3d55, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=true}
+12-11 15:52:15.223  1432  1432 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=ime_english_united_states, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-11 15:52:15.224  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:15.224  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:15.224  1432  1432 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f1705fa, #0x7f170891], defIdsCacheKey=[2132215290, 2132215953]}
+12-11 15:52:15.224  1432  1432 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinPrimeKeyboard@aa7d11b
+12-11 15:52:15.225  1432  1432 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-11 15:52:15.225  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{a3d1a2c V.E...... ......ID 0,0-1080,116}
+12-11 15:52:15.226  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.228  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:15.228  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:15.231  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.231  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{49f2411 V.E...... ......ID 0,0-1080,641}
+12-11 15:52:15.231  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.232  1432  1432 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-11 15:52:15.232  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-11 15:52:15.232  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():88 Not show new language banner: not prime keyboard, or the extension not activated.
+12-11 15:52:15.233  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:15.233  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-11 15:52:15.234  1432  1432 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={show_comma_key=true, enable_more_candidates_view_for_multilingual=false, layout_9key_split=false, enable_secondary_symbols=false, pref_enable_flick_symbols=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, expressions=normal, android_software_xr_api_spatial=false, variant=qwerty, free_cursor=false, show_period_key=true, device=phone, keyboard_mode=normal, show_secondary_digits=true, enable_pk_simulator=false, enable_preemptive_decode=true}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinPrimeKeyboard, resourceIds=[#0x7f1705fa, #0x7f170891], initialStates=0, keyboardViewDefs=[ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0383, type=BODY, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0218, type=FLOATING_CANDIDATES, touchable=false, defaultShow=false}, ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=26388279066624}, type=WIDGET, helpersCreated={HEADER=nnb@33375e0, BODY=nnb@613a099, FLOATING_CANDIDATES=nnb@a02f5e}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-11 15:52:15.235  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.240  1432  1432 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-11 15:52:15.241  1432  1432 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-11 15:52:15.241  1432  1432 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-11 15:52:15.242  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-11 15:52:15.243  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.245  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-11 15:52:15.246  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.246  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.246  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.246  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.247  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.247  1432  1432 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-11 15:52:15.249  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-11 15:52:15.249  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-11 15:52:15.250  1432  1432 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-11 15:52:15.250  1432  1432 I UniversalDictationUiProvider: UniversalDictationUiProvider.onActivate():63 onActivate() [UD]
+12-11 15:52:15.250  1432  4506 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-11 15:52:15.250  1432  4506 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-11 15:52:15.252  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:15.254  1432  1432 I VoiceImeExtension: VoiceImeExtension.shouldStartVoiceInputAutomaticallyInCurrentInputBox():384 No private IME option set to start voice input.
+12-11 15:52:15.255  1432  1506 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-11 15:52:15.256  1432  1432 D ImeBackCallbackSender: Register OnBackInvokedCallback with priority=-1 at app window (packageName=cl.duoc.veterinariaapp)
+12-11 15:52:15.258   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.258   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.263  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.263  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.263  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.263  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@e8efe4c
+12-11 15:52:15.267  4317  4317 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-11 15:52:15.269  4317  4317 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@8ea63e9]
+12-11 15:52:15.270  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@282300f
+12-11 15:52:15.274  1432  1432 W InputContextProxy: InputContextProxy.applyClientDiffInternal():933 Ignore [FetchSuggestions] diff due to stale request: 149<153, inputStateId=108, lastInputStateId=110
+12-11 15:52:15.274  1432  1432 I DynamicLayoutHandler: DynamicLayoutHandler.loadDynamicKeys():92 This isn't a dynamic layout.
+12-11 15:52:15.277  1432  1904 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():551 setKeyboardLayout()
+12-11 15:52:15.293  4317  4317 D VRI[MainActivity]: WindowInsets changed: ime:null 
+12-11 15:52:15.314  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{a3d1a2c V.E...... ........ 0,0-1080,116}
+12-11 15:52:15.315  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.316  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{49f2411 V.E...... ........ 0,0-1080,641}
+12-11 15:52:15.317  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.317  1432  1432 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-11 15:52:15.317  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-11 15:52:15.317  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():98 Not show new language banner: no change in enabled input method entries
+12-11 15:52:15.318  1432  1432 I DynamicLayoutHandler: DynamicLayoutHandler.loadDynamicKeys():92 This isn't a dynamic layout.
+12-11 15:52:15.319  1432  1904 I Delight5Decoder: Delight5DecoderWrapper.setKeyboardLayout():551 setKeyboardLayout()
+12-11 15:52:15.321  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.321  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.321  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.322  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-11 15:52:15.359   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.359   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.460   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.460   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.514  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-11 15:52:15.516  1432  1432 I LatinIme: LatinIme.resetInputContext():2283 resetInputContext(): reason=5, externalEditsInfo=ExternalEditsInfo{action=0, offset=-1, text=null, originalText=null, edits=null}
+12-11 15:52:15.561   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.561   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.606  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1661 onFinishInputView(false)
+12-11 15:52:15.608  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:15.608  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:15.608  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:15.609  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-11 15:52:15.609  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-11 15:52:15.610  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-11 15:52:15.611  1432  1432 I UniversalDictationUiProvider: UniversalDictationUiProvider.onDeactivate():69 onDeactivate() [UD]
+12-11 15:52:15.612  1432  1432 I InputBundle: InputBundle.consumeEvent():1051 Skip consuming an event as keyboard status is INACTIVE
+12-11 15:52:15.614  1432  1432 I AndroidIME: AbstractIme.onDeactivate():213 LatinIme.onDeactivate()
+12-11 15:52:15.614  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:15.614  1432  1737 I NebulaeTrainingCacheMetricsProcessor: NebulaeTrainingCacheMetricsProcessor.processEndSession():616 End training cache session: cl.duoc.veterinariaapp_-1/
+12-11 15:52:15.617  1432  1432 I PrimesLoggerHolder: FrameMetricServiceImpl.stopAsFuture():213 Measurement not found: OnConfigurationChanged
+12-11 15:52:15.617  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:15.617  1432  1432 D ImeBackCallbackSender: Unregister OnBackInvokedCallback at app window (packageName=cl.duoc.veterinariaapp)
+12-11 15:52:15.635  4317  4317 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@8ea63e9]
+12-11 15:52:15.639  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:15.639  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.639  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:15.663   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.674   714  1810 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 15:52:15.674   714  1087 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 15:52:15.685   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:15.686  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, true)
+12-11 15:52:15.687  1432  1432 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-11 15:52:15.687  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:15.688  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:15.714   714  1087 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:15.764  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Dialog$$ExternalSyntheticLambda2@443dce1
+12-11 15:52:15.764  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): androidx.navigationevent.OnBackInvokedInput$createOnBackAnimationCallback$1@537ca06
+12-11 15:52:15.774   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.777  4317  4317 I Surface : Creating surface for consumer unnamed-4317-50 with slotExpansion=1 for 64 slots
+12-11 15:52:15.780  4317  4317 I Surface : Creating surface for consumer VRI[MainActivity]#50(BLAST Consumer)50 with slotExpansion=1 for 64 slots
+12-11 15:52:15.876   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:15.910   554   600 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-11 15:52:15.919   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:15.919  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:15.920  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:15.922  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 15:52:15.923  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:15.924  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:15.977   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.031   714  1810 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 15:52:16.032   714  1087 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 15:52:16.048  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 15:52:16.077  4317  4361 D HWUI    : endAllActiveAnimators on 0x7836a6240550 (UnprojectedRipple) with handle 0x7837e6288770
+12-11 15:52:16.078   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.131   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:16.131  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:16.132  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:16.136  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 15:52:16.136  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:16.138  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:16.143  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:16.179   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.271   554   600 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-11 15:52:16.293   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.323  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:16.324   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:16.327  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:16.332  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, false)
+12-11 15:52:16.333   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:16.335  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:16.338  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:16.339  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=0, callback=cub@3759f84, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-11 15:52:16.342  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=0, callback=cub@3c7536d, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-11 15:52:16.348  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[mParcelledData.dataSize=404], hintText=null, hintLocales=[]}}, true)
+12-11 15:52:16.348  1432  1432 W SessionManager: SessionManager.beginSession():72 Try to begin an already begun session [INPUT_SESSION], end it first
+12-11 15:52:16.350  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:16.353  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:16.357  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInputView():1532 onStartInputView(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=2, inputTypeString=Number, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=2000006, privateImeOptions=null, actionName=DONE, actionLabel=null, initialSelStart=0, initialSelEnd=0, initialCapsMode=0, label=null, fieldId=-1, fieldName=null, extras=Bundle[{android.support.text.emoji.emojiCompat_metadataVersion=12, androidx.core.view.inputmethod.EditorInfoCompat.STYLUS_HANDWRITING_ENABLED=true, android.support.text.emoji.emojiCompat_replaceAll=false}], hintText=null, hintLocales=[]}}, false)
+12-11 15:52:16.360  1432  1432 I KeyboardHeightUtil: KeyboardHeightUtil.getOemKeyboardHeightRatio():81 systemKeyboardHeightRatio:1.000000.
+12-11 15:52:16.362  1432  1737 W ModuleManager: ModuleManager.loadModule():634 Module pyg is not available
+12-11 15:52:16.393   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.414  4317  4317 W RemoteInputConnectionImpl: requestCursorUpdates on inactive InputConnection
+12-11 15:52:16.418  1432  1432 I AndroidIME: InputBundleManager.startInput():357 startInput2 restarting=false
+12-11 15:52:16.418  1432  1432 I AndroidIME: InputBundleManager.loadActiveInputBundleId():542 loadActiveInputBundleId: und-Latn-x-number, number
+12-11 15:52:16.418  1432  1432 I InputBundle: InputBundle.activateIme():597 activateIme: INACTIVE, keyboardType=prime
+12-11 15:52:16.420  1432  1432 I InputBundle: InputBundle.activateKeyboard():652 activateKeyboard: ACTIVE, type=ocu[keyboardType=prime, payload=null]
+12-11 15:52:16.420  1432  1432 I KeyboardWrapper: KeyboardWrapper.activateKeyboard():592 activateKeyboard(): type=prime, status=INACTIVE, imeDef=obp{stringId=number, language=und-Latn-x-number, languageTag=und-Latn-x-number, processedConditions={}, className=com.google.android.libraries.inputmethod.ime.DummyIme, label=2132019288, keyEventInterpreter=null, inlineComposing=true, autoCapital=false, announceAutoSelectedCandidate=false, statusIcon=0, indicatorIcon=0, indicatorLabel=null, displayAppCompletions=false, extraValues=obi{}, processors=odh@63367b6, unacceptableMetaKeys=4098, languageSpecificSettings=0, asciiCapable=false, alwaysShowSuggestions=false, useAsciiPasswordKeyboard=false, keyboardGroupDef=ocq@8811c24, phenotypeFlagId=0, localizationLanguageTag=null, supportsInlineSuggestion=false}
+12-11 15:52:16.420  1432  1432 I KeyboardManager: KeyboardManager.requestKeyboard():249 Creating keyboard prime, imeId=number, cacheKey=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup
+12-11 15:52:16.421  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():181 requestKeyboardDef(): type=prime, info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-11 15:52:16.422  1432  1432 I KeyboardDefManager: KeyboardDefManager.requestKeyboardDef():243 requestKeyboardDef(): getOrCreate from cache, info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-11 15:52:16.422  1432  1432 I KeyboardDefManager: KeyboardDefManager$1.onSuccess():277 requestKeyboardDef onSuccess(): info=ocn{defIds=[#0x7f17086f], defIdsCacheKey=[2132215919]}
+12-11 15:52:16.422  1432  1432 I KeyboardWrapper: KeyboardWrapper.onKeyboardReady():226 onKeyboardReady(): type=prime(prime), kb=com.google.android.apps.inputmethod.latin.keyboard.LatinNumberKeyboard@7ac2949
+12-11 15:52:16.422  1432  1432 I KeyboardWrapper: KeyboardWrapper.doActivateKeyboard():624 doActivateKeyboard(): prime
+12-11 15:52:16.429  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.432  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:16.433  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:16.433  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.433  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.433  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.433  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.434  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:16.435  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.435  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.435  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.435  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.438  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.getKeyboardInitialStates():186 
+12-11 15:52:16.440  1432  1432 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={layout_9key_split=false, free_cursor=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, device=phone, expressions=normal, android_software_xr_api_spatial=false}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f17086f], initialStates=0, keyboardViewDefs=[ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0579, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=FLOATING_CANDIDATES, helpersCreated={HEADER=nnb@149e437, BODY=nnb@9891da4}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-11 15:52:16.441  1432  1432 W Keyboard: Keyboard.getKeyboardViewHelper():607 null helper is returned: keyboardDef=oci{processedConditions={layout_9key_split=false, free_cursor=false, enable_scrub_move=true, language=en-US, deprecate_long_press_space_for_ime_picker=false, show_suggestion_strip=true, device=phone, expressions=normal, android_software_xr_api_spatial=false}, globalConditions={global_theme_key=theme,!gsf,!pgsans,!pgsf,!use_system_font,BORDER,DYNAMIC_DARK_BRIGHT_KEY,FLAVOR_DPI=XXHDPI,IS_LIGHT,KEYBOARD_WIDTH_CATEGORY=NORMAL,KEY_BORDER_SHAPE=1,LIGHT_THEME=true,PHYSICAL_DIAGONAL=6.1297245,POPUP,SCREEN_SHORTEST_WIDTH=411,SCREEN_SHORTEST_WIDTH_NO_SCALE=411,SW400DP,XXHDPI,bottom4dp,bright_key_on_dynamic_color_dark_theme=true,enable_popup_on_keypress=true,keyboard_redesign_google_sans=true,non_linear_scale,noshadow,overlay_builtin_dynamic_color_light_base.binarypb:gm3-light-fffaf8fe-ff4e5e8b-4fee5571778e92b08ff4c2d3d15b9d3f,silkpopup, global_locale=en_US, global_density_dpi=420, global_orientation=1}, className=.latin.keyboard.LatinNumberKeyboard, resourceIds=[#0x7f17086f], initialStates=0, keyboardViewDefs=[ocy{direction=LOCALE, id=#0x7f0b0229, isScalable=false, layoutId=#0x7f0e0520, type=HEADER, touchable=true, defaultShow=true}, ocy{direction=null, id=#0x7f0b0229, isScalable=true, layoutId=#0x7f0e0579, type=BODY, touchable=true, defaultShow=true}], persistentStates=0, persistentStatesPrefKey=null, popupBubbleLayoutId=#0x7f0e0611, recentKeyLayoutId=#0x0, recentKeyPopupLayoutId=#0x0, recentKeyType=null, rememberRecentKey=NONE, sessionStates=0}, type=WIDGET, helpersCreated={HEADER=nnb@149e437, BODY=nnb@9891da4}, context.getResources().getConfiguration(): {1.0 310mcc260mnc [en_US] ldltr sw411dp w411dp h914dp 420dpi nrml long compactNeeded port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 1080, 2400) mAppBounds=Rect(0, 0 - 1080, 2400) mMaxBounds=Rect(0, 0 - 1080, 2400) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} s.11 fontWeightAdjustment=0}
+12-11 15:52:16.445  1432  1432 I AndroidIME: InputBundleManager.startInput():372 startInput() with ocu[keyboardType=prime, payload=null]
+12-11 15:52:16.446  1432  1432 I PkModeUpdater: PkModeUpdater.onActivate():76 onActivate false true
+12-11 15:52:16.446  1432  1432 I AccessoryInputModeManager: AccessoryInputModeManager.onModeStarted():346 Accessory input mode started: null
+12-11 15:52:16.450  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard accessory_candidates_consumer is not activated before!
+12-11 15:52:16.454  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:16.457  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onActivate():130 
+12-11 15:52:16.460  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:16.460  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.461  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.461  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.462  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.462  1432  1432 W ExtensionWrapper: ExtensionWrapper.setExtensionViewVisibility():878 interface nqy is not activate
+12-11 15:52:16.462  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension.onActivate():189 Not activated NewLanguagePromptExtension: not a normal text input box.
+12-11 15:52:16.465  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.cancelShutdown():109 cancelShutdown()
+12-11 15:52:16.465  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.syncLanguagePacks():121 syncLanguagePacks()
+12-11 15:52:16.466  1432  1432 I VoiceInputManager: VoiceInputManager.onKeyboardActivated():1204 onKeyboardActivated() [UD]
+12-11 15:52:16.466  1432  4506 I SpeechFactory: SpeechRecognitionFactory.maybeScheduleAutoPackDownloadForFallback():221 maybeScheduleAutoPackDownloadForFallback()
+12-11 15:52:16.466  1432  1432 I UniversalDictationUiProvider: UniversalDictationUiProvider.onActivate():63 onActivate() [UD]
+12-11 15:52:16.466  1432  4506 I FallbackOnDeviceRecognitionProvider: FallbackOnDeviceRecognitionProvider.maybeScheduleAutoPackDownload():213 maybeScheduleAutoPackDownload() for language tag en-US
+12-11 15:52:16.467  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@cb99c87, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:16.468  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@22f7b4, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:16.468  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@f449640, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:16.469  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@b7ba979, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:16.471  1432  1432 W AccessPointsManager: AccessPointsManager.addAccessPoint():1097 The holder controller #0x7f0b248b is not registered
+12-11 15:52:16.474  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:16.476  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020494, callback=fdy@86385fe, lastModifier=2, keyCodes=[48], actions=[0]}
+12-11 15:52:16.476  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020494, callback=fdy@9846435, lastModifier=2, keyCodes=[48], actions=[0]}
+12-11 15:52:16.476  1432  1432 W AccessPointsManager: AccessPointsManager.addAccessPoint():1097 The holder controller #0x7f0b248b is not registered
+12-11 15:52:16.477  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020494, callback=fdy@5a7a15f, lastModifier=2, keyCodes=[48], actions=[0]}
+12-11 15:52:16.477  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020494, callback=fdy@9e500ca, lastModifier=2, keyCodes=[48], actions=[0]}
+12-11 15:52:16.479  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@31df752, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:16.479  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020490, callback=fdy@897a23, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:16.479  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@2fb123b, lastModifier=2, keyCodes=[56], actions=[0]}
+12-11 15:52:16.480  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020490, callback=fdy@916ed58, lastModifier=0, keyCodes=[317], actions=[0]}
+12-11 15:52:16.482  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020495, callback=fdy@c6e040a, lastModifier=2, keyCodes=[32], actions=[0]}
+12-11 15:52:16.482  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020495, callback=fdy@9cef47b, lastModifier=0, keyCodes=[319], actions=[0]}
+12-11 15:52:16.483  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020495, callback=fdy@5240eb1, lastModifier=2, keyCodes=[32], actions=[0]}
+12-11 15:52:16.483  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020495, callback=fdy@aba5f96, lastModifier=0, keyCodes=[319], actions=[0]}
+12-11 15:52:16.486  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020495, callback=fdy@c34b52d, lastModifier=2, keyCodes=[32], actions=[0]}
+12-11 15:52:16.487  1432  1432 I HardKeyTracker: HardKeyTracker.unregisterKeySequence():259 Unregister key sequence pbd{labelResId=2132020495, callback=fdy@f730a62, lastModifier=0, keyCodes=[319], actions=[0]}
+12-11 15:52:16.487  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020495, callback=fdy@64b8db3, lastModifier=2, keyCodes=[32], actions=[0]}
+12-11 15:52:16.487  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=2132020495, callback=fdy@eca0f70, lastModifier=0, keyCodes=[319], actions=[0]}
+12-11 15:52:16.490  1432  1432 D ImeBackCallbackSender: Register OnBackInvokedCallback with priority=-1 at app window (packageName=cl.duoc.veterinariaapp)
+12-11 15:52:16.493  1432  1568 I SystemHapticSettings: SystemHapticSettings.updateSystemVibrationState():63 update vibration state: true
+12-11 15:52:16.493  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ImeBackAnimationController@e8efe4c
+12-11 15:52:16.494   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.498  1432  1432 I Surface : Creating surface for consumer unnamed-1432-26 with slotExpansion=1 for 64 slots
+12-11 15:52:16.500  4317  4317 I ViewInteraction: Performing 'close keyboard' action on view view.getRootView() to equal view
+12-11 15:52:16.501  1432  1432 I Surface : Creating surface for consumer VRI[InputMethod]#26(BLAST Consumer)26 with slotExpansion=1 for 64 slots
+12-11 15:52:16.503  4317  4317 D IdlingRegistry: Registering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@27a88e6]
+12-11 15:52:16.505  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@282300f
+12-11 15:52:16.590  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=HEADER keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{a3d1a2c V.E...... ........ 0,0-1080,116}
+12-11 15:52:16.590  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.591  1432  1432 I GoogleInputMethodService: GoogleInputMethodService$1.onKeyboardViewShown():344 onKeyboardViewShown: keyboardType=prime, keyboardViewType=BODY keyboardView=com.google.android.libraries.inputmethod.widgets.SoftKeyboardView{d4ab881 V.E...... ........ 0,0-1080,641}
+12-11 15:52:16.593  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.593  1432  1432 I GlobeKeyExtension: GlobeKeyExtension$1.onKeyboardViewShown():77 maybeDisableLanguageSwitchKeyPref when the keyboard is shown
+12-11 15:52:16.594  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.maybeDisableLanguageSwitchKeyPref():211 maybeDisableLanguageSwitchKeyPref hasGlobeKeyBeenDisabled: true, shouldDisableLanguageSwitchKey: true
+12-11 15:52:16.595  1432  1432 I NewLanguagePromptExtension: NewLanguagePromptExtension$1.onKeyboardViewShown():88 Not show new language banner: not prime keyboard, or the extension not activated.
+12-11 15:52:16.596   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.604  1432  1432 I UndoStack: UndoStack.offer$mayClearStack():165 InputContext OTHER_TEXT_CHANGE with content updates to clear undo
+12-11 15:52:16.606  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:16.606  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.606  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.607  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInputView():1661 onFinishInputView(false)
+12-11 15:52:16.610  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_menu_hint_ripple not found in tooltipManager.
+12-11 15:52:16.611  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id access_points_entry_button_tooltip not found in tooltipManager.
+12-11 15:52:16.611  1432  1432 W SupplementaryKeyboardsWrapper: SupplementaryKeyboardsWrapper.deactivateKeyboard():162 keyboard composing_text_consumer is not activated before!
+12-11 15:52:16.612  1432  1432 I GlobeKeyExtension: GlobeKeyExtension.onDeactivate():154 
+12-11 15:52:16.612  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id spell_check_add_to_dictionary not found in tooltipManager.
+12-11 15:52:16.612  1432  1432 I VoiceInputManagerWrapper: VoiceInputManagerWrapper.shutdown():131 shutdown()
+12-11 15:52:16.613  1432  1432 I UniversalDictationUiProvider: UniversalDictationUiProvider.onDeactivate():69 onDeactivate() [UD]
+12-11 15:52:16.614  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.scheduler.standalone.housekeeping.HousekeepingTrainTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.614  1346  4729 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.615  1432  1432 I PrimesLoggerHolder: FrameMetricServiceImpl.stopAsFuture():213 Measurement not found: OnConfigurationChanged
+12-11 15:52:16.616  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:16.616  1432  1432 D ImeBackCallbackSender: Unregister OnBackInvokedCallback at app window (packageName=cl.duoc.veterinariaapp)
+12-11 15:52:16.621  1432  1432 I KeyboardModeUtils: KeyboardModeUtils.getKeyboardBottomOffset():432 inch: 0.000000 ydpi: 420.000000 adjustKeyboardBottomByDisplaySize: false currentDensityDpi: 420 defaultDensityDpi: 420 keyboardBottomToScreenPx: 0 keyboardBottomToNavBarPx: -126 navBarHeight: 126
+12-11 15:52:16.621  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.621  1432  1432 I BaseKeyboardSizeHelper: BaseKeyboardSizeHelper.calculateMaxKeyboardBodyHeight():73 leave 281 height for app when ime window height:2211, header height:116 and isFullscreenMode:false, so the max keyboard body height is:1814
+12-11 15:52:16.648  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.location.fused.logging.FlpSettingsLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.655  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.659  1346  4865 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.660  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.location.fused.logging.FlpSettingsLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.680  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.thunderbird.ThunderbirdSchedulerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.681  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.685  1346  4783 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.686  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.thunderbird.ThunderbirdSchedulerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.700  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.libs.gmscorelogger.GmsCoreLoggerFilesCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.701  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.704  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.706  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.libs.gmscorelogger.GmsCoreLoggerFilesCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.710   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.720  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.stats.AvailabilityFilesCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.721  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.724  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.725  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.stats.AvailabilityFilesCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.739  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.westworld.WidgetDumpsysTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.740  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.744  1346  4865 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.746  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.westworld.WidgetDumpsysTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.759  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.westworld.AppSpecificPropertyRegistrationTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.760  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.766  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.768  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.westworld.AppSpecificPropertyRegistrationTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.782  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.location.geofencer.engine.LatencyMeasurementTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.783  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.787  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.789  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.location.geofencer.engine.LatencyMeasurementTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.808  4317  4317 D IdlingRegistry: Unregistering idling resources: [androidx.test.espresso.action.CloseKeyboardAction$CloseKeyboardIdlingResult@27a88e6]
+12-11 15:52:16.810  4317  4317 I ActivityThread: Schedule relaunch activity: cl.duoc.veterinariaapp.MainActivity
+12-11 15:52:16.812  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: PAUSED
+12-11 15:52:16.812   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.812  4317  4317 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@45e86d4
+12-11 15:52:16.813  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: STOPPED
+12-11 15:52:16.813  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=.people.service.wipeout.PeopleAndroidUriWipeoutTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.813  4317  4317 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@45e86d4
+12-11 15:52:16.816  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.819  1346  4864 I AndroidUriWipeoutSvc: Running AndroidUriWipeout [CONTEXT service_id=5 ]
+12-11 15:52:16.823  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.824  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=.people.service.wipeout.PeopleAndroidUriWipeoutTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.829  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 15:52:16.829  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@45e86d4 in: DESTROYED
+12-11 15:52:16.829  4317  4317 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-11 15:52:16.833  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: PRE_ON_CREATE
+12-11 15:52:16.834  4317  4317 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-11 15:52:16.834  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@19c5b3
+12-11 15:52:16.841  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.mdm.services.QrlLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.842  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.844  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: CREATED
+12-11 15:52:16.844  4317  4317 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@778f722
+12-11 15:52:16.845  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: STARTED
+12-11 15:52:16.845  4317  4317 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@778f722
+12-11 15:52:16.846  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.847  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: RESUMED
+12-11 15:52:16.847  4317  4317 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@778f722
+12-11 15:52:16.848  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.mdm.services.QrlLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:16.862  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.stats.FeatureLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.863  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.866  1346  4865 I MetricIdProvider: Unable to log feature status gaia snapshot: no accounts found [CONTEXT service_id=231 ]
+12-11 15:52:16.866  1346  4865 I MetricIdProvider: Unable to log feature status zwieback snapshot: Facet Usage cannot log or override not set [CONTEXT service_id=231 ]
+12-11 15:52:16.866  1346  4865 I GmsCoreDailyFeatureLogg: Unable to log feature status snapshot: Cannot log gaia or zwieback [CONTEXT service_id=231 ]
+12-11 15:52:16.869  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.869  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.stats.FeatureLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.885  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.stats.NotificationLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.887  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.887  1346  4865 W ChimeraUtils: Module com.google.android.gms.core missing resource null(0)
+12-11 15:52:16.891  1346  4865 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.893  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.stats.NotificationLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.906  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.adsidentity.service.AdservicesStatusService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.908  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.920  1346  4865 I AdservicesStatusTask: Ad ID Response time: 11 milliseconds
+12-11 15:52:16.958   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:16.969  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.970  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.adsidentity.service.AdservicesStatusService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.983  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.advancedprotection.service.LoggingBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:16.985  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:16.990  1346  1346 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-11 15:52:16.990  1346  1346 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.advancedprotection.api.AdvancedProtectionSettingsApiChimeraService.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsSingleUserInternalApiService }
+12-11 15:52:16.997  1346  4865 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:16.998  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.advancedprotection.service.LoggingBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.015  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.people.service.cpg.ActionPreferenceCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.016  1346  4783 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.017  1346  4863 I ActionPreferenceCleanup: onRunTask [CONTEXT service_id=5 ]
+12-11 15:52:17.017  1346  4863 I ActionPreferenceCleanup: Running ActionPreferenceCleanup [CONTEXT service_id=5 ]
+12-11 15:52:17.018  1346  4863 I VideoPreferenceCleanupW: doWork [CONTEXT service_id=5 ]
+12-11 15:52:17.018  1346  4863 I People_AppSearchUtilities: Using PlatformStorage API
+12-11 15:52:17.018  1346  4863 I People_AppSearchUtilities: Using G3PlatformStorage API
+12-11 15:52:17.028  1346  4863 I VideoPreferenceCleanupW: doWork cleanup invalid [CONTEXT service_id=5 ]
+12-11 15:52:17.028  1346  4863 I VideoPreferenceCleanupW: cleanupInvalid start [CONTEXT service_id=5 ]
+12-11 15:52:17.037  1346  4863 I VideoPreferenceCleanupW: No video call action preferences stored in CPG. [CONTEXT service_id=5 ]
+12-11 15:52:17.045  1346  4783 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.046  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.people.service.cpg.ActionPreferenceCleanupTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.060   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:17.065  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.db.CslDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.068  1346  4783 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.070  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.auth.aang.events.services.START dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-11 15:52:17.076  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.078  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.db.CslDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.090   714  1906 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@a688075d does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 15:52:17.093  1146  1146 D RecentsView: onTaskDisplayChanged: 247, new displayId = 0
+12-11 15:52:17.097  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.099  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.101   996  1018 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-11 15:52:17.101  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.102   562   576 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x76daed22fde0) with descriptor: '(not cached)'
+12-11 15:52:17.104  1346  4865 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+12-11 15:52:17.106   714  1087 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:17.106  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.110  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: PAUSED
+12-11 15:52:17.110  4317  4317 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@778f722
+12-11 15:52:17.113   620  2471 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-11 15:52:17.115  4425  4440 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv1_CM_emulation.so
+12-11 15:52:17.115  4425  4440 I GFXSTREAM: [eglDisplay.cpp(297)] Opening libGLESv2_emulation.so
+12-11 15:52:17.131  1346  4865 I LocationHistory: (REDACTED) [DataProvider] SQLite db already connected %d times
+12-11 15:52:17.132  1346  4865 I hfex    : (REDACTED) SQLiteSchema conforming table %s
+12-11 15:52:17.133  4425  4440 W libc    : Access denied finding property "vendor.mesa.virtgpu.kumquat"
+12-11 15:52:17.136  1432  1432 W TooltipLifecycleManager: TooltipLifecycleManager.dismissTooltips():153 Tooltip with id undo_access_point_promotion_banner not found in tooltipManager.
+12-11 15:52:17.139  4425  4440 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 15:52:17.139  4425  4440 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 15:52:17.145  1346  4865 I hfex    : (REDACTED) SQLiteSchema conforming table %s
+12-11 15:52:17.147   996  1045 I Surface : Creating surface for consumer unnamed-996-48 with slotExpansion=1 for 64 slots
+12-11 15:52:17.149   996  1045 I Surface : Creating surface for consumer VRI[test]#46(BLAST Consumer)46 with slotExpansion=1 for 64 slots
+12-11 15:52:17.162  1346  4865 I LocationHistory: [DataProvider] Opening SQLite [CONTEXT service_id=314 ]
+12-11 15:52:17.226   714  1189 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:17.245  1346  1583 I LocationHistory: [SqliteTransientDB] Applying TTL to transient cache. [CONTEXT service_id=314 ]
+12-11 15:52:17.248  1346  1575 I LocationHistory: (REDACTED) [SqliteTransientDB] I/O operation %s succeeded.
+12-11 15:52:17.249  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.252  1346  4865 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.252  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.db.OdlhDatabaseCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.275  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.personalsafety.service.PersonalSafetyLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:17.277  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.283  1346  4863 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-11 15:52:17.284   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:17.284  1346  4863 W Settings: Setting airplane_mode_on has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-11 15:52:17.289  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.personalsafety.service.PersonalSafetyLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:17.291  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.295  1146  1214 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=32394] null, [id=246 windowingMode=1 user=0 lastActiveTime=209075] null, [id=247 windowingMode=1 user=0 lastActiveTime=209091] null]
+12-11 15:52:17.298  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.301   996  1018 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-11 15:52:17.302   562   776 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x76daed235b60) with descriptor: '(not cached)'
+12-11 15:52:17.309  4425  4425 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@827d614
+12-11 15:52:17.309  4425  4425 D VRI[InstrumentationActivityInvoker$EmptyActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 15:52:17.316  4425  4425 I Surface : Creating surface for consumer unnamed-4425-21 with slotExpansion=1 for 64 slots
+12-11 15:52:17.317  4425  4425 I Surface : Creating surface for consumer VRI[InstrumentationActivityInvoker$EmptyActivity]#21(BLAST Consumer)21 with slotExpansion=1 for 64 slots
+12-11 15:52:17.318  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.personalsafety.settings.autolock.AutoLockLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:17.320  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.353  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:17.353  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:17.357  1346  4865 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.360  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.personalsafety.settings.autolock.AutoLockLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:17.381  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.common.stats.permissions.PermissionStateLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.383  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.387  1346  4865 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.387  1146  1146 D ViewRootImpl: Skipping stats log for color mode
+12-11 15:52:17.390  1146  1146 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-11 15:52:17.392  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-11 15:52:17.393  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-11 15:52:17.393  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-11 15:52:17.394  1146  1146 D StatsLog: LAUNCHER_ONRESUME
+12-11 15:52:17.396  1559  1692 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-11 15:52:17.396  1559  1692 I AiAiEcho: EchoTargets: 
+12-11 15:52:17.396  1559  1692 I AiAiEcho: Filtered by AiAi flag check: 
+12-11 15:52:17.396  1559  1692 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-11 15:52:17.397  1146  1220 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-11 15:52:17.397  1559  1692 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-11 15:52:17.398  1559  1692 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-11 15:52:17.399  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.400  1146  1146 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-11 15:52:17.401  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.common.stats.permissions.PermissionStateLoggingTask.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.402  1146  1146 I Surface : Creating surface for consumer unnamed-1146-60 with slotExpansion=1 for 64 slots
+12-11 15:52:17.404  1146  1146 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#25(BLAST Consumer)25 with slotExpansion=1 for 64 slots
+12-11 15:52:17.408  1146  1146 D BaseDepthController: setSurface:
+12-11 15:52:17.408  1146  1146 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 15:52:17.408  1146  1146 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1364)/@0x7921fa4
+12-11 15:52:17.408  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1364)/@0x7921fa4 applyImmediately: false
+12-11 15:52:17.408  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... .......D 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:17.424  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocation.service.SemanticLocationCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.424   996  1222 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@6d38afd
+12-11 15:52:17.428  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.438  1346  4783 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.439  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocation.service.SemanticLocationCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.468  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.security.analytics.AnalyticsCollectorTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.471  1346  4783 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.475  1346  4864 I AnalyticsCollectorTaskB: Collector is enabled. [CONTEXT service_id=247 ]
+12-11 15:52:17.486  1146  1214 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=32394] null, [id=246 windowingMode=1 user=0 lastActiveTime=209075] null, [id=247 windowingMode=1 user=0 lastActiveTime=209281] null]
+12-11 15:52:17.490  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.493  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.495  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.security.analytics.AnalyticsCollectorTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.501  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:17.501  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:17.501  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:17.501  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:17.501  1146  1146 I SsBaseTemplateCard: Secondary card pane is null
+12-11 15:52:17.514   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:17.514   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:17.520  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.settings.OdlhTombstonesCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.522  1346  4783 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.527  4317  4317 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 15:52:17.531  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.531  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.settings.OdlhTombstonesCleanupJob.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.535  4317  4317 I AutofillManager: onInvisibleForAutofill(): expiringResponse
+12-11 15:52:17.536  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: STOPPED
+12-11 15:52:17.536  4317  4317 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@778f722
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:19)
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:10)
+12-11 15:52:17.536  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:753)
+12-11 15:52:17.536  1146  1146 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-11 15:52:17.537  1146  1146 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-11 15:52:17.537  1146  1146 D b/311077782: LauncherAnimationRunner.setAnimation
+12-11 15:52:17.554  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 15:52:17.554  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@778f722 in: DESTROYED
+12-11 15:52:17.554  4317  4317 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-11 15:52:17.559  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-11 15:52:17.565  4317  4337 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@70faa0d]
+12-11 15:52:17.565  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:17.566   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:17.567  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.568  4317  4317 D ViewRootImpl: Skipping stats log for color mode
+12-11 15:52:17.571  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:17.573  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:17.576  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 15:52:17.576  1432  1432 I AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():322 Update input view padding, isNavbarOverInputWindow=true, bottom inset=126
+12-11 15:52:17.578  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:17.579  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=0, callback=cub@d775859, lastModifier=0, keyCodes=[57, 57], actions=[1, 0]}
+12-11 15:52:17.580  1432  1432 I HardKeyTracker: HardKeyTracker.registerKeySequence():201 Register key sequence pbd{labelResId=0, callback=cub@691ec1e, lastModifier=0, keyCodes=[58, 58], actions=[1, 0]}
+12-11 15:52:17.580  1346  4863 I LocationHistory: [FederatedScheduleService] Account-level location setting is turned off. [CONTEXT service_id=314 ]
+12-11 15:52:17.585  1146  1146 D RecentsView: onTaskRemoved: 246, not handling task stack changes
+12-11 15:52:17.587  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.federated.FederatedScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:17.589  1346  4873 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:17.592  1146  1146 D RecentsView: onTaskRemoved: 246, not handling task stack changes
+12-11 15:52:17.594   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:17.594   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:17.599  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:17.601  4317  4337 I TestRunner: finished: recrearLaActividadConservaRegistroYBorradorDelFormulario(cl.duoc.veterinariaapp.ClinicaComposeTest)

@@ -1,0 +1,5 @@
+12-11 15:19:08.356   601   716 I WindowManager: ANR in input window owned by pid=601. Reason: Input dispatching timed out (PointerEventDispatcher0 (server) is not responding. Waited 5003ms for MotionEvent(deviceId=-1, eventTime=7162828000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (540.0, 840.0)]), policyFlags=0x6b000000).
+12-11 15:19:29.046   601  2739 E ActivityManager: ANR in system
+12-11 15:19:29.046   601  2739 E ActivityManager:   102% 601/system_server: 0% user + 102% kernel / faults: 5607 minor 61 major
+12-11 15:19:29.046   601  2739 E ActivityManager:   111% 601/system_server: 0% user + 111% kernel / faults: 370 minor
+12-11 15:19:29.052   601  2930 I DropBoxManagerService: add tag=system_server_anr isTagEnabled=true flags=0x6

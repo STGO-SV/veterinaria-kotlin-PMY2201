@@ -1,0 +1,165 @@
+12-11 12:42:36.671  3398  3441 I TestRunner: started: laUriAutorizadaAbreElHistorialSinModificarDatos(cl.duoc.veterinariaapp.EnlaceExternoTest)
+12-11 12:42:36.681   394   442 I netd    : tetherGetStats() -> {[]} <0.52ms>
+12-11 12:42:36.682  3398  3441 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@91431c5]
+12-11 12:42:36.705  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.705  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.705  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.706  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.706  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.706  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.707  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.707  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.707  1037  1043 W System  : A resource failed to call release. 
+12-11 12:42:36.707   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:36.707   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:36.751  3538  3538 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@dfb615b
+12-11 12:42:36.761   599  1785 W InputManager-JNI: Input channel object '852ae55 cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-11 12:42:36.772  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=324
+12-11 12:42:36.772  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=324
+12-11 12:42:36.815   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:36.815   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:36.840  3398  3441 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-11 12:42:36.845   599  1785 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10221, packageName = null, attributionTag = null, token = android.os.Binder@1cd9666, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 12:42:36.853   846   915 D SplashScreenView: Build android.window.SplashScreenView{94140dc V.E...... ......ID 0,0-0,0}
+12-11 12:42:36.853   846   915 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-11 12:42:36.853   846   915 D SplashScreenView: Branding: view: android.view.View{8b3d5e5 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-11 12:42:36.856  1037  1037 W SplitSelectStateCtor: Missing session instanceIds
+12-11 12:42:36.856  1037  1037 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-11 12:42:36.859   509   509 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 12:42:36.870  1037  1037 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=325, baseIntent=Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... flg=0x10008000 cmp=cl.duoc.veterinariaapp/.MainActivity }
+12-11 12:42:36.872   472   472 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-11 12:42:36.889  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: PRE_ON_CREATE
+12-11 12:42:36.889  3398  3398 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-11 12:42:36.898  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: CREATED
+12-11 12:42:36.898  3398  3398 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@eb9143b
+12-11 12:42:36.899  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: STARTED
+12-11 12:42:36.899  3398  3398 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@eb9143b
+12-11 12:42:36.901  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: RESUMED
+12-11 12:42:36.901  3398  3398 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@eb9143b
+12-11 12:42:36.924   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:36.924   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:36.961  3398  3398 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 12:42:37.027   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:37.027   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:37.134   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:37.135   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:37.160  1037  1037 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:42:37.174  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-11 12:42:37.195   599   625 W ziparchive: Unable to open '/data/app/~~hzSpOowB5LsMFybPS8S3KA==/cl.duoc.veterinariaapp-NQF9E4jI2Lgm_mjFJolS8A==/base.dm': No such file or directory
+12-11 12:42:37.200   599   625 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.MainActivity for user 0: +350ms
+12-11 12:42:37.204  1037  1037 D BaseDepthController: setSurface:
+12-11 12:42:37.204  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 12:42:37.204  1037  1037 D BaseDepthController: 	mSurface: null
+12-11 12:42:37.207  1037  1037 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-11 12:42:37.207  1037  1037 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-11 12:42:37.207  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-11 12:42:37.207  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-11 12:42:37.207  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-11 12:42:37.207  1037  1037 D StatsLog: LAUNCHER_ONSTOP
+12-11 12:42:37.211  1037  1630 D OneSearchSuggestProvider: Shut down the binder channel
+12-11 12:42:37.212  1037  1037 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-11 12:42:37.230  1037  4040 I IPCThreadState: oneway function results for code 2 on binder at 0x7904b3c062f0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-11 12:42:37.238   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:37.238   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:37.246   509   509 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 12:42:37.246   846   914 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@686fb47
+12-11 12:42:37.248   599  1785 W InputManager-JNI: Input channel object '1f93ab8 Splash Screen cl.duoc.veterinariaapp (client)' was disposed without first being removed with the input manager!
+12-11 12:42:37.324   599   722 I ImeTracker: cl.duoc.veterinariaapp:39729b21: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-11 12:42:37.325   599   722 I ImeTracker: cl.duoc.veterinariaapp:39729b21: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-11 12:42:37.331  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-11 12:42:37.334  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-11 12:42:37.335  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 12:42:37.336  3398  3404 I .veterinariaapp: Background concurrent mark compact GC freed 12MB AllocSpace bytes, 4(96KB) LOS objects, 49% free, 12MB/24MB, paused 1.519ms,63.682ms total 368.941ms
+12-11 12:42:37.338  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-11 12:42:37.338  1230  1230 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-11 12:42:37.342   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:37.342   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:37.391   403  3505 D android.hardware.audio@7.1-impl.ranchu: threadLoop: entering standby, frames: 5153856
+12-11 12:42:37.446   403  4291 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:37.446   403  4291 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:37.566   464   464 D audioserver: logFgsApiBegin: FGS Logger Transaction failed, -129
+12-11 12:42:37.567   599  1874 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 12:42:37.728  3398  3398 I ActivityThread: Schedule relaunch activity: cl.duoc.veterinariaapp.MainActivity
+12-11 12:42:37.729  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: PAUSED
+12-11 12:42:37.729  3398  3398 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@eb9143b
+12-11 12:42:37.729   464   558 D audioserver: logFgsApiEnd: FGS Logger Transaction failed, -129
+12-11 12:42:37.731  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: STOPPED
+12-11 12:42:37.731  3398  3398 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@eb9143b
+12-11 12:42:37.740  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@eb9143b in: DESTROYED
+12-11 12:42:37.740  3398  3398 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-11 12:42:37.744  3398  3398 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@4935cea
+12-11 12:42:37.746  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: PRE_ON_CREATE
+12-11 12:42:37.746  3398  3398 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was DESTROYED
+12-11 12:42:37.753  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: CREATED
+12-11 12:42:37.753  3398  3398 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.MainActivity@997b500
+12-11 12:42:37.754  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: STARTED
+12-11 12:42:37.755  3398  3398 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.MainActivity@997b500
+12-11 12:42:37.757  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: RESUMED
+12-11 12:42:37.757  3398  3398 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.MainActivity@997b500
+12-11 12:42:37.783  3398  3398 D AutofillManager: Fill dialog is enabled:false, hints=[password, passwordAuto, creditCardNumber, creditCardSecurityCode, creditCardExpirationDate]
+12-11 12:42:37.893   599  1874 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@1cd9666, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 12:42:37.909   846   915 D SplashScreenView: Build android.window.SplashScreenView{1dbed7d V.E...... ......ID 0,0-0,0}
+12-11 12:42:37.909   846   915 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-11 12:42:37.909   846   915 D SplashScreenView: Branding: view: android.view.View{8ae6472 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-11 12:42:37.911  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: PAUSED
+12-11 12:42:37.911  3398  3398 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.MainActivity@997b500
+12-11 12:42:37.920   509   509 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 12:42:37.924   472   472 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-11 12:42:37.936  1037  1037 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=326, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-11 12:42:37.948   394   442 I netd    : tetherGetStats() -> {[]} <9.73ms>
+12-11 12:42:37.987  3538  3555 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 12:42:37.999  3538  3555 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 12:42:38.027  3538  3555 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 12:42:38.027  3538  3555 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 12:42:38.054   403  4396 W android.hardware.audio@7.1-impl.ranchu: pcmWrite:259 pcm_writei failed with 'cannot read/write stream data: I/O error' (-1)
+12-11 12:42:38.055   403  4396 E android.hardware.audio@7.1-impl.ranchu: pcmWrite:260 failure: -1
+12-11 12:42:38.176   421   450 I RanchuHwc: logCompositionFallbackIfChanged: layer 453 CompositionType fallback from 3 to 1
+12-11 12:42:38.309  3398  3398 D VRI[MainActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:42:38.312   599   625 W ziparchive: Unable to open '/data/app/~~l-yv5m6Y0qVNHCA3P9Qt5A==/cl.duoc.veterinariaapp.test-XunjXUSET2mNGIg3aWhB9Q==/base.dm': No such file or directory
+12-11 12:42:38.312  1037  1037 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=229, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-11 12:42:38.313   599   625 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +421ms
+12-11 12:42:38.331   472   472 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-11 12:42:38.366  1037  1037 D StatsLog: LAUNCHER_ONRESUME
+12-11 12:42:38.369  1332  1705 I BistoHotwordHelper: (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+12-11 12:42:38.371  1037  1109 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-11 12:42:38.374  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-11 12:42:38.382   599  1368 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-11 12:42:38.382  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: STOPPED
+12-11 12:42:38.383  3398  3398 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.MainActivity@997b500
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-11 12:42:38.384  1037  1630 D OneSearchSuggestProvider: 	... 8 more
+12-11 12:42:38.386  1037  1630 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=197, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@98b725a
+12-11 12:42:38.395  1037  1037 D BaseDepthController: setSurface:
+12-11 12:42:38.395  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 12:42:38.395  1037  1037 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x65b2229
+12-11 12:42:38.410  1475  1475 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-11 12:42:38.410  3398  3398 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.MainActivity@997b500 in: DESTROYED
+12-11 12:42:38.410  3398  3398 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-11 12:42:38.418  1314  1598 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-11 12:42:38.421   599  1785 W InputManager-JNI: Input channel object '6ad3093 cl.duoc.veterinariaapp/cl.duoc.veterinariaapp.MainActivity (client)' was disposed without first being removed with the input manager!
+12-11 12:42:38.423  1314  1598 I AiAiEcho: EchoTargets: 
+12-11 12:42:38.423  1314  1598 I AiAiEcho: Filtered by AiAi flag check: 
+12-11 12:42:38.423  1314  1598 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-11 12:42:38.426  1314  1598 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-11 12:42:38.429  1314  1598 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-11 12:42:38.431  1314  1598 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-11 12:42:38.441  3398  3441 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@91431c5]
+12-11 12:42:38.467  3398  3441 I TestRunner: finished: laUriAutorizadaAbreElHistorialSinModificarDatos(cl.duoc.veterinariaapp.EnlaceExternoTest)

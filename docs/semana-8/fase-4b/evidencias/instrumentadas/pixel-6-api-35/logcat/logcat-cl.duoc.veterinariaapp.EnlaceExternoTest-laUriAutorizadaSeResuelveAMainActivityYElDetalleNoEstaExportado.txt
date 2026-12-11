@@ -1,0 +1,30 @@
+12-11 12:42:38.489  3398  3441 I TestRunner: started: laUriAutorizadaSeResuelveAMainActivityYElDetalleNoEstaExportado(cl.duoc.veterinariaapp.EnlaceExternoTest)
+12-11 12:42:38.507  3398  3441 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@d4eda78]
+12-11 12:42:38.523  1037  1037 D SsBaseTemplateCard: No text view can be set up
+12-11 12:42:38.528  1037  1037 D SsBaseTemplateCard: Passed-in item info is null
+12-11 12:42:38.528  1037  1037 D SsBaseTemplateCard: Passed-in item info is null
+12-11 12:42:38.528  1037  1037 D SsBaseTemplateCard: Passed-in item info is null
+12-11 12:42:38.528  1037  1037 I SsBaseTemplateCard: Secondary card pane is null
+12-11 12:42:38.529  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=325
+12-11 12:42:38.529  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=325
+12-11 12:42:38.551  1037  1037 D StateManager: createAtomicAnimation - fromState: Background, toState: Normal, partial trace:
+12-11 12:42:38.551  1037  1037 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.prepareToAnimate(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:22)
+12-11 12:42:38.551  1037  1037 D StateManager: 	at com.android.quickstep.util.WorkspaceRevealAnim.<init>(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:11)
+12-11 12:42:38.551  1037  1037 D StateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:735)
+12-11 12:42:38.586  1037  1442 D EGL_emulation: app_time_stats: avg=508.15ms min=167.53ms max=1298.08ms count=4
+12-11 12:42:38.626   599   722 I ImeTracker: com.google.android.apps.nexuslauncher:cd3f3f56: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-11 12:42:38.627   599   722 I ImeTracker: com.google.android.apps.nexuslauncher:cd3f3f56: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-11 12:42:38.630  1037  1037 D SearchTargetUtil: query= size=0
+12-11 12:42:38.637  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-11 12:42:38.649  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-11 12:42:38.650  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 12:42:38.653  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-11 12:42:38.654  3538  3538 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:42:38.655  1230  1230 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-11 12:42:38.696  3398  3441 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@d4eda78]
+12-11 12:42:38.698  3538  3538 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@93e1d27
+12-11 12:42:38.700   846   976 D EGL_emulation: app_time_stats: avg=417.89ms min=23.37ms max=1501.53ms count=5
+12-11 12:42:38.709   599  1785 W InputManager-JNI: Input channel object '2a1668c cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-11 12:42:38.716   509   509 W IPCThreadState: Sending oneway calls to frozen process.
+12-11 12:42:38.716   599  1785 W InputManager-JNI: Input channel object 'd48f806 Splash Screen cl.duoc.veterinariaapp.test (client)' was disposed without first being removed with the input manager!
+12-11 12:42:38.717  3398  3441 I TestRunner: finished: laUriAutorizadaSeResuelveAMainActivityYElDetalleNoEstaExportado(cl.duoc.veterinariaapp.EnlaceExternoTest)

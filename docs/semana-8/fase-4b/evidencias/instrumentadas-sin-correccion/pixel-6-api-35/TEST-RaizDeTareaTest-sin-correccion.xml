@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="4" failures="3" errors="0" skipped="0" time="0.000" timestamp="2026-12-11T14:31:24" hostname="localhost">
+  <testsuite name="cl.duoc.veterinariaapp.RaizDeTareaTest" tests="4" failures="3" errors="0" skipped="0" time="10.695" timestamp="2026-12-11T14:31:24" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elIconoConLaAgendaAbiertaRecuperaLaTareaSinDuplicarMainActivity" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="6.811">
+      <failure>java.lang.AssertionError: Se recupera la misma agenda expected same:&lt;cl.duoc.veterinariaapp.AgendaActivity@c9893d3&gt; was not:&lt;cl.duoc.veterinariaapp.MainActivity@69d28f6&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotSame(Assert.java:829)
+	at org.junit.Assert.assertSame(Assert.java:772)
+	at cl.duoc.veterinariaapp.RaizDeTareaTest.elIconoConLaAgendaAbiertaRecuperaLaTareaSinDuplicarMainActivity(RaizDeTareaTest.kt:83)
+</failure>
+    </testcase>
+    <testcase name="elInicioDeTareaEsElIntentDelLanzadorSinDatosDelEmisor" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="0.103" />
+    <testcase name="elEnlaceConLaAplicacionCerradaCreaLaTareaConLaRaizDelLanzador" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="1.023">
+      <failure>org.junit.ComparisonFailure: expected:&lt;...droid.intent.action.[MAIN]&gt; but was:&lt;...droid.intent.action.[VIEW]&gt;
+	at org.junit.Assert.assertEquals(Assert.java:117)
+	at org.junit.Assert.assertEquals(Assert.java:146)
+	at cl.duoc.veterinariaapp.RaizDeTareaTest.elEnlaceConLaAplicacionCerradaCreaLaTareaConLaRaizDelLanzador(RaizDeTareaTest.kt:66)
+</failure>
+    </testcase>
+    <testcase name="elIconoConElDetalleAbiertoRecuperaLaTareaSinDuplicarMainActivity" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="2.758">
+      <failure>java.lang.AssertionError: Se recupera el mismo detalle expected same:&lt;cl.duoc.veterinariaapp.DetallePedidoActivity@1f0ea85&gt; was not:&lt;cl.duoc.veterinariaapp.MainActivity@2414fbd&gt;
+	at org.junit.Assert.fail(Assert.java:89)
+	at org.junit.Assert.failNotSame(Assert.java:829)
+	at org.junit.Assert.assertSame(Assert.java:772)
+	at cl.duoc.veterinariaapp.RaizDeTareaTest.elIconoConElDetalleAbiertoRecuperaLaTareaSinDuplicarMainActivity(RaizDeTareaTest.kt:96)
+</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

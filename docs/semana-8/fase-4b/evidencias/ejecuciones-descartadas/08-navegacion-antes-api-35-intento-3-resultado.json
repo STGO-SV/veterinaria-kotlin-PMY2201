@@ -1,0 +1,2628 @@
+{
+  "inicio": "2026-12-11T13:20:32-03:00",
+  "dispositivo": {
+    "modelo": "sdk_gphone64_x86_64",
+    "android": "15",
+    "api": "35",
+    "avd": "Pixel_6_API_35",
+    "huella": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.043/12960925:userdebug/dev-keys",
+    "zona": "America/Santiago"
+  },
+  "lanzador": [
+    "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+  ],
+  "ajustes_originales": {
+    "accelerometer_rotation": "1",
+    "user_rotation": "1",
+    "font_scale": "1.0",
+    "night": "Night mode: no"
+  },
+  "base_inicial": [
+    {
+      "productos": [
+        [
+          "Antiparasitario (gatos y perros)",
+          5900,
+          10
+        ],
+        [
+          "Alimento gato senior",
+          8000,
+          8
+        ],
+        [
+          "Champú hipoalergénico para perros",
+          4500,
+          8
+        ],
+        [
+          "Pelota con cascabel para perros",
+          2000,
+          14
+        ],
+        [
+          "Comedero elevado para gatos",
+          3500,
+          6
+        ]
+      ],
+      "clientes": [
+        [
+          1,
+          "Cliente Ficticio Fase3",
+          "cliente.fase3@example.cl"
+        ]
+      ],
+      "pedidos": [
+        [
+          1,
+          1,
+          "0.19",
+          34000,
+          3200,
+          5852,
+          36652
+        ]
+      ],
+      "lineas_pedido": [
+        [
+          1,
+          "Alimento gato senior",
+          8000,
+          4,
+          32000
+        ],
+        [
+          1,
+          "Pelota con cascabel para perros",
+          2000,
+          1,
+          2000
+        ]
+      ],
+      "carrito": [
+        [
+          "Pelota con cascabel para perros",
+          1
+        ]
+      ],
+      "sesion": [
+        [
+          1,
+          1
+        ]
+      ]
+    },
+    [
+      [
+        1,
+        1,
+        "Rex",
+        "Control anual",
+        1797082200000,
+        30,
+        "PROGRAMADA",
+        null
+      ]
+    ],
+    2
+  ],
+  "N16_agenda": "Starting: Intent { cmp=cl.duoc.veterinariaapp/.AgendaActivity }\n\nException occurred while executing 'start':\njava.lang.SecurityException: Permission Denial: starting Intent { flg=0x10000000 cmp=cl.duoc.veterinariaapp/.AgendaActivity } from null (pid=5756, uid=2000) not exported from uid 10221\n\tat com.android.server.wm.ActivityTaskSupervisor.checkStartAnyActivityPermission(ActivityTaskSupervisor.java:1170)\n\tat com.android.server.wm.ActivityStarter.executeRequest(ActivityStarter.java:1118)\n\tat com.android.server.wm.ActivityStarter.execute(ActivityStarter.java:782)\n\tat com.android.server.wm.ActivityTaskManagerService.startActivityAndWait(ActivityTaskManagerService.java:1582)\n\tat com.android.server.am.ActivityManagerService.startActivityAndWait(ActivityManagerService.java:3348)\n\tat com.android.server.am.ActivityManagerShellCommand.runStartActivity(ActivityManagerShellCommand.java:795)\n\tat com.android.server.am.ActivityManagerShellCommand.onCommand(ActivityManagerShellCommand.java:246)\n\tat com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)\n\tat android.os.ShellCommand.exec(ShellCommand.java:38)\n\tat com.android.server.am.ActivityManagerService.onShellCommand(ActivityManagerService.java:10471)\n\tat android.os.Binder.shellCommand(Binder.java:1230)\n\tat android.os.Binder.onTransact(Binder.java:1043)\n\tat android.app.IActivityManager$Stub.onTransact(IActivityManager.java:5675)\n\tat com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2812)\n\tat android.os.Binder.execTransactInternal(Binder.java:1505)\n\tat android.os.Binder.execTransact(Binder.java:1444)",
+  "N16_detalle": "Starting: Intent { cmp=cl.duoc.veterinariaapp/.DetallePedidoActivity (has extras) }\n\nException occurred while executing 'start':\njava.lang.SecurityException: Permission Denial: starting Intent { flg=0x10000000 cmp=cl.duoc.veterinariaapp/.DetallePedidoActivity (has extras) } from null (pid=5789, uid=2000) not exported from uid 10221\n\tat com.android.server.wm.ActivityTaskSupervisor.checkStartAnyActivityPermission(ActivityTaskSupervisor.java:1170)\n\tat com.android.server.wm.ActivityStarter.executeRequest(ActivityStarter.java:1118)\n\tat com.android.server.wm.ActivityStarter.execute(ActivityStarter.java:782)\n\tat com.android.server.wm.ActivityTaskManagerService.startActivityAndWait(ActivityTaskManagerService.java:1582)\n\tat com.android.server.am.ActivityManagerService.startActivityAndWait(ActivityManagerService.java:3348)\n\tat com.android.server.am.ActivityManagerShellCommand.runStartActivity(ActivityManagerShellCommand.java:795)\n\tat com.android.server.am.ActivityManagerShellCommand.onCommand(ActivityManagerShellCommand.java:246)\n\tat com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)\n\tat android.os.ShellCommand.exec(ShellCommand.java:38)\n\tat com.android.server.am.ActivityManagerService.onShellCommand(ActivityManagerService.java:10471)\n\tat android.os.Binder.shellCommand(Binder.java:1230)\n\tat android.os.Binder.onTransact(Binder.java:1043)\n\tat android.app.IActivityManager$Stub.onTransact(IActivityManager.java:5675)\n\tat com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2812)\n\tat android.os.Binder.execTransactInternal(Binder.java:1505)\n\tat android.os.Binder.execTransact(Binder.java:1444)",
+  "N16_dumpsys_package": [
+    "3591360 cl.duoc.veterinariaapp/.EnlaceExternoActivity filter d14b019",
+    "779e592 cl.duoc.veterinariaapp/.MainActivity filter 3c56b63"
+  ],
+  "N05_selector": "com.android.intentresolver/.ChooserActivityLauncher",
+  "N20_salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... flg=0x8008001 (has extras) }\nStatus: ok\nLaunchState: UNKNOWN (0)\nActivity: cl.duoc.veterinariaapp/.EnlaceExternoActivity\nWaitTime: 32\nComplete",
+  "N20_nota": "ClipData no puede emitirse con am start; su descarte se comprueba en la prueba instrumentada A34.",
+  "N15": [
+    {
+      "uri": "veterinariaapp://pedidos/PED-001",
+      "salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... }\nStatus: ok\nLaunchState: UNKNOWN (0)\nActivity: cl.duoc.veterinariaapp/.EnlaceExternoActivity\nWaitTime: 31\nComplete",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "uri": "veterinariaapp://pedidos?accion=cancelar&cita=1",
+      "salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://pedidos/... }\nStatus: ok\nLaunchState: UNKNOWN (0)\nActivity: cl.duoc.veterinariaapp/.EnlaceExternoActivity\nWaitTime: 31\nComplete",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "uri": "veterinariaapp://agenda",
+      "salida": "Starting: Intent { act=android.intent.action.VIEW dat=veterinariaapp://agenda/... }\nError: Activity not started, unable to resolve Intent { act=android.intent.action.VIEW dat=veterinariaapp://agenda/... flg=0x10000000 }",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    }
+  ],
+  "repeticiones": [
+    {
+      "escenario": "N11",
+      "repeticion": 1,
+      "aprobada": false
+    },
+    {
+      "escenario": "N12",
+      "repeticion": 1,
+      "aprobada": false
+    },
+    {
+      "escenario": "N11",
+      "repeticion": 2,
+      "aprobada": false
+    },
+    {
+      "escenario": "N12",
+      "repeticion": 2,
+      "aprobada": false
+    },
+    {
+      "escenario": "N11",
+      "repeticion": 3,
+      "aprobada": false
+    },
+    {
+      "escenario": "N12",
+      "repeticion": 3,
+      "aprobada": false
+    }
+  ],
+  "N18_instantaneas_duplicadas": [
+    "N11/tras-recuperar",
+    "N12/tras-recuperar",
+    "N12/tras-atras",
+    "N11-R1/tras-recuperar",
+    "N12-R1/tras-recuperar",
+    "N12-R1/tras-atras",
+    "N11-R2/tras-recuperar",
+    "N12-R2/tras-recuperar",
+    "N12-R2/tras-atras",
+    "N11-R3/tras-recuperar",
+    "N12-R3/tras-recuperar",
+    "N12-R3/tras-atras",
+    "N13-ADB/tras-recuperar"
+  ],
+  "uid_aplicacion": "10221",
+  "logcat_lineas_proceso_aplicacion": 1394,
+  "logcat_apariciones_proceso_aplicacion": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 0,
+    "Control anual": 0,
+    "Rex": 0,
+    "Bobi": 0
+  },
+  "logcat_apariciones_totales": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 58,
+    "Control anual": 0,
+    "Rex": 0,
+    "Bobi": 0
+  },
+  "logcat_apariciones_uiautomator": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 58,
+    "Control anual": 0,
+    "Rex": 0,
+    "Bobi": 0
+  },
+  "logcat_apariciones_ordenes_adb": {
+    "Cliente Ficticio Fase3": 0,
+    "cliente.fase3@example.cl": 0,
+    "Control anual": 0,
+    "Rex": 0,
+    "Bobi": 0
+  },
+  "ajustes_finales": {
+    "accelerometer_rotation": "1",
+    "user_rotation": "1",
+    "font_scale": "1.0",
+    "night": "Night mode: no"
+  },
+  "fin": "2026-12-11T13:49:23-03:00",
+  "instantaneas": [
+    {
+      "escenario": "N01",
+      "momento": "inicio",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "d442f8e",
+          "componente": "MainActivity",
+          "tarea": "232"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "232",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "5886",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N02",
+      "momento": "tras-enlace",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N03",
+      "momento": "tras-enlace",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N08",
+      "momento": "tras-recreacion",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N04",
+      "momento": "tras-enlace",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N05",
+      "momento": "tras-enlace",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N06",
+      "momento": "tras-enlace",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N07",
+      "momento": "tras-tres-enlaces",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N20",
+      "momento": "tras-enlace-con-extras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N15",
+      "momento": "tras-rechazos",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "52959c8",
+          "componente": "MainActivity",
+          "tarea": "234"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "234",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "6000",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N09",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e0b42ac",
+          "componente": "AgendaActivity",
+          "tarea": "245"
+        },
+        {
+          "id": "a9532ae",
+          "componente": "MainActivity",
+          "tarea": "245"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "245",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "9216",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N09",
+      "momento": "tras-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e0b42ac",
+          "componente": "AgendaActivity",
+          "tarea": "245"
+        },
+        {
+          "id": "a9532ae",
+          "componente": "MainActivity",
+          "tarea": "245"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "245",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N09",
+      "momento": "tras-recuperar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e0b42ac",
+          "componente": "AgendaActivity",
+          "tarea": "245"
+        },
+        {
+          "id": "a9532ae",
+          "componente": "MainActivity",
+          "tarea": "245"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "245",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "9612",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N09",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "a9532ae",
+          "componente": "MainActivity",
+          "tarea": "245"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "245",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "9612",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N10",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8ee996",
+          "componente": "DetallePedidoActivity",
+          "tarea": "246"
+        },
+        {
+          "id": "8f58bc2",
+          "componente": "MainActivity",
+          "tarea": "246"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "246",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "10401",
+      "superior": "cl.duoc.veterinariaapp/.DetallePedidoActivity"
+    },
+    {
+      "escenario": "N10",
+      "momento": "tras-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8ee996",
+          "componente": "DetallePedidoActivity",
+          "tarea": "246"
+        },
+        {
+          "id": "8f58bc2",
+          "componente": "MainActivity",
+          "tarea": "246"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "246",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N10",
+      "momento": "tras-recuperar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8ee996",
+          "componente": "DetallePedidoActivity",
+          "tarea": "246"
+        },
+        {
+          "id": "8f58bc2",
+          "componente": "MainActivity",
+          "tarea": "246"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "246",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "10955",
+      "superior": "cl.duoc.veterinariaapp/.DetallePedidoActivity"
+    },
+    {
+      "escenario": "N10",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8f58bc2",
+          "componente": "MainActivity",
+          "tarea": "246"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "246",
+          "raiz": "intent={act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "10955",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "870b1e5",
+          "componente": "AgendaActivity",
+          "tarea": "248"
+        },
+        {
+          "id": "8610529",
+          "componente": "MainActivity",
+          "tarea": "248"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "248",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "11146",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N11",
+      "momento": "tras-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "870b1e5",
+          "componente": "AgendaActivity",
+          "tarea": "248"
+        },
+        {
+          "id": "8610529",
+          "componente": "MainActivity",
+          "tarea": "248"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "248",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N11",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "7626a29",
+          "componente": "MainActivity",
+          "tarea": "248"
+        },
+        {
+          "id": "870b1e5",
+          "componente": "AgendaActivity",
+          "tarea": "248"
+        },
+        {
+          "id": "8610529",
+          "componente": "MainActivity",
+          "tarea": "248"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "248",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "11583",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8610529",
+          "componente": "MainActivity",
+          "tarea": "248"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "248",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "11583",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "43535d8",
+          "componente": "DetallePedidoActivity",
+          "tarea": "250"
+        },
+        {
+          "id": "46c610a",
+          "componente": "MainActivity",
+          "tarea": "250"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "250",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "12249",
+      "superior": "cl.duoc.veterinariaapp/.DetallePedidoActivity"
+    },
+    {
+      "escenario": "N12",
+      "momento": "tras-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "43535d8",
+          "componente": "DetallePedidoActivity",
+          "tarea": "250"
+        },
+        {
+          "id": "46c610a",
+          "componente": "MainActivity",
+          "tarea": "250"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "250",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N12",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8e9af83",
+          "componente": "MainActivity",
+          "tarea": "250"
+        },
+        {
+          "id": "43535d8",
+          "componente": "DetallePedidoActivity",
+          "tarea": "250"
+        },
+        {
+          "id": "46c610a",
+          "componente": "MainActivity",
+          "tarea": "250"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "250",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "12469",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8e9af83",
+          "componente": "MainActivity",
+          "tarea": "250"
+        },
+        {
+          "id": "43535d8",
+          "componente": "DetallePedidoActivity",
+          "tarea": "250"
+        },
+        {
+          "id": "46c610a",
+          "componente": "MainActivity",
+          "tarea": "250"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "250",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "12469",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11-R1",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "f556bb6",
+          "componente": "AgendaActivity",
+          "tarea": "252"
+        },
+        {
+          "id": "1f8a719",
+          "componente": "MainActivity",
+          "tarea": "252"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "252",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "12840",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N11-R1",
+      "momento": "tras-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "f556bb6",
+          "componente": "AgendaActivity",
+          "tarea": "252"
+        },
+        {
+          "id": "1f8a719",
+          "componente": "MainActivity",
+          "tarea": "252"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "252",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N11-R1",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e691f1c",
+          "componente": "MainActivity",
+          "tarea": "252"
+        },
+        {
+          "id": "f556bb6",
+          "componente": "AgendaActivity",
+          "tarea": "252"
+        },
+        {
+          "id": "1f8a719",
+          "componente": "MainActivity",
+          "tarea": "252"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "252",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "13232",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11-R1",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "1f8a719",
+          "componente": "MainActivity",
+          "tarea": "252"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "252",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "13232",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12-R1",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "ecf57ef",
+          "componente": "DetallePedidoActivity",
+          "tarea": "254"
+        },
+        {
+          "id": "e71556d",
+          "componente": "MainActivity",
+          "tarea": "254"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "254",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "13901",
+      "superior": "cl.duoc.veterinariaapp/.DetallePedidoActivity"
+    },
+    {
+      "escenario": "N12-R1",
+      "momento": "tras-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "ecf57ef",
+          "componente": "DetallePedidoActivity",
+          "tarea": "254"
+        },
+        {
+          "id": "e71556d",
+          "componente": "MainActivity",
+          "tarea": "254"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "254",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N12-R1",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "59ee686",
+          "componente": "MainActivity",
+          "tarea": "254"
+        },
+        {
+          "id": "ecf57ef",
+          "componente": "DetallePedidoActivity",
+          "tarea": "254"
+        },
+        {
+          "id": "e71556d",
+          "componente": "MainActivity",
+          "tarea": "254"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "254",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "14106",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12-R1",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "59ee686",
+          "componente": "MainActivity",
+          "tarea": "254"
+        },
+        {
+          "id": "ecf57ef",
+          "componente": "DetallePedidoActivity",
+          "tarea": "254"
+        },
+        {
+          "id": "e71556d",
+          "componente": "MainActivity",
+          "tarea": "254"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "254",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "14106",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11-R2",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e304d35",
+          "componente": "AgendaActivity",
+          "tarea": "256"
+        },
+        {
+          "id": "76430be",
+          "componente": "MainActivity",
+          "tarea": "256"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "256",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "14455",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N11-R2",
+      "momento": "tras-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e304d35",
+          "componente": "AgendaActivity",
+          "tarea": "256"
+        },
+        {
+          "id": "76430be",
+          "componente": "MainActivity",
+          "tarea": "256"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "256",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N11-R2",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "eb67193",
+          "componente": "MainActivity",
+          "tarea": "256"
+        },
+        {
+          "id": "e304d35",
+          "componente": "AgendaActivity",
+          "tarea": "256"
+        },
+        {
+          "id": "76430be",
+          "componente": "MainActivity",
+          "tarea": "256"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "256",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "14831",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11-R2",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "76430be",
+          "componente": "MainActivity",
+          "tarea": "256"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "256",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "14831",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12-R2",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8c68f44",
+          "componente": "DetallePedidoActivity",
+          "tarea": "258"
+        },
+        {
+          "id": "6d17b72",
+          "componente": "MainActivity",
+          "tarea": "258"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "258",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "15477",
+      "superior": "cl.duoc.veterinariaapp/.DetallePedidoActivity"
+    },
+    {
+      "escenario": "N12-R2",
+      "momento": "tras-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "8c68f44",
+          "componente": "DetallePedidoActivity",
+          "tarea": "258"
+        },
+        {
+          "id": "6d17b72",
+          "componente": "MainActivity",
+          "tarea": "258"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "258",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N12-R2",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "4d992f4",
+          "componente": "MainActivity",
+          "tarea": "258"
+        },
+        {
+          "id": "8c68f44",
+          "componente": "DetallePedidoActivity",
+          "tarea": "258"
+        },
+        {
+          "id": "6d17b72",
+          "componente": "MainActivity",
+          "tarea": "258"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "258",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "15677",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12-R2",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "4d992f4",
+          "componente": "MainActivity",
+          "tarea": "258"
+        },
+        {
+          "id": "8c68f44",
+          "componente": "DetallePedidoActivity",
+          "tarea": "258"
+        },
+        {
+          "id": "6d17b72",
+          "componente": "MainActivity",
+          "tarea": "258"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "258",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "15677",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11-R3",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "d1668a7",
+          "componente": "AgendaActivity",
+          "tarea": "260"
+        },
+        {
+          "id": "f8baac1",
+          "componente": "MainActivity",
+          "tarea": "260"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "260",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "16026",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N11-R3",
+      "momento": "tras-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "d1668a7",
+          "componente": "AgendaActivity",
+          "tarea": "260"
+        },
+        {
+          "id": "f8baac1",
+          "componente": "MainActivity",
+          "tarea": "260"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "260",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N11-R3",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "4240e7f",
+          "componente": "MainActivity",
+          "tarea": "260"
+        },
+        {
+          "id": "d1668a7",
+          "componente": "AgendaActivity",
+          "tarea": "260"
+        },
+        {
+          "id": "f8baac1",
+          "componente": "MainActivity",
+          "tarea": "260"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "260",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "16402",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N11-R3",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "f8baac1",
+          "componente": "MainActivity",
+          "tarea": "260"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "260",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "16402",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12-R3",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e21a6a6",
+          "componente": "DetallePedidoActivity",
+          "tarea": "262"
+        },
+        {
+          "id": "798329a",
+          "componente": "MainActivity",
+          "tarea": "262"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "262",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "17043",
+      "superior": "cl.duoc.veterinariaapp/.DetallePedidoActivity"
+    },
+    {
+      "escenario": "N12-R3",
+      "momento": "tras-finalizar",
+      "pila": [
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e21a6a6",
+          "componente": "DetallePedidoActivity",
+          "tarea": "262"
+        },
+        {
+          "id": "798329a",
+          "componente": "MainActivity",
+          "tarea": "262"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "262",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N12-R3",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "204180a",
+          "componente": "MainActivity",
+          "tarea": "262"
+        },
+        {
+          "id": "e21a6a6",
+          "componente": "DetallePedidoActivity",
+          "tarea": "262"
+        },
+        {
+          "id": "798329a",
+          "componente": "MainActivity",
+          "tarea": "262"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "262",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "17242",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N12-R3",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity",
+        "DetallePedidoActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "204180a",
+          "componente": "MainActivity",
+          "tarea": "262"
+        },
+        {
+          "id": "e21a6a6",
+          "componente": "DetallePedidoActivity",
+          "tarea": "262"
+        },
+        {
+          "id": "798329a",
+          "componente": "MainActivity",
+          "tarea": "262"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "262",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "17242",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N13-ADB",
+      "momento": "antes-de-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e1a020e",
+          "componente": "AgendaActivity",
+          "tarea": "264"
+        },
+        {
+          "id": "5a7390d",
+          "componente": "MainActivity",
+          "tarea": "264"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "264",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "17596",
+      "superior": "cl.duoc.veterinariaapp/.AgendaActivity"
+    },
+    {
+      "escenario": "N13-ADB",
+      "momento": "tras-finalizar",
+      "pila": [
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "e1a020e",
+          "componente": "AgendaActivity",
+          "tarea": "264"
+        },
+        {
+          "id": "5a7390d",
+          "componente": "MainActivity",
+          "tarea": "264"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "264",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "",
+      "superior": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity"
+    },
+    {
+      "escenario": "N13-ADB",
+      "momento": "tras-recuperar",
+      "pila": [
+        "MainActivity",
+        "AgendaActivity",
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "c974709",
+          "componente": "MainActivity",
+          "tarea": "264"
+        },
+        {
+          "id": "e1a020e",
+          "componente": "AgendaActivity",
+          "tarea": "264"
+        },
+        {
+          "id": "5a7390d",
+          "componente": "MainActivity",
+          "tarea": "264"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "264",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "17941",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    },
+    {
+      "escenario": "N13-ADB",
+      "momento": "tras-atras",
+      "pila": [
+        "MainActivity"
+      ],
+      "registros": [
+        {
+          "id": "5a7390d",
+          "componente": "MainActivity",
+          "tarea": "264"
+        }
+      ],
+      "tareas": [
+        {
+          "id": "264",
+          "raiz": "intent={act=android.intent.action.VIEW dat=veterinariaapp://pedidos flg=0x34000000 cmp=cl.duoc.veterinariaapp/.MainActivity}"
+        }
+      ],
+      "pid": "17941",
+      "superior": "cl.duoc.veterinariaapp/.MainActivity"
+    }
+  ],
+  "comprobaciones": [
+    {
+      "comprobacion": "Interfaz inicial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente ficticio seleccionado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido PED-001 confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente con un artículo",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Preparación: cita ficticia registrada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Preparación: esquema versión 2 con una cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N16 AgendaActivity no se abre desde fuera",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N16 DetallePedidoActivity no se abre desde fuera",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N01 Sin Activities ni proceso previos; el ícono crea una tarea nueva",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N01 Una sola tarea con raíz MAIN/LAUNCHER emitida por el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N01 Pila con una sola MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N02 Sin Activities ni proceso previos; la URI crea una tarea nueva",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N02 Historial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N02 Una sola tarea de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N02 La raíz de la tarea equivale al Intent del ícono",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N02 Pila con una sola MainActivity y sin el receptor",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N03 Historial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N03 Misma MainActivity, misma tarea y mismo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N08 Tras la recreación sigue la sección elegida por el usuario",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N08 De vuelta en vertical, sin reaplicar el enlace",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N08 Misma MainActivity tras la recreación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N04 AgendaActivity visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 Borrador escrito en el formulario",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N04 Historial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N04 La agenda se cierra; misma MainActivity y misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 El enlace descarta el formulario no confirmado sin registrar la cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N04: sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N05 DetallePedidoActivity visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N05 Se abre el selector del sistema",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N05 Al cancelar el selector vuelve al detalle",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N05 Historial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N05 El detalle se cierra; misma MainActivity y misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N05: sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N06 Aplicación en segundo plano",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N06 Historial visible al frente",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N06 Misma MainActivity, misma tarea y mismo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N07 Historial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N07 Una sola MainActivity, sin el receptor y una sola tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N20 Se muestra el historial y no el detalle pedido en el extra",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N20 CLEAR_TASK y MULTIPLE_TASK no afectan a la tarea: misma MainActivity y una sola tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N20: sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N15 veterinariaapp://pedidos/PED-001: aviso «Enlace no admitido» en MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N15 veterinariaapp://pedidos?accion=cancelar&cita=1: aviso «Enlace no admitido» en MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N15 veterinariaapp://agenda: el sistema no la resuelve hacia la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N15 Intent explícito a MainActivity con URI no autorizada: aviso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N15 Una sola MainActivity tras los rechazos",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N15: sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N09 (tarea desde el ícono, agenda): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N09 (tarea desde el ícono, agenda): AgendaActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N09 (tarea desde el ícono, agenda): borrador escrito",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N09 (tarea desde el ícono, agenda): pila previa ['AgendaActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N09 (tarea desde el ícono, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N09 (tarea desde el ícono, agenda): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N09 (tarea desde el ícono, agenda): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N09 (tarea desde el ícono, agenda): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N09 (tarea desde el ícono, agenda): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N09 (tarea desde el ícono, agenda): pila restaurada sin MainActivity duplicada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N09 (tarea desde el ícono, agenda): formulario restaurado con el borrador tras finalizar el proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N09 (tarea desde el ícono, agenda): listado de la agenda restaurado con su cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N09 (tarea desde el ícono, agenda): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N09 (tarea desde el ícono, agenda): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N09 (tarea desde el ícono, agenda): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N09 (tarea desde el ícono, agenda): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N09 (tarea desde el ícono, agenda): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N10 (tarea desde el ícono, detalle): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N10 (tarea desde el ícono, detalle): DetallePedidoActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N10 (tarea desde el ícono, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N10 (tarea desde el ícono, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N10 (tarea desde el ícono, detalle): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N10 (tarea desde el ícono, detalle): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N10 (tarea desde el ícono, detalle): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N10 (tarea desde el ícono, detalle): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N10 (tarea desde el ícono, detalle): pila restaurada sin MainActivity duplicada",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N10 (tarea desde el ícono, detalle): detalle restaurado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N10 (tarea desde el ícono, detalle): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N10 (tarea desde el ícono, detalle): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N10 (tarea desde el ícono, detalle): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N10 (tarea desde el ícono, detalle): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N10 (tarea desde el ícono, detalle): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11 (tarea desde la URI, agenda): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11 (tarea desde la URI, agenda): AgendaActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N11 (tarea desde la URI, agenda): borrador escrito",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N11 (tarea desde la URI, agenda): borrador conservado tras la recreación por rotación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11 (tarea desde la URI, agenda): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11 (tarea desde la URI, agenda): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11 (tarea desde la URI, agenda): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N11 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N19 N11 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N11 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11 (tarea desde la URI, agenda): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11 (tarea desde la URI, agenda): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11 (tarea desde la URI, agenda): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N11 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12 (tarea desde la URI, detalle): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12 (tarea desde la URI, detalle): DetallePedidoActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12 (tarea desde la URI, detalle): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12 (tarea desde la URI, detalle): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12 (tarea desde la URI, detalle): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N12 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N12 (tarea desde la URI, detalle): detalle restaurado",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12 (tarea desde la URI, detalle): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12 (tarea desde la URI, detalle): una sola MainActivity tras volver",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12 (tarea desde la URI, detalle): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N17 N12 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R1 (tarea desde la URI, agenda): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R1 (tarea desde la URI, agenda): AgendaActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N11-R1 (tarea desde la URI, agenda): borrador escrito",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R1 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R1 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R1 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R1 (tarea desde la URI, agenda): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R1 (tarea desde la URI, agenda): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R1 (tarea desde la URI, agenda): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N11-R1 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N19 N11-R1 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N11-R1 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R1 (tarea desde la URI, agenda): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R1 (tarea desde la URI, agenda): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R1 (tarea desde la URI, agenda): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R1 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N11-R1 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R1 (tarea desde la URI, detalle): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R1 (tarea desde la URI, detalle): DetallePedidoActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R1 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R1 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R1 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R1 (tarea desde la URI, detalle): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R1 (tarea desde la URI, detalle): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R1 (tarea desde la URI, detalle): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N12-R1 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N12-R1 (tarea desde la URI, detalle): detalle restaurado",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12-R1 (tarea desde la URI, detalle): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12-R1 (tarea desde la URI, detalle): una sola MainActivity tras volver",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12-R1 (tarea desde la URI, detalle): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12-R1 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N17 N12-R1 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R2 (tarea desde la URI, agenda): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R2 (tarea desde la URI, agenda): AgendaActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N11-R2 (tarea desde la URI, agenda): borrador escrito",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R2 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R2 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R2 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R2 (tarea desde la URI, agenda): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R2 (tarea desde la URI, agenda): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R2 (tarea desde la URI, agenda): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N11-R2 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N19 N11-R2 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N11-R2 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R2 (tarea desde la URI, agenda): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R2 (tarea desde la URI, agenda): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R2 (tarea desde la URI, agenda): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R2 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N11-R2 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R2 (tarea desde la URI, detalle): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R2 (tarea desde la URI, detalle): DetallePedidoActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R2 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R2 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R2 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R2 (tarea desde la URI, detalle): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R2 (tarea desde la URI, detalle): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R2 (tarea desde la URI, detalle): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N12-R2 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N12-R2 (tarea desde la URI, detalle): detalle restaurado",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12-R2 (tarea desde la URI, detalle): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12-R2 (tarea desde la URI, detalle): una sola MainActivity tras volver",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12-R2 (tarea desde la URI, detalle): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12-R2 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N17 N12-R2 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R3 (tarea desde la URI, agenda): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R3 (tarea desde la URI, agenda): AgendaActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N11-R3 (tarea desde la URI, agenda): borrador escrito",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R3 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R3 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N11-R3 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R3 (tarea desde la URI, agenda): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R3 (tarea desde la URI, agenda): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N11-R3 (tarea desde la URI, agenda): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N11-R3 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N19 N11-R3 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N11-R3 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R3 (tarea desde la URI, agenda): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R3 (tarea desde la URI, agenda): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R3 (tarea desde la URI, agenda): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N11-R3 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N11-R3 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R3 (tarea desde la URI, detalle): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R3 (tarea desde la URI, detalle): DetallePedidoActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R3 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R3 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N12-R3 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R3 (tarea desde la URI, detalle): ícono pulsado en el lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R3 (tarea desde la URI, detalle): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N12-R3 (tarea desde la URI, detalle): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N12-R3 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N12-R3 (tarea desde la URI, detalle): detalle restaurado",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12-R3 (tarea desde la URI, detalle): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12-R3 (tarea desde la URI, detalle): una sola MainActivity tras volver",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N14 N12-R3 (tarea desde la URI, detalle): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N12-R3 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N17 N12-R3 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13-ADB (tarea desde la URI, agenda): inicio en frío",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13-ADB (tarea desde la URI, agenda): AgendaActivity abierta",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N19 N13-ADB (tarea desde la URI, agenda): borrador escrito",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13-ADB (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13-ADB (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13-ADB (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N13-ADB (tarea desde la URI, agenda): nuevo proceso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N13 N13-ADB (tarea desde la URI, agenda): misma tarea",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 N13-ADB (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N19 N13-ADB (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "N13 N13-ADB (tarea desde la URI, agenda): listado de la agenda restaurado con su cita",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N13-ADB (tarea desde la URI, agenda): Atrás vuelve a MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N13-ADB (tarea desde la URI, agenda): una sola MainActivity tras volver",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N13-ADB (tarea desde la URI, agenda): MainActivity con contenido",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N14 N13-ADB (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N17 N13-ADB (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "N18 Ninguna de las 54 instantáneas tiene MainActivity duplicada",
+      "resultado": "fallida"
+    },
+    {
+      "comprobacion": "Logcat de la aplicación disponible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Logcat de la aplicación sin nombres, correos, motivos ni mascotas",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Toda aparición en Logcat proviene de uiautomator o de las órdenes ADB del procedimiento",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Ajustes del sistema restablecidos",
+      "resultado": "aprobada"
+    }
+  ]
+}

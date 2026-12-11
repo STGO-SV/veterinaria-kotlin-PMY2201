@@ -1,0 +1,69 @@
+$ ./gradlew :app:assembleDebug :datos:assemble :utilidades:assemble --rerun-tasks --console=plain (HEAD b05ddad219b12674ad4a12c64581014f1a800cf8)
+Reusing configuration cache.
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateDebugAssets UP-TO-DATE
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :utilidades:processResources NO-SOURCE
+> Task :datos:processResources NO-SOURCE
+> Task :app:mergeDebugNativeDebugMetadata NO-SOURCE
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:generateDebugResources
+> Task :app:extractDeepLinksDebug
+> Task :app:mapDebugSourceSetPaths
+> Task :app:validateSigningDebug
+> Task :app:writeDebugAppMetadata
+> Task :app:generateDebugBuildConfig
+> Task :app:desugarDebugFileDependencies
+> Task :app:javaPreCompileDebug
+> Task :app:processDebugNavigationResources
+> Task :app:mergeDebugJniLibFolders
+> Task :app:mergeDebugAssets
+> Task :app:compressDebugAssets
+> Task :app:compileDebugNavigationResources
+> Task :app:writeDebugSigningConfigVersions
+> Task :app:checkDebugAarMetadata
+> Task :app:checkDebugDuplicateClasses
+> Task :app:packageDebugResources
+> Task :app:processDebugMainManifest
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:generateDebugGlobalSynthetics
+> Task :utilidades:compileKotlin
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar
+> Task :utilidades:assemble
+> Task :app:mergeDebugResources
+> Task :app:processDebugResources
+> Task :app:mergeExtDexDebug
+> Task :datos:compileKotlin
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :datos:jar
+> Task :datos:assemble
+> Task :app:mergeLibDexDebug
+> Task :app:mergeDebugNativeLibs
+
+> Task :app:stripDebugDebugSymbols
+Unable to strip the following libraries, packaging them as they are: libandroidx.graphics.path.so. Run with --info option to learn more.
+
+> Task :app:l8DexDesugarLibDebug
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compressDebugJavaRes
+> Task :app:mergeDebugJavaResource
+> Task :app:compileDebugJavaWithJavac
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:dexBuilderDebug
+> Task :app:mergeProjectDexDebug
+> Task :app:packageDebug
+> Task :app:assembleDebug
+> Task :app:createDebugApkListingFileRedirect
+
+BUILD SUCCESSFUL in 38s
+44 actionable tasks: 44 executed
+Configuration cache entry reused.

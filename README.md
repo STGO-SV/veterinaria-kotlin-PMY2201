@@ -73,6 +73,7 @@ Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuc
 | [Fase 2: persistencia local y estado compartido](docs/semana-8/fase-2/README.md) | Room, transacciones, estado compartido, pruebas, validación en API 35 y API 37 y evidencias. |
 | [Fase 3: Activities, Intents e integración externa](docs/semana-8/fase-3/README.md) | Detalle de pedidos en una Activity independiente, compartir el resumen de un pedido, enlace `veterinariaapp://pedidos`, pruebas, validación y evidencias. |
 | [Fase 4: agenda veterinaria y gestión persistente de citas](docs/semana-8/fase-4/README.md) | `AgendaActivity`, reglas de disponibilidad, persistencia y migración Room de citas, corrección del enlace externo, pruebas, validación, actualización y evidencias. |
+| [Fase 4B: corrección y estabilización de la navegación](docs/semana-8/fase-4b/README.md) | Corrección de la duplicación de `MainActivity` al volver desde el ícono a una tarea creada por el enlace externo (L8), diagnóstico, matriz de navegación, pruebas, validación y evidencias. |
 | [Políticas de documentación](docs/politicas-documentacion.md) | Criterios permanentes de documentación y evidencias del proyecto. |
 
 Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo los párrafos sobre la conservación de datos y el detalle de pedidos, agregados en Fase 2, Fase 3 y Fase 4.

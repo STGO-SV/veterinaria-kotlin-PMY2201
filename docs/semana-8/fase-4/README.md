@@ -95,3 +95,7 @@ Ambos procedimientos borran los datos de la aplicación en el emulador (`pm clea
 ## Integridad
 
 El [manifiesto SHA-256](evidencias/manifiesto-sha256.txt) de las evidencias se verificó en el árbol de trabajo y sobre una extracción independiente del commit documental obtenida con `git archive`, sin diferencias. El procedimiento de verificación se describe en [Evidencias](evidencias/README.md#verificación-del-manifiesto).
+
+## Actualización posterior
+
+La limitación L8 registrada en esta fase se diagnosticó y corrigió en [Fase 4B](../fase-4b/README.md) (commit productivo `4d8b6da`). Los documentos, resultados y evidencias de este directorio corresponden al commit `e0f795e` y se conservan sin cambios como registro histórico.

@@ -1,0 +1,365 @@
+12-11 15:52:23.705  4317  4337 I TestRunner: started: identificadorAusente(cl.duoc.veterinariaapp.DetallePedidoActivityTest)
+12-11 15:52:23.712  4317  4337 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@50bc2cf]
+12-11 15:52:23.746   714   885 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-11 15:52:23.777   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:23.778   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:23.797  4317  4337 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-11 15:52:23.804   714  1087 V GrammaticalInflectionUtils: AttributionSource: android.content.AttributionSource@bb022ed1 does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 15:52:23.810  1146  1146 D RecentsView: onTaskDisplayChanged: 251, new displayId = 0
+12-11 15:52:23.812   562   856 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x76daed227460) with descriptor: '(not cached)'
+12-11 15:52:23.816  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] -[]
+12-11 15:52:23.817   996  1018 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-11 15:52:23.818  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused] -[state_user_active]
+12-11 15:52:23.819  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_window_focused] -[state_resumed|state_deferred_resumed]
+12-11 15:52:23.820  1146  1146 W SplitSelectStateCtor: Missing session instanceIds
+12-11 15:52:23.820  1146  1146 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-11 15:52:23.824   714  1064 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:23.825   620  2471 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-11 15:52:23.838  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:23.838  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:23.840  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: PRE_ON_CREATE
+12-11 15:52:23.841  4317  4317 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-11 15:52:23.846  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: CREATED
+12-11 15:52:23.846  4317  4317 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c
+12-11 15:52:23.847  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: STARTED
+12-11 15:52:23.847  4317  4317 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c
+12-11 15:52:23.849  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: RESUMED
+12-11 15:52:23.849  4317  4317 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c
+12-11 15:52:23.851   996  1045 I Surface : Creating surface for consumer unnamed-996-52 with slotExpansion=1 for 64 slots
+12-11 15:52:23.853   996  1045 I Surface : Creating surface for consumer VRI[veterinariaapp]#50(BLAST Consumer)50 with slotExpansion=1 for 64 slots
+12-11 15:52:23.857   714  1809 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:23.867  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.app.Activity$$ExternalSyntheticLambda0@82d4af
+12-11 15:52:23.874  4317  4317 D VRI[DetallePedidoActivity]: WindowInsets changed: 1080x2400 statusBars:[0,63,0,0] navigationBars:[0,0,0,63] mandatorySystemGestures:[0,63,0,84] 
+12-11 15:52:23.900  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.scheduler.standalone.housekeeping.HousekeepingTrainTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:23.912  1346  4872 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:23.921  4317  4317 I Surface : Creating surface for consumer unnamed-4317-55 with slotExpansion=1 for 64 slots
+12-11 15:52:23.923  4317  4317 I Surface : Creating surface for consumer VRI[DetallePedidoActivity]#55(BLAST Consumer)55 with slotExpansion=1 for 64 slots
+12-11 15:52:23.956  1146  1214 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=32394] null, [id=249 windowingMode=1 user=0 lastActiveTime=213170] null, [id=251 windowingMode=1 user=0 lastActiveTime=215807] null]
+12-11 15:52:23.966  1146  1146 D BaseActivity: Launcher flags updated: [state_started] -[state_window_focused]
+12-11 15:52:23.996  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.location.service.drivingmode.DrivingModeLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:24.008  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:24.008  1346  4783 W ChimeraUtils: Module com.google.android.gms.location__nonwearable missing resource location_module_display_name(0)
+12-11 15:52:24.009  1346  4783 W ChimeraUtils: Module com.google.android.gms.location__nonwearable missing resource location_module_display_name(0)
+12-11 15:52:24.021  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:24.023  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:24.026   714   737 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/.DetallePedidoActivity for user 0: +221ms
+12-11 15:52:24.036  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.location.service.drivingmode.DrivingModeLoggerService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:24.037  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.041   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.041   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.045  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.standalone.housekeeping.HousekeepingTrainTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:24.047  1346  4783 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.063   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:24.066  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:24.068  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:24.070  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 15:52:24.071  1432  1432 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-11 15:52:24.071  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:24.081  1346  4873 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:24.081  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.scheduler.standalone.housekeeping.HousekeepingTrainTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:24.102  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.statementservice.RegularRetryVerificationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.103  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:24.110  1346  4872 I AppLinksRequestHandler: (REDACTED) Processing %d error requests.
+12-11 15:52:24.113  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.114  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.statementservice.RegularRetryVerificationTaskBoundService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.132  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.smartdevice.logging.CleanBufferedLogsService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.133  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:24.133  1346  4864 I SmartDevice: [CleanBufferedLogsService] Running task upload_buffered_logs_periodic
+12-11 15:52:24.134  1346  4864 I ConsentLogging: [LoggingStore] No events available for subdirectory
+12-11 15:52:24.134  1346  4864 W SmartDevice: [SmartDeviceBufferedLogs] No buffered logs for source SMART_SETUP after SUW is complete
+12-11 15:52:24.135  1346  4864 I ConsentLogging: [LoggingStore] No events available for subdirectory
+12-11 15:52:24.135  1346  4864 W SmartDevice: [SmartDeviceBufferedLogs] No buffered logs for source ANDROID_AUTH after SUW is complete
+12-11 15:52:24.139  1346  4864 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.141  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.smartdevice.logging.CleanBufferedLogsService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.144   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.144   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.144   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.163  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.164  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:24.183  1346  4863 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.186  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.pulp.PulpMddMaintenanceService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.204  1346  1346 D BoundBrokerSvc: onRebind: Intent { act=com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.206  1346  4863 I NetworkScheduler.Stats: (REDACTED) Task %s/%s started execution. cause:%s exec_start_elapsed_seconds: %s
+12-11 15:52:24.212  1346  4872 I NetworkScheduler.Stats: (REDACTED) HousekeepingTask %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.214  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.semanticlocationhistory.pulp.PulpMddDownloadScheduleService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.GmsInternalBoundBrokerService }
+12-11 15:52:24.217  1346  4864 I NetworkScheduler.Stats: (REDACTED) Task %s/%s finished executing. cause:%s result: %s elapsed_millis: %s uptime_millis: %s exec_start_elapsed_seconds: %s
+12-11 15:52:24.219  1346  1346 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.scheduler.standalone.housekeeping.HousekeepingTrainTaskService.ACTION_TASK_READY dat=chimera-action:/... xflg=0x4 cmp=com.google.android.gms/.chimera.PersistentInternalBoundBrokerService }
+12-11 15:52:24.245   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.245   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.272  1146  1146 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 15:52:24.272   996  1222 D WallpaperService: onVisibilityChanged(false): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@6d38afd
+12-11 15:52:24.284  1146  1146 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-11 15:52:24.306  1146  1146 D BaseActivity: Launcher flags updated: [] -[state_started]
+12-11 15:52:24.306  1146  1146 D BaseDepthController: setSurface:
+12-11 15:52:24.306  1146  1146 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 15:52:24.306  1146  1146 D BaseDepthController: 	mBaseSurface: null
+12-11 15:52:24.306  1146  1146 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-11 15:52:24.308  1146  1146 D LauncherStateManager: StateManager.goToState: fromState: Normal, toState: Normal, partial trace:
+12-11 15:52:24.308  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:26)
+12-11 15:52:24.308  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:35)
+12-11 15:52:24.308  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:31)
+12-11 15:52:24.308  1146  1146 D LauncherStateManager: StateManager.onRepeatStateSetAborted: state: Normal
+12-11 15:52:24.308  1146  1146 D KeyboardStateManager: hideKeyboard
+12-11 15:52:24.308  1146  1146 D KeyboardStateManager: isImeShown: false
+12-11 15:52:24.308  1146  1146 D StatsLog: LAUNCHER_ONSTOP
+12-11 15:52:24.309  1146  1146 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-11 15:52:24.323   620  2471 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-11 15:52:24.360   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.360   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.461   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.461   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.562   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.573   996  1018 W DisconnectHandler: No disconnect change found in the transition, not handling request.
+12-11 15:52:24.574   714   801 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 15:52:24.575   714  1906 W AS.PlaybackActivityMon: No piid assigned for invalid/internal port id 16
+12-11 15:52:24.577   562   856 I libbinder.BpBinder: onLastStrongRef automatically unlinking death recipients for binder (0x76daed22cdc0) with descriptor: '(not cached)'
+12-11 15:52:24.589  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: PAUSED
+12-11 15:52:24.589  4317  4317 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c
+12-11 15:52:24.595  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:24.597  1146  1146 D ViewRootImpl: Skipping stats log for color mode
+12-11 15:52:24.597  1146  1146 D BaseActivity: Launcher flags updated: [state_started] +[state_started]
+12-11 15:52:24.599  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[state_resumed|state_user_active]
+12-11 15:52:24.601  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_user_active] +[]
+12-11 15:52:24.603  1146  1146 D SmartspaceInteractor: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-11 15:52:24.605  1146  1146 I Surface : Creating surface for consumer unnamed-1146-63 with slotExpansion=1 for 64 slots
+12-11 15:52:24.606  1146  1146 I Surface : Creating surface for consumer VRI[NexusLauncherActivity]#28(BLAST Consumer)28 with slotExpansion=1 for 64 slots
+12-11 15:52:24.609   554   608 D AudioFlinger: mixer(0x7882d8691790) throttle end: throttle time(33)
+12-11 15:52:24.610  1146  1146 D BaseDepthController: setSurface:
+12-11 15:52:24.610  1146  1146 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 15:52:24.610  1146  1146 D BaseDepthController: 	mBaseSurface: Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4
+12-11 15:52:24.610  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.610  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... .......D 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.627   996  1222 D WallpaperService: onVisibilityChanged(true): com.android.systemui.wallpapers.ImageWallpaper$CanvasEngine@6d38afd
+12-11 15:52:24.688  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_user_active] +[state_deferred_resumed]
+12-11 15:52:24.688  1146  1146 D StatsLog: LAUNCHER_ONRESUME
+12-11 15:52:24.693  1559  1692 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-11 15:52:24.694  1559  1692 I AiAiEcho: EchoTargets: 
+12-11 15:52:24.694  1559  1692 I AiAiEcho: Filtered by AiAi flag check: 
+12-11 15:52:24.694  1559  1692 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-11 15:52:24.696  1146  1220 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-11 15:52:24.697  1559  1692 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-11 15:52:24.699  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:24.699  1559  1692 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-11 15:52:24.719  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:24.719  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:24.719  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:24.719  1146  1146 D SsBaseTemplateCard: Passed-in item info is null
+12-11 15:52:24.719  1146  1146 I SsBaseTemplateCard: Secondary card pane is null
+12-11 15:52:24.725   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.740  1146  1214 D PreloadThumbnailUseCase: Preloading thumbnails for task ids: [[id=203 windowingMode=0 user=0 lastActiveTime=32394] null, [id=249 windowingMode=1 user=0 lastActiveTime=213170] null, [id=251 windowingMode=1 user=0 lastActiveTime=216551] null]
+12-11 15:52:24.748  1146  1146 D LauncherStateManager: StateManager.createAtomicAnimation: fromState: Normal, toState: Normal, partial trace:
+12-11 15:52:24.748  1146  1146 D LauncherStateManager: 	at com.android.quickstep.util.ScalingWorkspaceRevealAnim.<init>(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:60)
+12-11 15:52:24.748  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:600)
+12-11 15:52:24.748  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-11 15:52:24.749  1146  1146 D AllAppsTransitionController: shouldProtectHeader: false skipScrim: true state: Normal stateManager.getState(): Normal
+12-11 15:52:24.749  1146  1146 D KeyboardInsetsHandler: removePendingImeController: pendingImeController=null
+12-11 15:52:24.749  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.749  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.749  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.749  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.749  1146  1146 D LauncherStateManager: StateManager.cancelAnimation: animation ongoing: false, partial trace:
+12-11 15:52:24.749  1146  1146 D LauncherStateManager: 	at com.android.launcher3.statemanager.StateManager.setCurrentAnimation(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:59)
+12-11 15:52:24.749  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager.createWallpaperOpenAnimations(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:712)
+12-11 15:52:24.749  1146  1146 D LauncherStateManager: 	at com.android.launcher3.QuickstepTransitionManager$WallpaperOpenLauncherAnimationRunner.onAnimationStart(go/retraceme 9bf9d747b28c192bd799fb0161a08498ac2b938f666e7966c0095b4da2c9b843:135)
+12-11 15:52:24.749  1146  1146 D b/311077782: LauncherAnimationRunner.setAnimation
+12-11 15:52:24.750  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.750  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.750  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.750  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.750  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.751  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.751  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.751  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.751  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.751  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.770  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.772  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.774  1146  1146 D BaseActivity: Launcher flags updated: [state_started|state_resumed|state_deferred_resumed|state_window_focused|state_user_active] +[state_window_focused]
+12-11 15:52:24.783  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.784  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.784   525   525 I RanchuHwc: logCompositionFallbackIfChanged: layer 255 CompositionType fallback from 2 to 1
+12-11 15:52:24.784   525   525 I RanchuHwc: logCompositionFallbackIfChanged: layer 256 CompositionType fallback from 2 to 1
+12-11 15:52:24.785  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:24.785  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:24.785  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:24.785  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:24.785  1146  1169 W System  : A resource failed to call release. 
+12-11 15:52:24.785   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.785   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.785   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.785   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.785   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.787   714   847 W InputChannel-JNI: Channel already disposed.
+12-11 15:52:24.787  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():2259 
+12-11 15:52:24.789  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 0, locked = false
+12-11 15:52:24.794  1432  1432 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1446 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 15:52:24.795  1432  1432 W AndroidIME: LatinIMEBase.updateInputViewCoverNavigation():327 Null input view, cannot update padding!
+12-11 15:52:24.796  1432  1432 I Module  : DeviceLockedStatusModuleProvider$Module.updateDeviceLockedStatus():103 repeatCheckTimes = 1, locked = false
+12-11 15:52:24.800  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.800  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... .......D 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.800   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.800   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.800   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.801   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.801   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.808   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.808   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.818   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.818   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.818   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.818   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.818   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.819   554   600 I APM_AudioPolicyManager: getNewOutputDevices io 13 recent device override {AUDIO_DEVICE_OUT_SPEAKER, @:}
+12-11 15:52:24.819  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.819  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.834  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.834  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.834   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.835   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.835   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.835   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.835   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.850  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.851  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.851   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.851   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.851   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.851   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.851   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.867  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.867  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.867   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.867   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.867   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.867   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.867   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.885  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.885  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.885   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.885   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.885   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.885   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.885   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.900  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.900   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.900   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.900  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.901   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.901   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.901   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.907   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.907   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.917  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.918   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.918  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.918   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.919   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.920   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.920   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:24.934  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.934  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.952  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.953  1146  1146 D BaseDepthController: setEarlyWakeup: true
+12-11 15:52:24.953  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.968  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.968  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:24.984  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:24.985  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.000  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.000  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.011   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.011   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.017  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.017  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.035  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.035  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.052  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.053  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.069  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.069  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.085  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.085  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.100  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.100  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.112   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.112   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.118  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.118  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.136  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.136  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.152  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.152  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.168  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.168  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.185  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.185  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.200  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.201  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.217  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.217  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.226   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.226   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.236  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.236  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.251  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.251  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.268  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.268  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.285  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.286  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.301  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.302  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.318  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.318  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.327   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.327   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.334  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.334  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.351  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.351  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.385  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.385  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.401  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.402  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.430   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.430   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.434  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.434  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.468  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.469  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.519  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.519  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.542   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.542   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.584  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.584  1146  1146 D BaseDepthController: setEarlyWakeup: false
+12-11 15:52:25.584  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ........ 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ........ 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.644   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.644   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.745   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.745   562   595 W skia    : AGTM parsing failed flags.readFromStream(s) at 159
+12-11 15:52:25.751  1146  1146 D ScalingWorkspaceRevealAnim: onAnimationEnd, workspace and hotseat are visible
+12-11 15:52:25.752  1146  1146 V BaseDepthController: Applying blur: 0 to Surface(name=VRI-com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity#1478)/@0x7921fa4 applyImmediately: false
+12-11 15:52:25.752  1146  1146 D BaseDepthController: shouldBlurWorkspace: false targetState: Normal currentStableState: Normal mCurrentBlur: 0 mLauncher.getDepthBlurTargets(): [com.android.launcher3.Workspace{bb3a10d V.ED..... ......ID 0,0-1080,2400 #7f0a0486 app:id/workspace}, com.android.launcher3.Hotseat{39bb8c2 V.ED..... ......ID 0,1905-1080,2400 #7f0a01f6 app:id/hotseat}]
+12-11 15:52:25.759  4317  4317 D VRI[DetallePedidoActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 15:52:25.764   714   970 I Surface : Creating surface for consumer unnamed-714-28 with slotExpansion=1 for 64 slots
+12-11 15:52:25.764   714   970 I Surface : Creating surface for consumer ImageReader-864x1920f1m1-714-28 with slotExpansion=1 for 64 slots
+12-11 15:52:25.764   714   970 W ImageReader_JNI: Unable to acquire a buffer item, very likely client tried to acquire more than maxImages buffers
+12-11 15:52:25.776   714   970 E ConsumerBase: [ImageReader-864x1920f1m1-714-28] abandonLocked: ConsumerBase is abandoned!
+12-11 15:52:25.783  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: STOPPED
+12-11 15:52:25.783  4317  4317 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c
+12-11 15:52:25.789  4317  4317 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+12-11 15:52:25.791  4317  4317 D LifecycleMonitor: Lifecycle status change: cl.duoc.veterinariaapp.DetallePedidoActivity@f9e6c8c in: DESTROYED
+12-11 15:52:25.791  4317  4317 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-11 15:52:25.795  4317  4317 D ViewRootImpl: Skipping stats log for color mode
+12-11 15:52:25.809  2506  2604 I ForwardSyncCache: reclaimMemory: Clearing caches
+12-11 15:52:25.812  1146  1146 D RecentTasksList: invalidateLoadedTasks - previous requestLoadId: -1
+12-11 15:52:25.812  1146  1146 D RecentsView: onTaskRemoved: 251, not handling task stack changes
+12-11 15:52:25.812  1146  1146 D RecentsView: onTaskRemoved: 251, not handling task stack changes
+12-11 15:52:25.813  1146  1146 W FrameTracker: Missed SF frame:jankTypeLegacy: JANK_COMPOSER, jankTypeExperimental: JANK_NONE, vsyncId: 127303, totalDuration: 11986672, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-11 15:52:25.814  1146  1146 W FrameTracker: Missed SF frame:jankTypeLegacy: JANK_COMPOSER, jankTypeExperimental: JANK_NONE, vsyncId: 127486, totalDuration: 9096444, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-11 15:52:25.814  1146  1146 W FrameTracker: Missed SF frame:jankTypeLegacy: JANK_COMPOSER, jankTypeExperimental: JANK_NONE, vsyncId: 127838, totalDuration: 8099088, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-11 15:52:25.814  1146  1146 W FrameTracker: Missed SF frame:jankTypeLegacy: JANK_COMPOSER, jankTypeExperimental: JANK_NONE, vsyncId: 128206, totalDuration: 11745938, CUJ=J<LAUNCHER_APP_CLOSE_TO_HOME>
+12-11 15:52:25.819  2506  2604 W Bugle   : TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+12-11 15:52:25.825  4317  4337 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@50bc2cf]
+12-11 15:52:25.833  4317  4337 I TestRunner: finished: identificadorAusente(cl.duoc.veterinariaapp.DetallePedidoActivityTest)

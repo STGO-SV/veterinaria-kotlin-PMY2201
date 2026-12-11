@@ -1,0 +1,269 @@
+12-11 12:40:44.051  3398  3441 I TestRunner: started: ventanaAmpliaLimitaYCentraElListado(cl.duoc.veterinariaapp.AgendaInterfazTest)
+12-11 12:40:44.061  1314  1598 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+12-11 12:40:44.066  1314  1598 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-11 12:40:44.069  1314  1598 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-11 12:40:44.070   846   976 D EGL_emulation: app_time_stats: avg=158.92ms min=11.55ms max=1156.59ms count=12
+12-11 12:40:44.073  3538  3538 D VRI[InstrumentationActivityInvoker$EmptyActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:40:44.076  1037  1037 D SsBaseTemplateCard: No text view can be set up
+12-11 12:40:44.076  1037  1037 D SsBaseTemplateCard: Passed-in item info is null
+12-11 12:40:44.076  1037  1037 D SsBaseTemplateCard: Passed-in item info is null
+12-11 12:40:44.076  1037  1037 D SsBaseTemplateCard: Passed-in item info is null
+12-11 12:40:44.076  1037  1037 I SsBaseTemplateCard: Secondary card pane is null
+12-11 12:40:44.080  3398  3441 D IdlingRegistry: Registering idling resources: [androidx.compose.ui.test.EspressoLink@1d95b77]
+12-11 12:40:44.081   599   722 I ImeTracker: com.google.android.apps.nexuslauncher:fbd804a7: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-11 12:40:44.082   599   722 I ImeTracker: com.google.android.apps.nexuslauncher:fbd804a7: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-11 12:40:44.085  3398  3441 W Settings: Setting always_finish_activities has moved from android.provider.Settings.System to android.provider.Settings.Global, returning read-only value.
+12-11 12:40:44.099  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-11 12:40:44.102   846   914 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@a065b3c
+12-11 12:40:44.103  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-11 12:40:44.103  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.google.android.apps.nexuslauncher, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 12:40:44.107  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-11 12:40:44.107  1230  1230 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-11 12:40:44.115  1475  1587 W CronetNetworkRqstWrppr: Upload request without a content type.
+12-11 12:40:44.136  1037  1037 D SearchTargetUtil: query= size=0
+12-11 12:40:44.138   599  1701 W InputManager-JNI: Input channel object '9494dde Splash Screen cl.duoc.veterinariaapp.test (client)' was disposed without first being removed with the input manager!
+12-11 12:40:44.142  3538  3538 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@3ce7036
+12-11 12:40:44.143  1475  1475 E A       : onError
+12-11 12:40:44.143  1475  1475 E A       : com.google.android.apps.gsa.shared.speech.b.l: errorCode: 65561, engine: 2
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.staticplugins.bp.a.f.a(PG:23)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.s3.o.hi(PG:13)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.ci.g.a.f.e(PG:9)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:162)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.iO(PG:26)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.s3.p.c(PG:102)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.s3.q.run(PG:1)
+12-11 12:40:44.143  1475  1475 E A       : 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-11 12:40:44.143  1475  1475 E A       : 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:12)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-11 12:40:44.143  1475  1475 E A       : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-11 12:40:44.143  1475  1475 E A       : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-11 12:40:44.143  1475  1475 E A       : 	at java.lang.Thread.run(Thread.java:1012)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:42)
+12-11 12:40:44.143  1475  1475 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.n: errorCode: 65586, engine: 2
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.s3.o.hi(PG:6)
+12-11 12:40:44.143  1475  1475 E A       : 	... 14 more
+12-11 12:40:44.143  1475  1475 E A       : Caused by: com.google.android.apps.gsa.shared.speech.b.j: errorCode: 401, engine: 2
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.assistant.shared.n.i.b(PG:30)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.s3.producers.j.hs(PG:11)
+12-11 12:40:44.143  1475  1475 E A       : 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:135)
+12-11 12:40:44.143  1475  1475 E A       : 	... 12 more
+12-11 12:40:44.149   599  1877 W InputManager-JNI: Input channel object '6fa3b7 cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity (client)' was disposed without first being removed with the input manager!
+12-11 12:40:44.150  1475  2348 I NetworkRecognitionRnr: Using pair HTTP connection
+12-11 12:40:44.156  1475  2346 I A       : [Upload] Connected
+12-11 12:40:44.159  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=241
+12-11 12:40:44.159  1037  1037 I TopTaskTracker: onTaskRemoved: taskId=241
+12-11 12:40:44.160  1475  1475 W A       : Failed to sync device settings.
+12-11 12:40:44.160  1475  1475 I A       : Retrying to sync device settings.
+12-11 12:40:44.166   599  1834 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10221, packageName = null, attributionTag = null, token = android.os.Binder@1cd9666, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 12:40:44.166  1475  1475 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=60000, deadline=60000). The functional constraints are not likely to be satisfied when the job runs.
+12-11 12:40:44.167   599  1701 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=60000, deadline=60000). The functional constraints are not likely to be satisfied when the job runs.
+12-11 12:40:44.167   599  1701 W JobInfo : Job 'com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService#-353' has a deadline with functional constraints and an extremely short time window of 0 ms (delay=60000, deadline=60000). The functional constraints are not likely to be satisfied when the job runs.
+12-11 12:40:44.179   846   915 D SplashScreenView: Build android.window.SplashScreenView{12f1d2 V.E...... ......ID 0,0-0,0}
+12-11 12:40:44.179   846   915 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-11 12:40:44.179   846   915 D SplashScreenView: Branding: view: android.view.View{82b22a3 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: Exception in upload method
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.n.d: Error code: 262182
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.w.bg.d(PG:41)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.am.d(PG:10)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.bl.b(PG:39)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.e.a(PG:18)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.libraries.gsa.c.a.a.run(PG:13)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.be.execute(PG:1)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:95)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.bt.cancel(PG:5)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:84)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.an.b.a.run(PG:18)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.be.execute(PG:1)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.i(PG:1)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:95)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.j.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.ai.fC(PG:13)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.m(PG:17)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.c.fC(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.l(PG:30)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.common.util.concurrent.d.cancel(PG:52)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.a(PG:9)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.s.a(PG:7)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bp.a.d.e(PG:7)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bp.a.d.c(PG:35)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.staticplugins.bp.a.f.a(PG:37)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.o.hi(PG:13)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.ci.g.a.f.e(PG:9)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:162)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.speech.k.a.g.iO(PG:26)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.p.c(PG:102)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.s3.q.run(PG:1)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:12)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.bg.run(PG:3)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at java.lang.Thread.run(Thread.java:1012)
+12-11 12:40:44.184  1475  1585 E cr_CronetUrlRequestContext: 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:42)
+12-11 12:40:44.191   472   472 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-11 12:40:44.204  1037  1037 W SplitSelectStateCtor: Missing session instanceIds
+12-11 12:40:44.204  1037  1037 D StatsLog: LAUNCHER_SPLIT_SELECTION_EXIT_INTERRUPTED
+12-11 12:40:44.267  1037  1037 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=242, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 cmp=cl.duoc.veterinariaapp/androidx.activity.ComponentActivity }
+12-11 12:40:44.271  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: PRE_ON_CREATE
+12-11 12:40:44.271  3398  3398 V ActivityScenario: Activity lifecycle changed event received but ignored because the reported transition was not ON_CREATE while the last known transition was PRE_ON_CREATE
+12-11 12:40:44.274  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: CREATED
+12-11 12:40:44.277  3398  3398 V ActivityScenario: Update currentActivityStage to CREATED, currentActivity=androidx.activity.ComponentActivity@11aa368
+12-11 12:40:44.278  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: STARTED
+12-11 12:40:44.279  3398  3398 V ActivityScenario: Update currentActivityStage to STARTED, currentActivity=androidx.activity.ComponentActivity@11aa368
+12-11 12:40:44.284  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: RESUMED
+12-11 12:40:44.284  3398  3398 V ActivityScenario: Update currentActivityStage to RESUMED, currentActivity=androidx.activity.ComponentActivity@11aa368
+12-11 12:40:44.314  1037  1037 D VRI[NexusLauncherActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:40:44.331  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=7}
+12-11 12:40:44.395   599   625 W ziparchive: Unable to open '/data/app/~~hzSpOowB5LsMFybPS8S3KA==/cl.duoc.veterinariaapp-NQF9E4jI2Lgm_mjFJolS8A==/base.dm': No such file or directory
+12-11 12:40:44.397   599   625 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp/androidx.activity.ComponentActivity for user 0: +232ms
+12-11 12:40:44.403  1037  1037 D BaseDepthController: setSurface:
+12-11 12:40:44.403  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 12:40:44.403  1037  1037 D BaseDepthController: 	mSurface: null
+12-11 12:40:44.403  1037  1037 D BaseDepthController: mSurface is null and mCurrentBlur is: 0
+12-11 12:40:44.424  1037  1037 D StateManager: goToState - fromState: Normal, toState: Normal, partial trace:
+12-11 12:40:44.424  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:4)
+12-11 12:40:44.424  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StateManager.moveToRestState(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:1)
+12-11 12:40:44.424  1037  1037 D StateManager: 	at com.android.launcher3.statemanager.StatefulActivity.onStop(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:34)
+12-11 12:40:44.424  1037  1037 D StatsLog: LAUNCHER_ONSTOP
+12-11 12:40:44.436   599   722 I ImeTracker: cl.duoc.veterinariaapp:bb42dcd8: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-11 12:40:44.436   599   722 I ImeTracker: cl.duoc.veterinariaapp:bb42dcd8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-11 12:40:44.437   846   914 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@9ed3215
+12-11 12:40:44.440   599  1876 W InputManager-JNI: Input channel object 'd0ce50 Splash Screen cl.duoc.veterinariaapp (client)' was disposed without first being removed with the input manager!
+12-11 12:40:44.446  1037  1037 D StatsLog: LAUNCHER_GOOGLE_SEARCH_RESTORE_LIST_SIZE_AFTER_ACTIVITY_RESTART
+12-11 12:40:44.448  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onFinishInput():3157 
+12-11 12:40:44.450  1037  1630 D OneSearchSuggestProvider: Shut down the binder channel
+12-11 12:40:44.452  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+12-11 12:40:44.452  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=cl.duoc.veterinariaapp, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-11 12:40:44.453  1230  1230 I GoogleInputMethodService: GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+12-11 12:40:44.453  1037  1052 I IPCThreadState: oneway function results for code 2 on binder at 0x7904b3c076a0 will be dropped but finished with status UNKNOWN_TRANSACTION
+12-11 12:40:44.453  1230  1230 I AndroidIME: InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+12-11 12:40:44.757  1085  1085 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.phenotype.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-11 12:40:44.764  1085  1085 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-11 12:40:44.767  1085  1085 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-11 12:40:45.564  3398  3448 D EGL_emulation: app_time_stats: avg=106.44ms min=3.34ms max=246.29ms count=11
+12-11 12:40:45.696   599  1877 V GrammaticalInflectionUtils: AttributionSource: AttributionSource { uid = 10209, packageName = null, attributionTag = null, token = android.os.Binder@1cd9666, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+12-11 12:40:45.704   846   915 D SplashScreenView: Build android.window.SplashScreenView{9b66800 V.E...... ......ID 0,0-0,0}
+12-11 12:40:45.704   846   915 D SplashScreenView: Icon: view: null drawable: null size: 0
+12-11 12:40:45.704   846   915 D SplashScreenView: Branding: view: android.view.View{65a7839 G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+12-11 12:40:45.706  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: PAUSED
+12-11 12:40:45.707  3398  3398 V ActivityScenario: Update currentActivityStage to PAUSED, currentActivity=androidx.activity.ComponentActivity@11aa368
+12-11 12:40:45.717  1037  1037 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=243, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 cmp=cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity }
+12-11 12:40:45.723   472   472 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-11 12:40:45.737   394   442 I netd    : tetherGetStats() -> {[]} <0.81ms>
+12-11 12:40:45.803  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/SettingsIntelligenceGooglePrebuilt/SettingsIntelligenceGooglePrebuilt.apk' with 1 weak references
+12-11 12:40:45.807  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.uwb/priv-app/ServiceUwbResourcesGoogle@350820300/ServiceUwbResourcesGoogle.apk' with 1 weak references
+12-11 12:40:45.807  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.wifi/priv-app/ServiceWifiResourcesGoogle@350820300/ServiceWifiResourcesGoogle.apk' with 1 weak references
+12-11 12:40:45.808  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/ThemePicker/ThemePicker.apk' with 1 weak references
+12-11 12:40:45.809  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/WallpaperPickerGoogleRelease/WallpaperPickerGoogleRelease.apk' with 1 weak references
+12-11 12:40:45.809  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/OdadPrebuilt/OdadPrebuilt.apk' with 1 weak references
+12-11 12:40:45.809  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/TeleService/TeleService.apk' with 1 weak references
+12-11 12:40:45.811  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/TeleService__sdk_gphone64_x86_64__auto_generated_rro_vendor.apk' with 1 weak references
+12-11 12:40:45.811  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/TeleService__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-11 12:40:45.812  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/Shell/Shell.apk' with 1 weak references
+12-11 12:40:45.814  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk' with 1 weak references
+12-11 12:40:45.814  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/UserDictionaryProvider/UserDictionaryProvider.apk' with 1 weak references
+12-11 12:40:45.814  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/app/EmergencyInfoGoogleNoUi/EmergencyInfoGoogleNoUi.apk' with 1 weak references
+12-11 12:40:45.815  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk' with 1 weak references
+12-11 12:40:45.815  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/FusedLocation/FusedLocation.apk' with 1 weak references
+12-11 12:40:45.815  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system_ext/priv-app/SystemUIGoogle/SystemUIGoogle.apk' with 1 weak references
+12-11 12:40:45.815  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/vendor/overlay/SystemUIGoogle__sdk_gphone64_x86_64__auto_generated_rro_vendor.apk' with 1 weak references
+12-11 12:40:45.815  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIGoogle__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-11 12:40:45.816  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/SystemUIEmulationPixel6/SystemUIEmulationPixel6Overlay.apk' with 1 weak references
+12-11 12:40:45.816  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/YouTubeMusicPrebuilt/YouTubeMusicPrebuilt.apk' with 1 weak references
+12-11 12:40:45.816  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/BluetoothMidiService/BluetoothMidiService.apk' with 1 weak references
+12-11 12:40:45.816  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/app/Traceur/Traceur.apk' with 1 weak references
+12-11 12:40:45.817  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@350820300/GoogleCellBroadcastApp.apk' with 1 weak references
+12-11 12:40:45.817  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /system/priv-app/ContactsProvider/ContactsProvider.apk' with 1 weak references
+12-11 12:40:45.823  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '/product/overlay/ContactsProvider__sdk_gphone64_x86_64__auto_generated_rro_product.apk' with 1 weak references
+12-11 12:40:45.823  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/LatinIMEGooglePrebuilt/LatinIMEGooglePrebuilt.apk' with 1 weak references
+12-11 12:40:45.824  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /product/priv-app/GoogleRestorePrebuilt-v526684/GoogleRestorePrebuilt-v526684.apk' with 1 weak references
+12-11 12:40:45.824  1258  1265 W .apps.wellbeing: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~hzSpOowB5LsMFybPS8S3KA==/cl.duoc.veterinariaapp-NQF9E4jI2Lgm_mjFJolS8A==/base.apk' with 1 weak references
+12-11 12:40:45.841   421   450 I RanchuHwc: logCompositionFallbackIfChanged: layer 98 CompositionType fallback from 3 to 1
+12-11 12:40:45.849   846   976 D EGL_emulation: app_time_stats: avg=290.11ms min=3.07ms max=1303.18ms count=6
+12-11 12:40:45.849  3538  3555 I EGL_emulation: Opening libGLESv1_CM_emulation.so
+12-11 12:40:45.850  3538  3555 I EGL_emulation: Opening libGLESv2_emulation.so
+12-11 12:40:45.856  3538  3555 W HWUI    : Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+12-11 12:40:45.856  3538  3555 W HWUI    : Failed to initialize 101010-2 format, error = EGL_SUCCESS
+12-11 12:40:45.871  3398  3398 D VRI[ComponentActivity]: visibilityChanged oldVisibility=true newVisibility=false
+12-11 12:40:45.932  1037  1043 W System  : A resource failed to call release. 
+12-11 12:40:45.932  1037  1043 W System  : A resource failed to call release. 
+12-11 12:40:45.932  1037  1043 W System  : A resource failed to call release. 
+12-11 12:40:45.932  1037  1043 W System  : A resource failed to call release. 
+12-11 12:40:45.933  1037  1043 W System  : A resource failed to call release. 
+12-11 12:40:45.935  1037  1043 W System  : A resource failed to call release. 
+12-11 12:40:45.977  3398  3398 E FrameTracker: force finish cuj, time out: J<IME_INSETS_SHOW_ANIMATION::0@1@cl.duoc.veterinariaapp>
+12-11 12:40:45.986   599   625 W ziparchive: Unable to open '/data/app/~~l-yv5m6Y0qVNHCA3P9Qt5A==/cl.duoc.veterinariaapp.test-XunjXUSET2mNGIg3aWhB9Q==/base.dm': No such file or directory
+12-11 12:40:45.990   599   625 I ActivityTaskManager: Displayed cl.duoc.veterinariaapp.test/androidx.test.core.app.InstrumentationActivityInvoker$EmptyActivity for user 0: +289ms
+12-11 12:40:45.999  1037  1037 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=229, baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity }
+12-11 12:40:46.002   846   914 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@af56afb
+12-11 12:40:46.007   472   472 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-11 12:40:46.013   599  1696 W InputManager-JNI: Input channel object 'c09840c Splash Screen cl.duoc.veterinariaapp.test (client)' was disposed without first being removed with the input manager!
+12-11 12:40:46.019  1037  1037 D StatsLog: LAUNCHER_ONRESUME
+12-11 12:40:46.028  1037  1037 D NexusLauncherModelDelegate: notifySmartspaceEvent: SmartspaceTargetEvent{mSmartspaceTarget=null, mSmartspaceActionId='null', mEventType=6}
+12-11 12:40:46.032   599  1368 W AppSearchIcing: icing-search-engine.cc:321: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: AppSearch 0-state cache not available, fallback to AGA
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: java.util.concurrent.CompletionException: java.util.NoSuchElementException: No value present
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:308)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:323)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture$UniAccept.tryFire(CompletableFuture.java:684)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.postComplete(CompletableFuture.java:486)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at java.util.concurrent.CompletableFuture.completeExceptionally(CompletableFuture.java:2138)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:67)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.lambda$onResult$0(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:144)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1.$r8$lambda$CEk3q8sDAQVhU3rQwVueB8FAj_M(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:1)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.app.appsearch.SearchSessionUtil$1$$ExternalSyntheticLambda0.run(go/retraceme 64eee9e9f568ff45978879ad2ff83146f2618ee8a88278736fbdf5fae931976e:22)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.os.Handler.handleCallback(Handler.java:959)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.os.Handler.dispatchMessage(Handler.java:100)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.os.Looper.loopOnce(Looper.java:232)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.os.Looper.loop(Looper.java:317)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: Caused by: java.util.NoSuchElementException: No value present
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at java.util.Optional.get(Optional.java:143)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	at com.google.android.apps.nexuslauncher.allapps.E0.onResult(go/retraceme 31f9979659277bb965985aff1272c33e3c3c9e755b77166d20a2465454178f2c:28)
+12-11 12:40:46.034  1037  1630 D OneSearchSuggestProvider: 	... 8 more
+12-11 12:40:46.035  1037  1630 D OneSearchSuggestProvider: Created the binder channel successfully for end point service =com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService , mChannel=i1{delegate=f{logId=29, target=directaddress:///AndroidComponentAddress%5BIntent%20%7B%20act=grpc.io.action.BIND%20cmp=com.google.android.googlequicksearchbox/com.google.android.apps.search.googleapp.search.suggest.plugins.onesearch.server.OneSearchSuggestService%20%7D%5D}} , mOneSearchConnection=l2.Z@b1cd4a5
+12-11 12:40:46.037  1037  1037 D BaseDepthController: setSurface:
+12-11 12:40:46.037  1037  1037 D BaseDepthController: 	mWaitingOnSurfaceValidity: false
+12-11 12:40:46.037  1037  1037 D BaseDepthController: 	mSurface: Surface(name=com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity)/@0x65b2229
+12-11 12:40:46.039  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: STOPPED
+12-11 12:40:46.040  3398  3398 V ActivityScenario: Update currentActivityStage to STOPPED, currentActivity=androidx.activity.ComponentActivity@11aa368
+12-11 12:40:46.051  3398  3398 D LifecycleMonitor: Lifecycle status change: androidx.activity.ComponentActivity@11aa368 in: DESTROYED
+12-11 12:40:46.051  3398  3398 V ActivityScenario: Update currentActivityStage to DESTROYED, currentActivity=null
+12-11 12:40:46.052  3398  3398 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@4a387b
+12-11 12:40:46.054  3398  3441 D IdlingRegistry: Unregistering idling resources: [androidx.compose.ui.test.EspressoLink@1d95b77]
+12-11 12:40:46.066   599  1701 W InputManager-JNI: Input channel object '71d1467 cl.duoc.veterinariaapp/androidx.activity.ComponentActivity (client)' was disposed without first being removed with the input manager!
+12-11 12:40:46.074  1037  1109 D QuickstepModelDelegate: notifyAppTargetEvent action=1 launchLocation=workspace/0/[-1,-1]/[1,1]
+12-11 12:40:46.076  1475  1475 I A       : (REDACTED) Created gRPC endpoint for service %s
+12-11 12:40:46.104  3398  3441 I TestRunner: finished: ventanaAmpliaLimitaYCentraElListado(cl.duoc.veterinariaapp.AgendaInterfazTest)

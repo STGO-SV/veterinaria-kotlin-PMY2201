@@ -1,0 +1,21 @@
+$ python docs/semana-8/herramientas/navegacion_fase4b.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk <temporal>/fase4b/app-debug-antes-e0f795e.apk --salida <temporal>/fase4b/formal/navegacion-antes/pixel-6-api-35 (HEAD b05ddad219b12674ad4a12c64581014f1a800cf8)
+OK    Interfaz inicial visible
+OK    Cliente ficticio seleccionado
+OK    Pedido PED-001 confirmado
+OK    Carrito pendiente con un artículo
+Traceback (most recent call last):
+  File "<repositorio>\docs\semana-8\herramientas\navegacion_fase4b.py", line 555, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "<repositorio>\docs\semana-8\herramientas\navegacion_fase4b.py", line 227, in main
+    ejecutar(v, opciones.repeticiones)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<repositorio>\docs\semana-8\herramientas\navegacion_fase4b.py", line 267, in ejecutar
+    v.abrir_agenda()
+    ~~~~~~~~~~~~~~^^
+  File "<repositorio>\docs\semana-8\herramientas\navegacion_fase4b.py", line 177, in abrir_agenda
+    self.disp.tocar("Abrir agenda")
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "<repositorio>\docs\semana-8\herramientas\supervivencia_proceso.py", line 97, in tocar
+    raise RuntimeError(f"No se encontró {texto or descripcion!r}")
+RuntimeError: No se encontró 'Abrir agenda'

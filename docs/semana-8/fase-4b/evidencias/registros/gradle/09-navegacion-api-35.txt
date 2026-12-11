@@ -1,0 +1,231 @@
+$ python docs/semana-8/herramientas/navegacion_fase4b.py --adb %USERPROFILE%\AppData\Local/Android/Sdk/platform-tools/adb.exe --serial emulator-5554 --apk <temporal>/fase4b/formal/app-debug-4d8b6da.apk --salida <temporal>/fase4b/formal/navegacion/pixel-6-api-35 (HEAD 5a5766c0b061d2f39aa42ade6e1eac657b25fd9a)
+OK    Interfaz inicial visible
+OK    Cliente ficticio seleccionado
+OK    Pedido PED-001 confirmado
+OK    Carrito pendiente con un artículo
+OK    Preparación: cita ficticia registrada
+OK    Preparación: esquema versión 2 con una cita
+OK    N16 AgendaActivity no se abre desde fuera
+OK    N16 DetallePedidoActivity no se abre desde fuera
+OK    N01 Sin Activities ni proceso previos; el ícono crea una tarea nueva
+OK    N01 Una sola tarea con raíz MAIN/LAUNCHER emitida por el lanzador
+OK    N01 Pila con una sola MainActivity
+OK    N02 Sin Activities ni proceso previos; la URI crea una tarea nueva
+OK    N02 Historial visible
+OK    N02 Una sola tarea de la aplicación
+OK    N02 La raíz de la tarea equivale al Intent del ícono
+OK    N02 Pila con una sola MainActivity y sin el receptor
+OK    N03 Historial visible
+OK    N03 Misma MainActivity, misma tarea y mismo proceso
+OK    N08 Tras la recreación sigue la sección elegida por el usuario
+OK    N08 De vuelta en vertical, sin reaplicar el enlace
+OK    N08 Misma MainActivity tras la recreación
+OK    N04 AgendaActivity visible
+OK    N19 Borrador escrito en el formulario
+OK    N04 Historial visible
+OK    N04 La agenda se cierra; misma MainActivity y misma tarea
+OK    N19 El enlace descarta el formulario no confirmado sin registrar la cita
+OK    N17 N04: sin mutaciones comerciales ni de agenda
+OK    N05 DetallePedidoActivity visible
+OK    N05 Se abre el selector del sistema
+OK    N05 Al cancelar el selector vuelve al detalle
+OK    N05 Historial visible
+OK    N05 El detalle se cierra; misma MainActivity y misma tarea
+OK    N17 N05: sin mutaciones comerciales ni de agenda
+OK    N06 Aplicación en segundo plano
+OK    N06 Historial visible al frente
+OK    N06 Misma MainActivity, misma tarea y mismo proceso
+OK    N07 Historial visible
+OK    N07 Una sola MainActivity, sin el receptor y una sola tarea
+OK    N20 Se muestra el historial y no el detalle pedido en el extra
+OK    N20 CLEAR_TASK y MULTIPLE_TASK no afectan a la tarea: misma MainActivity y una sola tarea
+OK    N17 N20: sin mutaciones comerciales ni de agenda
+OK    N15 veterinariaapp://pedidos/PED-001: aviso «Enlace no admitido» en MainActivity
+OK    N15 veterinariaapp://pedidos?accion=cancelar&cita=1: aviso «Enlace no admitido» en MainActivity
+OK    N15 veterinariaapp://agenda: el sistema no la resuelve hacia la aplicación
+OK    N15 Intent explícito a MainActivity con URI no autorizada: aviso
+OK    N15 Una sola MainActivity tras los rechazos
+OK    N17 N15: sin mutaciones comerciales ni de agenda
+OK    N09 (tarea desde el ícono, agenda): inicio en frío
+OK    N09 (tarea desde el ícono, agenda): AgendaActivity abierta
+OK    N19 N09 (tarea desde el ícono, agenda): borrador escrito
+OK    N09 (tarea desde el ícono, agenda): pila previa ['AgendaActivity', 'MainActivity']
+OK    N09 (tarea desde el ícono, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N09 (tarea desde el ícono, agenda): la tarea se conserva con el mismo identificador
+OK    N13 N09 (tarea desde el ícono, agenda): ícono pulsado en el lanzador
+OK    N13 N09 (tarea desde el ícono, agenda): nuevo proceso
+OK    N13 N09 (tarea desde el ícono, agenda): misma tarea
+OK    N18 N09 (tarea desde el ícono, agenda): pila restaurada sin MainActivity duplicada
+OK    N19 N09 (tarea desde el ícono, agenda): formulario restaurado con el borrador tras finalizar el proceso
+OK    N13 N09 (tarea desde el ícono, agenda): listado de la agenda restaurado con su cita
+OK    N14 N09 (tarea desde el ícono, agenda): Atrás vuelve a MainActivity
+OK    N14 N09 (tarea desde el ícono, agenda): una sola MainActivity tras volver
+OK    N14 N09 (tarea desde el ícono, agenda): MainActivity con contenido
+OK    N14 N09 (tarea desde el ícono, agenda): un segundo Atrás sale de la aplicación
+OK    N17 N09 (tarea desde el ícono, agenda): sin mutaciones comerciales ni de agenda
+OK    N10 (tarea desde el ícono, detalle): inicio en frío
+OK    N10 (tarea desde el ícono, detalle): DetallePedidoActivity abierta
+OK    N10 (tarea desde el ícono, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']
+OK    N10 (tarea desde el ícono, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N10 (tarea desde el ícono, detalle): la tarea se conserva con el mismo identificador
+OK    N13 N10 (tarea desde el ícono, detalle): ícono pulsado en el lanzador
+OK    N13 N10 (tarea desde el ícono, detalle): nuevo proceso
+OK    N13 N10 (tarea desde el ícono, detalle): misma tarea
+OK    N18 N10 (tarea desde el ícono, detalle): pila restaurada sin MainActivity duplicada
+OK    N13 N10 (tarea desde el ícono, detalle): detalle restaurado
+OK    N14 N10 (tarea desde el ícono, detalle): Atrás vuelve a MainActivity
+OK    N14 N10 (tarea desde el ícono, detalle): una sola MainActivity tras volver
+OK    N14 N10 (tarea desde el ícono, detalle): MainActivity con contenido
+OK    N14 N10 (tarea desde el ícono, detalle): un segundo Atrás sale de la aplicación
+OK    N17 N10 (tarea desde el ícono, detalle): sin mutaciones comerciales ni de agenda
+OK    N11 (tarea desde la URI, agenda): inicio en frío
+OK    N11 (tarea desde la URI, agenda): AgendaActivity abierta
+OK    N19 N11 (tarea desde la URI, agenda): borrador escrito
+OK    N19 N11 (tarea desde la URI, agenda): borrador conservado tras la recreación por rotación
+OK    N11 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']
+OK    N11 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N11 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador
+OK    N13 N11 (tarea desde la URI, agenda): ícono pulsado en el lanzador
+OK    N13 N11 (tarea desde la URI, agenda): nuevo proceso
+OK    N13 N11 (tarea desde la URI, agenda): misma tarea
+OK    N18 N11 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada
+OK    N19 N11 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso
+OK    N13 N11 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita
+OK    N14 N11 (tarea desde la URI, agenda): Atrás vuelve a MainActivity
+OK    N14 N11 (tarea desde la URI, agenda): una sola MainActivity tras volver
+OK    N14 N11 (tarea desde la URI, agenda): MainActivity con contenido
+OK    N14 N11 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación
+OK    N17 N11 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda
+OK    N12 (tarea desde la URI, detalle): inicio en frío
+OK    N12 (tarea desde la URI, detalle): DetallePedidoActivity abierta
+OK    N12 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']
+OK    N12 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N12 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador
+OK    N13 N12 (tarea desde la URI, detalle): ícono pulsado en el lanzador
+OK    N13 N12 (tarea desde la URI, detalle): nuevo proceso
+OK    N13 N12 (tarea desde la URI, detalle): misma tarea
+OK    N18 N12 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada
+OK    N13 N12 (tarea desde la URI, detalle): detalle restaurado
+OK    N14 N12 (tarea desde la URI, detalle): Atrás vuelve a MainActivity
+OK    N14 N12 (tarea desde la URI, detalle): una sola MainActivity tras volver
+OK    N14 N12 (tarea desde la URI, detalle): MainActivity con contenido
+OK    N14 N12 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación
+OK    N17 N12 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda
+OK    N11-R1 (tarea desde la URI, agenda): inicio en frío
+OK    N11-R1 (tarea desde la URI, agenda): AgendaActivity abierta
+OK    N19 N11-R1 (tarea desde la URI, agenda): borrador escrito
+OK    N11-R1 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']
+OK    N11-R1 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N11-R1 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador
+OK    N13 N11-R1 (tarea desde la URI, agenda): ícono pulsado en el lanzador
+OK    N13 N11-R1 (tarea desde la URI, agenda): nuevo proceso
+OK    N13 N11-R1 (tarea desde la URI, agenda): misma tarea
+OK    N18 N11-R1 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada
+OK    N19 N11-R1 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso
+OK    N13 N11-R1 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita
+OK    N14 N11-R1 (tarea desde la URI, agenda): Atrás vuelve a MainActivity
+OK    N14 N11-R1 (tarea desde la URI, agenda): una sola MainActivity tras volver
+OK    N14 N11-R1 (tarea desde la URI, agenda): MainActivity con contenido
+OK    N14 N11-R1 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación
+OK    N17 N11-R1 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda
+OK    N12-R1 (tarea desde la URI, detalle): inicio en frío
+OK    N12-R1 (tarea desde la URI, detalle): DetallePedidoActivity abierta
+OK    N12-R1 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']
+OK    N12-R1 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N12-R1 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador
+OK    N13 N12-R1 (tarea desde la URI, detalle): ícono pulsado en el lanzador
+OK    N13 N12-R1 (tarea desde la URI, detalle): nuevo proceso
+OK    N13 N12-R1 (tarea desde la URI, detalle): misma tarea
+OK    N18 N12-R1 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada
+OK    N13 N12-R1 (tarea desde la URI, detalle): detalle restaurado
+OK    N14 N12-R1 (tarea desde la URI, detalle): Atrás vuelve a MainActivity
+OK    N14 N12-R1 (tarea desde la URI, detalle): una sola MainActivity tras volver
+OK    N14 N12-R1 (tarea desde la URI, detalle): MainActivity con contenido
+OK    N14 N12-R1 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación
+OK    N17 N12-R1 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda
+OK    N11-R2 (tarea desde la URI, agenda): inicio en frío
+OK    N11-R2 (tarea desde la URI, agenda): AgendaActivity abierta
+OK    N19 N11-R2 (tarea desde la URI, agenda): borrador escrito
+OK    N11-R2 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']
+OK    N11-R2 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N11-R2 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador
+OK    N13 N11-R2 (tarea desde la URI, agenda): ícono pulsado en el lanzador
+OK    N13 N11-R2 (tarea desde la URI, agenda): nuevo proceso
+OK    N13 N11-R2 (tarea desde la URI, agenda): misma tarea
+OK    N18 N11-R2 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada
+OK    N19 N11-R2 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso
+OK    N13 N11-R2 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita
+OK    N14 N11-R2 (tarea desde la URI, agenda): Atrás vuelve a MainActivity
+OK    N14 N11-R2 (tarea desde la URI, agenda): una sola MainActivity tras volver
+OK    N14 N11-R2 (tarea desde la URI, agenda): MainActivity con contenido
+OK    N14 N11-R2 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación
+OK    N17 N11-R2 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda
+OK    N12-R2 (tarea desde la URI, detalle): inicio en frío
+OK    N12-R2 (tarea desde la URI, detalle): DetallePedidoActivity abierta
+OK    N12-R2 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']
+OK    N12-R2 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N12-R2 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador
+OK    N13 N12-R2 (tarea desde la URI, detalle): ícono pulsado en el lanzador
+OK    N13 N12-R2 (tarea desde la URI, detalle): nuevo proceso
+OK    N13 N12-R2 (tarea desde la URI, detalle): misma tarea
+OK    N18 N12-R2 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada
+OK    N13 N12-R2 (tarea desde la URI, detalle): detalle restaurado
+OK    N14 N12-R2 (tarea desde la URI, detalle): Atrás vuelve a MainActivity
+OK    N14 N12-R2 (tarea desde la URI, detalle): una sola MainActivity tras volver
+OK    N14 N12-R2 (tarea desde la URI, detalle): MainActivity con contenido
+OK    N14 N12-R2 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación
+OK    N17 N12-R2 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda
+OK    N11-R3 (tarea desde la URI, agenda): inicio en frío
+OK    N11-R3 (tarea desde la URI, agenda): AgendaActivity abierta
+OK    N19 N11-R3 (tarea desde la URI, agenda): borrador escrito
+OK    N11-R3 (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']
+OK    N11-R3 (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N11-R3 (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador
+OK    N13 N11-R3 (tarea desde la URI, agenda): ícono pulsado en el lanzador
+OK    N13 N11-R3 (tarea desde la URI, agenda): nuevo proceso
+OK    N13 N11-R3 (tarea desde la URI, agenda): misma tarea
+OK    N18 N11-R3 (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada
+OK    N19 N11-R3 (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso
+OK    N13 N11-R3 (tarea desde la URI, agenda): listado de la agenda restaurado con su cita
+OK    N14 N11-R3 (tarea desde la URI, agenda): Atrás vuelve a MainActivity
+OK    N14 N11-R3 (tarea desde la URI, agenda): una sola MainActivity tras volver
+OK    N14 N11-R3 (tarea desde la URI, agenda): MainActivity con contenido
+OK    N14 N11-R3 (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación
+OK    N17 N11-R3 (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda
+OK    N12-R3 (tarea desde la URI, detalle): inicio en frío
+OK    N12-R3 (tarea desde la URI, detalle): DetallePedidoActivity abierta
+OK    N12-R3 (tarea desde la URI, detalle): pila previa ['DetallePedidoActivity', 'MainActivity']
+OK    N12-R3 (tarea desde la URI, detalle): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N12-R3 (tarea desde la URI, detalle): la tarea se conserva con el mismo identificador
+OK    N13 N12-R3 (tarea desde la URI, detalle): ícono pulsado en el lanzador
+OK    N13 N12-R3 (tarea desde la URI, detalle): nuevo proceso
+OK    N13 N12-R3 (tarea desde la URI, detalle): misma tarea
+OK    N18 N12-R3 (tarea desde la URI, detalle): pila restaurada sin MainActivity duplicada
+OK    N13 N12-R3 (tarea desde la URI, detalle): detalle restaurado
+OK    N14 N12-R3 (tarea desde la URI, detalle): Atrás vuelve a MainActivity
+OK    N14 N12-R3 (tarea desde la URI, detalle): una sola MainActivity tras volver
+OK    N14 N12-R3 (tarea desde la URI, detalle): MainActivity con contenido
+OK    N14 N12-R3 (tarea desde la URI, detalle): un segundo Atrás sale de la aplicación
+OK    N17 N12-R3 (tarea desde la URI, detalle): sin mutaciones comerciales ni de agenda
+OK    N13-ADB (tarea desde la URI, agenda): inicio en frío
+OK    N13-ADB (tarea desde la URI, agenda): AgendaActivity abierta
+OK    N19 N13-ADB (tarea desde la URI, agenda): borrador escrito
+OK    N13-ADB (tarea desde la URI, agenda): pila previa ['AgendaActivity', 'MainActivity']
+OK    N13-ADB (tarea desde la URI, agenda): proceso finalizado (am kill, 1 orden/es) y sin procesos del paquete
+OK    N13-ADB (tarea desde la URI, agenda): la tarea se conserva con el mismo identificador
+OK    N13 N13-ADB (tarea desde la URI, agenda): nuevo proceso
+OK    N13 N13-ADB (tarea desde la URI, agenda): misma tarea
+OK    N18 N13-ADB (tarea desde la URI, agenda): pila restaurada sin MainActivity duplicada
+OK    N19 N13-ADB (tarea desde la URI, agenda): formulario restaurado con el borrador tras finalizar el proceso
+OK    N13 N13-ADB (tarea desde la URI, agenda): listado de la agenda restaurado con su cita
+OK    N14 N13-ADB (tarea desde la URI, agenda): Atrás vuelve a MainActivity
+OK    N14 N13-ADB (tarea desde la URI, agenda): una sola MainActivity tras volver
+OK    N14 N13-ADB (tarea desde la URI, agenda): MainActivity con contenido
+OK    N14 N13-ADB (tarea desde la URI, agenda): un segundo Atrás sale de la aplicación
+OK    N17 N13-ADB (tarea desde la URI, agenda): sin mutaciones comerciales ni de agenda
+OK    N18 Ninguna de las 54 instantáneas tiene MainActivity duplicada
+OK    Logcat de la aplicación disponible
+OK    Logcat de la aplicación sin nombres, correos, motivos ni mascotas
+OK    Toda aparición en Logcat proviene de uiautomator o de las órdenes ADB del procedimiento
+OK    Ajustes del sistema restablecidos
+229 aprobadas, 0 fallidas

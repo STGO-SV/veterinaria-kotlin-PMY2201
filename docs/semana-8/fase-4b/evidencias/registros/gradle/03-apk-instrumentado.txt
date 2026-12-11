@@ -1,0 +1,83 @@
+$ ./gradlew :app:assembleDebugAndroidTest --rerun-tasks --console=plain (HEAD b05ddad219b12674ad4a12c64581014f1a800cf8)
+Reusing configuration cache.
+> Task :app:preBuild UP-TO-DATE
+> Task :app:generateDebugAndroidTestAssets UP-TO-DATE
+> Task :utilidades:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :datos:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preDebugBuild UP-TO-DATE
+> Task :app:preDebugAndroidTestBuild SKIPPED
+> Task :datos:processResources NO-SOURCE
+> Task :utilidades:processResources NO-SOURCE
+> Task :app:processDebugAndroidTestNavigationResources
+> Task :app:mapDebugSourceSetPaths
+> Task :app:extractDeepLinksDebug
+> Task :app:createDebugCompatibleScreenManifests
+> Task :app:javaPreCompileDebugAndroidTest
+> Task :app:generateDebugBuildConfig
+> Task :app:copyRoomSchemasToAndroidTestAssetsDebugAndroidTest
+> Task :app:generateDebugAndroidTestResources
+> Task :app:mapDebugAndroidTestSourceSetPaths
+> Task :app:checkDebugAarMetadata
+> Task :app:generateDebugResources
+> Task :app:mergeDebugJniLibFolders
+> Task :app:javaPreCompileDebug
+> Task :app:mergeDebugAndroidTestJniLibFolders
+> Task :app:processDebugNavigationResources
+> Task :app:writeDebugAndroidTestSigningConfigVersions
+> Task :app:checkDebugAndroidTestAarMetadata
+> Task :app:compileDebugNavigationResources
+> Task :app:desugarDebugAndroidTestFileDependencies
+> Task :app:validateSigningDebugAndroidTest
+> Task :app:compileDebugAndroidTestNavigationResources
+> Task :app:checkDebugAndroidTestDuplicateClasses
+> Task :app:processDebugMainManifest
+> Task :app:packageDebugAndroidTestResources
+> Task :app:processDebugManifest
+> Task :app:processDebugManifestForPackage
+> Task :app:mergeDebugAndroidTestManifest
+> Task :app:parseDebugAndroidTestLocalResources
+> Task :app:mergeDebugAndroidTestAssets
+> Task :app:processDebugAndroidTestManifest
+> Task :app:generateDebugAndroidTestRFile
+> Task :app:generateDebugAndroidTestBuildConfig
+> Task :app:compressDebugAndroidTestAssets
+> Task :app:packageDebugResources
+> Task :app:parseDebugLocalResources
+> Task :app:generateDebugRFile
+> Task :app:mergeExtDexDebugAndroidTest
+> Task :app:generateDebugAndroidTestGlobalSynthetics
+> Task :utilidades:compileKotlin
+> Task :utilidades:compileJava NO-SOURCE
+> Task :utilidades:classes UP-TO-DATE
+> Task :utilidades:jar
+> Task :app:mergeDebugAndroidTestResources
+> Task :app:mergeDebugResources
+> Task :app:processDebugAndroidTestResources
+> Task :app:processDebugResources
+> Task :datos:compileKotlin
+> Task :datos:compileJava NO-SOURCE
+> Task :datos:classes UP-TO-DATE
+> Task :datos:jar
+> Task :app:mergeDebugNativeLibs
+> Task :app:mergeDebugAndroidTestNativeLibs NO-SOURCE
+> Task :app:mergeLibDexDebugAndroidTest
+> Task :app:stripDebugAndroidTestDebugSymbols NO-SOURCE
+> Task :app:kspDebugKotlin
+> Task :app:compileDebugKotlin
+> Task :app:compileDebugJavaWithJavac
+> Task :app:bundleDebugClassesToCompileJar
+> Task :app:kspDebugAndroidTestKotlin
+> Task :app:compileDebugAndroidTestKotlin
+> Task :app:compressDebugAndroidTestJavaRes
+> Task :app:mergeDebugAndroidTestJavaResource
+> Task :app:compileDebugAndroidTestJavaWithJavac
+> Task :app:copyRoomSchemas NO-SOURCE
+> Task :app:dexBuilderDebugAndroidTest
+> Task :app:mergeProjectDexDebugAndroidTest
+> Task :app:packageDebugAndroidTest
+> Task :app:assembleDebugAndroidTest
+> Task :app:createDebugAndroidTestApkListingFileRedirect
+
+BUILD SUCCESSFUL in 18s
+61 actionable tasks: 61 executed
+Configuration cache entry reused.
