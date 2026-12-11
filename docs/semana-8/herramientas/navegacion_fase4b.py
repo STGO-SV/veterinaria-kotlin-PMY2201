@@ -92,9 +92,20 @@ class Navegacion(Agenda):
         return salida
 
     def registros(self):
-        """Activities del paquete (componente, tarea, identificador del ActivityRecord), de la superior a la inferior."""
+        """Activities del paquete, de la superior a la inferior.
+
+        Cada elemento es (identificador del ActivityRecord, componente, tarea, cerrándose). Una Activity
+        ya finalizada puede seguir unos segundos en dumpsys con el marcador ``f}`` (``finishing=true``,
+        estado STOPPING) hasta que el sistema completa su destrucción; no forma parte de la pila de Atrás.
+        """
         texto = self.disp.shell("dumpsys", "activity", "activities")
-        return re.findall(r"\* ActivityRecord\{(\S+) \S+ (cl\.duoc\.veterinariaapp/\S+) t(\d+)", texto)
+        return [(r, c, t, bool(f)) for r, c, t, f in
+                re.findall(r"\* ActivityRecord\{(\S+) \S+ (cl\.duoc\.veterinariaapp/\S+) t(\d+)( f\})?", texto)]
+
+    def pila(self, registros=None):
+        """Componentes de la pila de Atrás: registros del paquete que no se están cerrando."""
+        registros = self.registros() if registros is None else registros
+        return [corto(c) for _, c, _, cerrandose in registros if not cerrandose]
 
     def instantanea(self, escenario, momento):
         """Registra pila, tareas, PID y Activity superior; guarda los bloques de dumpsys en un archivo."""
@@ -102,8 +113,8 @@ class Navegacion(Agenda):
         tareas = self.tareas()
         estado = {
             "escenario": escenario, "momento": momento,
-            "pila": [corto(componente) for _, componente, _ in registros],
-            "registros": [{"id": r, "componente": corto(c), "tarea": t} for r, c, t in registros],
+            "pila": self.pila(registros),
+            "registros": [{"id": r, "componente": corto(c), "tarea": t, "cerrandose": f} for r, c, t, f in registros],
             "tareas": [{"id": t["id"], "raiz": t["raiz"]} for t in tareas],
             "pid": self.disp.pid(),
             "superior": self.superior(),
@@ -121,10 +132,10 @@ class Navegacion(Agenda):
 
     def esperar_pila(self, condicion, segundos=10):
         limite = time.time() + segundos
-        pila = [corto(c) for _, c, _ in self.registros()]
+        pila = self.pila()
         while not condicion(pila) and time.time() < limite:
             time.sleep(0.5)
-            pila = [corto(c) for _, c, _ in self.registros()]
+            pila = self.pila()
         return pila
 
     # --- Acciones ---
@@ -337,12 +348,14 @@ def ejecutar(v, repeticiones):
     v.ok("N02 La raíz de la tarea equivale al Intent del ícono", e["tareas"] and raiz_de_lanzador(e["tareas"][0]["raiz"]))
     v.ok("N02 Pila con una sola MainActivity y sin el receptor", pila == ["MainActivity"])
     v.captura("n02-enlace-en-frio")
-    registro_principal = e["registros"][0]["id"] if e["registros"] else ""
+    principales = [r["id"] for r in e["registros"] if r["componente"] == "MainActivity" and not r["cerrandose"]]
+    registro_principal = principales[0] if principales else ""
     tarea = e["tareas"][0]["id"] if e["tareas"] else ""
     pid = e["pid"]
 
     def misma_instancia(estado):
-        return [r["id"] for r in estado["registros"] if r["componente"] == "MainActivity"] == [registro_principal]
+        return [r["id"] for r in estado["registros"]
+                if r["componente"] == "MainActivity" and not r["cerrandose"]] == [registro_principal]
 
     # --- N03: URI con MainActivity visible ---
     v.pestana("Clientes")
@@ -467,7 +480,9 @@ def ejecutar(v, repeticiones):
     escenario_muerte(v, "N13-ADB", "enlace", "agenda", base, recuperar_con_adb=True)
 
     # --- N18: ninguna instantánea con MainActivity duplicada ---
-    duplicadas = [f"{e['escenario']}/{e['momento']}" for e in v.instantaneas if e["pila"].count("MainActivity") > 1]
+    # Criterio estricto: se cuentan también las MainActivity que se están cerrando.
+    duplicadas = [f"{e['escenario']}/{e['momento']}" for e in v.instantaneas
+                  if sum(r["componente"] == "MainActivity" for r in e["registros"]) > 1]
     v.datos["N18_instantaneas_duplicadas"] = duplicadas
     v.ok(f"N18 Ninguna de las {len(v.instantaneas)} instantáneas tiene MainActivity duplicada", not duplicadas)
 
