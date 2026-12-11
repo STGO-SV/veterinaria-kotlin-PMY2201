@@ -549,8 +549,9 @@ def ejecutar(v):
     v.ok("F15 Sin mutaciones por el enlace tras finalizar", leer_todo(disp)[:2] == (comercial_final, citas_finales))
 
     # --- Logcat: los datos ficticios ingresados no se registran desde el proceso de la aplicación ---
-    # La búsqueda se limita al UID del paquete: ``uiautomator dump`` (otro proceso) registra los textos
-    # que recorre, por lo que sus apariciones se informan por separado y no se atribuyen a la aplicación.
+    # La búsqueda se limita al UID del paquete. Otros dos orígenes registran estos textos y se informan por
+    # separado, sin atribuirse a la aplicación: ``uiautomator dump`` registra los textos que recorre, y en
+    # Android 17 ``adbd`` registra cada orden de shell recibida, incluido el texto de ``input text``.
     paquetes = disp.shell("sh", "-c", f"'pm list packages -U {PAQUETE}'").splitlines()
     uid = next((l.split("uid:", 1)[1].split(",")[0].strip() for l in paquetes if l.startswith(f"package:{PAQUETE} ")), "")
     v.datos["uid_aplicacion"] = uid
@@ -561,14 +562,21 @@ def ejecutar(v):
     v.datos["logcat_apariciones_proceso_aplicacion"] = apariciones
     v.datos["logcat_lineas_proceso_aplicacion"] = len(registro_app.splitlines())
     v.datos["logcat_apariciones_totales"] = {valor: registro.count(valor) for valor in sensibles}
+    lineas = registro.splitlines()
     v.datos["logcat_apariciones_uiautomator"] = {
-        valor: sum(valor in l for l in registro.splitlines() if "AccessibilityNodeInfoDumper" in l) for valor in sensibles}
+        valor: sum(valor in l for l in lineas if "AccessibilityNodeInfoDumper" in l) for valor in sensibles}
+    v.datos["logcat_apariciones_ordenes_adb"] = {
+        valor: sum(valor in l for l in lineas if " adbd " in l and "adbd service requested" in l) for valor in sensibles}
+    externas = [l for l in lineas if any(valor in l for valor in sensibles)]
+    with open(os.path.join(v.salida, "logcat-apariciones-externas.txt"), "w", encoding="utf-8", newline="\n") as archivo:
+        archivo.write("\n".join(externas) + ("\n" if externas else ""))
     with open(os.path.join(v.salida, "logcat-aplicacion.txt"), "w", encoding="utf-8", newline="\n") as archivo:
         archivo.write(registro_app)
     v.ok("Logcat de la aplicación disponible", bool(uid) and v.datos["logcat_lineas_proceso_aplicacion"] > 0)
     v.ok("Logcat de la aplicación sin nombres, correos, mascotas, motivos ni observaciones", not any(apariciones.values()))
-    v.ok("Toda aparición en Logcat proviene de uiautomator",
-         v.datos["logcat_apariciones_totales"] == v.datos["logcat_apariciones_uiautomator"])
+    v.ok("Toda aparición en Logcat proviene de uiautomator o de las órdenes ADB del procedimiento",
+         all(v.datos["logcat_apariciones_totales"][valor] == v.datos["logcat_apariciones_uiautomator"][valor]
+             + v.datos["logcat_apariciones_ordenes_adb"][valor] for valor in sensibles))
 
 if __name__ == "__main__":
     sys.exit(main())
