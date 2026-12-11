@@ -134,6 +134,7 @@ class Navegacion(Agenda):
         disp = self.disp
         disp.shell("input", "keyevent", "KEYCODE_HOME")
         time.sleep(2)
+        self.plegar_panel()
         limites = disp.buscar(ETIQUETA_ICONO, desplazar=False, intentos=3)
         if limites is None:
             ancho, alto = disp.tamano()
@@ -159,6 +160,7 @@ class Navegacion(Agenda):
         Activities ni proceso y que el inicio cree una tarea con un identificador distinto.
         """
         self.disp.shell("am", "force-stop", PAQUETE)
+        self.plegar_panel()
         limite = time.time() + 10
         while (self.registros() or self.disp.pid()) and time.time() < limite:
             time.sleep(0.5)
@@ -169,23 +171,50 @@ class Navegacion(Agenda):
         else:
             self.enviar_enlace()
         listo = self.esperar_superior(PRINCIPAL, segundos=15)
+        self.plegar_panel()
         nuevas = {t["id"] for t in self.tareas()}
         return sin_actividades and listo and len(nuevas) == 1 and not (nuevas & previas)
 
+    def plegar_panel(self):
+        """Pliega el panel de notificaciones del sistema, por si un gesto anterior lo desplegó."""
+        self.disp.shell("cmd", "statusbar", "collapse", permitir_error=True)
+        time.sleep(0.5)
+
+    def pestana(self, nombre):
+        """Cambia de sección solo con la aplicación en primer plano.
+
+        ``Dispositivo.pestana`` desliza hacia abajo para volver al inicio de la lista; si la aplicación
+        aún no está en primer plano, ese gesto actúa sobre el lanzador y despliega el panel de
+        notificaciones, que intercepta los toques, el texto y Atrás.
+        """
+        self.plegar_panel()
+        self.esperar_superior(PRINCIPAL, segundos=15)
+        self.disp.pestana(nombre)
+        self.plegar_panel()
+
+    def escribir(self, etiqueta, texto):
+        """Toca el campo, espera a que el teclado esté visible (máximo 5 s) y escribe el texto."""
+        self.disp.tocar(etiqueta)
+        limite = time.time() + 5
+        while "mInputShown=true" not in self.disp.shell("dumpsys", "input_method") and time.time() < limite:
+            time.sleep(0.5)
+        self.disp.shell("input", "text", texto.replace(" ", "%s"))
+        time.sleep(0.5)
+
     def abrir_agenda(self):
-        self.disp.pestana("Agenda")
+        self.pestana("Agenda")
         self.disp.tocar("Abrir agenda")
         return self.esperar_superior(AGENDA)
 
     def abrir_detalle(self):
         if not self.disp.contiene("Abrir pedido PED-001"):
-            self.disp.pestana("Pedidos")
+            self.pestana("Pedidos")
         self.disp.tocar("Abrir pedido PED-001")
         return self.esperar_superior(DETALLE) and self.disp.esperar("Pedido PED-001")
 
     def escribir_borrador(self):
         self.abrir_formulario()
-        self.disp.escribir("Nombre de la mascota", MASCOTA_BORRADOR)
+        self.escribir("Nombre de la mascota", MASCOTA_BORRADOR)
         self.disp.ocultar_teclado()
         return self.disp.esperar(MASCOTA_BORRADOR)
 
@@ -225,6 +254,10 @@ def main():
     disp.ejecutar("install", "-r", opciones.apk)
     try:
         ejecutar(v, opciones.repeticiones)
+    except Exception:
+        # Diagnóstico: estado visible en el momento de la excepción.
+        disp.captura("diagnostico-excepcion")
+        raise
     finally:
         restablecer(disp, originales)
         v.datos["ajustes_finales"] = ajustes(disp)
@@ -312,7 +345,7 @@ def ejecutar(v, repeticiones):
         return [r["id"] for r in estado["registros"] if r["componente"] == "MainActivity"] == [registro_principal]
 
     # --- N03: URI con MainActivity visible ---
-    disp.pestana("Clientes")
+    v.pestana("Clientes")
     v.enviar_enlace()
     v.ok("N03 Historial visible", v.historial_visible())
     e = v.instantanea("N03", "tras-enlace")
@@ -320,7 +353,7 @@ def ejecutar(v, repeticiones):
          misma_instancia(e) and [t["id"] for t in e["tareas"]] == [tarea] and e["pid"] == pid)
 
     # --- N08: recreación después de recibir la URI; el enlace no se vuelve a aplicar ---
-    disp.pestana("Clientes")
+    v.pestana("Clientes")
     v.girar(1)
     v.ok("N08 Tras la recreación sigue la sección elegida por el usuario",
          v.esperar_superior(PRINCIPAL) and disp.esperar("Registrar cliente", segundos=10)
@@ -367,7 +400,7 @@ def ejecutar(v, repeticiones):
     sin_mutaciones("N05")
 
     # --- N06: URI con la aplicación en segundo plano ---
-    disp.pestana("Clientes")
+    v.pestana("Clientes")
     disp.shell("input", "keyevent", "KEYCODE_HOME")
     time.sleep(2)
     v.ok("N06 Aplicación en segundo plano", not v.superior().startswith(PAQUETE))
@@ -387,7 +420,7 @@ def ejecutar(v, repeticiones):
          pila == ["MainActivity"] and misma_instancia(e) and len(e["tareas"]) == 1)
 
     # --- N20: extras, flags y permisos del emisor no se propagan ---
-    disp.pestana("Clientes")
+    v.pestana("Clientes")
     salida = v.enviar_enlace("--es", EXTRA_ID_PEDIDO, "PED-001", "--ez", "vaciar_carrito", "true",
                              "--grant-read-uri-permission", "--activity-clear-task", "--activity-multiple-task")
     v.datos["N20_salida"] = salida.strip()
