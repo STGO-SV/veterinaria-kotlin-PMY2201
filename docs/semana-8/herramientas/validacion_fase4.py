@@ -483,6 +483,13 @@ def ejecutar(v):
          v.esperar_superior(PRINCIPAL) and disp.esperar("Historial de pedidos"))
 
     # --- 9 y 10. Finalización del proceso con la agenda abierta y recuperación ---
+    # El enlace con la aplicación cerrada (F13) creó la tarea desde el enlace. Con esa raíz, el sistema
+    # agrega otra MainActivity al reiniciar desde el ícono tras finalizar el proceso (limitación L8 del
+    # diseño). Se vuelve a abrir desde el ícono para comprobar la restauración que obtiene el usuario.
+    disp.shell("am", "force-stop", PAQUETE)
+    v.am_start(*LANZADOR)
+    time.sleep(2)
+    v.datos["pila_antes_de_finalizar"] = v.pila()
     disp.pestana("Agenda")
     disp.tocar("Abrir agenda")
     v.ok("F09 AgendaActivity abierta antes de finalizar", v.esperar_superior(AGENDA))
