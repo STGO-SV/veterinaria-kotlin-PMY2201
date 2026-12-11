@@ -15,8 +15,8 @@ Las solicitudes externas se emiten desde el proceso ``shell`` de ADB y la interf
 5. Envía ``veterinariaapp://pedidos`` con AgendaActivity visible, con DetallePedidoActivity visible,
    con la aplicación en segundo plano, de forma consecutiva y con la aplicación cerrada; envía una
    URI no admitida con la agenda visible y comprueba el botón Atrás.
-6. Finaliza el proceso con ``am kill`` con la agenda abierta, registra los PID, lo reinicia sin borrar
-   datos y recupera las citas y sus estados; vuelve a finalizarlo con la agenda abierta y envía el
+6. Finaliza el proceso con ``am kill`` con la agenda abierta, registra los PID, lo reinicia con el
+   Intent del lanzador sin borrar datos y recupera la tarea, las citas y sus estados; vuelve a finalizarlo con la agenda abierta y envía el
    enlace, que debe mostrar el historial en un proceso nuevo.
 7. Compara la base comercial con la inicial y busca en el Logcat del UID de la aplicación los datos
    ficticios ingresados.
@@ -51,6 +51,9 @@ MASCOTAS = {"atender": "Toby", "reprogramar": "Luna", "conflicto": "Milo", "canc
 MOTIVO = "Control anual"
 OBSERVACION = "Observacion ficticia de prueba"
 ZONA = "America/Santiago"
+# Intent que emite el ícono del lanzador: MAIN/LAUNCHER con NEW_TASK | RESET_TASK_IF_NEEDED.
+LANZADOR = ("-f", "0x10200000", "-n", PRINCIPAL, "-a", "android.intent.action.MAIN",
+            "-c", "android.intent.category.LAUNCHER")
 
 
 def leer_todo(disp):
@@ -250,6 +253,12 @@ def ejecutar(v):
     disp.shell("settings", "put", "system", "user_rotation", "0")
     disp.shell("logcat", "-c", permitir_error=True)
     preparar(v)
+    # La preparación heredada abre MainActivity con ``am start -n`` (sin acción). Se reinicia con el
+    # Intent del lanzador para que la raíz de la tarea sea la que crea el ícono, como en el uso real:
+    # una raíz distinta cambia la forma en que el sistema restaura la tarea tras finalizar el proceso.
+    disp.shell("am", "force-stop", PAQUETE)
+    v.datos["inicio_desde_lanzador"] = v.am_start(*LANZADOR).strip()
+    time.sleep(2)
     comercial_inicial, citas, version = leer_todo(disp)
     v.datos["base_inicial"] = comercial_inicial
     v.datos["version_esquema"] = version
@@ -484,13 +493,15 @@ def ejecutar(v):
     v.datos["pid_tras_finalizar"] = disp.pid()
     v.ok("F09 Proceso finalizado con am kill", disp.pid() == "")
     v.ok("F09 Ningún proceso del paquete", disp.shell("ps", "-A", "-o", "PID,NAME", permitir_error=True).count(PAQUETE) == 0)
-    salida = v.am_start("-n", PRINCIPAL, "-a", "android.intent.action.MAIN", "-c", "android.intent.category.LAUNCHER")
+    salida = v.am_start(*LANZADOR)
     v.datos["reinicio"] = salida.strip()
     pid_final = disp.pid()
     v.datos["pid_tras_reinicio"] = pid_final
     v.ok("F09 Nueva instancia del proceso", pid_final != "" and pid_final != pid_inicial)
     time.sleep(2)
     v.datos["activity_restaurada"] = v.superior()
+    v.datos["pila_tras_reinicio"] = v.pila()
+    v.ok("F09 La tarea se restaura sin duplicar MainActivity", [c for c, _ in v.pila()].count(PRINCIPAL) == 1)
     if v.superior() != AGENDA:
         disp.pestana("Agenda")
         disp.tocar("Abrir agenda")
