@@ -6,6 +6,57 @@ Este documento se incorporó en la Fase 2 de Semana 8 a partir de las políticas
 
 Las siguientes políticas son transversales a todas las fases de desarrollo del proyecto y deberán respetarse salvo instrucción expresa en contrario.
 
+## Principios de proporcionalidad, alcance y cierre
+
+El proyecto constituye un ejercicio académico y no tiene por objetivo el desarrollo de un producto comercial viable.
+
+1. Alcance: la rúbrica y las instrucciones académicas determinan las funcionalidades exigidas. Toda ampliación deberá tener una justificación funcional, técnica o académica concreta.
+2. Validación: las pruebas deberán acreditar comportamientos relevantes y criterios de aceptación identificables. No se establecerán objetivos arbitrarios de cantidad de pruebas, cobertura, repeticiones o artefactos.
+3. Incidencias: los defectos bloqueantes deberán resolverse. Las limitaciones no bloqueantes deberán documentarse y no originarán automáticamente nuevas investigaciones, refactorizaciones o intervenciones.
+4. Documentación: deberá facilitar la comprensión, reproducción y evaluación del proyecto terminado. No será necesario reconstruir exhaustivamente el proceso de desarrollo ni incorporar registros redundantes al entregable académico.
+5. Cierre: una vez satisfechos los criterios de aceptación, se concluirá la intervención. No se realizarán optimizaciones, ampliaciones o refactorizaciones por el mero hecho de que sean técnicamente posibles.
+6. Preservación de resultados: no se repetirán validaciones previamente aprobadas cuando pueda demostrarse que los cambios posteriores no afectan su validez.
+7. Continuidad operativa: las incidencias de infraestructura estarán sujetas a límites explícitos de diagnóstico y reintentos. Agotado el presupuesto autorizado, se preservarán los resultados y se continuará con las tareas independientes.
+8. Integridad: la simplificación de los procedimientos no autoriza ocultar defectos, debilitar comprobaciones relevantes, fabricar evidencias ni declarar aprobados criterios no acreditados.
+
+Estos principios prevalecerán sobre disposiciones anteriores que impongan esfuerzos desproporcionados respecto del alcance académico.
+
+## Política de pruebas y validación
+
+Esta política concreta los principios anteriores. Prevalece sobre las disposiciones de las secciones 8 a 11 cuando estas impliquen repetir validaciones o ampliar los procedimientos.
+
+- Se utilizará un AVD principal para el desarrollo y las comprobaciones exploratorias.
+- Se utilizará un segundo AVD solo para acreditar comportamientos nuevos cuya compatibilidad entre versiones de Android sea relevante.
+- Las pruebas unitarias e instrumentadas se centrarán en los requisitos y en los riesgos reales de cada fase. La regresión automatizada cubrirá los puntos de integración afectados por los cambios.
+- La validación externa (procedimientos ADB) se consolidará en Fase 8. No se repetirán en cada fase las matrices históricas completas.
+- Cada procedimiento externo admite como máximo dos intentos, incluida la ejecución inicial.
+- Cada AVD admite como máximo un reinicio adicional ante incidencias.
+- El diagnóstico activo de una incidencia de infraestructura no superará 15 minutos.
+- No se reintentará sin una justificación técnica concreta.
+- Los contadores son acumulativos y no se restablecen mediante cambios de script, commits ni reinicios.
+- Agotado un presupuesto, se preservarán los resultados obtenidos y se continuará con las tareas independientes.
+- Un defecto productivo confirmado que impida satisfacer la rúbrica se tratará como bloqueante. Los problemas secundarios se documentarán sin ampliar automáticamente el alcance.
+- Los procedimientos ADB se ejecutarán con un límite de tiempo externo y reutilizarán los mecanismos descritos en [`docs/semana-8/herramientas/`](semana-8/herramientas/README.md).
+
+## Conjuntos documentales y entregable académico
+
+Se distinguen tres conjuntos:
+
+- **Documentación académica:** información necesaria para comprender, compilar, ejecutar y evaluar el proyecto conforme a la rúbrica.
+- **Documentación técnica:** decisiones arquitectónicas relevantes, limitaciones y procedimientos de desarrollo.
+- **Archivo de auditoría:** registros originales, resultados completos, diagnósticos y evidencias detalladas.
+
+En las fases restantes:
+
+- La documentación será concisa y no duplicará información entre documentos.
+- Se conservarán capturas representativas de los requisitos acreditados.
+- Los resultados de las pruebas se presentarán resumidos.
+- Los registros detallados se incorporarán solo cuando sean necesarios para acreditar una afirmación relevante.
+- Se mantendrán la trazabilidad y la integridad (manifiesto SHA-256) de los artefactos que se preserven.
+- No se generarán expedientes extensos por defecto.
+
+Se preservan los informes, evidencias y manifiestos históricos existentes, sin eliminarlos ni reescribir el historial. El contenido del ZIP académico se seleccionará durante la consolidación final: se excluirán los registros redundantes, los diagnósticos intermedios y las evidencias innecesarias, y se conservará el código de las pruebas relevantes.
+
 ## 1. Principios generales
 
 - La documentación constituye parte integral del desarrollo.
