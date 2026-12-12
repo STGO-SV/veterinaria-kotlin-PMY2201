@@ -9,6 +9,7 @@ Procedimientos ADB en Python 3 usados en Semana 8. Cada uno corresponde al commi
 | `validacion_fase4.py` | 4 | Agenda y regresión externa de Fase 4. |
 | `actualizacion_fase4.py` | 4 | Actualización desde el APK de Fase 3. |
 | `navegacion_fase4b.py` | 4B | Matriz de navegación N01 a N20. |
+| `servicio_fase5.py` | 5 | Service en segundo plano, apertura del historial desde el aviso, permiso denegado y evento real `ACTION_POWER_CONNECTED`. |
 
 ## Mecanismos reutilizables
 
