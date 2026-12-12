@@ -43,15 +43,31 @@ No se incorpora funcionalidad nueva ni se inicia Fase 5.
 
 En total, la secuencia definitiva comprende:
 
-- **Casos o comprobaciones distintos:** 434 (130 unitarios, 83 instrumentados, 229 del procedimiento de navegación y 71 del procedimiento de Fase 4).
+- **Casos de prueba automatizados distintos:** 213 (130 unitarios y 83 instrumentados).
+- **Comprobaciones individuales de los procedimientos externos:** 300 por dispositivo (229 del procedimiento de navegación y 71 del procedimiento de Fase 4). Son aserciones dentro de escenarios, no casos de prueba, y no se suman a los anteriores como unidades equivalentes.
 - **Ejecuciones de aceptación:** 896, es decir, 130 + 83 × 2 + 229 × 2 + 71 × 2, todas aprobadas.
+
+**Rectificación (Fase 4C).** La versión anterior de este documento, en el commit `ab0dd17`, declaraba 434 «casos o comprobaciones distintos». Ese valor no correspondía a ninguna deduplicación documentada: la suma aritmética del desglose es 513 y mezcla casos de prueba con comprobaciones individuales. Las cifras de ejecuciones y los resultados no cambian.
 - **Reproducción del defecto:** además, las dos ejecuciones con el APK de partida y la ejecución de A35 a A38 sin la corrección.
 
 Durante la secuencia formal en API 35 se descartaron intentos por defectos del procedimiento y por el estado del emulador (incidencias I1 a I4). Los detalles se encuentran en [Validación de Fase 4B](validacion-fase-4b.md).
 
-**L8 queda resuelta.** Quedan como limitaciones derivadas L9 y L10, descritas en el [diseño](diseno-navegacion.md#limitaciones).
+**L8 queda resuelta.** Quedan como limitaciones derivadas L9 y L10, descritas en el [diseño](diseno-navegacion.md#limitaciones), que el operador aceptó en Fase 4C sin requerir nuevas intervenciones.
 
 **Dictamen: Fase 4B implementada y validada.** Todas las comprobaciones de aceptación de la secuencia formal se aprobaron en ambos emuladores. La actualización desde Fase 3 se preserva por equivalencia, y las limitaciones de la validación se describen en los documentos enlazados.
+
+## Volumen de modificaciones
+
+Cambios desde `82fbe81` hasta `ab0dd17`, según `git diff --numstat` (las líneas de las evidencias se cuentan sobre el contenido, porque `.gitattributes` las marca con `-diff`):
+
+| Categoría | Archivos | Líneas añadidas | Líneas eliminadas | Binarios |
+|---|---|---|---|---|
+| Código productivo | 2 | 36 | 11 | 0 |
+| Código de pruebas | 1 | 184 | 0 | 0 |
+| Herramientas de validación | 1 | 603 | 0 | 0 |
+| Documentación (incluidos índices y la nota de Fase 4) | 10 | 936 | 1 | 0 |
+| Configuración (`.gitattributes`) | 1 | 5 | 0 | 0 |
+| Evidencias y registros (incluido el manifiesto) | 677 | 162 584 en 576 archivos de texto | 0 | 101 (PNG) |
 
 ## Documentos
 

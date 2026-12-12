@@ -111,6 +111,8 @@ Una entrada futura mediante notificaciones (Fase 5) que abra un destino interno 
 | L9 | Una tarea creada con la versión anterior (raíz `VIEW`) que siguiera existiendo tras la actualización conservaría esa raíz, y el ícono podría duplicar `MainActivity` en ella. Las tareas creadas después de la actualización no se ven afectadas. En una comprobación exploratoria en API 35 (fuera de la secuencia formal) no ocurrió: la instalación con `adb install -r` finalizó las Activities de la tarea antigua; el ícono creó una tarea nueva con raíz `MAIN`/`LAUNCHER` y la entrada antigua desapareció de Recientes ([evidencia](evidencias/exploracion/l9-actualizacion-api-35/)). No se comprobó en API 37 ni con una actualización desde una tienda de aplicaciones. |
 | L10 | Cada enlace provoca, además del reenvío, la llegada del Intent del ícono. Si `MainActivity` está en la cima, recibe dos llamadas a `onNewIntent` (arranque ordinario y enlace); el resultado final es el del enlace. |
 
+Estado: el operador aceptó L9 y L10 como limitaciones conocidas en Fase 4C; no se investigan ni se modifican.
+
 ## Fuentes
 
 - Android Developers, [Tasks and the back stack](https://developer.android.com/guide/components/activities/tasks-and-back-stack).
