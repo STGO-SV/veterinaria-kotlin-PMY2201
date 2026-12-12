@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="16" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-12T23:26:26" hostname="localhost">
+  <testsuite name="cl.duoc.veterinariaapp.AvisosFase5Test" tests="4" failures="0" errors="0" skipped="0" time="30.231" timestamp="2026-12-12T23:26:26" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="unaAplicacionNoPuedeSimularLaConexionALaAlimentacion" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="2.949" />
+    <testcase name="lasSolicitudesNoPermitidasODuplicadasNoGeneranAvisosAdicionales" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="16.672" />
+    <testcase name="laTransicionDesdeElDetalleGeneraElAvisoDelServicio" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="8.900" />
+    <testcase name="elReceptorValidaLaAccionYNoModificaDatos" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="1.710" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" tests="3" failures="0" errors="0" skipped="0" time="1.925" timestamp="2026-12-12T23:26:26" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="lasTransicionesRechazadasNoModificanDatos" classname="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" time="0.828" />
+    <testcase name="elAvanceSePersisteYConservaLosImportes" classname="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" time="0.573" />
+    <testcase name="laCancelacionReponeExistenciasUnaSolaVez" classname="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" time="0.524" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.MigracionRoomTest" tests="2" failures="0" errors="0" skipped="0" time="1.426" timestamp="2026-12-12T23:26:26" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="migraDeLaVersion1ALaVigenteConservandoLosDatosComerciales" classname="cl.duoc.veterinariaapp.persistencia.MigracionRoomTest" time="0.897" />
+    <testcase name="migraDeLaVersion2ALa3ConservandoLosDatosYAsignandoConfirmado" classname="cl.duoc.veterinariaapp.persistencia.MigracionRoomTest" time="0.529" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.DetallePedidoActivityTest" tests="7" failures="0" errors="0" skipped="0" time="37.690" timestamp="2026-12-12T23:26:26" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="recreacionYRotacionConservanElPedido" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="9.113" />
+    <testcase name="pedidoInexistente" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="3.239" />
+    <testcase name="identificadorAusente" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="2.812" />
+    <testcase name="compartirEmiteElSelectorConElResumenSinDatosPersonales" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="2.415" />
+    <testcase name="abreElDetalleDesdeElHistorialMedianteUnIntentExplicito" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="4.981" />
+    <testcase name="identificadorInvalido" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="7.705" />
+    <testcase name="alVolverConservaLaSeccionLaSeleccionYLosDatos" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="7.425" />
+  </testsuite>
+</testsuites>

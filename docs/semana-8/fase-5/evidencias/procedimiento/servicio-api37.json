@@ -1,0 +1,129 @@
+{
+  "inicio": "2026-12-12T20:26:34-03:00",
+  "dispositivo": {
+    "avd": "Medium_Phone_API_37.0",
+    "api": 37
+  },
+  "segundo_plano": {
+    "superior_tras_inicio": "com.google.android.apps.nexuslauncher/.NexusLauncherActivity",
+    "servicio_activo": true
+  },
+  "pila_tras_notificacion": [
+    "cl.duoc.veterinariaapp/.MainActivity"
+  ],
+  "fin": "2026-12-12T20:31:54-03:00",
+  "comprobaciones": [
+    {
+      "comprobacion": "Interfaz inicial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente ficticio seleccionado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido PED-001 confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente con un artículo",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Tarea iniciada con el Intent del lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Detalle de PED-001 abierto",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Estado inicial Confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Aplicación en segundo plano tras pulsar Inicio",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Service en ejecución con la aplicación en segundo plano",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Aviso EN_PREPARACION publicado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Transición persistida",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Service detenido al terminar",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Aviso sin datos personales",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "La notificación abre MainActivity",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Historial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Historial con el estado actualizado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Una sola MainActivity tras la notificación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Aplicación reabierta con el Intent del lanzador",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Detalle reabierto tras revocar el permiso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Diálogo de permiso del sistema mostrado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Estado actualizado pese a la denegación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Transición persistida sin permiso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Sin aviso de LISTO_PARA_RETIRO",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Aplicación en ejecución",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Proceso vivo en segundo plano",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Aviso del receptor tras conectar la alimentación",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "El receptor no modifica datos comerciales",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Datos comerciales sin cambios (salvo el estado)",
+      "resultado": "aprobada"
+    }
+  ]
+}
