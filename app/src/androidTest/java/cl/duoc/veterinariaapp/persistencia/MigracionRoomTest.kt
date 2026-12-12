@@ -12,6 +12,7 @@ import cl.duoc.veterinariaapp.contextoAplicacion
 import cl.duoc.veterinariaapp.datos.Cliente
 import cl.duoc.veterinariaapp.datos.DuracionCita
 import cl.duoc.veterinariaapp.datos.EstadoCita
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 import cl.duoc.veterinariaapp.datos.LineaPedido
 import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.datos.SolicitudCita
@@ -31,7 +32,10 @@ import java.time.Duration
 import java.time.LocalDate
 
 /**
- * G25: migración real del esquema 1 (Fase 2) al 2 (Fase 4).
+ * G25: migración real del esquema 1 (Fase 2) al vigente. Desde la Fase 5 Room encadena
+ * [MIGRACION_1_2] y [MIGRACION_2_3]; la estructura se contrasta con el esquema vigente (`3.json`) y la
+ * comparación fila a fila excluye solo la columna `pedidos.estado` agregada en la versión 3, que se
+ * verifica aparte (`CONFIRMADO` en todos los pedidos). G26 cubre la migración desde la versión 2.
  *
  * 1. Crea una base de la versión 1 ejecutando las sentencias del esquema exportado `1.json` (tablas,
  *    índices y tabla maestra de Room con su identity hash), no las del esquema actual.
@@ -57,7 +61,7 @@ class MigracionRoomTest {
 
     private val tablasComerciales = listOf("productos", "clientes", "carrito", "pedidos", "lineas_pedido", "sesion")
 
-    @Test fun migraDeLaVersion1ALa2ConservandoLosDatosComerciales() {
+    @Test fun migraDeLaVersion1ALaVigenteConservandoLosDatosComerciales() {
         val cliente = Cliente("Cliente Migración", "912345678", "migracion@example.cl", "Calle Ficticia 45")
         val fecha = LocalDate.of(2026, 11, 30)
         val catalogo = catalogoInicial().keys.toList()
@@ -65,7 +69,7 @@ class MigracionRoomTest {
         val (detalle, importes) = prepararPedido(lineas, fecha, null)
 
         // 1 y 2: base de la versión 1 poblada con datos comerciales representativos.
-        val antes = crearVersion1().use { v1 ->
+        val antes = crearVersion(1).use { v1 ->
             InicializacionCatalogo.onCreate(v1)
             val clienteId = v1.insert("clientes", SQLiteDatabase.CONFLICT_ABORT, cliente.aEntidad().valores())
             val pedidoId = v1.insert(
@@ -88,11 +92,12 @@ class MigracionRoomTest {
         // 3: migración ejecutada por Room al abrir la base y validación de la estructura resultante.
         val despues = BaseDatosClinica.crear(contextoAplicacion, nombre).let { base ->
             try {
-                val v2 = base.openHelper.writableDatabase
-                assertEquals(2, v2.version)
-                assertEquals(0, v2.query("SELECT COUNT(*) FROM citas").use { it.moveToFirst(); it.getInt(0) })
-                verificarEsquema2(v2)
-                volcado(v2)
+                val v3 = base.openHelper.writableDatabase
+                assertEquals(3, v3.version)
+                assertEquals(0, v3.query("SELECT COUNT(*) FROM citas").use { it.moveToFirst(); it.getInt(0) })
+                verificarEsquema(v3, 3)
+                assertEquals(listOf("CONFIRMADO"), estadosPedidos(v3))
+                volcado(v3, sinEstadoDePedidos = true)
             } finally {
                 base.close()
             }
@@ -151,11 +156,76 @@ class MigracionRoomTest {
         return JSONObject(texto).getJSONObject("database")
     }
 
-    /** Base de la versión 1 creada con las sentencias exportadas por Room en `1.json`. */
-    private fun crearVersion1(): SupportSQLiteDatabase {
-        val esquema = esquema(1)
+    /**
+     * G26 (Fase 5): migración real del esquema 2 (Fase 4) al 3. Una base de la versión 2 con datos
+     * comerciales y una cita se abre con [BaseDatosClinica.crear]; Room ejecuta [MIGRACION_2_3] y valida
+     * la estructura. Todas las tablas coinciden fila a fila salvo la columna nueva, los pedidos quedan
+     * `CONFIRMADO` y una transición posterior se persiste.
+     */
+    @Test fun migraDeLaVersion2ALa3ConservandoLosDatosYAsignandoConfirmado() {
+        val cliente = Cliente("Cliente Migración", "912345678", "migracion@example.cl", "Calle Ficticia 45")
+        val fecha = LocalDate.of(2026, 12, 5)
+        val catalogo = catalogoInicial().keys.toList()
+        val (detalle, importes) = prepararPedido(listOf(LineaPedido(catalogo[0], 2)), fecha, null)
+        val tablas = tablasComerciales + "citas"
+        val antes = crearVersion(2).use { v2 ->
+            InicializacionCatalogo.onCreate(v2)
+            val clienteId = v2.insert("clientes", SQLiteDatabase.CONFLICT_ABORT, cliente.aEntidad().valores())
+            for (numero in 1..2) {
+                val pedidoId = v2.insert(
+                    "pedidos", SQLiteDatabase.CONFLICT_ABORT, entidadPedido(numero, clienteId, fecha, tasaIva, importes).valores()
+                )
+                detalle.forEachIndexed { posicion, linea ->
+                    v2.insert("lineas_pedido", SQLiteDatabase.CONFLICT_ABORT,
+                        linea.aEntidad(pedidoId, posicion, idProducto(v2, linea.linea.producto.nombre)).valores())
+                }
+            }
+            v2.insert("citas", SQLiteDatabase.CONFLICT_ABORT, ContentValues().apply {
+                put("cliente_id", clienteId); put("mascota", "Mascota Ficticia"); put("motivo", "Control")
+                put("inicio", 1_800_000_000_000L); put("duracion_minutos", 30); put("estado", "PROGRAMADA")
+            })
+            assertEquals(2, v2.version)
+            volcado(v2, tablas)
+        }
+        val despues = BaseDatosClinica.crear(contextoAplicacion, nombre).let { base ->
+            try {
+                val v3 = base.openHelper.writableDatabase
+                assertEquals(3, v3.version)
+                verificarEsquema(v3, 3)
+                assertEquals(listOf("CONFIRMADO", "CONFIRMADO"), estadosPedidos(v3))
+                volcado(v3, tablas, sinEstadoDePedidos = true)
+            } finally {
+                base.close()
+            }
+        }
+        assertEquals(antes, despues)
+
+        val base = BaseDatosClinica.crear(contextoAplicacion, nombre)
+        try {
+            val repositorio = RepositorioClinicaPersistente(base)
+            assertEquals(importes, repositorio.pedido("PED-002")?.importes)
+            repositorio.cambiarEstadoPedido("PED-002", EstadoPedido.EN_PREPARACION)
+        } finally {
+            base.close()
+        }
+        val reabierta = BaseDatosClinica.crear(contextoAplicacion, nombre)
+        try {
+            val repositorio = RepositorioClinicaPersistente(reabierta)
+            assertEquals(listOf(EstadoPedido.CONFIRMADO, EstadoPedido.EN_PREPARACION), repositorio.pedidosConfirmados().map { it.estado })
+            assertEquals(1, repositorio.citas().size)
+        } finally {
+            reabierta.close()
+        }
+    }
+
+    private fun estadosPedidos(db: SupportSQLiteDatabase): List<String> =
+        db.query("SELECT estado FROM pedidos ORDER BY numero").use { c -> buildList { while (c.moveToNext()) add(c.getString(0)) } }
+
+    /** Base de la [version] indicada creada con las sentencias exportadas por Room en `<version>.json`. */
+    private fun crearVersion(version: Int): SupportSQLiteDatabase {
+        val esquema = esquema(version)
         val configuracion = SupportSQLiteOpenHelper.Configuration.builder(contextoAplicacion).name(nombre)
-            .callback(object : SupportSQLiteOpenHelper.Callback(1) {
+            .callback(object : SupportSQLiteOpenHelper.Callback(version) {
                 override fun onConfigure(db: SupportSQLiteDatabase) = db.setForeignKeyConstraintsEnabled(true)
                 override fun onCreate(db: SupportSQLiteDatabase) {
                     val entidades = esquema.getJSONArray("entities")
@@ -176,9 +246,9 @@ class MigracionRoomTest {
         return FrameworkSQLiteOpenHelperFactory().create(configuracion).writableDatabase
     }
 
-    /** Contrasta la base migrada con `2.json`: columnas, índices, claves foráneas e identity hash. */
-    private fun verificarEsquema2(db: SupportSQLiteDatabase) {
-        val esquema = esquema(2)
+    /** Contrasta la base migrada con `<version>.json`: columnas, índices, claves foráneas e identity hash. */
+    private fun verificarEsquema(db: SupportSQLiteDatabase, version: Int) {
+        val esquema = esquema(version)
         val entidades = esquema.getJSONArray("entities")
         for (i in 0 until entidades.length()) {
             val entidad = entidades.getJSONObject(i)
@@ -211,12 +281,21 @@ class MigracionRoomTest {
     private fun idProducto(db: SupportSQLiteDatabase, nombre: String): Long =
         db.query("SELECT id FROM productos WHERE nombre = ?", arrayOf(nombre)).use { it.moveToFirst(); it.getLong(0) }
 
-    /** Contenido completo de las tablas comerciales, con todas sus columnas y en orden de `rowid`. */
-    private fun volcado(db: SupportSQLiteDatabase): Map<String, List<List<String?>>> = tablasComerciales.associateWith { tabla ->
+    /**
+     * Contenido completo de [tablas], con todas sus columnas y en orden de `rowid`. Con
+     * [sinEstadoDePedidos] se omite la columna `pedidos.estado` (versión 3), verificada aparte.
+     */
+    private fun volcado(
+        db: SupportSQLiteDatabase,
+        tablas: List<String> = tablasComerciales,
+        sinEstadoDePedidos: Boolean = false
+    ): Map<String, List<List<String?>>> = tablas.associateWith { tabla ->
         db.query("SELECT * FROM $tabla ORDER BY rowid").use { cursor ->
             buildList {
                 while (cursor.moveToNext()) {
-                    add((0 until cursor.columnCount).map { "${cursor.getColumnName(it)}=${cursor.getString(it)}" })
+                    add((0 until cursor.columnCount)
+                        .filterNot { sinEstadoDePedidos && tabla == "pedidos" && cursor.getColumnName(it) == "estado" }
+                        .map { "${cursor.getColumnName(it)}=${cursor.getString(it)}" })
                 }
             }
         }

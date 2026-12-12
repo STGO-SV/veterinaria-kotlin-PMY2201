@@ -2,6 +2,7 @@ package cl.duoc.veterinariaapp
 
 import androidx.lifecycle.SavedStateHandle
 import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.datos.catalogoInicial
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioPedidos
@@ -119,6 +120,31 @@ class DetallePedidoViewModelTest {
         }
         assertEquals(revision, clinica.revision.value)
         assertEquals(antes, clinica.registro())
+    }
+
+    /**
+     * U36 (Fase 5): el cambio de estado se solicita fuera del hilo principal solo para transiciones
+     * admitidas, y el pedido se vuelve a leer únicamente cuando el repositorio confirma el cambio.
+     */
+    @Test fun elCambioDeEstadoSeSolicitaFueraDelHiloPrincipalYRecargaTrasConfirmarse() {
+        val solicitudes = mutableListOf<String>()
+        val espia = Espia()
+        val detalle = DetallePedidoViewModel(
+            espia, SavedStateHandle(mapOf(DetallePedidoActivity.EXTRA_ID_PEDIDO to pedido.idPedido)), scope, almacenamiento,
+            preparar = {}, solicitudEstado = { id, nuevo -> solicitudes += "$id:$nuevo@${Cola.actual}" }
+        )
+        ejecutarTodo()
+        detalle.cambiarEstado(EstadoPedido.ENTREGADO)
+        ejecutarTodo()
+        assertTrue("Transición no admitida: sin solicitud", solicitudes.isEmpty())
+        detalle.cambiarEstado(EstadoPedido.EN_PREPARACION)
+        ejecutarTodo()
+        assertEquals(listOf("PED-001:EN_PREPARACION@almacenamiento"), solicitudes)
+        assertEquals("Sin confirmación no se relee", 1, espia.lecturas.size)
+        clinica.cambiarEstadoPedido(pedido.idPedido, EstadoPedido.EN_PREPARACION)
+        ejecutarTodo()
+        assertEquals(2, espia.lecturas.size)
+        assertEquals(EstadoPedido.EN_PREPARACION, (detalle.estado.value as EstadoDetallePedido.Cargado).pedido.estado)
     }
 
     private fun ejecutarTodo() {

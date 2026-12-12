@@ -30,7 +30,7 @@ internal const val CHAMPU = "Champú hipoalergénico para perros"
  * Grafo persistente aislado, como [GrafoPersistenteDePrueba], con acceso directo al repositorio.
  * Todas las Activities de la prueba obtienen sus ViewModels de este grafo.
  */
-internal class GrafoConRepositorio : ExternalResource() {
+internal class GrafoConRepositorio(private val conServicio: Boolean = false) : ExternalResource() {
     val nombre = nombreBaseDePrueba()
     val despachador = DespachadorObservado()
     lateinit var baseDatos: BaseDatosClinica
@@ -48,7 +48,14 @@ internal class GrafoConRepositorio : ExternalResource() {
         val (base, repo) = abrirRepositorio(nombre)
         baseDatos = base
         repositorio = repo
-        dependencias = DependenciasClinica(repo, repo, repo, despachador, base::close)
+        dependencias = if (conServicio) {
+            // Fase 5: los cambios de estado se solicitan a ServicioEstadoPedidos, como en el grafo productivo.
+            DependenciasClinica(repo, repo, repo, despachador, base::close, agenda = repo, solicitudEstado = { id, nuevo ->
+                aplicacion.startService(ServicioEstadoPedidos.solicitud(aplicacion, id, nuevo))
+            })
+        } else {
+            DependenciasClinica(repo, repo, repo, despachador, base::close)
+        }
         InstrumentationRegistry.getInstrumentation().runOnMainSync {
             anteriores = aplicacion.dependencias
             aplicacion.dependencias = dependencias

@@ -222,6 +222,9 @@ class DetallePedidoActivityTest {
 
     private fun verificarPed001() {
         val lista = compose.onNodeWithTag("detalle_pedido")
+        // Fase 5: la tarjeta de estado alarga el detalle; la lista restaurada puede conservar el
+        // desplazamiento anterior, por lo que se vuelve al encabezado antes de comprobarlo.
+        lista.performScrollToNode(hasText("Pedido PED-001"))
         compose.onNodeWithText("Pedido PED-001").assertIsDisplayed()
         compose.onNodeWithText("Cliente: $CLIENTE_FICTICIO").assertIsDisplayed()
         val esperados = listOf(
