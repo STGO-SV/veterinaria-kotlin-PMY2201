@@ -1,9 +1,12 @@
 package cl.duoc.veterinariaapp.persistencia
 
+import cl.duoc.veterinariaapp.datos.CambioEstadoPedido
 import cl.duoc.veterinariaapp.datos.Cita
 import cl.duoc.veterinariaapp.datos.Cliente
 import cl.duoc.veterinariaapp.datos.DuracionCita
 import cl.duoc.veterinariaapp.datos.EstadoCita
+import cl.duoc.veterinariaapp.datos.EstadoPedido
+import cl.duoc.veterinariaapp.datos.TransicionPedidoNoPermitida
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.LineaPedido
 import cl.duoc.veterinariaapp.datos.MotivoRechazoCita
@@ -19,6 +22,7 @@ import cl.duoc.veterinariaapp.datos.cotizarCarrito
 import cl.duoc.veterinariaapp.datos.exigirCita
 import cl.duoc.veterinariaapp.datos.exigirDisponibilidad
 import cl.duoc.veterinariaapp.datos.exigirExistencias
+import cl.duoc.veterinariaapp.datos.exigirTransicionPedido
 import cl.duoc.veterinariaapp.datos.identificadorPedido
 import cl.duoc.veterinariaapp.datos.numeroDePedido
 import cl.duoc.veterinariaapp.datos.numeroSiguientePedido
@@ -204,6 +208,26 @@ internal class RepositorioClinicaPersistente(
                 fila.aDominio(cliente.aDominio(), dao.lineasDePedido(fila.id))
             }
         }
+    }
+
+    /**
+     * Cambio de estado en una única transacción (Fase 5): lee el pedido, valida la transición, la
+     * escribe exigiendo el estado leído y, al cancelar, repone las existencias de cada producto. Si
+     * algo falla, la transacción se revierte completa.
+     */
+    override fun cambiarEstadoPedido(idPedido: String, nuevo: EstadoPedido): CambioEstadoPedido = escribir {
+        val numero = requireNotNull(numeroDePedido(idPedido)) { "El pedido no existe." }
+        val fila = requireNotNull(dao.pedidoPorNumero(numero)) { "El pedido no existe." }
+        exigirTransicionPedido(fila.estado, nuevo)
+        if (dao.actualizarEstadoPedido(fila.id, nuevo, fila.estado) != 1) throw TransicionPedidoNoPermitida(fila.estado, nuevo)
+        val lineas = dao.lineasDePedido(fila.id)
+        if (nuevo == EstadoPedido.CANCELADO) {
+            for ((productoId, unidades) in lineas.groupBy { it.productoId }.mapValues { (_, l) -> l.sumOf { it.cantidad.toLong() } }) {
+                check(dao.reponerExistencias(productoId, unidades) == 1) { "El producto del pedido no existe." }
+            }
+        }
+        val cliente = checkNotNull(dao.clientePorId(fila.clienteId)) { "El pedido no tiene cliente." }
+        Escritura(CambioEstadoPedido(fila.copy(estado = nuevo).aDominio(cliente.aDominio(), lineas), fila.estado), cambio = true)
     }
 
     override fun seleccionarCliente(cliente: Cliente): Cliente = escribir {

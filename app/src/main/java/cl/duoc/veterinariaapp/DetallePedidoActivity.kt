@@ -1,11 +1,15 @@
 package cl.duoc.veterinariaapp
 
+import android.Manifest
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
@@ -33,6 +37,29 @@ internal const val TIPO_TEXTO_COMPARTIDO = "text/plain"
  * [MainActivity] que la abrió, con su estado intacto.
  */
 class DetallePedidoActivity : ComponentActivity() {
+    private var pendiente: (() -> Unit)? = null
+
+    /**
+     * Permiso de notificaciones (Android 13 y posteriores), solicitado en contexto al cambiar el
+     * estado de un pedido. La transición se solicita con cualquier respuesta: si el permiso se
+     * deniega, el cambio se aplica igualmente y solo se omite el aviso.
+     */
+    private val permisoNotificaciones = registerForActivityResult(ActivityResultContracts.RequestPermission()) {
+        pendiente?.invoke()
+        pendiente = null
+    }
+
+    private fun solicitarConPermiso(accion: () -> Unit) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU &&
+            checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) {
+            pendiente = accion
+            permisoNotificaciones.launch(Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            accion()
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
@@ -53,7 +80,8 @@ class DetallePedidoActivity : ComponentActivity() {
                     reintentar = modelo::reintentar,
                     compartir = { pedido ->
                         if (!compartir(pedido)) alcance.launch { mensajes.showSnackbar(sinAplicaciones) }
-                    }
+                    },
+                    cambiarEstado = { nuevo -> solicitarConPermiso { modelo.cambiarEstado(nuevo) } }
                 )
             }
         }

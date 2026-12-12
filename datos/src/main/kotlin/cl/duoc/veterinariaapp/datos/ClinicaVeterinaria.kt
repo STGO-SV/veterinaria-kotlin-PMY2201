@@ -127,6 +127,21 @@ class ClinicaVeterinaria(
     override fun carritoActual(): EstadoCarrito = cotizarCarrito(carrito.listar(), LocalDate.now(reloj), promocion)
 
     @Synchronized
+    override fun cambiarEstadoPedido(idPedido: String, nuevo: EstadoPedido): CambioEstadoPedido {
+        val indice = pedidos.indexOfFirst { it.idPedido == idPedido }
+        require(indice >= 0) { "El pedido no existe." }
+        val actual = pedidos[indice]
+        exigirTransicionPedido(actual.estado, nuevo)
+        if (nuevo == EstadoPedido.CANCELADO) {
+            for ((producto, unidades) in unidadesPorProducto(actual.productos)) inventario.reabastecer(producto, unidades)
+        }
+        val pedido = actual.conEstado(nuevo)
+        pedidos[indice] = pedido
+        publicarCambio()
+        return CambioEstadoPedido(pedido, actual.estado)
+    }
+
+    @Synchronized
     override fun cotizar(): Importes =
         calcularTotal(carritoValido(), fecha = LocalDate.now(reloj), promocion = promocion)
 

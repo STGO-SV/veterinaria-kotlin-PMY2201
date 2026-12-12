@@ -7,6 +7,7 @@ import androidx.room.Index
 import androidx.room.PrimaryKey
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
 import cl.duoc.veterinariaapp.datos.EstadoCita
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 
 /*
  * Entidades de Room. Se mantienen separadas de los modelos de dominio de `:datos`, que siguen
@@ -54,7 +55,11 @@ internal data class LineaCarritoEntidad(
     val orden: Long
 )
 
-/** Pedido confirmado con los importes y la tasa de IVA aplicados en el momento de la confirmación. */
+/**
+ * Pedido confirmado con los importes y la tasa de IVA aplicados en el momento de la confirmación.
+ * [estado] (esquema versión 3, Fase 5) es el nombre del valor de [EstadoPedido]; los pedidos
+ * anteriores a la migración reciben `CONFIRMADO` mediante el valor por defecto de la columna.
+ */
 @Entity(
     tableName = "pedidos",
     foreignKeys = [ForeignKey(entity = ClienteEntidad::class, parentColumns = ["id"], childColumns = ["cliente_id"])],
@@ -71,7 +76,8 @@ internal data class PedidoEntidad(
     val descuento: Long,
     val impuesto: Long,
     val total: Long,
-    @ColumnInfo(name = "descuento_promocional") val descuentoPromocional: Long
+    @ColumnInfo(name = "descuento_promocional") val descuentoPromocional: Long,
+    @ColumnInfo(defaultValue = "CONFIRMADO") val estado: EstadoPedido = EstadoPedido.CONFIRMADO
 )
 
 /**

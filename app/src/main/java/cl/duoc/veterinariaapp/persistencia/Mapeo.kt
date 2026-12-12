@@ -89,7 +89,8 @@ internal fun PedidoEntidad.aDominio(cliente: Cliente, lineas: List<LineaPedidoEn
         lineas.sortedBy { it.posicion }.map { it.aDominio() },
         LocalDate.parse(fecha),
         Importes(subtotal, descuento, impuesto, total, descuentoPromocional),
-        BigDecimal(tasaIva)
+        BigDecimal(tasaIva),
+        estado
     )
 
 /** Cita con su cliente. Una duración almacenada fuera de las admitidas indica datos corruptos. */

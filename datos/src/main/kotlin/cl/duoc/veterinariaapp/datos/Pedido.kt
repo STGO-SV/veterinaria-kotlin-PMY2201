@@ -12,7 +12,9 @@ class Pedido internal constructor(
     val fecha: LocalDate,
     val importes: Importes,
     /** Tasa de IVA aplicada al confirmar el pedido; se conserva aunque la tasa vigente cambie. */
-    val tasaImpuesto: BigDecimal = tasaIva
+    val tasaImpuesto: BigDecimal = tasaIva,
+    /** Estado del pedido (Fase 5). Un cambio de estado no modifica el detalle ni los importes. */
+    val estado: EstadoPedido = EstadoPedido.CONFIRMADO
 ) {
     private val detalleConfirmado = detalle.toList()
     val detalle: List<DetalleLineaPedido> get() = detalleConfirmado.toList()
@@ -20,6 +22,9 @@ class Pedido internal constructor(
     val cantidadArticulos: Int get() = sumarCantidades(productos)
 
     fun calcularImportes(): Importes = importes
+
+    /** Copia del pedido con [nuevo] estado y el mismo detalle, importes y tasa registrados. */
+    internal fun conEstado(nuevo: EstadoPedido): Pedido = Pedido(idPedido, cliente, detalleConfirmado, fecha, importes, tasaImpuesto, nuevo)
 
     operator fun component1(): Cliente = cliente
     operator fun component2(): List<LineaPedido> = productos
@@ -37,7 +42,8 @@ class Pedido internal constructor(
             detalle: List<DetalleLineaPedido>,
             fecha: LocalDate,
             importes: Importes,
-            tasaImpuesto: BigDecimal = tasaIva
-        ): Pedido = Pedido(idPedido, cliente, detalle, fecha, importes, tasaImpuesto)
+            tasaImpuesto: BigDecimal = tasaIva,
+            estado: EstadoPedido = EstadoPedido.CONFIRMADO
+        ): Pedido = Pedido(idPedido, cliente, detalle, fecha, importes, tasaImpuesto, estado)
     }
 }

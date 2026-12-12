@@ -47,6 +47,7 @@ import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.dp
 import cl.duoc.veterinariaapp.datos.DetalleLineaPedido
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.utilidades.pesos
 import java.time.format.DateTimeFormatter
@@ -63,7 +64,8 @@ internal fun PantallaDetallePedido(
     mensajes: SnackbarHostState,
     volver: () -> Unit,
     reintentar: () -> Unit,
-    compartir: (Pedido) -> Unit
+    compartir: (Pedido) -> Unit,
+    cambiarEstado: (EstadoPedido) -> Unit = {}
 ) {
     Scaffold(
         modifier = Modifier.fillMaxSize().windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal)),
@@ -83,7 +85,7 @@ internal fun PantallaDetallePedido(
     ) { espacio ->
         when (estado) {
             EstadoDetallePedido.Cargando -> Cargando(Modifier.padding(espacio))
-            is EstadoDetallePedido.Cargado -> DetalleCargado(estado.pedido, espacio, compartir)
+            is EstadoDetallePedido.Cargado -> DetalleCargado(estado.pedido, espacio, compartir, cambiarEstado)
             EstadoDetallePedido.IdentificadorAusente ->
                 Problema(stringResource(R.string.detalle_sin_identificador), espacio, volver)
             EstadoDetallePedido.IdentificadorInvalido ->
@@ -132,7 +134,7 @@ private fun Problema(mensaje: String, espacio: PaddingValues, volver: () -> Unit
 }
 
 @Composable
-private fun DetalleCargado(pedido: Pedido, espacio: PaddingValues, compartir: (Pedido) -> Unit) {
+private fun DetalleCargado(pedido: Pedido, espacio: PaddingValues, compartir: (Pedido) -> Unit, cambiarEstado: (EstadoPedido) -> Unit) {
     val promocional = pedido.importes.descuentoPromocional > 0
     val anchoContenido = Modifier.widthIn(max = anchoMaximoDetalle).fillMaxWidth()
     // Una sola lista diferida desplazable: encabezado, líneas e importes son elementos de la misma lista.
@@ -148,6 +150,7 @@ private fun DetalleCargado(pedido: Pedido, espacio: PaddingValues, compartir: (P
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         item(key = "encabezado") { Encabezado(pedido, anchoContenido, compartir) }
+        item(key = "estado") { EstadoDelPedido(pedido.estado, anchoContenido, cambiarEstado) }
         item(key = "titulo_lineas") {
             Box(anchoContenido) { Titulo(R.string.lineas_pedido) }
         }
@@ -185,6 +188,41 @@ private fun Encabezado(pedido: Pedido, modifier: Modifier, compartir: (Pedido) -
                 Text(stringResource(R.string.compartir_pedido))
             }
             Text(stringResource(R.string.compartir_aviso_privacidad), style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+/**
+ * Estado del pedido y controles de transición (Fase 5). Solo se ofrecen las transiciones permitidas:
+ * avanzar al estado siguiente y cancelar mientras el pedido no sea terminal. El repositorio vuelve a
+ * validar la transición al aplicarla.
+ */
+@Composable
+private fun EstadoDelPedido(estado: EstadoPedido, modifier: Modifier, cambiarEstado: (EstadoPedido) -> Unit) {
+    Card(modifier.testTag("detalle_estado")) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(8.dp)) {
+            Text(
+                stringResource(R.string.estado_pedido, stringResource(estado.etiqueta())),
+                Modifier.semantics { liveRegion = LiveRegionMode.Polite },
+                style = MaterialTheme.typography.titleMedium
+            )
+            val siguiente = estado.siguiente
+            if (siguiente != null) {
+                Button(onClick = { cambiarEstado(siguiente) }, Modifier.heightIn(min = 48.dp).testTag("detalle_avanzar")) {
+                    Text(stringResource(R.string.avanzar_estado, stringResource(siguiente.etiqueta())))
+                }
+            }
+            if (!estado.terminal) {
+                OutlinedButton(
+                    onClick = { cambiarEstado(EstadoPedido.CANCELADO) },
+                    Modifier.heightIn(min = 48.dp).testTag("detalle_cancelar")
+                ) {
+                    Text(stringResource(R.string.cancelar_pedido))
+                }
+            } else {
+                Text(stringResource(R.string.estado_terminal), style = MaterialTheme.typography.bodySmall)
+            }
+            Text(stringResource(R.string.aviso_estado_local), style = MaterialTheme.typography.bodySmall)
         }
     }
 }

@@ -58,6 +58,7 @@ private fun TarjetaPedido(pedido: Pedido, abrirDetalle: (String) -> Unit) {
                 style = MaterialTheme.typography.titleMedium
             )
             Text(stringResource(R.string.fecha_pedido, pedido.fecha.format(formatoFechaPedido)))
+            Text(stringResource(R.string.estado_pedido, stringResource(pedido.estado.etiqueta())))
             Text(stringResource(R.string.cliente_pedido, pedido.cliente.nombre))
             Text(stringResource(R.string.total_confirmado, pesos(pedido.importes.total)))
             TextButton(onClick = { expandido = !expandido }) {

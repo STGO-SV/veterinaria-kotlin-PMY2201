@@ -208,4 +208,27 @@
     <string name="agenda_rechazo_anticipada">La cita todavía no comienza: solo puede registrarse como atendida desde su hora de inicio.</string>
     <string name="agenda_rechazo_estado">La cita ya no está programada. No se realizaron cambios.</string>
     <string name="agenda_rechazo_datos">Revisa los datos de la cita. No se realizaron cambios.</string>
+    <!-- Fase 5: estados de pedidos y avisos locales -->
+    <string name="estado_confirmado">Confirmado</string>
+    <string name="estado_en_preparacion">En preparación</string>
+    <string name="estado_listo_para_retiro">Listo para retiro</string>
+    <string name="estado_entregado">Entregado</string>
+    <string name="estado_cancelado">Cancelado</string>
+    <string name="estado_pedido">Estado: %1$s</string>
+    <string name="avanzar_estado">Pasar a «%1$s»</string>
+    <string name="cancelar_pedido">Cancelar pedido</string>
+    <string name="estado_terminal">El pedido está cerrado y su estado ya no puede cambiar.</string>
+    <string name="aviso_estado_local">Cada cambio genera un aviso local en este dispositivo; no se envía al cliente.</string>
+    <string name="canal_pedidos">Estado de pedidos</string>
+    <string name="canal_pedidos_descripcion">Avisos locales cuando cambia el estado de un pedido.</string>
+    <string name="canal_sistema">Eventos del dispositivo</string>
+    <string name="canal_sistema_descripcion">Avisos breves sobre eventos del sistema, como la conexión a la alimentación.</string>
+    <string name="aviso_pedido_titulo">%1$s: %2$s</string>
+    <string name="aviso_confirmado">El pedido está confirmado.</string>
+    <string name="aviso_en_preparacion">El pedido se está preparando.</string>
+    <string name="aviso_listo_para_retiro">El pedido está listo para retiro.</string>
+    <string name="aviso_entregado">El pedido fue entregado.</string>
+    <string name="aviso_cancelado">El pedido fue cancelado y sus unidades se repusieron.</string>
+    <string name="aviso_alimentacion_titulo">Alimentación conectada</string>
+    <string name="aviso_alimentacion_texto">El dispositivo está conectado a una fuente de alimentación.</string>
 </resources>

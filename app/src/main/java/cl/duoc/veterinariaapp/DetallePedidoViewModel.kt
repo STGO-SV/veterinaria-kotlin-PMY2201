@@ -3,6 +3,7 @@ package cl.duoc.veterinariaapp
 import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 import cl.duoc.veterinariaapp.datos.Pedido
 import cl.duoc.veterinariaapp.datos.numeroDePedido
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioPedidos
@@ -14,8 +15,18 @@ import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+
+/**
+ * Punto de entrada de las solicitudes de cambio de estado de pedido (Fase 5). En el grafo productivo
+ * inicia [ServicioEstadoPedidos], que aplica la transición y publica el aviso. Puede invocarse fuera
+ * del hilo principal.
+ */
+internal fun interface SolicitudEstadoPedido {
+    fun solicitar(idPedido: String, nuevo: EstadoPedido)
+}
 
 /** Resultado de validar el identificador recibido por [DetallePedidoActivity]. */
 internal sealed interface SolicitudDetalle {
@@ -51,13 +62,17 @@ internal sealed interface EstadoDetallePedido {
  *   Intent y que el sistema restaura tras la recreación de la Activity o la finalización del proceso.
  * - Solo depende de [RepositorioPedidos], que no ofrece operaciones de escritura.
  * - La lectura se ejecuta en [almacenamiento]; el ViewModel no conserva referencias a la Activity.
+ * - Fase 5: [cambiarEstado] delega la transición en [solicitudEstado] y el pedido se vuelve a leer
+ *   cuando cambia la revisión del repositorio, es decir, solo después de confirmar la transición. La
+ *   recreación de la Activity no repite ninguna solicitud.
  */
 internal class DetallePedidoViewModel(
     private val repositorio: RepositorioPedidos,
     estadoGuardado: SavedStateHandle,
     scope: CoroutineScope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate),
     private val almacenamiento: CoroutineDispatcher = Dispatchers.IO,
-    private val preparar: suspend () -> Unit = ::esperarLatenciaDeDemostracion
+    private val preparar: suspend () -> Unit = ::esperarLatenciaDeDemostracion,
+    private val solicitudEstado: SolicitudEstadoPedido? = null
 ) : ViewModel(scope) {
     private val solicitud = interpretarSolicitudDetalle(estadoGuardado.get<Any?>(DetallePedidoActivity.EXTRA_ID_PEDIDO))
     private val mutableEstado = MutableStateFlow(
@@ -71,7 +86,40 @@ internal class DetallePedidoViewModel(
     private var lectura: Job? = null
 
     init {
-        if (solicitud is SolicitudDetalle.Valida) cargar(solicitud.idPedido)
+        if (solicitud is SolicitudDetalle.Valida) {
+            cargar(solicitud.idPedido)
+            viewModelScope.launch {
+                repositorio.revision.drop(1).collect {
+                    if (mutableEstado.value is EstadoDetallePedido.Cargado) recargar(solicitud.idPedido)
+                }
+            }
+        }
+    }
+
+    /**
+     * Solicita pasar el pedido cargado a [nuevo] si su estado actual lo admite. La transición la
+     * valida y aplica el repositorio; una solicitud repetida se rechaza allí sin efectos.
+     */
+    fun cambiarEstado(nuevo: EstadoPedido) {
+        val pedido = (mutableEstado.value as? EstadoDetallePedido.Cargado)?.pedido ?: return
+        val destino = solicitudEstado ?: return
+        if (!pedido.estado.admite(nuevo)) return
+        viewModelScope.launch { withContext(almacenamiento) { destino.solicitar(pedido.idPedido, nuevo) } }
+    }
+
+    /** Lectura posterior a un cambio confirmado; conserva el pedido visible mientras tanto. */
+    private fun recargar(idPedido: String) {
+        lectura?.cancel()
+        lectura = viewModelScope.launch {
+            try {
+                val pedido = withContext(almacenamiento) { repositorio.pedido(idPedido) }
+                mutableEstado.value = if (pedido == null) EstadoDetallePedido.Inexistente(idPedido) else EstadoDetallePedido.Cargado(pedido)
+            } catch (cancelacion: CancellationException) {
+                throw cancelacion
+            } catch (_: Exception) {
+                mutableEstado.value = EstadoDetallePedido.Error(idPedido)
+            }
+        }
     }
 
     /** Repite la lectura después de un error de almacenamiento. En los demás estados no tiene efecto. */

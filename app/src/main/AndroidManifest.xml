@@ -1,5 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fase 5: avisos locales de estado de pedidos y de conexión a la alimentación (Android 13+). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <application
         android:name=".VeterinariaApplication"
         android:allowBackup="false"
@@ -51,5 +53,11 @@
             android:name=".AgendaActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <!-- Fase 5: Started Service de corta duración que aplica cambios de estado de pedidos y publica
+             su aviso. Solo lo inicia la propia aplicación con un Intent explícito. El receptor de
+             ACTION_POWER_CONNECTED se registra dinámicamente (ReceptorAlimentacion), no aquí. -->
+        <service
+            android:name=".ServicioEstadoPedidos"
+            android:exported="false" />
     </application>
 </manifest>

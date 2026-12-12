@@ -8,6 +8,7 @@ import androidx.lifecycle.viewmodel.initializer
 import androidx.lifecycle.viewmodel.viewModelFactory
 import cl.duoc.veterinariaapp.datos.ClinicaVeterinaria
 import cl.duoc.veterinariaapp.datos.ZONA_CLINICA
+import cl.duoc.veterinariaapp.datos.repositorio.RepositorioEstadoPedidos
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioAgenda
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioCatalogo
 import cl.duoc.veterinariaapp.datos.repositorio.RepositorioRegistro
@@ -26,6 +27,16 @@ import java.time.Clock
 class VeterinariaApplication : Application() {
     private val productivas: DependenciasClinica by lazy { DependenciasClinica.persistentes(this) }
     private var reemplazo: DependenciasClinica? = null
+
+    /**
+     * Fase 5: crea los canales de notificación y registra [ReceptorAlimentacion] mientras exista el
+     * proceso. No abre la base de datos.
+     */
+    override fun onCreate() {
+        super.onCreate()
+        AvisosLocales.crearCanales(this)
+        ReceptorAlimentacion.registrar(this)
+    }
 
     /**
      * Grafo vigente. El reemplazo existe solo para que las pruebas instrumentadas inyecten un grafo
@@ -54,14 +65,23 @@ internal class DependenciasClinica(
     resumen: RepositorioResumen,
     registro: RepositorioRegistro,
     catalogo: RepositorioCatalogo,
-    almacenamiento: CoroutineDispatcher = Dispatchers.IO,
+    internal val almacenamiento: CoroutineDispatcher = Dispatchers.IO,
     private val liberar: () -> Unit = {},
     // Si no se indica, la agenda es el mismo repositorio de registro: las dos implementaciones
     // existentes (Room y en memoria) implementan ambos contratos sobre la misma fuente de verdad.
     agenda: RepositorioAgenda = registro as? RepositorioAgenda
         ?: throw IllegalArgumentException("El repositorio de registro no implementa la agenda."),
-    reloj: Clock = Clock.system(ZONA_CLINICA)
+    reloj: Clock = Clock.system(ZONA_CLINICA),
+    /**
+     * Solicitudes de cambio de estado de pedido (Fase 5). El grafo persistente productivo inicia
+     * [ServicioEstadoPedidos]; si no se indica, la transición se aplica directamente sobre [registro]
+     * y los rechazos se ignoran, sin avisos (grafos de prueba en memoria).
+     */
+    solicitudEstado: SolicitudEstadoPedido = SolicitudEstadoPedido { id, nuevo -> runCatching { registro.cambiarEstadoPedido(id, nuevo) } }
 ) : AutoCloseable {
+    /** Repositorio que aplica las transiciones de estado de pedidos; lo usa [ServicioEstadoPedidos]. */
+    internal val estadoPedidos: RepositorioEstadoPedidos = registro
+
     /** Grafo en memoria, útil para pruebas deterministas. */
     constructor(
         sesion: ClinicaVeterinaria = ClinicaVeterinaria(),
@@ -72,7 +92,7 @@ internal class DependenciasClinica(
         initializer { MainViewModel(resumen, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { RegistroViewModel(registro, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
         initializer { ConsultaViewModel(catalogo, dispatcher = almacenamiento, almacenamiento = almacenamiento) }
-        initializer { DetallePedidoViewModel(registro, createSavedStateHandle(), almacenamiento = almacenamiento) }
+        initializer { DetallePedidoViewModel(registro, createSavedStateHandle(), almacenamiento = almacenamiento, solicitudEstado = solicitudEstado) }
         initializer { AgendaViewModel(agenda, createSavedStateHandle(), reloj, almacenamiento = almacenamiento) }
     }
 
@@ -88,7 +108,11 @@ internal class DependenciasClinica(
         ): DependenciasClinica {
             val baseDatos = BaseDatosClinica.crear(contexto, nombre)
             val repositorio = RepositorioClinicaPersistente(baseDatos)
-            return DependenciasClinica(repositorio, repositorio, repositorio, almacenamiento, baseDatos::close, agenda = repositorio)
+            val aplicacion = contexto.applicationContext
+            return DependenciasClinica(
+                repositorio, repositorio, repositorio, almacenamiento, baseDatos::close, agenda = repositorio,
+                solicitudEstado = { id, nuevo -> aplicacion.startService(ServicioEstadoPedidos.solicitud(aplicacion, id, nuevo)) }
+            )
         }
     }
 }

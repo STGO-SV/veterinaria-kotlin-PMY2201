@@ -6,6 +6,7 @@ import androidx.room.OnConflictStrategy
 import androidx.room.Query
 import cl.duoc.veterinariaapp.datos.CategoriaProducto
 import cl.duoc.veterinariaapp.datos.EstadoCita
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 
 /**
  * Acceso bloqueante a la base de datos. Room rechaza estas llamadas en el hilo principal;
@@ -87,6 +88,14 @@ internal interface ClinicaDao {
 
     @Insert(onConflict = OnConflictStrategy.ABORT)
     fun insertarLineasPedido(lineas: List<LineaPedidoEntidad>)
+
+    /** Cambia el estado solo si el pedido sigue en [esperado]; devuelve las filas afectadas (0 o 1). */
+    @Query("UPDATE pedidos SET estado = :nuevo WHERE id = :id AND estado = :esperado")
+    fun actualizarEstadoPedido(id: Long, nuevo: EstadoPedido, esperado: EstadoPedido): Int
+
+    /** Repone existencias de un producto (cancelación de un pedido); devuelve las filas afectadas. */
+    @Query("UPDATE productos SET existencias = existencias + :cantidad WHERE id = :id")
+    fun reponerExistencias(id: Long, cantidad: Long): Int
 
     @Query("SELECT cliente_seleccionado_id FROM sesion WHERE id = $ID_SESION")
     fun clienteSeleccionadoId(): Long?

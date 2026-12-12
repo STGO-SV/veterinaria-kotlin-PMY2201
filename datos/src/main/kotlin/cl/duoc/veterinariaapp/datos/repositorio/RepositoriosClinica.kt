@@ -1,8 +1,10 @@
 package cl.duoc.veterinariaapp.datos.repositorio
 
+import cl.duoc.veterinariaapp.datos.CambioEstadoPedido
 import cl.duoc.veterinariaapp.datos.Cita
 import cl.duoc.veterinariaapp.datos.Cliente
 import cl.duoc.veterinariaapp.datos.DuracionCita
+import cl.duoc.veterinariaapp.datos.EstadoPedido
 import cl.duoc.veterinariaapp.datos.Importes
 import cl.duoc.veterinariaapp.datos.ImportesLinea
 import cl.duoc.veterinariaapp.datos.LineaPedido
@@ -64,6 +66,23 @@ interface RepositorioPedidos : RepositorioSesion {
 }
 
 /**
+ * Cambio de estado de pedidos confirmados (Fase 5).
+ */
+interface RepositorioEstadoPedidos : RepositorioPedidos {
+    /**
+     * Cambia el estado del pedido [idPedido] a [nuevo] en una única transacción (o sección crítica):
+     * valida la transición con las reglas de `EstadoPedido`, exige que el estado leído no haya cambiado
+     * y, si [nuevo] es [EstadoPedido.CANCELADO], repone las existencias de sus líneas. Como el estado
+     * cancelado es terminal, la reposición no puede repetirse. No modifica el detalle ni los importes.
+     *
+     * @throws IllegalArgumentException si el pedido no existe.
+     * @throws cl.duoc.veterinariaapp.datos.TransicionPedidoNoPermitida si la transición no está permitida;
+     *   en ese caso no se modifica ningún dato.
+     */
+    fun cambiarEstadoPedido(idPedido: String, nuevo: EstadoPedido): CambioEstadoPedido
+}
+
+/**
  * Consulta de clientes registrados y de la selección compartida, sin operaciones de escritura.
  * La comparten el registro comercial y la agenda (Fase 4).
  */
@@ -74,7 +93,7 @@ interface ConsultaClientes : RepositorioSesion {
     fun clienteSeleccionado(): Cliente?
 }
 
-interface RepositorioRegistro : RepositorioPedidos, ConsultaClientes {
+interface RepositorioRegistro : RepositorioEstadoPedidos, ConsultaClientes {
     /** Consulta conjunta de clientes, carrito, cotización, historial y selección en una revisión coherente. */
     fun registro(): DatosRegistro
     fun registrarCliente(nombre: String?, telefono: String?, correo: String?, direccion: String?): Boolean

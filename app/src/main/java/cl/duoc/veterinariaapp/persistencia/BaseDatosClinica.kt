@@ -24,7 +24,7 @@ internal const val NOMBRE_BASE_DATOS = "veterinaria.db"
         SesionEntidad::class,
         CitaEntidad::class
     ],
-    version = 2,
+    version = 3,
     exportSchema = true
 )
 internal abstract class BaseDatosClinica : RoomDatabase() {
@@ -35,11 +35,11 @@ internal abstract class BaseDatosClinica : RoomDatabase() {
          * Construye la base de datos sin abrirla. El archivo se crea o se abre en el primer acceso,
          * que ocurre fuera del hilo principal. No se habilitan consultas en el hilo principal ni la
          * migración destructiva: cada cambio de esquema requiere una migración explícita. Una base de
-         * la versión 1 se actualiza con [MIGRACION_1_2] al abrirse.
+         * la versión 1 se actualiza con [MIGRACION_1_2] y [MIGRACION_2_3] al abrirse.
          */
         fun crear(contexto: Context, nombre: String = NOMBRE_BASE_DATOS): BaseDatosClinica =
             Room.databaseBuilder(contexto.applicationContext, BaseDatosClinica::class.java, nombre)
-                .addMigrations(MIGRACION_1_2)
+                .addMigrations(MIGRACION_1_2, MIGRACION_2_3)
                 .addCallback(InicializacionCatalogo)
                 .build()
     }
@@ -65,6 +65,18 @@ internal val MIGRACION_1_2 = object : Migration(1, 2) {
         )
         db.execSQL("CREATE INDEX IF NOT EXISTS `index_citas_cliente_id` ON `citas` (`cliente_id`)")
         db.execSQL("CREATE INDEX IF NOT EXISTS `index_citas_estado_inicio` ON `citas` (`estado`, `inicio`)")
+    }
+}
+
+/**
+ * Migración del esquema 2 (Fase 4) al 3 (Fase 5): agrega a `pedidos` la columna `estado`. Los pedidos
+ * existentes ya estaban confirmados y la versión anterior no registraba avances posteriores, por lo
+ * que reciben `CONFIRMADO` mediante el valor por defecto; no se generan avisos retroactivos. No se
+ * modifica ninguna otra columna ni tabla: importes, líneas, existencias y citas se conservan.
+ */
+internal val MIGRACION_2_3 = object : Migration(2, 3) {
+    override fun migrate(db: SupportSQLiteDatabase) {
+        db.execSQL("ALTER TABLE `pedidos` ADD COLUMN `estado` TEXT NOT NULL DEFAULT 'CONFIRMADO'")
     }
 }
 
