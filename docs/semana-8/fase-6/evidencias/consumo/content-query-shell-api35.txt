@@ -1,0 +1,18 @@
+Error while accessing provider:cl.duoc.veterinariaapp.pedidos
+java.lang.SecurityException: Permission Denial: opening provider cl.duoc.veterinariaapp.ProveedorPedidos from (null) (pid=7056, uid=2000) requires cl.duoc.veterinariaapp.permission.LEER_PEDIDOS or cl.duoc.veterinariaapp.permission.ESCRIBIR_PEDIDOS
+	at android.os.Parcel.createExceptionOrNull(Parcel.java:3242)
+	at android.os.Parcel.createException(Parcel.java:3226)
+	at android.os.Parcel.readException(Parcel.java:3209)
+	at android.os.Parcel.readException(Parcel.java:3151)
+	at android.app.IActivityManager$Stub$Proxy.getContentProviderExternal(IActivityManager.java:8155)
+	at com.android.commands.content.Content$Command.execute(Content.java:516)
+	at com.android.commands.content.Content.main(Content.java:735)
+	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:369)
+Caused by: android.os.RemoteException: Remote stack trace:
+	at com.android.server.am.ContentProviderHelper.checkAssociationAndPermissionLocked(ContentProviderHelper.java:724)
+	at com.android.server.am.ContentProviderHelper.getContentProviderImpl(ContentProviderHelper.java:310)
+	at com.android.server.am.ContentProviderHelper.getContentProviderExternalUnchecked(ContentProviderHelper.java:168)
+	at com.android.server.am.ContentProviderHelper.getContentProviderExternal(ContentProviderHelper.java:162)
+	at com.android.server.am.ActivityManagerService.getContentProviderExternal(ActivityManagerService.java:7138)
+

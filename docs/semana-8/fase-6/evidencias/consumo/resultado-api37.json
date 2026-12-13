@@ -1,0 +1,63 @@
+{
+  "inicio": "2026-12-12T21:00:26-03:00",
+  "dispositivo": {
+    "avd": "Medium_Phone_API_37.0",
+    "api": 37
+  },
+  "consulta_shell": "Error while accessing provider:cl.duoc.veterinariaapp.pedidos\njava.lang.SecurityException: Permission Denial: opening provider cl.duoc.veterinariaapp.ProveedorPedidos from (null) (pid=8037, uid=2000) requires cl.duoc.veterinariaapp.permission.LEER_PEDIDOS or cl.duoc.veterinariaapp.permission.ESCRIBIR_PEDIDOS\n\tat android.os.Parcel.createExceptionOrNull(Parcel.java:3392)\n\tat android.os.Parcel.createException(Parcel.java:3376)\n\tat android.os.Parcel.readException(Parcel.java:3359)\n\tat android.os.Parcel.readException(Parcel.java:3301)\n\tat android.app.IActivityManager$Stub$Proxy.getContentProviderExternal(IActivityManager.java:8487)\n\tat com.android.commands.content.Content$Command.execute(Content.java:516)\n\tat com.android.commands.content.Content.main(Content.java:735)\n\tat com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)\n\tat com.android.internal.os.RuntimeInit.main(RuntimeInit.java:367)",
+  "fin": "2026-12-12T21:04:15-03:00",
+  "comprobaciones": [
+    {
+      "comprobacion": "Interfaz inicial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente ficticio seleccionado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido PED-001 confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente con un artículo",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Detalle de PED-001 abierto",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Estado actualizado en el detalle",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Estado EN_PREPARACION persistido en Room",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "LEER_PEDIDOS concedido a la variante autorizada (misma firma)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "LEER_PEDIDOS no concedido a la variante sin permiso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Variante autorizada: consulta, pedido inexistente y rechazo de escritura (OK)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Variante sin permiso: denegación de lectura y escritura (OK)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Consulta autorizada devolvió PED-001 en estado EN_PREPARACION",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Usuario shell sin permiso: denegación",
+      "resultado": "aprobada"
+    }
+  ]
+}

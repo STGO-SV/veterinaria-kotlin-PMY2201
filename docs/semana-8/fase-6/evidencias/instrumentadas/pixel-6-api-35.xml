@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='UTF-8' ?>
+<testsuites tests="97" failures="0" errors="0" skipped="0" time="0.000" timestamp="2026-12-12T23:55:17" hostname="localhost">
+  <testsuite name="cl.duoc.veterinariaapp.AgendaActivityTest" tests="5" failures="0" errors="0" skipped="0" time="44.362" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="sinClientesOfreceIrALaSeccionClientes" classname="cl.duoc.veterinariaapp.AgendaActivityTest" time="11.997" />
+    <testcase name="conservaElEstadoAlRecrearYRecuperaLasCitasDesdeRoom" classname="cl.duoc.veterinariaapp.AgendaActivityTest" time="7.567" />
+    <testcase name="registraUnaCitaYRechazaUnHorarioIncompatible" classname="cl.duoc.veterinariaapp.AgendaActivityTest" time="15.241" />
+    <testcase name="abreLaAgendaDesdeMainActivityYRegresaConElEstadoComercialIntacto" classname="cl.duoc.veterinariaapp.AgendaActivityTest" time="3.167" />
+    <testcase name="reprogramaCancelaYAtiendeConConfirmacionYFiltra" classname="cl.duoc.veterinariaapp.AgendaActivityTest" time="6.390" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.AgendaInterfazTest" tests="7" failures="0" errors="0" skipped="0" time="18.599" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="ventanaAmpliaLimitaYCentraElListado" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="2.763" />
+    <testcase name="ventanaEstrecha" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="2.740" />
+    <testcase name="horizontalConTemaOscuro" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="4.849" />
+    <testcase name="estadoDeErrorOfreceReintentar" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="1.255" />
+    <testcase name="fuenteAmpliada" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="3.469" />
+    <testcase name="formularioConFuenteAmpliadaYPocaAltura" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="2.468" />
+    <testcase name="estadoDeCarga" classname="cl.duoc.veterinariaapp.AgendaInterfazTest" time="1.055" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.AvisosFase5Test" tests="4" failures="0" errors="0" skipped="0" time="13.138" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="unaAplicacionNoPuedeSimularLaConexionALaAlimentacion" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="1.153" />
+    <testcase name="lasSolicitudesNoPermitidasODuplicadasNoGeneranAvisosAdicionales" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="6.616" />
+    <testcase name="laTransicionDesdeElDetalleGeneraElAvisoDelServicio" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="4.043" />
+    <testcase name="elReceptorValidaLaAccionYNoModificaDatos" classname="cl.duoc.veterinariaapp.AvisosFase5Test" time="1.326" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.ClinicaComposeTest" tests="9" failures="0" errors="0" skipped="0" time="46.645" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="errorDeProductoConservaElFormularioYNoAgregaAlCatalogo" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="5.899" />
+    <testcase name="recrearDesdePedidosRestauraLaSeccionYConservaElBorradorDeClientes" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="3.324" />
+    <testcase name="historialMuestraElPedidoYConservaElDetalleSinAfectarLaCompra" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="7.540" />
+    <testcase name="carritoRespetaExistenciasEnCatalogoYControlesDeCantidad" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="6.215" />
+    <testcase name="desgloseMuestraLaCantidadAplicadaYSeConservaTrasUnRechazo" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="5.289" />
+    <testcase name="rotarConservaLaSesionDeAplicacionYElRegistro" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="4.823" />
+    <testcase name="errorDeClienteConservaElFormularioYNoIncrementaElResumen" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="6.388" />
+    <testcase name="registraSeleccionaYConfirmaLaCompraDesdeElCatalogo" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="3.674" />
+    <testcase name="recrearLaActividadConservaRegistroYBorradorDelFormulario" classname="cl.duoc.veterinariaapp.ClinicaComposeTest" time="3.493" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.DetallePedidoActivityTest" tests="7" failures="0" errors="0" skipped="0" time="23.361" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="recreacionYRotacionConservanElPedido" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="4.759" />
+    <testcase name="pedidoInexistente" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="1.273" />
+    <testcase name="identificadorAusente" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="0.824" />
+    <testcase name="compartirEmiteElSelectorConElResumenSinDatosPersonales" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="6.296" />
+    <testcase name="abreElDetalleDesdeElHistorialMedianteUnIntentExplicito" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="2.725" />
+    <testcase name="identificadorInvalido" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="3.213" />
+    <testcase name="alVolverConservaLaSeccionLaSeleccionYLosDatos" classname="cl.duoc.veterinariaapp.DetallePedidoActivityTest" time="4.271" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" tests="6" failures="0" errors="0" skipped="0" time="13.112" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="estadoDeErrorOfreceReintentarYVolver" classname="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" time="1.411" />
+    <testcase name="ventanaEstrecha" classname="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" time="2.325" />
+    <testcase name="ventanaAmpliaLimitaYCentraElContenido" classname="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" time="2.374" />
+    <testcase name="horizontalConTemaOscuro" classname="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" time="2.712" />
+    <testcase name="fuenteAmpliada" classname="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" time="2.738" />
+    <testcase name="estadosDeCargaYError" classname="cl.duoc.veterinariaapp.DetallePedidoInterfazTest" time="1.552" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.EnlaceAgendaTest" tests="4" failures="0" errors="0" skipped="0" time="9.541" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conElDetalleVisibleElEnlaceMuestraElHistorial" classname="cl.duoc.veterinariaapp.EnlaceAgendaTest" time="3.054" />
+    <testcase name="unEnlaceInvalidoConLaAgendaVisibleSeRechazaSinMutaciones" classname="cl.duoc.veterinariaapp.EnlaceAgendaTest" time="2.941" />
+    <testcase name="conLaAgendaVisibleElEnlaceMuestraElHistorial" classname="cl.duoc.veterinariaapp.EnlaceAgendaTest" time="3.194" />
+    <testcase name="elReenvioNoPropagaExtrasNiFlagsDelEmisor" classname="cl.duoc.veterinariaapp.EnlaceAgendaTest" time="0.352" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.EnlaceExternoTest" tests="4" failures="0" errors="0" skipped="0" time="19.147" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="lasSolicitudesNoAutorizadasSeRechazanSinMutaciones" classname="cl.duoc.veterinariaapp.EnlaceExternoTest" time="15.200" />
+    <testcase name="conLaAplicacionAbiertaElEnlaceNavegaAlHistorial" classname="cl.duoc.veterinariaapp.EnlaceExternoTest" time="1.766" />
+    <testcase name="laUriAutorizadaAbreElHistorialSinModificarDatos" classname="cl.duoc.veterinariaapp.EnlaceExternoTest" time="1.809" />
+    <testcase name="laUriAutorizadaSeResuelveAMainActivityYElDetalleNoEstaExportado" classname="cl.duoc.veterinariaapp.EnlaceExternoTest" time="0.372" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.NavegacionSemana6Test" tests="10" failures="0" errors="0" skipped="0" time="25.367" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="permiteDeslizarHastaAgendaEnVentanaEstrecha" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="1.842" />
+    <testcase name="conservaElClienteYElPedidoExpandidoAlRedimensionar" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.520" />
+    <testcase name="duranteLaSalidaPrimaElUltimoDestinoSolicitado" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="1.874" />
+    <testcase name="conservaElAccesoAAgendaConFuenteAmpliada" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="1.870" />
+    <testcase name="compruebaLosFundidosEnLasImagenesRenderizadas" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.226" />
+    <testcase name="muestraYRetiraElProgresoDeCadaConsultaAlCompletarLaLectura" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.327" />
+    <testcase name="elMenuNavegaSeCierraYReflejaLaPestanaVisible" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="3.582" />
+    <testcase name="conservaElBorradorYElCarritoAlNavegarPorMenuYPestanas" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="4.007" />
+    <testcase name="muestraCincoPestanasEnElAnchoHabitualDelAvd" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.569" />
+    <testcase name="conservaLosFundidosConDosPaneles" classname="cl.duoc.veterinariaapp.NavegacionSemana6Test" time="2.550" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.PersistenciaInterfazTest" tests="2" failures="0" errors="0" skipped="0" time="16.122" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="catalogoPersistenteCompraYRecreacionSinDuplicarDatos" classname="cl.duoc.veterinariaapp.PersistenciaInterfazTest" time="6.723" />
+    <testcase name="reinicializarElGrafoRestauraClienteSeleccionCarritoYPedido" classname="cl.duoc.veterinariaapp.PersistenciaInterfazTest" time="9.399" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.ProveedorPedidosTest" tests="6" failures="0" errors="0" skipped="0" time="0.709" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="reflejaElCambioDeEstadoPersistido" classname="cl.duoc.veterinariaapp.ProveedorPedidosTest" time="0.302" />
+    <testcase name="rechazaLasOperacionesDeEscritura" classname="cl.duoc.veterinariaapp.ProveedorPedidosTest" time="0.149" />
+    <testcase name="elListadoDevuelveLosPedidosPersistidos" classname="cl.duoc.veterinariaapp.ProveedorPedidosTest" time="0.090" />
+    <testcase name="consultaIndividualYPedidoInexistente" classname="cl.duoc.veterinariaapp.ProveedorPedidosTest" time="0.079" />
+    <testcase name="rechazaUriColumnasYClausulasNoAdmitidas" classname="cl.duoc.veterinariaapp.ProveedorPedidosTest" time="0.085" />
+    <testcase name="rechazaLaConsultaEnElHiloPrincipal" classname="cl.duoc.veterinariaapp.ProveedorPedidosTest" time="0.004" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.RaizDeTareaTest" tests="4" failures="0" errors="0" skipped="0" time="27.633" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="elIconoConLaAgendaAbiertaRecuperaLaTareaSinDuplicarMainActivity" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="3.038" />
+    <testcase name="elInicioDeTareaEsElIntentDelLanzadorSinDatosDelEmisor" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="0.091" />
+    <testcase name="elEnlaceConLaAplicacionCerradaCreaLaTareaConLaRaizDelLanzador" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="1.084" />
+    <testcase name="elIconoConElDetalleAbiertoRecuperaLaTareaSinDuplicarMainActivity" classname="cl.duoc.veterinariaapp.RaizDeTareaTest" time="23.420" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" tests="6" failures="0" errors="0" skipped="0" time="0.542" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="conservaLasCitasYSusEstadosAlReabrirLaBase" classname="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" time="0.144" />
+    <testcase name="lasOperacionesDeAgendaNoModificanDatosComerciales" classname="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" time="0.089" />
+    <testcase name="reprogramacionesYCancelacionesConcurrentesPreservanLaConsistencia" classname="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" time="0.112" />
+    <testcase name="mantieneLaIntegridadEntreClientesYCitas" classname="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" time="0.049" />
+    <testcase name="aplicaLasReglasDeDisponibilidadEnRoom" classname="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" time="0.080" />
+    <testcase name="registrosConcurrentesIncompatiblesProducenUnaSolaCita" classname="cl.duoc.veterinariaapp.persistencia.AgendaRoomTest" time="0.068" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.ConsultaPedidoRoomTest" tests="1" failures="0" errors="0" skipped="0" time="0.072" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="consultaElPedidoHistoricoPorIdentificadorTrasReabrirYModificarElCatalogo" classname="cl.duoc.veterinariaapp.persistencia.ConsultaPedidoRoomTest" time="0.072" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.ContratoRepositoriosTest" tests="1" failures="0" errors="0" skipped="0" time="0.097" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="memoriaYRoomCumplenElMismoContrato" classname="cl.duoc.veterinariaapp.persistencia.ContratoRepositoriosTest" time="0.097" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" tests="3" failures="0" errors="0" skipped="0" time="0.458" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="lasTransicionesRechazadasNoModificanDatos" classname="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" time="0.206" />
+    <testcase name="elAvanceSePersisteYConservaLosImportes" classname="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" time="0.140" />
+    <testcase name="laCancelacionReponeExistenciasUnaSolaVez" classname="cl.duoc.veterinariaapp.persistencia.EstadoPedidoRoomTest" time="0.112" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.MigracionRoomTest" tests="2" failures="0" errors="0" skipped="0" time="0.480" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="migraDeLaVersion1ALaVigenteConservandoLosDatosComerciales" classname="cl.duoc.veterinariaapp.persistencia.MigracionRoomTest" time="0.269" />
+    <testcase name="migraDeLaVersion2ALa3ConservandoLosDatosYAsignandoConfirmado" classname="cl.duoc.veterinariaapp.persistencia.MigracionRoomTest" time="0.211" />
+  </testsuite>
+  <testsuite name="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" tests="16" failures="0" errors="0" skipped="0" time="1.257" timestamp="2026-12-12T23:55:17" hostname="localhost">
+    <properties>
+      <property name="device" value="emulator-5554" />
+    </properties>
+    <testcase name="p03RegistraYRecuperaProductosConIdentificadorEstable" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.083" />
+    <testcase name="p11p12RechazaExistenciasInsuficientesYConservaElEstado" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.064" />
+    <testcase name="p08p09p10ConfirmaDeFormaTransaccionalYConservaElHistorico" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.064" />
+    <testcase name="p13ConfirmacionesYAgregadosConcurrentesNoExcedenLasExistencias" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.097" />
+    <testcase name="p14RecuperaTodosLosDatosAlCerrarYReabrirElArchivo" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.065" />
+    <testcase name="p07RecuperaYValidaLaSeleccionDeCliente" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.070" />
+    <testcase name="p06ConservaElCarritoPendienteYSuCotizacion" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.078" />
+    <testcase name="p02InicializacionRepetidaYConcurrenteNoDuplicaNiRestablece" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.115" />
+    <testcase name="p01InicializaLaBaseConElCatalogoInicial" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.043" />
+    <testcase name="p15ConservaExistenciasYPedidosAlReinicializarElGrafo" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.166" />
+    <testcase name="p17LosImportesHistoricosNoCambianAlModificarElCatalogo" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.065" />
+    <testcase name="p05RechazaIdentidadesDuplicadasConLasReglasExistentes" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.063" />
+    <testcase name="p18UnFalloDuranteLaTransaccionRevierteTodasLasModificaciones" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.066" />
+    <testcase name="p16PublicaLaRevisionSoloDespuesDeConfirmarLaTransaccion" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.109" />
+    <testcase name="p02BaseExistenteConCatalogoVacioNoSeReinicializa" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.052" />
+    <testcase name="p04RegistraYRecuperaClientesNormalizados" classname="cl.duoc.veterinariaapp.persistencia.PersistenciaRoomTest" time="0.057" />
+  </testsuite>
+</testsuites>

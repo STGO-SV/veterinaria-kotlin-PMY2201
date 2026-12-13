@@ -1,0 +1,63 @@
+{
+  "inicio": "2026-12-12T20:55:32-03:00",
+  "dispositivo": {
+    "avd": "Pixel_6_API_35",
+    "api": 35
+  },
+  "consulta_shell": "",
+  "fin": "2026-12-12T20:58:51-03:00",
+  "comprobaciones": [
+    {
+      "comprobacion": "Interfaz inicial visible",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Cliente ficticio seleccionado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Pedido PED-001 confirmado",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Carrito pendiente con un artículo",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Detalle de PED-001 abierto",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Estado actualizado en el detalle",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Estado EN_PREPARACION persistido en Room",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "LEER_PEDIDOS concedido a la variante autorizada (misma firma)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "LEER_PEDIDOS no concedido a la variante sin permiso",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Variante autorizada: consulta, pedido inexistente y rechazo de escritura (OK)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Variante sin permiso: denegación de lectura y escritura (OK)",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Consulta autorizada devolvió PED-001 en estado EN_PREPARACION",
+      "resultado": "aprobada"
+    },
+    {
+      "comprobacion": "Usuario shell sin permiso: denegación",
+      "resultado": "fallida"
+    }
+  ]
+}

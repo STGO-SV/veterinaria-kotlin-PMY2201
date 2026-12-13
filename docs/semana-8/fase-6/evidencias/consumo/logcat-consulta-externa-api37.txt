@@ -1,0 +1,6 @@
+--------- beginning of main
+12-12 21:04:11.994  7973  7996 I ConsultaExterna: paquete=cl.duoc.veterinariaapp.consumidor.autorizado uid=10249 uidVeterinariaApp=10248
+12-12 21:04:12.183  7973  7996 I ConsultaExterna: listado=[[PED-001, EN_PREPARACION, 36652, 2026-12-12]]
+12-12 21:04:12.203  7973  7996 I ConsultaExterna: individual=[[PED-001, EN_PREPARACION, 36652, 2026-12-12]]
+12-12 21:04:14.097  8014  8027 I ConsultaExterna: paquete=cl.duoc.veterinariaapp.consumidor.sinpermiso uid=10251 uidVeterinariaApp=10248
+12-12 21:04:14.106  8014  8027 I ConsultaExterna: denegacion=Permission Denial: opening provider cl.duoc.veterinariaapp.ProveedorPedidos from ProcessRecord{ed6f3c6 8014:cl.duoc.veterinariaapp.consumidor.sinpermiso/u0a251} (pid=8014, uid=10251) requires cl.duoc.veterinariaapp.permission.LEER_PEDIDOS or cl.duoc.veterinariaapp.permission.ESCRIBIR_PEDIDOS
