@@ -22,7 +22,7 @@ Este documento define qué archivos y directorios integrarán el ZIP académico.
 
 | Ruta o patrón | Motivo |
 |---|---|
-| `CLAUDE.md`, `CLAUDE.local.md`, `.claude/` | Configuración local de herramientas de desarrollo, excluida del control de versiones |
+| Archivos locales de instrucciones y configuración de herramientas de desarrollo | No forman parte del proyecto y están excluidos del control de versiones |
 | `.git/` | Historial del repositorio, disponible en Git |
 | `local.properties`, `.idea/`, `*.iml` | Configuración local del equipo; Android Studio regenera `local.properties` con la ruta del SDK |
 | `.gradle/`, `.kotlin/`, `build/` y `*/build/` | Cachés y salidas de compilación |
