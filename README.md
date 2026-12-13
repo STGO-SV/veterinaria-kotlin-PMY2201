@@ -76,6 +76,7 @@ Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuc
 | [Fase 4B: corrección y estabilización de la navegación](docs/semana-8/fase-4b/README.md) | Corrección de la duplicación de `MainActivity` al volver desde el ícono a una tarea creada por el enlace externo (L8), diagnóstico, matriz de navegación, pruebas, validación y evidencias. |
 | [Fase 5: Service, notificaciones de pedidos y Broadcast Receiver](docs/semana-8/fase-5/README.md) | Estados de pedidos con migración Room 2 a 3, Started Service de avisos locales, receptor de `ACTION_POWER_CONNECTED`, pruebas y evidencias. |
 | [Fase 6: Content Provider e intercambio seguro de información](docs/semana-8/fase-6/README.md) | `ProveedorPedidos` de solo lectura con permiso `signature`, contrato público, consumidores de prueba, pruebas y evidencias. |
+| [Fase 7: Interfaz de usuario y responsividad](docs/semana-8/fase-7/README.md) | Logotipo y descripción, validación en tiempo real de cantidades, historial en `LazyColumn` con acceso a las transiciones, pruebas y capturas responsivas. |
 | [Políticas de documentación](docs/politicas-documentacion.md) | Criterios permanentes de documentación y evidencias del proyecto. |
 
 Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo los párrafos sobre la conservación de datos y el detalle de pedidos, agregados en Fase 2, Fase 3 y Fase 4.
