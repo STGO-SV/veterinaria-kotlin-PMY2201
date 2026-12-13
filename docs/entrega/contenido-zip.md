@@ -15,7 +15,7 @@ Este documento define qué archivos y directorios integrarán el ZIP académico.
 | `datos/` | Módulo JVM de dominio, con sus pruebas |
 | `utilidades/` | Módulo JVM de validación y formato, con sus pruebas |
 | `consumidor-pedidos/` | Aplicación auxiliar de prueba del Content Provider |
-| `docs/entrega/` | Documentación académica consolidada, evidencias seleccionadas y su manifiesto |
+| `docs/entrega/` | Documentación académica consolidada, evidencias seleccionadas (incluidas las del dispositivo físico, `evidencias/telefono-android/`) y su manifiesto |
 | `docs/semana-8/herramientas/` (`*.py` y `README.md`) | Procedimientos ADB necesarios para reproducir la integración externa y sus dependencias locales |
 
 ## Se excluye

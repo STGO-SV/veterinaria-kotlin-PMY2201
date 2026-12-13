@@ -33,9 +33,24 @@ Las capturas usan datos ficticios. Los resultados de Fase 8 corresponden a la ve
 | [Provider sin permiso](resultados/provider-sin-permiso-api35.txt) | La aplicación consumidora sin permiso recibe `SecurityException` | Fase 8, API 35 |
 | [Denegación al shell](resultados/provider-denegacion-shell-api35.txt) | `adb shell content query` es rechazado (Permission Denial) | Fase 6, API 35 |
 
+## Dispositivo físico
+
+Son capturas de la validación manual del 13 de diciembre de 2026 en un teléfono Xiaomi, con datos ficticios («Test1», «Perrotest»). F1, F2, F4 y F5 son copias sin modificar de las capturas del teléfono.
+
+F3 y F6 son **copias derivadas**: recortes en PNG del panel de notificaciones, limitados a las notificaciones de VeterinariaApp. Las capturas completas mostraban notificaciones de otras aplicaciones y el nombre del equipo de desarrollo, por lo que no se versionan. Se descartó además una captura del panel redundante con F3.
+
+| Id | Archivo | Acredita |
+|---|---|---|
+| F1 | [Principal](telefono-android/01-principal-registro-cliente-xiaomi.jpg) | Ejecución tras instalación limpia, logotipo, pestañas, tema oscuro y cliente registrado |
+| F2 | [Historial](telefono-android/02-historial-pedido-cancelado-xiaomi.jpg) | Pedido cancelado con estado final y sin acciones |
+| F3 | [Aviso, recorte](telefono-android/03-aviso-en-preparacion-recorte-xiaomi.png) | Aviso automático del Service: «PED-002: En preparación» |
+| F4 | [Detalle](telefono-android/04-detalle-en-preparacion-cargando-xiaomi.jpg) | Detalle de PED-002 en preparación, con avance, cancelación y compartir; descuento por cantidad; indicador de carga del cargador físico |
+| F5 | [Agenda](telefono-android/05-agenda-cita-programada-xiaomi.jpg) | Cita programada con reprogramación y cancelación, y filtros |
+| F6 | [Avisos, recorte](telefono-android/06-avisos-estado-y-alimentacion-recorte-xiaomi.png) | Aviso del Service y aviso «Alimentación conectada» del Broadcast Receiver |
+
 ## Integridad
 
-El [manifiesto SHA-256](manifiesto-sha256.txt) usa rutas relativas a esta carpeta y cubre las capturas y los resultados; no incluye este índice ni a sí mismo. Para verificarlo en PowerShell:
+El [manifiesto SHA-256](manifiesto-sha256.txt) usa rutas relativas a esta carpeta y cubre las capturas (incluidas las del dispositivo físico) y los resultados; no incluye este índice ni a sí mismo. Para verificarlo en PowerShell:
 
 ```powershell
 Get-Content manifiesto-sha256.txt | ForEach-Object { $h, $r = $_ -split ' \*', 2; if ((Get-FileHash $r -Algorithm SHA256).Hash -ne $h.ToUpper()) { "FALLA $r" } }

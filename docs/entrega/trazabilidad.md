@@ -54,6 +54,7 @@ Limitación: en pantallas estrechas con fuente ampliada, la primera tarjeta del 
 | Pruebas unitarias | 136 de 136 aprobadas y vigentes. Las 53 de `:app` se ejecutaron en Fase 8; las de `:datos` y `:utilidades`, que no cambiaron, quedaron `UP-TO-DATE` |
 | Pruebas instrumentadas en dos versiones de Android | 102 de 102 en API 35 y 102 de 102 en API 37 ([XML](evidencias/resultados/)) |
 | Integración entre componentes | 38 de 38 comprobaciones externas en API 35 ([resultado](evidencias/resultados/integracion-api35.json)) |
+| Dispositivo físico | Validación manual en un teléfono Xiaomi, confirmada por el operador y con capturas parciales ([detalle](pruebas-validacion.md#validación-complementaria-en-dispositivo-físico)) |
 | Compilación y análisis estático | Debug y release correctas; Lint con 0 errores |
 
 Detalle, reproducción y limitaciones: [Pruebas y validación](pruebas-validacion.md).

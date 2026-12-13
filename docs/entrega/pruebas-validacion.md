@@ -71,13 +71,34 @@ El procedimiento [`integracion_fase8.py`](../semana-8/herramientas/integracion_f
 
 En API 37, estos componentes están acreditados por la suite instrumentada completa de Fase 8 y por los procedimientos externos de Fase 5 (Service, avisos y receptor; 28 de 28) y Fase 6 (Content Provider; 13 de 13).
 
+## Validación complementaria en dispositivo físico
+
+El 13 de diciembre de 2026, el operador validó manualmente la aplicación en un teléfono Xiaomi, con una instalación limpia del APK de depuración. No se registran el modelo ni la versión de Android, porque no están confirmados. Fue una comprobación manual: no se ejecutaron pruebas automatizadas en el teléfono, y el Content Provider no se probó en él (su acreditación proviene de los emuladores).
+
+El operador confirmó como aprobadas todas las comprobaciones previstas. La tabla distingue las que además quedan acreditadas por una captura del [índice de evidencias](evidencias/README.md#dispositivo-físico).
+
+| Comprobación | Confirmada por el operador | Captura |
+|---|---|---|
+| Instalación limpia y ejecución | Sí | F1 |
+| Navegación e interfaz | Sí | F1, F2 |
+| Registro de clientes | Sí | F1 (cliente registrado en el resumen) |
+| Confirmación, actualización y cancelación de pedidos | Sí | F2 (cancelado), F4 (en preparación) |
+| Descuento y reposición de existencias | Sí | — |
+| Notificaciones automáticas del Service | Sí | F3, F6 |
+| Apertura del historial desde una notificación | Sí | — |
+| Registro, validación, reprogramación y cancelación de citas | Sí | F5 (cita registrada, con acciones de reprogramación y cancelación) |
+| Compartición mediante Intent implícito | Sí | — |
+| Broadcast Receiver ante la conexión física del cargador | Sí | F4 (carga en curso) y F6 (aviso «Alimentación conectada») |
+| Persistencia de datos | Sí | — |
+| Responsividad | Sí | F1 a F5 (tema oscuro del sistema, pantalla 1080 × 2400) |
+
 ## Reutilización de evidencias anteriores
 
 Las fases 2 a 7 se validaron sobre el código de su momento. Las capturas de esas fases se reutilizan porque las pantallas que muestran no cambiaron después en lo que acreditan; cada captura indica su procedencia en el [índice de evidencias](evidencias/README.md). Las suites instrumentadas de Fase 8 vuelven a cubrir esos mismos comportamientos sobre la versión final, en ambos dispositivos. Los registros completos de cada fase (`docs/semana-8/`) se conservan en el repositorio Git como archivo de auditoría y no forman parte del entregable reducido.
 
 ## Limitaciones de la validación
 
-- La secuencia de integración externa se ejecutó solo en API 35.
+- La secuencia de integración externa se ejecutó solo en API 35. La validación en el teléfono físico fue manual y no incluye el Content Provider.
 - El acceso del usuario `shell` al Content Provider se comprobó en API 35 ([denegación](evidencias/resultados/provider-denegacion-shell-api35.txt)).
 - La compilación release verifica el código Kotlin y el manifiesto con el procedimiento habitual del proyecto; no se generó ni firmó un APK release.
 - No se publican los XML unitarios ni el informe de Lint, porque contienen el nombre del equipo o rutas absolutas; sus resultados se resumen arriba.

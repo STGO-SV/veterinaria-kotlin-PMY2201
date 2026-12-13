@@ -101,6 +101,7 @@ Desde PowerShell, en la raíz:
 | Pruebas instrumentadas, Pixel 6 API 35 | 102 de 102 |
 | Pruebas instrumentadas, Medium Phone API 37 | 102 de 102 |
 | Integración externa entre componentes, API 35 | 38 de 38 comprobaciones |
+| Validación manual en un teléfono Xiaomi (instalación limpia) | Comprobaciones aprobadas según el operador, con 6 capturas; sin Content Provider |
 | Android Lint | 0 errores; 8 advertencias heredadas de versiones de dependencias y 1 del consumidor auxiliar |
 
 ## Documentación y evidencias
