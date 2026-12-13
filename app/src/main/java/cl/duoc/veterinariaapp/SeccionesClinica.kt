@@ -30,6 +30,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalFocusManager
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -253,6 +254,16 @@ private fun LineaCarrito(
             Text(stringResource(R.string.cantidad_en_carrito, linea.cantidad))
             Text(stringResource(R.string.existencias, disponibles))
             DesgloseLinea(importes)
+            // Validación en tiempo real (Fase 7) con las mismas reglas que el carrito: de 1 a 100 unidades
+            // por artículo y sin superar las existencias. «Aplicar» sigue disponible: el repositorio valida
+            // de nuevo y, si rechaza, el diálogo existente explica el motivo y el carrito no cambia.
+            val solicitada = cantidad.trim().toIntOrNull()
+            val errorCantidad = when {
+                cantidad == cantidadAplicada -> null
+                solicitada == null || solicitada !in rangoCantidadArticulos -> stringResource(R.string.error_cantidad)
+                solicitada > disponibles -> stringResource(R.string.cantidad_supera_existencias, disponibles)
+                else -> null
+            }
             Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 val disminuir = stringResource(R.string.disminuir, producto.nombre)
                 OutlinedButton(
@@ -262,7 +273,8 @@ private fun LineaCarrito(
                 ) { Text(stringResource(R.string.menos)) }
                 Campo(
                     R.string.cantidad, cantidad, { cantidad = it },
-                    modifier = Modifier.weight(1f), teclado = KeyboardType.Number, enabled = !confirmando
+                    modifier = Modifier.weight(1f).testTag("cantidad_${producto.nombre}"),
+                    teclado = KeyboardType.Number, enabled = !confirmando, error = errorCantidad
                 )
                 val aumentar = stringResource(R.string.aumentar, producto.nombre)
                 OutlinedButton(
@@ -307,11 +319,14 @@ private fun Campo(
     editar: (String) -> Unit,
     modifier: Modifier = Modifier,
     teclado: KeyboardType = KeyboardType.Text,
-    enabled: Boolean = true
+    enabled: Boolean = true,
+    error: String? = null
 ) {
     OutlinedTextField(
         value = valor, onValueChange = editar, modifier = modifier.fillMaxWidth(), enabled = enabled, singleLine = true,
         label = { Text(stringResource(etiqueta)) },
+        isError = error != null,
+        supportingText = error?.let { { Text(it) } },
         keyboardOptions = KeyboardOptions(keyboardType = teclado)
     )
 }

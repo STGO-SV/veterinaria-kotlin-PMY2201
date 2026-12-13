@@ -7,7 +7,20 @@ import androidx.compose.animation.core.MutableTransitionState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
 import androidx.compose.animation.fadeOut
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxHeight
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.LazyListScope
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.res.colorResource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -155,6 +168,7 @@ internal fun RutaClinica(
             registro.mostrarHistorial(seccion == Seccion.PEDIDOS)
             consulta.mostrarCatalogo(seccion == Seccion.PRODUCTOS)
         },
+        historial = { seccionPedidos(estadoRegistro.datos.pedidos, abrirDetalle) },
         progreso = { seccion ->
             when (seccion) {
                 Seccion.CLIENTES -> ProgresoConsulta(ConsultaSeccion.RESUMEN, estadoInicio.fase, inicio::actualizarResumen)
@@ -210,7 +224,8 @@ internal fun RutaClinica(
                     registro.confirmarPedido()
                 }
             )
-            Seccion.PEDIDOS -> SeccionPedidos(estadoRegistro.datos.pedidos, abrirDetalle)
+            // Fase 7: el historial se compone como LazyColumn en DistribucionHistorial (parámetro historial).
+            Seccion.PEDIDOS -> Unit
             Seccion.AGENDA -> {
                 Titulo(R.string.agenda_titulo)
                 Text(stringResource(R.string.agenda_resumen_seccion))
@@ -237,6 +252,7 @@ private fun PantallaClinica(
     aceptarRegistro: () -> Unit,
     activarConsultas: (Seccion) -> Unit,
     progreso: @Composable (Seccion) -> Unit,
+    historial: LazyListScope.() -> Unit = {},
     contenido: @Composable (Seccion) -> Unit
 ) {
     var destino by rememberSaveable { mutableStateOf(Seccion.CLIENTES) }
@@ -314,9 +330,10 @@ private fun PantallaClinica(
                 Surface(tonalElevation = 2.dp) {
                     Column(Modifier.statusBarsPadding()) {
                         Row(verticalAlignment = Alignment.CenterVertically) {
+                            Logotipo(Modifier.padding(start = 16.dp))
                             Text(
                                 stringResource(R.string.app_name),
-                                modifier = Modifier.weight(1f).padding(start = 20.dp).semantics { heading() },
+                                modifier = Modifier.weight(1f).padding(start = 12.dp).semantics { heading() },
                                 style = MaterialTheme.typography.titleLarge
                             )
                             MenuSecciones(seccion, navegar)
@@ -345,12 +362,27 @@ private fun PantallaClinica(
                                     }
                                 }
                             }
-                        DistribucionClinica(
-                            modifier = interaccion.verticalScroll(rememberScrollState())
-                                .testTag("seccion_${seccion.name}").padding(16.dp),
-                            progreso = { progreso(seccion) },
-                            resumen = { Resumen(resumen) }
-                        ) { contenido(seccion) }
+                        val panelResumen: @Composable () -> Unit = {
+                            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                                Text(stringResource(R.string.descripcion_aplicacion), modifier = Modifier.testTag("descripcion_aplicacion"))
+                                Resumen(resumen)
+                            }
+                        }
+                        if (seccion == Seccion.PEDIDOS) {
+                            DistribucionHistorial(
+                                modifier = interaccion.testTag("seccion_${seccion.name}"),
+                                progreso = { progreso(seccion) },
+                                resumen = panelResumen,
+                                historial = historial
+                            )
+                        } else {
+                            DistribucionClinica(
+                                modifier = interaccion.verticalScroll(rememberScrollState())
+                                    .testTag("seccion_${seccion.name}").padding(16.dp),
+                                progreso = { progreso(seccion) },
+                                resumen = panelResumen
+                            ) { contenido(seccion) }
+                        }
                     }
                 }
             }
@@ -402,6 +434,59 @@ private fun DistribucionClinica(
             principal.placeRelative(inicioPrincipal, arribaPrincipal)
         }
     }
+}
+
+/**
+ * Distribución del historial (Fase 7). La lista de pedidos es una LazyColumn con claves estables, por lo
+ * que la sección no usa el desplazamiento vertical de [DistribucionClinica] (no se anidan desplazamientos
+ * en el mismo eje). Conserva los mismos umbrales: con ancho suficiente, el resumen queda en un panel
+ * lateral con desplazamiento propio; en pantallas estrechas, el progreso y el resumen son los primeros
+ * elementos de la lista.
+ */
+@Composable
+private fun DistribucionHistorial(
+    modifier: Modifier,
+    progreso: @Composable () -> Unit,
+    resumen: @Composable () -> Unit,
+    historial: LazyListScope.() -> Unit
+) {
+    BoxWithConstraints(modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+        val dosPaneles = maxWidth - 32.dp >= 240.dp + 24.dp + 520.dp
+        val anchoMaximo = if (dosPaneles) 240.dp + 24.dp + 640.dp + 32.dp else 608.dp + 32.dp
+        // Una sola LazyColumn en la misma posición para ambas distribuciones: al redimensionar no se
+        // recrea la lista y los elementos conservan su estado (por ejemplo, la tarjeta expandida).
+        Row(Modifier.widthIn(max = anchoMaximo).fillMaxHeight()) {
+            if (dosPaneles) {
+                Box(
+                    Modifier.width(240.dp + 16.dp).fillMaxHeight().verticalScroll(rememberScrollState())
+                        .padding(start = 16.dp, top = 16.dp, bottom = 16.dp).testTag("panel_resumen")
+                ) { resumen() }
+                Spacer(Modifier.width(24.dp))
+            }
+            LazyColumn(
+                Modifier.weight(1f).fillMaxHeight().testTag("panel_principal"),
+                contentPadding = PaddingValues(start = if (dosPaneles) 0.dp else 16.dp, top = 16.dp, end = 16.dp, bottom = 16.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp)
+            ) {
+                item(key = "progreso") { Box(Modifier.testTag("panel_progreso")) { progreso() } }
+                if (!dosPaneles) {
+                    item(key = "resumen") { Box(Modifier.testTag("panel_resumen")) { resumen() } }
+                }
+                historial()
+            }
+        }
+    }
+}
+
+/** Logotipo de la aplicación: el primer plano del ícono adaptativo sobre su color de fondo. */
+@Composable
+private fun Logotipo(modifier: Modifier = Modifier) {
+    Image(
+        painter = painterResource(R.drawable.ic_veterinaria_foreground),
+        contentDescription = stringResource(R.string.logotipo),
+        modifier = modifier.size(40.dp).clip(CircleShape)
+            .background(colorResource(R.color.veterinaria_launcher_background)).testTag("logotipo")
+    )
 }
 
 @Composable
