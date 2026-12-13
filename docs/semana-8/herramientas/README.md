@@ -16,7 +16,7 @@ Procedimientos ADB en Python 3 usados en Semana 8. Cada uno corresponde al commi
 
 ## Mecanismos reutilizables
 
-Un procedimiento nuevo debe importar estos mecanismos en lugar de reimplementarlos. Todos provienen de los incidentes I1 a I4 de la [validación de Fase 4B](../fase-4b/validacion-fase-4b.md).
+Un procedimiento nuevo debe importar estos mecanismos en lugar de reimplementarlos. Todos provienen de los incidentes I1 a I4 de la validación de Fase 4B (`docs/semana-8/fase-4b/validacion-fase-4b.md`, en el repositorio Git).
 
 | Riesgo | Mecanismo existente |
 |---|---|
@@ -27,4 +27,4 @@ Un procedimiento nuevo debe importar estos mecanismos en lugar de reimplementarl
 | Repetir procedimientos completos | `navegacion_fase4b.py --repeticiones N` repite solo los escenarios críticos dentro de una misma ejecución. Por política, cada procedimiento admite como máximo dos intentos. |
 | Ejecuciones indefinidas ante fallos del entorno | Las llamadas a `adb` no tienen límite de tiempo propio. Se ejecutan con un límite externo, por ejemplo `timeout 2400 python ...` en Git Bash. Un emulador degradado (I2, I4) se reinicia como máximo una vez por AVD. |
 
-Las [políticas de documentación](../../politicas-documentacion.md#política-de-pruebas-y-validación) establecen los límites de intentos, reinicios y diagnóstico.
+Las políticas de documentación del proyecto (`docs/politicas-documentacion.md`, en el repositorio Git) establecen los límites de intentos, reinicios y diagnóstico.

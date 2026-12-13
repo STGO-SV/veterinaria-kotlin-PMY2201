@@ -1,0 +1,56 @@
+INSTRUMENTATION_STATUS: class=cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest:
+INSTRUMENTATION_STATUS: test=unaAplicacionAutorizadaConsultaLosPedidos
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest
+INSTRUMENTATION_STATUS: current=1
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=unaAplicacionAutorizadaConsultaLosPedidos
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_STATUS: class=cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=unaAplicacionSinPermisoRecibeUnaDenegacion
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest
+INSTRUMENTATION_STATUS: current=2
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stack=org.junit.AssumptionViolatedException: got: <true>, expected: is <false>
+	at org.junit.Assume.assumeThat(Assume.java:106)
+	at org.junit.Assume.assumeFalse(Assume.java:57)
+	at cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest.unaAplicacionSinPermisoRecibeUnaDenegacion(ConsultaExternaTest.kt:80)
+
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=unaAplicacionSinPermisoRecibeUnaDenegacion
+INSTRUMENTATION_STATUS_CODE: -4
+INSTRUMENTATION_STATUS: class=cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=
+INSTRUMENTATION_STATUS: test=laLecturaNoAutorizaEscrituraNiColumnasPrivadas
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: class=cl.duoc.veterinariaapp.consumidor.ConsultaExternaTest
+INSTRUMENTATION_STATUS: current=3
+INSTRUMENTATION_STATUS: id=AndroidJUnitRunner
+INSTRUMENTATION_STATUS: numtests=3
+INSTRUMENTATION_STATUS: stream=.
+INSTRUMENTATION_STATUS: test=laLecturaNoAutorizaEscrituraNiColumnasPrivadas
+INSTRUMENTATION_STATUS_CODE: 0
+INSTRUMENTATION_RESULT: stream=
+
+Time: 0.58
+
+OK (3 tests)
+
+
+INSTRUMENTATION_CODE: -1

@@ -1,83 +1,131 @@
 # VeterinariaApp
 
-Duoc UC · Desarrollo de Apps Móviles I (PMY2201) · Experiencia 3 · Semana 7 · Forma B
-
-Aplicación Android de demostración para registrar clientes y productos, cotizar pedidos y consultar el historial de compras simuladas. El identificador de aplicación es `cl.duoc.veterinariaapp`.
-
-## Funcionalidades
-
-- **Clientes y Productos.** Alta de clientes, selección explícita de la ficha para el pedido, alta de productos y consulta del stock. El teléfono del cliente es opcional. El formulario acepta nueve dígitos nacionales después del prefijo fijo `(+56)`. El modelo rechaza fichas duplicadas.
-- **Carrito y pedidos.** Edición de cantidades hasta 100 unidades por línea, validación de existencias, cotización y confirmación. Se consume stock al completar la confirmación. Un rechazo conserva las cantidades aplicadas. El historial presenta el desglose y los totales guardados desde el pedido más reciente.
-- **Importes.** Desde cuatro unidades del mismo producto se aplica el 10 % al subtotal de esa línea y se trunca al peso. El modelo elige el mayor descuento entre cantidades y promoción activa, con prioridad para cantidades en empate. El IVA de 19 % se redondea al peso con `HALF_UP`. El catálogo inicial se carga sin promoción activa.
-- **Navegación y consultas.** Las cinco secciones usan pestañas y menú, fundidos y una distribución responsiva que ubica el resumen junto a la sección activa cuando hay espacio. El resumen y el historial se pueden actualizar. El indicador muestra la lectura en curso y **Reintentar** permite recuperar una consulta fallida. **Agenda** informa «En desarrollo».
-
-Desde la Fase 2 de Semana 8, el catálogo, las existencias, los clientes, el carrito pendiente, el cliente seleccionado y los pedidos se conservan en una base SQLite local gestionada con Room, en el almacenamiento privado de la aplicación, y se recuperan después de cerrar el proceso. La compra sigue siendo simulada y solo afecta el inventario local del dispositivo. [Persistencia local de Fase 2](docs/semana-8/fase-2/README.md)
-
-Desde la Fase 3, cada pedido del historial se puede abrir con **Abrir pedido** en una pantalla de detalle independiente, que muestra sus líneas e importes históricos y permite compartir un resumen sin datos personales mediante el selector del sistema. El enlace `veterinariaapp://pedidos` abre el historial desde otras aplicaciones; cualquier otro enlace se rechaza sin realizar cambios. [Activities e Intents de Fase 3](docs/semana-8/fase-3/README.md)
-
-Desde la Fase 4, la sección **Agenda** abre con **Abrir agenda** una agenda veterinaria en una pantalla independiente: permite registrar, consultar, reprogramar, marcar como atendidas y cancelar citas de los clientes registrados, sin superposiciones de horario y en el horario de Santiago de Chile. Las citas se conservan en la misma base local, y la actualización desde la versión anterior mantiene los datos comerciales. El enlace `veterinariaapp://pedidos` muestra el historial aunque esté abierta la agenda o el detalle de un pedido. [Agenda veterinaria de Fase 4](docs/semana-8/fase-4/README.md)
-
-## Arquitectura MVVM
-
-| Módulo | Responsabilidad | Dependencias internas |
-|---|---|---|
-| `:app` | Actividad Android, Jetpack Compose, composición de dependencias, ViewModels y pruebas de interfaz. | `:datos`, `:utilidades` |
-| `:datos` | Repositorios, entidades, inventario, carrito, pedidos y cálculo de importes. | `:utilidades` |
-| `:utilidades` | Validación, normalización, identidad y formato CLP. | — |
-
-`MainViewModel` publica el resumen. `RegistroViewModel` administra el formulario de clientes, la selección, el carrito, la confirmación y el historial. `ConsultaViewModel` publica el catálogo y sus existencias y recibe el alta de productos. Los tres usan contratos específicos sobre una misma sesión en memoria. Compose recoge sus `StateFlow` de solo lectura con el ciclo de vida de la actividad. [Arquitectura MVVM y diagramas](docs/arquitectura-mvvm.md)
-
-## Entorno
-
-| Componente | Versión o configuración |
+| | |
 |---|---|
-| Compilación | Gradle Wrapper 9.6.0, Android Gradle Plugin 9.5.3, JDK 25 para Gradle y bytecode JVM 11. |
-| Android | `compileSdk` y `targetSdk` 37. `minSdk` 23. |
-| Kotlin y Compose | Kotlin y compilador Compose 2.2.10. Compose BOM 2026.09.00, Compose UI 1.12.1, Material 3 1.4.0 y Activity Compose 1.13.0. |
-| Estado | Lifecycle Runtime Compose, Runtime KTX y ViewModel 2.10.0. Coroutines Android y Core 1.10.2. |
-| Pruebas | JUnit 4.13.2, Kotlin Test 2.2.10, AndroidX Test JUnit 1.3.0, Espresso 3.7.0. |
+| Institución | Duoc UC |
+| Asignatura | Desarrollo de Aplicaciones Móviles I (PMY2201) |
+| Entrega | Experiencia 3, Semana 8, Forma B |
+| Autor | Santiago Andrés Sáez Villarroel |
+| Versión funcional validada | `c5dbcbf` (rama `semana-8`) |
 
-[Catálogo de versiones](gradle/libs.versions.toml) · [Configuración de la aplicación](app/build.gradle.kts)
+Este proyecto constituye un ejercicio académico y no tiene por objetivo el desarrollo de un producto comercial viable. Por consiguiente, su alcance se limita estrictamente a las especificaciones, funcionalidades y criterios de aceptación señalados en las instrucciones.
+
+## Descripción
+
+VeterinariaApp es una aplicación Android (`cl.duoc.veterinariaapp`) para una clínica veterinaria ficticia. Permite:
+
+- registrar clientes y productos;
+- preparar y confirmar pedidos simulados, sin cobro real;
+- seguir el estado de cada pedido;
+- gestionar una agenda de citas.
+
+Los datos se guardan en una base Room local del dispositivo. La aplicación integra Activities, Intents explícitos e implícitos, un Service, un Broadcast Receiver y un Content Provider protegido por permisos.
+
+## Funcionalidades principales
+
+- **Clientes y catálogo.** Registro validado de clientes y productos, selección del cliente del pedido y consulta de existencias.
+- **Carrito y pedidos.** Validación de cantidades en tiempo real, descuento por cantidad, IVA y confirmación transaccional con descuento de existencias.
+- **Historial y detalle.** Historial en `LazyColumn`, con el estado de cada pedido. El detalle se abre en una Activity propia, que permite avanzar el estado, cancelar el pedido (con reposición de existencias) y compartirlo.
+- **Avisos locales.** Un Started Service aplica cada cambio de estado y publica una notificación, también con la aplicación en segundo plano. La notificación abre el historial.
+- **Broadcast Receiver.** Responde a la conexión de la alimentación (`ACTION_POWER_CONNECTED`).
+- **Content Provider.** Lectura de pedidos solo para aplicaciones con un permiso de firma (`signature`).
+- **Agenda veterinaria.** Registro, reprogramación, atención y cancelación de citas, sin superposiciones.
+- **Enlace externo.** `veterinariaapp://pedidos` abre el historial desde otras aplicaciones.
+
+## Tecnologías
+
+| Componente | Versión |
+|---|---|
+| Compilación | Gradle Wrapper 9.6.0, Android Gradle Plugin 9.5.3, JDK 25 para Gradle, bytecode JVM 11 |
+| Android | `compileSdk` y `targetSdk` 37, `minSdk` 23 |
+| Lenguaje e interfaz | Kotlin 2.2.10, Jetpack Compose (BOM 2026.09.00), Material 3, Activity Compose 1.13.0 |
+| Estado y concurrencia | Lifecycle y ViewModel 2.10.0, Coroutines 1.10.2 |
+| Persistencia | Room 2.8.5 (esquema versión 3) |
+| Pruebas | JUnit 4.13.2, AndroidX Test JUnit 1.3.0, Espresso 3.7.0, Compose UI Test |
+
+Las versiones exactas están en el [catálogo de versiones](gradle/libs.versions.toml).
+
+## Módulos
+
+| Módulo | Responsabilidad |
+|---|---|
+| [`app`](app/) | Aplicación Android: Activities, Compose, ViewModels, Room, Service, Receiver y Provider |
+| [`datos`](datos/) | Modelo comercial y contratos de repositorio, en Kotlin JVM sin dependencias de Android |
+| [`utilidades`](utilidades/) | Validación, normalización y formato CLP |
+| [`consumidor-pedidos`](consumidor-pedidos/) | Aplicación auxiliar de prueba que consulta el Content Provider con y sin permiso |
+
+## Requisitos del entorno
+
+- Android Studio reciente, con Android SDK Platform 37 y Platform-Tools.
+- JDK 25 para ejecutar Gradle. El wrapper descarga Gradle 9.6.0.
+- Un emulador o dispositivo con Android 6.0 o superior. Las validaciones se hicieron en Pixel 6 API 35 y Medium Phone API 37.0.
+- Python 3, solo para los procedimientos ADB opcionales.
 
 ## Compilación y ejecución
 
-1. Abrir la carpeta raíz en Android Studio como proyecto Gradle. Instalar la plataforma API 37 desde **SDK Manager**, configurar JDK 25 para Gradle y sincronizar. Android Studio genera `local.properties` para el SDK local.
-2. Iniciar un AVD o conectar un dispositivo Android. Seleccionar `app` y ejecutar con **Run**. En PowerShell, `adb devices -l` muestra los dispositivos disponibles si `platform-tools` está en `PATH`.
-3. Para compilar, comprobar o instalar desde la raíz en PowerShell, ejecutar los comandos que correspondan.
+1. Abre la carpeta raíz en Android Studio y sincroniza Gradle. Android Studio crea `local.properties` con la ruta del SDK.
+2. Inicia un emulador y ejecuta la configuración `app` con **Run**.
+
+Desde PowerShell, en la raíz:
 
 ```powershell
-.\gradlew.bat :app:assembleDebug :app:assembleDebugAndroidTest
-.\gradlew.bat :utilidades:test :datos:test :app:testDebugUnitTest
-.\gradlew.bat :app:lintDebug
-.\gradlew.bat :app:connectedDebugAndroidTest -PdemostrarProgreso=false
-.\gradlew.bat :app:installDebug -PdemostrarProgreso=false
+.\gradlew.bat :app:assembleDebug
 ```
 
-## Validación y evidencias
+```powershell
+.\gradlew.bat :app:installDebug
+```
 
-| Recurso | Contenido |
+## Pruebas
+
+```powershell
+.\gradlew.bat :utilidades:test :datos:test :app:testDebugUnitTest
+```
+
+```powershell
+.\gradlew.bat :app:connectedDebugAndroidTest -PdemostrarProgreso=false
+```
+
+```powershell
+.\gradlew.bat :app:lintDebug
+```
+
+[Pruebas y validación](docs/entrega/pruebas-validacion.md) describe la compilación release, el Content Provider y la secuencia de integración externa.
+
+## Resultados definitivos
+
+| Comprobación | Resultado |
 |---|---|
-| [Arquitectura MVVM](docs/arquitectura-mvvm.md) | Módulos, ViewModels, contratos y flujos. |
-| [Informe de validación](docs/validacion-semana-7.md) | Matriz de Forma B, pruebas y comprobaciones manuales. |
-| [Índice visual](docs/evidencias/semana-7/README.md) | Flujo funcional, carga en modo demostración, orientación, tipografía y navegación con escalas de animación en cero. |
-| [Índice de informes XML](docs/evidencias/semana-7/pruebas/README.md) | 69 pruebas unitarias, 19 instrumentadas en cada AVD y Android Lint. |
-| [Pixel 6 API 35](docs/evidencias/semana-7/pruebas/instrumentadas/pixel-6-api-35/TEST-Pixel_6_API_35%28AVD%29%20-%2015.xml) · [Medium Phone API 37](docs/evidencias/semana-7/pruebas/instrumentadas/medium-phone-api-37/TEST-Medium_Phone_API_37.0%28AVD%29%20-%2017.xml) | Informes XML de las dos corridas de instrumentación. |
+| Compilación debug y release | Correctas |
+| Pruebas unitarias | 136 de 136 aprobadas y vigentes: 53 ejecutadas en la validación final y 83 de los módulos JVM vigentes sin cambios (`UP-TO-DATE`) |
+| Pruebas instrumentadas, Pixel 6 API 35 | 102 de 102 |
+| Pruebas instrumentadas, Medium Phone API 37 | 102 de 102 |
+| Integración externa entre componentes, API 35 | 38 de 38 comprobaciones |
+| Android Lint | 0 errores; 8 advertencias heredadas de versiones de dependencias y 1 del consumidor auxiliar |
 
-Los informes incluidos respaldan **88 casos automatizados distintos y 107 ejecuciones aprobadas**. [Validación de Semana 6](docs/validacion-semana-6.md) · [Validación de Semana 5](docs/validacion-semana-5.md)
+## Documentación y evidencias
 
-## Semana 8
-
-| Recurso | Contenido |
+| Documento | Contenido |
 |---|---|
-| [Línea base de Semana 8](docs/semana-8/README.md) | Auditoría técnica de Fase 1, hallazgos H1 a H12 y evidencias. |
-| [Fase 2: persistencia local y estado compartido](docs/semana-8/fase-2/README.md) | Room, transacciones, estado compartido, pruebas, validación en API 35 y API 37 y evidencias. |
-| [Fase 3: Activities, Intents e integración externa](docs/semana-8/fase-3/README.md) | Detalle de pedidos en una Activity independiente, compartir el resumen de un pedido, enlace `veterinariaapp://pedidos`, pruebas, validación y evidencias. |
-| [Fase 4: agenda veterinaria y gestión persistente de citas](docs/semana-8/fase-4/README.md) | `AgendaActivity`, reglas de disponibilidad, persistencia y migración Room de citas, corrección del enlace externo, pruebas, validación, actualización y evidencias. |
-| [Fase 4B: corrección y estabilización de la navegación](docs/semana-8/fase-4b/README.md) | Corrección de la duplicación de `MainActivity` al volver desde el ícono a una tarea creada por el enlace externo (L8), diagnóstico, matriz de navegación, pruebas, validación y evidencias. |
-| [Fase 5: Service, notificaciones de pedidos y Broadcast Receiver](docs/semana-8/fase-5/README.md) | Estados de pedidos con migración Room 2 a 3, Started Service de avisos locales, receptor de `ACTION_POWER_CONNECTED`, pruebas y evidencias. |
-| [Fase 6: Content Provider e intercambio seguro de información](docs/semana-8/fase-6/README.md) | `ProveedorPedidos` de solo lectura con permiso `signature`, contrato público, consumidores de prueba, pruebas y evidencias. |
-| [Fase 7: Interfaz de usuario y responsividad](docs/semana-8/fase-7/README.md) | Logotipo y descripción, validación en tiempo real de cantidades, historial en `LazyColumn` con acceso a las transiciones, pruebas y capturas responsivas. |
-| [Fase 8: Validación integral del producto terminado](docs/semana-8/fase-8/README.md) | Regresión automatizada en API 35 y 37, secuencia integrada de componentes, pendientes resueltos y estado de cumplimiento. |
-| [Políticas de documentación](docs/politicas-documentacion.md) | Criterios permanentes de documentación y evidencias del proyecto. |
+| [Arquitectura y componentes](docs/entrega/arquitectura.md) | Módulos, MVVM, Room y migraciones, componentes Android, integración y seguridad |
+| [Manual de usuario](docs/entrega/manual-usuario.md) | Uso de la aplicación y demostración del Broadcast Receiver y del Content Provider |
+| [Pruebas y validación](docs/entrega/pruebas-validacion.md) | Resultados, cobertura, reutilización de evidencias y reproducción |
+| [Trazabilidad académica](docs/entrega/trazabilidad.md) | Matriz de los cinco criterios de la rúbrica |
+| [Evidencias seleccionadas](docs/entrega/evidencias/README.md) | Capturas y resultados, con su procedencia y manifiesto SHA-256 |
+| [Contenido del entregable](docs/entrega/contenido-zip.md) | Archivos incluidos y excluidos del ZIP académico |
 
-Las secciones anteriores describen la entrega de Semana 7 y se conservan como referencia histórica, salvo los párrafos sobre la conservación de datos y el detalle de pedidos, agregados en Fase 2, Fase 3 y Fase 4.
+El repositorio Git conserva además el archivo de auditoría del desarrollo, que no forma parte del ZIP académico:
+
+- `docs/semana-8/`: informes por fase, registros completos y evidencias originales.
+- `docs/evidencias/` y los documentos de Semanas 5 a 7.
+
+## Limitaciones relevantes
+
+- **Avisos.** Son notificaciones locales del dispositivo; no se envían a clientes ni a servidores. Si se deniega el permiso de notificaciones, el cambio de estado se guarda igual, sin aviso.
+- **Service.** Usa `START_NOT_STICKY`: si el sistema finaliza el proceso durante un cambio, el cambio no se reintenta, aunque la transacción impide estados parciales.
+- **Broadcast Receiver.** Solo actúa mientras existe el proceso de la aplicación, porque está registrado dinámicamente.
+- **Content Provider:**
+  - Es de solo lectura y no notifica cambios a los consumidores.
+  - Su permiso de firma exige compilar el consumidor con la misma clave de depuración.
+- **Interfaz.** En pantallas estrechas con fuente ampliada, la primera tarjeta del historial puede quedar parcialmente bajo el borde, aunque es accesible desplazando la lista.
+- **Lint.** Las advertencias de Lint corresponden a versiones más recientes de dependencias y no se actualizaron, para conservar la configuración validada.
