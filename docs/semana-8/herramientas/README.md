@@ -12,6 +12,7 @@ Procedimientos ADB en Python 3 usados en Semana 8. Cada uno corresponde al commi
 | `servicio_fase5.py` | 5 | Service en segundo plano, apertura del historial desde el aviso, permiso denegado y evento real `ACTION_POWER_CONNECTED`. |
 | `consumo_fase6.py` | 6 | Consulta del Content Provider desde las variantes de `:consumidor-pedidos` y desde el usuario `shell`. |
 | `capturas_fase7.py` | 7 | Capturas de la interfaz: principal, historial, cantidad no válida, horizontal, fuente al 200 % y tema oscuro. |
+| `integracion_fase8.py` | 8 | Secuencia integrada: cliente y pedido, Service y aviso en segundo plano, notificación hacia el historial, cancelación, receptor, Content Provider, enlace externo, agenda y recuperación tras finalizar el proceso. |
 
 ## Mecanismos reutilizables
 
