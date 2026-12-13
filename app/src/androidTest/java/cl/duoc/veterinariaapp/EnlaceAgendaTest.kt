@@ -87,6 +87,7 @@ class EnlaceAgendaTest {
         try {
             val principal = esperar<MainActivity>()
             abrirPestana("PEDIDOS")
+            compose.desplazarHistorialHasta(hasText("Abrir pedido PED-001"))
             compose.onNodeWithText("Abrir pedido PED-001").performScrollTo().performClick()
             esperar<DetallePedidoActivity>()
             compose.onNodeWithText("Pedido PED-001").assertIsDisplayed()
@@ -160,6 +161,7 @@ class EnlaceAgendaTest {
             compose.onAllNodes(hasText("Historial de pedidos")).fetchSemanticsNodes().isNotEmpty()
         }
         compose.onNodeWithTag("pestana_PEDIDOS").assertIsSelected()
+        compose.desplazarHistorialHasta(hasText("Abrir pedido PED-001"))
         compose.onNodeWithText("Abrir pedido PED-001").performScrollTo().assertIsDisplayed()
     }
 

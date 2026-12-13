@@ -82,6 +82,7 @@ class EnlaceExternoTest {
         )
         try {
             esperarSeccion("PEDIDOS")
+            compose.desplazarHistorialHasta(hasText("Abrir pedido PED-001"))
             compose.onNodeWithText("Abrir pedido PED-001").performScrollTo().assertIsDisplayed()
             compose.onAllNodes(isDialog()).assertCountEquals(0)
             assertTrue("No se abre el detalle", actividadReanudada() is MainActivity)

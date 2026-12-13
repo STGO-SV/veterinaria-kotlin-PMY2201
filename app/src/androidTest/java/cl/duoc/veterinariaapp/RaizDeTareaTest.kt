@@ -89,6 +89,7 @@ class RaizDeTareaTest {
     @Test fun elIconoConElDetalleAbiertoRecuperaLaTareaSinDuplicarMainActivity() {
         enviarEnlace()
         val instancia = esperarHistorial()
+        compose.desplazarHistorialHasta(hasText("Abrir pedido PED-001"))
         compose.onNodeWithText("Abrir pedido PED-001").performScrollTo().performClick()
         val detalle = esperarReanudada<DetallePedidoActivity>()
 

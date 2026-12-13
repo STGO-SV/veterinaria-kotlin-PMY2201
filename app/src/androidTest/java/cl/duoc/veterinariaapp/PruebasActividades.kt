@@ -3,6 +3,11 @@ package cl.duoc.veterinariaapp
 import android.app.Activity
 import android.app.Instrumentation
 import android.content.Intent
+import androidx.compose.ui.test.SemanticsMatcher
+import androidx.compose.ui.test.SemanticsNodeInteractionsProvider
+import androidx.compose.ui.test.hasScrollToNodeAction
+import androidx.compose.ui.test.hasTestTag
+import androidx.compose.ui.test.performScrollToNode
 import androidx.test.platform.app.InstrumentationRegistry
 import androidx.test.runner.lifecycle.ActivityLifecycleMonitorRegistry
 import androidx.test.runner.lifecycle.Stage
@@ -96,6 +101,14 @@ internal fun RepositorioClinicaPersistente.estadoComercial(): List<Any?> =
     listOf(huella(), catalogo().existencias.mapKeys { it.key.nombre }, resumen().totalPedidos)
 
 /** Activity reanudada visible, o `null` durante una transición. */
+/**
+ * Fase 7: el historial es una LazyColumn que solo compone los elementos visibles. Antes de interactuar con
+ * un pedido fuera de la vista, se desplaza la lista hasta él.
+ */
+internal fun SemanticsNodeInteractionsProvider.desplazarHistorialHasta(elemento: SemanticsMatcher) {
+    onNode(hasTestTag("panel_principal") and hasScrollToNodeAction()).performScrollToNode(elemento)
+}
+
 internal fun actividadReanudada(): Activity? {
     var actividad: Activity? = null
     InstrumentationRegistry.getInstrumentation().runOnMainSync {

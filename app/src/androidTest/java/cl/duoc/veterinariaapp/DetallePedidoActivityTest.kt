@@ -55,6 +55,7 @@ class DetallePedidoActivityTest {
         val principal = ActivityScenario.launch(MainActivity::class.java)
         try {
             abrirPestana("PEDIDOS")
+            compose.desplazarHistorialHasta(hasText("Abrir pedido PED-001"))
             compose.onNodeWithText("Abrir pedido PED-001").performScrollTo().assertIsDisplayed().performClick()
             val detalle = esperarDetalle()
 
@@ -87,6 +88,8 @@ class DetallePedidoActivityTest {
             esperarDetalle()
             compose.onNodeWithContentDescription("Volver").assertIsDisplayed().performClick()
             esperarPrincipal(instancia)
+
+            compose.desplazarHistorialHasta(hasText("Abrir pedido PED-001"))
 
             compose.onNodeWithText("Abrir pedido PED-001").performScrollTo().performClick()
             esperarDetalle()

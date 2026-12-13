@@ -15,7 +15,10 @@ import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.assertIsSelected
 import androidx.compose.ui.test.captureToImage
 import androidx.compose.ui.test.hasSetTextAction
+import androidx.compose.ui.test.assertHasClickAction
+import androidx.compose.ui.test.hasTestTag
 import androidx.compose.ui.test.hasText
+import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.junit4.v2.createAndroidComposeRule
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
@@ -285,11 +288,42 @@ class NavegacionSemana6Test {
         compose.onNodeWithText("Ver detalle de PED-001").performScrollTo().performClick()
         compose.runOnIdle { ventanaAmplia.value = true }
         pestana("PEDIDOS").assertIsSelected()
-        compose.onNodeWithText("Correo: ana@example.cl").performScrollTo().assertIsDisplayed()
+        compose.desplazarHistorialHasta(hasText("Correo: ana@example.cl"))
+        compose.onNodeWithText("Correo: ana@example.cl").assertIsDisplayed()
         compose.runOnIdle { ventanaAmplia.value = false }
-        compose.onNodeWithText("Correo: ana@example.cl").performScrollTo().assertIsDisplayed()
+        compose.desplazarHistorialHasta(hasText("Correo: ana@example.cl"))
+        compose.onNodeWithText("Correo: ana@example.cl").assertIsDisplayed()
         pestana("CARRITO").performClick()
         compose.onNodeWithText("Seleccionado: Ana de prueba (ana@example.cl)").performScrollTo().assertIsDisplayed()
+    }
+
+    /**
+     * I06 (Fase 7): el historial en LazyColumn conserva la distribución responsiva. Con fuente al 200 % en
+     * el ancho habitual (una columna), el pedido y su acceso a las acciones siguen alcanzables; con ventana amplia, el
+     * resumen queda en el panel lateral junto a la lista.
+     */
+    @Test fun elHistorialEsResponsivoConFuenteAmpliadaYVentanaAmplia() {
+        val ventanaAmplia = mutableStateOf(false)
+        val modelo = mostrar(escala = 2f, ventanaAmplia = ventanaAmplia)
+        compose.runOnIdle {
+            val registro = modelo.registro
+            registro.editarCliente { FormularioCliente("Ana de prueba", "ana@example.cl") }
+            registro.registrarCliente()
+            registro.aceptarRegistroCliente()
+            registro.seleccionarCliente(registro.estado.value.datos.clientes.single())
+            registro.agregarProducto(modelo.consulta.estado.value.catalogo.productos.first())
+            registro.confirmarPedido()
+        }
+        abrirMenu()
+        opcion("PEDIDOS").performClick()
+        val lista = compose.onNodeWithTag("panel_principal")
+        lista.performScrollToNode(hasTestTag("gestionar_pedido_PED-001"))
+        compose.onNodeWithTag("gestionar_pedido_PED-001").assertIsDisplayed().assertHasClickAction()
+        lista.performScrollToNode(hasText("PED-001"))
+        compose.onNodeWithText("PED-001").assertIsDisplayed()
+        compose.runOnIdle { ventanaAmplia.value = true }
+        comprobarPanelesLaterales()
+        compose.onNodeWithText("Cliente: Ana de prueba").assertIsDisplayed()
     }
 
     private fun mostrar(
