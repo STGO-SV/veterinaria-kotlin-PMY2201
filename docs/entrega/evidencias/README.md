@@ -35,7 +35,7 @@ Las capturas usan datos ficticios. Los resultados de Fase 8 corresponden a la ve
 
 ## Integridad
 
-El [manifiesto SHA-256](manifiesto-sha256.txt) usa rutas relativas a esta carpeta y no se incluye a sí mismo. Para verificarlo en PowerShell:
+El [manifiesto SHA-256](manifiesto-sha256.txt) usa rutas relativas a esta carpeta y cubre las capturas y los resultados; no incluye este índice ni a sí mismo. Para verificarlo en PowerShell:
 
 ```powershell
 Get-Content manifiesto-sha256.txt | ForEach-Object { $h, $r = $_ -split ' \*', 2; if ((Get-FileHash $r -Algorithm SHA256).Hash -ne $h.ToUpper()) { "FALLA $r" } }
