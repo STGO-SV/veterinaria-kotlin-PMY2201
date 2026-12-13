@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Visibilidad del proveedor de VeterinariaApp (Android 11+). No concede acceso: el acceso lo
+         decide el permiso de lectura. -->
+    <queries>
+        <provider android:authorities="cl.duoc.veterinariaapp.pedidos" />
+    </queries>
+    <application android:label="Consumidor de prueba de pedidos" />
+</manifest>

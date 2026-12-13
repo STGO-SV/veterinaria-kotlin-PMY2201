@@ -23,4 +23,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "VeterinariaApp"
-include(":app", ":datos", ":utilidades")
+include(":app", ":datos", ":utilidades", ":consumidor-pedidos")
