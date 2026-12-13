@@ -2,6 +2,19 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Fase 5: avisos locales de estado de pedidos y de conexión a la alimentación (Android 13+). -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Fase 6: lectura de pedidos mediante ProveedorPedidos. Nivel signature: solo lo obtienen las
+         aplicaciones firmadas con el mismo certificado que VeterinariaApp. -->
+    <permission
+        android:name="${applicationId}.permission.LEER_PEDIDOS"
+        android:description="@string/permiso_leer_pedidos_descripcion"
+        android:label="@string/permiso_leer_pedidos"
+        android:protectionLevel="signature" />
+    <!-- Permiso de escritura que ninguna aplicación solicita: la lectura no autoriza escribir. -->
+    <permission
+        android:name="${applicationId}.permission.ESCRIBIR_PEDIDOS"
+        android:description="@string/permiso_escribir_pedidos_descripcion"
+        android:label="@string/permiso_escribir_pedidos"
+        android:protectionLevel="signature" />
     <application
         android:name=".VeterinariaApplication"
         android:allowBackup="false"
@@ -59,5 +72,14 @@
         <service
             android:name=".ServicioEstadoPedidos"
             android:exported="false" />
+        <!-- Fase 6: Content Provider de solo lectura (identificador, estado, total y fecha de los
+             pedidos). Exportado solo para aplicaciones con LEER_PEDIDOS; sin concesiones de URI. -->
+        <provider
+            android:name=".ProveedorPedidos"
+            android:authorities="${applicationId}.pedidos"
+            android:exported="true"
+            android:grantUriPermissions="false"
+            android:readPermission="${applicationId}.permission.LEER_PEDIDOS"
+            android:writePermission="${applicationId}.permission.ESCRIBIR_PEDIDOS" />
     </application>
 </manifest>

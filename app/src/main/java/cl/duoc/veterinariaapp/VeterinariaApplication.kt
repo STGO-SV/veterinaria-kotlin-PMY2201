@@ -63,7 +63,8 @@ class VeterinariaApplication : Application() {
  */
 internal class DependenciasClinica(
     resumen: RepositorioResumen,
-    registro: RepositorioRegistro,
+    /** También lo consulta [ProveedorPedidos] (Fase 6), solo con operaciones de lectura. */
+    internal val registro: RepositorioRegistro,
     catalogo: RepositorioCatalogo,
     internal val almacenamiento: CoroutineDispatcher = Dispatchers.IO,
     private val liberar: () -> Unit = {},
