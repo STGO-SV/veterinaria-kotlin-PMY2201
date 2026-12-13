@@ -34,7 +34,7 @@ Las suites instrumentadas contienen 102 casos distintos: son dos ejecuciones de 
 | `:datos` | 76 | `UP-TO-DATE`: Gradle no las repitió porque las fuentes y dependencias del módulo no cambiaron desde la ejecución anterior aprobada |
 | `:utilidades` | 7 | `UP-TO-DATE`, por la misma razón |
 
-Las 83 pruebas de los módulos JVM son vigentes para el código validado, pero no se volvieron a ejecutar en Fase 8. Para repetirlas, agrega `--rerun-tasks` o `--rerun` al comando de pruebas unitarias.
+Las 83 pruebas de los módulos JVM son vigentes para el código validado, pero no se volvieron a ejecutar en Fase 8. Para repetirlas se agrega `--rerun-tasks` o `--rerun` al comando de pruebas unitarias.
 
 ## Cobertura funcional
 
@@ -73,11 +73,11 @@ En API 37, estos componentes están acreditados por la suite instrumentada compl
 
 ## Validación complementaria en dispositivo físico
 
-El 13 de diciembre de 2026, el operador validó manualmente la aplicación en un teléfono Xiaomi, con una instalación limpia del APK de depuración. No se registran el modelo ni la versión de Android, porque no están confirmados. Fue una comprobación manual: no se ejecutaron pruebas automatizadas en el teléfono, y el Content Provider no se probó en él (su acreditación proviene de los emuladores).
+El 13 de diciembre de 2026, se validó manualmente la aplicación en un teléfono Xiaomi, con una instalación limpia del APK de depuración. No se registran el modelo ni la versión de Android, porque no están confirmados. Fue una comprobación manual: no se ejecutaron pruebas automatizadas en el teléfono, y el Content Provider no se probó en él (su acreditación proviene de los emuladores).
 
-El operador confirmó como aprobadas todas las comprobaciones previstas. La tabla distingue las que además quedan acreditadas por una captura del [índice de evidencias](evidencias/README.md#dispositivo-físico).
+Todas las comprobaciones manuales previstas se registraron como aprobadas. La tabla distingue las que además quedan acreditadas por una captura del [índice de evidencias](evidencias/README.md#dispositivo-físico).
 
-| Comprobación | Confirmada por el operador | Captura |
+| Comprobación | Comprobación manual aprobada | Captura |
 |---|---|---|
 | Instalación limpia y ejecución | Sí | F1 |
 | Navegación e interfaz | Sí | F1, F2 |

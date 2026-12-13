@@ -63,8 +63,8 @@ Las versiones exactas están en el [catálogo de versiones](gradle/libs.versions
 
 ## Compilación y ejecución
 
-1. Abre la carpeta raíz en Android Studio y sincroniza Gradle. Android Studio crea `local.properties` con la ruta del SDK.
-2. Inicia un emulador y ejecuta la configuración `app` con **Run**.
+1. Se abre la carpeta raíz en Android Studio y se sincroniza Gradle. Android Studio crea `local.properties` con la ruta del SDK.
+2. Se inicia un emulador y se ejecuta la configuración `app` con **Run**.
 
 Desde PowerShell, en la raíz:
 
@@ -101,7 +101,7 @@ Desde PowerShell, en la raíz:
 | Pruebas instrumentadas, Pixel 6 API 35 | 102 de 102 |
 | Pruebas instrumentadas, Medium Phone API 37 | 102 de 102 |
 | Integración externa entre componentes, API 35 | 38 de 38 comprobaciones |
-| Validación manual en un teléfono Xiaomi (instalación limpia) | Comprobaciones aprobadas según el operador, con 6 capturas; sin Content Provider |
+| Validación manual en un teléfono Xiaomi (instalación limpia) | Comprobaciones manuales aprobadas, acreditadas parcialmente con 6 capturas; sin Content Provider |
 | Android Lint | 0 errores; 8 advertencias heredadas de versiones de dependencias y 1 del consumidor auxiliar |
 
 ## Documentación y evidencias
